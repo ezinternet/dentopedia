@@ -21,7 +21,7 @@ tags: [practice-management, korean-dentistry, constitutional-court, dentist-work
 > - 지역 격차: 수도권 vs 비수도권 간 분포 불균형이 통계적으로 유의(ANOVA 확인). 국제 비교는 WHO 지표(인구 10만명당 활동 치과의사) 적용.
 > - 정책 맥락: 이 데이터셋은 치과대학 정원(quota) 확대 논쟁의 1차 정량 근거 — '공급 과잉'·'신설 필요' 양측이 공통 참조. 단, 횡단·기술적 연구라 인과 추론 불가.
 > - 개원의 함의: 2.39% 공급 증가가 대부분 지역의 인구 증가를 상회, 수도권 쏠림으로 경쟁 밀도가 도시에서 현저히 높음 → 분점 입지·전문 niche 선택에 지역 밀도 데이터 반영.
-> - 법적 테두리(Ha 2023, JKDA, 서술적 리뷰, 전북대): 치과의사 관련 헌법재판소 결정·헌법소원을 카탈로그화. 단, 원문이 기계판독 불가(CID 폰트 인코딩)라 개별 판례 holding은 수기 검토 필요(미검증).
+> - 법적 테두리(Ha 2023, JKDA, 서술적 리뷰, 전북대): 치과의사 관련 헌법재판소 결정 6건 정리 — 치과위생사 관련 무면허 의료행위(2017헌바30, 합헌), 전문의 자격시험 불실시(위헌확인), 전문과목 표시 의원 진료범위 제한(위헌), 의료광고 사전심의(위헌), 복수면허자 개설 제한(헌법불합치), 비급여 보고·공개(기각·일부 각하).
 > - 추정 포함 범주: 치과의사 업무 범위 분쟁, 면허·자격, 환자권 vs 시술자권, 건강보험 규제 분쟁.
 > - 활용: 헌법 수준 판례의 구조적 카탈로그 — 법적 분쟁 대응·규제 준수 자문 시 유용. 개별 판례 원문은 korean-law-mcp와 교차 참조.
 > - 미충족 영역(2편으로는 합성 불가): 보험 심사 분쟁, 노동관계(근로기준법·치위생사 고용), 과실 판례, 광고 규제, 디지털 진료(스캐너·원격) 규제 — 각각 관련 논문 ingest 시 별도 페이지화.
@@ -33,7 +33,7 @@ Synthesis of 2 practice-management papers covering the Korean dental landscape: 
 
 The regional concentration (수도권 쏠림) means urban competitive density is markedly higher, making regional density data a necessary input for branch-clinic location and specialty-niche planning; the 2.39% annual-growth rate is the primary quantitative anchor in the ongoing dental-school-quota expansion debate, and at this trajectory per-capita dentist density approaches OECD high-income-country saturation levels by the early 2030s — the policy implication is a widening regional quality gap, not oversupply in absolute terms.
 
-Ha 2023 (JKDA, Jeonbuk National University) catalogues Korean Constitutional Court decisions and constitutional complaints (헌법소원) involving dental practice — scope likely covers scope-of-practice disputes, licensing/qualification, patient-vs-practitioner rights, and health-insurance regulatory disputes; individual case holdings require manual review (CID font encoding prevented machine-readable extraction).
+Ha 2023 (JKDA, Jeonbuk National University) catalogues Korean Constitutional Court decisions and constitutional complaints (헌법소원) involving dental practice through six decisions: unlicensed practice involving dental hygienists (2017헌바30, constitutional), the unheld specialist examination, the scope limit on specialty-labelled clinics, prior review of medical advertising, clinic opening by dual-licence holders, and non-covered fee reporting.
 
 ## 세줄요약
 
@@ -41,7 +41,7 @@ Ha 2023 (JKDA, Jeonbuk National University) catalogues Korean Constitutional Cou
 
 수도권 집중으로 도시 경쟁 밀도 현저히 높음 — 분점 입지·전문 niche 선택에 지역 밀도 데이터 반영 필요; 2.39% 증가율은 치과대학 정원 확대 논쟁의 1차 정량 근거.
 
-Ha 2023(JKDA, 전북대) — 치과의사 관련 헌법재판소 결정·헌법소원 카탈로그(업무범위 분쟁·면허·환자권 vs 시술자권·건강보험 규제 분쟁 포함 추정); 원문 기계판독 불가(CID 폰트)로 개별 판례 holding은 수기 검토 필요.
+Ha 2023(JKDA, 전북대) — 치과의사 관련 헌법재판소 결정 6건 정리: 치과위생사 관련 무면허 의료행위(2017헌바30, 합헌)·전문의 시험 불실시·전문과목 진료범위 제한·의료광고 사전심의·복수면허자 개설 제한·비급여 보고·공개.
 
 ## Summary
 
@@ -71,15 +71,18 @@ Clinical relevance for solo practitioners:
 
 **Ha 2023 (JKDA, narrative review, Jeonbuk National University):**
 
-Catalogues Korean Constitutional Court decisions (헌법재판소 결정) and constitutional complaints (헌법소원) involving dentists and dental practice. Full text was not machine-readable (CID font encoding); holdings of individual cases require manual review. [미검증 for specific case holdings]
+Catalogues Korean Constitutional Court decisions (헌법재판소 결정) and constitutional complaints (헌법소원) involving dentists and dental practice. The six decisions, as summarized by the paper:
 
-Categories likely covered (from title and keywords):
-- Scope of dental practice (치과의사 업무 범위 분쟁)
-- Licensing and qualification issues
-- Patient rights vs practitioner rights
-- Health insurance regulatory disputes
+- 2017헌바30 (2017-07-27): Medical Service Act Art. 27(1), unlicensed practice. Hygienists worked without supervision and beyond their scope; the dentist received a fine and a 3-month licence suspension. Constitutional.
+- 96헌마246 (1998-07-16): dental specialist examination not held. Unconstitutionality confirmed, partly inadmissible.
+- 2013헌마799 (2015-05-28): specialty-labelled clinics limited to that specialty. Unconstitutional.
+- 2015헌바75 (2015-12-23): prior review of medical advertising. Unconstitutional.
+- 2004헌마1021 (2007-12-27): clinic opening by dual-licence holders. Nonconforming.
+- 2021헌마374·743·1043 (2023-02-23): non-covered fee reporting and disclosure. Rejected, partly inadmissible.
 
-Utility: provides a structured catalogue of constitutional-level jurisprudence relevant to Korean practitioners — useful when facing legal disputes or when advising on regulatory compliance. Cross-reference with Korean law MCP (`mcp__korean-law-mcp`) for specific decision text.
+The paper is a 2023 snapshot; check the current statute before relying on any decision.
+
+Utility: provides a structured summary of constitutional-level jurisprudence relevant to Korean practitioners — useful when facing legal disputes or when advising on regulatory compliance. Cross-reference with Korean law MCP (`mcp__korean-law-mcp`) for specific decision text.
 
 ---
 

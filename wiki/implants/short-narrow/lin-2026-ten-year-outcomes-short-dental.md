@@ -59,7 +59,7 @@ PRISMA-guided systematic review (PROSPERO CRD42024522613); PubMed, Web of Scienc
 
 ## Related Papers
 - [[overviews/implant-failure-mbl-risk-factors-overview]] — synthesized into this cross-paper late-implant-failure/MBL risk-factor overview
-- [[implants/short-narrow/emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr]] — extends; earlier RCT-only qualitative SR (same ≤6 mm definition) lacked meta-analysis and 10-year data, both supplied here.
+- [[implants/short-narrow/emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr]] — extends; earlier RCT-only SR+MA (same ≤6 mm definition) already found lower survival for ≤6 mm implants (p<0.001); this paper adds a dedicated 10-year pooled estimate.
 - [[implants/short-narrow/barausse-2024-4mm-short-implants-posterior-atrophic-8year]] — related; adjacent ultra-short (4 mm) long-term follow-up in atrophic posterior ridges.
 - [[implants/short-narrow/arbildo-vega-2025-short-vs-standard-implants-edentulous-umbrella-review]] — related; umbrella-level synthesis of short-vs-standard implant evidence.
 - [[implants/short-narrow/lee-2009-marginal-bone-single-short-implant]] — related; single-short-implant marginal bone loss context.

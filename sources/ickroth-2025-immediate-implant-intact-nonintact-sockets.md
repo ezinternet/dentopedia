@@ -36,7 +36,7 @@ source_collection: external
 - 온전 vs 비온전 소켓 즉시식립 최초 체계적 고찰
 - 두 군 간 BBT·연조직 퇴축·PES·생존율 유사 시사
 - **비온전 소켓 RCT 2개뿐, 모두 높은 비뚤림 위험** → 근거 수준 낮음 경고
-- 가이드 수술(guided surgery) 비전문가 대비 퇴축 3배 감소 효과 강조
+- 숙련자가 비숙련자보다 순측 퇴축이 3배 적다는 점을 근거로 심미부의 가이드 수술(guided surgery)을 권장 (가이드 수술 자체의 효과 수치는 아님)
 
 ## 3. Methodology
 - **데이터베이스**: PubMed, Web of Science, Embase, Cochrane + 수기 검색 (~2024.06)
@@ -78,7 +78,7 @@ source_collection: external
 ## 6. Clinical Implications
 - 비온전 소켓도 즉시식립 시 유사한 결과 가능성 있으나 **근거 수준 낮아 주의**
 - 임플란트 위치(구개/설측, 깊이)가 결과에 결정적
-- 가이드 수술 적극 고려 (비전문가의 퇴축 위험 3배↑)
+- 가이드 수술 적극 고려 (비숙련자의 퇴축이 숙련자의 3배)
 - 소켓 이식 + flapless 접근법이 BBT 보존에 유리
 - 비온전 소켓 고품질 RCT 필요
 

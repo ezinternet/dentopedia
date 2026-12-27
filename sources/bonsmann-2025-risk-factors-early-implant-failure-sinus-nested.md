@@ -14,20 +14,20 @@ source_collection: external
 
 Nested case-control study (8 German centers, 2016–2021; n=129 early-failure cases + 273 controls) of risk factors for implant failure within 12 months following sinus augmentation, analyzed by multivariable logistic regression.
 
-Smoking, history of periodontitis, simultaneous vs delayed implant placement, and sinus floor anatomy emerged as significant risk factors with adjusted odds ratios reported in the paper.
+Early failure was associated with male sex (OR 1.6, 95% CI 1.1–2.5), current smoking (1.9, 1.0–3.6), history of severe periodontitis (7.5, 2.4–23), number of missing teeth (1.4, 1.2–1.6), residual bone height 3 to <5 mm (2.4, 1.4–4.2) and <3 mm (3.8, 2.2–6.8), and insertion torque <8 Ncm (5.8, 1.3–26).
 
-This first sinus-augmentation-specific multicenter nested case-control design quantifies confounder-adjusted risk, though generalizability is limited by single-country sampling and the 12-month early-failure endpoint only.
+Low residual bone height, very low insertion torque and a history of severe periodontitis are the main warning signs; findings cover only ≤12-month failure in 8 German centers and do not extend to implants outside sinus augmentation.
 
 ## 세줄요약
 
 다기관 nested case-control 연구 (독일 8개 센터, 2016–2021; 조기 실패 129례 + 대조 273례): 상악동 거상술 후 12개월 내 임플란트 조기 실패 위험인자를 다변수 로지스틱 회귀로 분석.
 
-흡연, 치주염 기왕력, 동시 vs 지연 식립, 상악동 바닥 해부학적 형태가 유의한 위험인자로 보정 교차비(adjusted OR) 보고됨.
+조기 실패와 연관된 인자: 남성 OR 1.6(95% CI 1.1–2.5), 현재 흡연 1.9(1.0–3.6), 중증 치주염 병력 7.5(2.4–23), 결손치 수 1.4(1.2–1.6), 잔존골 높이 3–<5 mm 2.4(1.4–4.2)·<3 mm 3.8(2.2–6.8), 삽입토크 <8 Ncm 5.8(1.3–26).
 
-최초의 상악동 특이적 다기관 nested case-control 디자인으로 교란인자 보정 위험을 정량화하나, 독일 단일국가 표본과 12개월 이내 조기 실패만 평가한 한계가 있음.
+낮은 잔존골, 매우 낮은 삽입토크, 중증 치주염 병력이 주된 경고 신호; ≤12개월 실패와 독일 8개 센터에 한정되어 비상악동 임플란트로 일반화하기 어려움.
 
 ## 2. Key Contributions
-- 첫 sinus augmentation-specific 다기관 nested case-control 디자인.
+- Sinus augmentation-specific 다기관 nested case-control 디자인.
 - 12개월 내 조기 실패 risk factors 정량.
 - Multivariable confounder-adjusted OR.
 
@@ -35,7 +35,18 @@ This first sinus-augmentation-specific multicenter nested case-control design qu
 Nested case-control across 8 German centers (2016-2021); cases n=129 (early implant failure within 12 months); controls n=273; multivariable logistic regression.
 
 ## 4. Key Results
-[확인] Specific OR for risk factors (smoking, periodontitis history, simultaneous vs delayed placement, sinus floor anatomy) reported in paper.
+
+| Factor | Adjusted OR (95% CI) |
+|---|---|
+| Male sex | 1.6 (1.1–2.5) |
+| Current smoking (vs never) | 1.9 (1.0–3.6); former smokers not increased |
+| History of severe periodontitis | 7.5 (2.4–23) |
+| Number of missing teeth | 1.4 (1.2–1.6) |
+| Residual bone height 3 to <5 mm | 2.4 (1.4–4.2) |
+| Residual bone height <3 mm | 3.8 (2.2–6.8) |
+| Insertion torque <8 Ncm | 5.8 (1.3–26) |
+
+Staging (one-stage vs two-stage) was recorded as a study variable but is not among the factors the authors report as associated with early failure. Sinus anatomy and augmentation material are not reported as risk factors either.
 
 ## 5. Limitations
 - Single-country (Germany) 8 centers

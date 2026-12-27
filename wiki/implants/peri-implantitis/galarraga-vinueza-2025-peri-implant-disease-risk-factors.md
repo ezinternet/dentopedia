@@ -18,7 +18,7 @@ relations:
 
 ## Three-line Summary
 
-AO/AAP Best-Evidence Consensus SR+MA (102 studies, 13,030 patients; PROSPERO registered; PECOS framework) providing comprehensive epidemiology and risk indicators for peri-implant diseases using 2018 EFP/AAP case definitions.
+AO/AAP Best-Evidence Consensus SR+MA (102 studies, 13,030 patients; PROSPERO registered; PECOS framework) providing comprehensive epidemiology and risk indicators for peri-implant diseases; case definitions varied between studies, and only 19 (mucositis) and 21 (peri-implantitis) used the 2017 World Workshop definitions.
 
 Prevalence: peri-implant mucositis 46% (95% CI 41–51%) and peri-implantitis 21% (95% CI 17–24%); 20-year cumulative incidence: mucositis 53%, peri-implantitis 22%; periodontitis and smoking were consistent risk indicators for both conditions.
 
@@ -26,7 +26,7 @@ Obesity is a risk indicator specific to peri-implant mucositis; diabetes mellitu
 
 ## 세줄요약
 
-AO/AAP Best-Evidence Consensus SR+MA (102개 연구, 13,030명; PROSPERO 등록; PECOS 프레임워크) — 2018 EFP/AAP 진단 정의를 적용한 임플란트 주위 질환의 유병률·발생률·위험지표 종합 분석.
+AO/AAP Best-Evidence Consensus SR+MA (102개 연구, 13,030명; PROSPERO 등록; PECOS 프레임워크) — 임플란트 주위 질환의 유병률·발생률·위험지표 종합 분석; 진단 정의는 연구마다 달라 2017 World Workshop 정의를 쓴 것은 점막염 19편·주위염 21편뿐.
 
 임플란트 주위 점막염 유병률 46% (95% CI 41–51%), 임플란트 주위염 21% (95% CI 17–24%); 20년 누적 발생률 점막염 53%, 주위염 22%; 치주염·흡연은 두 질환 모두의 일관된 위험지표.
 
@@ -38,7 +38,7 @@ AO/AAP Best-Evidence Consensus systematic review and meta-analysis of 102 studie
 ## Key Contributions
 - Largest and most comprehensive SR+MA on peri-implant disease epidemiology to date
 - First to concurrently assess systemic (diabetes, obesity, CVD), behavioral (smoking, alcohol), and patient characteristics as risk indicators
-- Confirms periodontitis as the strongest risk indicator for both mucositis and peri-implantitis
+- Identifies periodontitis and smoking as risk indicators shared by mucositis and peri-implantitis. For mucositis the largest pooled OR is obesity (3.29, 95% CI 1.75–6.17), followed by active periodontitis (3.12, 2.51–3.89) and history of periodontitis (1.68, 1.04–2.74)
 - Identifies obesity as risk indicator for mucositis; diabetes and alcohol for peri-implantitis
 
 ## Methodology
@@ -71,7 +71,7 @@ AO/AAP Best-Evidence Consensus systematic review and meta-analysis of 102 studie
 
 ## Related Papers
 - [[implants/peri-implantitis/derks-2015-peri-implant-health-disease-epidemiology]] — earlier SR+MA (43% mucositis, 22% peri-implantitis)
-- [[implants/peri-implantitis/berglundh-2018-peri-implant-diseases-conditions-consensus]] — case definitions applied
+- [[implants/peri-implantitis/berglundh-2018-peri-implant-diseases-conditions-consensus]] — 2017 World Workshop case definitions, used by only a minority of the included studies
 - [[implants/peri-implantitis/herrera-2023-prevention-treatment-peri-implant-efp]] — EFP CPG incorporating risk factor profile
 - [[implants/survival/boroomand-2026-alcohol-consumption-dental-implant-failure-sr-ma]] — the failure-outcome counterpart: heavy-drinking OR 2.78 (2.08–3.91); same exposure, different endpoint
 - [[implants/survival/bhatia-2024-alcohol-consumption-implant-success-retrospective]] — primary cohort behind the alcohol signal: 46.2% peri-implantitis in heavy drinkers vs 11.5% in light/moderate

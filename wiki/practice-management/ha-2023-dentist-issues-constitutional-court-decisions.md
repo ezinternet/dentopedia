@@ -15,22 +15,23 @@ tags: [legal, constitutional-court, constitutional-complaint, dentist, korea, pr
 
 ## Three-line Summary
 
-Narrative review (대한치과의사협회지 2023, Jeonbuk National University Oral Medicine) cataloguing Korean Constitutional Court (헌법재판소) decisions and constitutional complaints (헌법소원) directly relevant to dentists and dental practice — a legal-context anchor for the practice-management category.
+Narrative review (대한치과의사협회지 2023;61(10), Jeonbuk National University Oral Medicine) explaining the Korean constitutional complaint (헌법소원) procedure and six Constitutional Court (헌법재판소) decisions that concern dentists and the medical field.
 
-Individual case holdings were not extractable from the PDF (embedded CID-font encoding broke text extraction), so only the paper's scope, authorship, and keywords are confirmed; the paper's scope covers the scope-of-practice, licensing, and regulatory-framework dimensions of Korean dentistry through the lens of constitutional jurisprudence.
+The six decisions cover unlicensed medical practice involving dental hygienists (constitutional), the unheld dental specialist examination (unconstitutional omission), the scope-of-treatment limit on specialty-labelled clinics (unconstitutional), prior review of medical advertising (unconstitutional), clinic opening by dual-licence holders (nonconforming), and non-covered fee reporting and disclosure (dismissed).
 
-This review functions as a legal-framework reference for practice-management decisions in the Korean dental context, particularly when assessing the constitutional basis for dental-hygienist scope-of-practice and inter-professional delegation.
+For a clinic, the most direct decision is 2017헌바30: hygienists worked without dentist supervision and beyond their scope, both they and the dentist were fined, the dentist's licence was suspended for 3 months, and the Court found the provision sufficiently clear.
 
 ## 세줄요약
 
-서술적 고찰 (대한치과의사협회지 2023, 전북대 구강내과): 치과의사·치과 진료와 관련된 한국 헌법재판소(Constitutional Court) 결정례·헌법소원(헌법소원심판)을 정리한 법적 맥락 논문.
+서술적 고찰 (대한치과의사협회지 2023;61(10), 전북대 구강내과): 헌법소원(Constitutional Complaint) 절차와 치과의사·의료계 관련 헌법재판소(Constitutional Court) 결정 6건을 정리.
 
-본문 세부 판시는 PDF 내장폰트(CID 인코딩) 문제로 자동 추출 불가 — 제목·저자·키워드·범위만 확인됨; 다루는 범위는 치과의사 면허·업무범위·규제 체계의 헌법적 근거.
+결정 6건: 치과위생사 관련 무면허 의료행위(합헌), 치과전문의 자격시험 불실시(위헌확인·일부 각하), 전문과목 표시 의원의 진료범위 제한(위헌), 의료광고 사전심의(위헌), 복수면허자 개설 제한(헌법불합치), 비급여 보고·공개(기각·일부 각하).
 
-한국 치과 진료경영의 법적 기준점 역할 — 특히 치과위생사 업무범위와 의료인 간 위임(delegation) 문제의 헌법적 근거를 검토하는 데 참조.
+의원에 가장 직접적인 것은 2017헌바30: 치과위생사가 지도 없이, 업무범위를 넘어 시행한 행위로 위생사와 치과의사 모두 벌금형을 받고 치과의사는 면허정지 3개월 처분을 받았으며, 헌재는 해당 조항이 명확성 원칙에 반하지 않는다고 판단.
 
 ## Summary
-Narrative review consolidating Korean Constitutional Court decisions and constitutional complaints relevant to dentists and dental practice (Jeonbuk National University, Oral Medicine). Useful as a practice-management/legal context entry.
+
+Narrative review that explains how constitutional complaints work in Korea and walks through six Constitutional Court decisions relevant to dentists. Useful as a legal-context entry for practice management, above all for hygienist supervision and scope of practice, advertising, and non-covered fee disclosure.
 
 ## Key Contributions
 - Catalogues dentist-related constitutional jurisprudence for clinicians
@@ -40,11 +41,25 @@ Narrative review consolidating Korean Constitutional Court decisions and constit
 - Narrative review of Constitutional Court decisions/complaints concerning dentists.
 
 ## Results
-- Scope confirmed (title/keywords): review of dentist-related issues via Constitutional Court decisions.
-- [미검증] Individual case holdings not extractable — PDF embedded-font (CID) encoding broke text extraction. Needs OCR/manual reading before recording specific decisions.
+
+Decisions as summarized by the paper (pp. 637–641). The paper is a 2023 snapshot: check the current statute before relying on any of them.
+
+| Decision (date) | Issue | Outcome |
+|---|---|---|
+| 2017헌바30 (2017-07-27) | Medical Service Act (의료법) Art. 27(1), unlicensed medical practice; case involving dental hygienists | Constitutional (합헌) |
+| 96헌마246 (1998-07-16) | Dental specialist qualification examination not being held | Unconstitutionality confirmed, partly dismissed as inadmissible (위헌확인·일부 각하) |
+| 2013헌마799 (2015-05-28) | Art. 77(3), clinics displaying a specialty may treat only that specialty | Unconstitutional (위헌); provision deleted 2016-12-20 |
+| 2015헌바75 (2015-12-23) | Prior review of medical advertising | Unconstitutional (위헌); self-regulated review introduced 2018-03-27 |
+| 2004헌마1021 (2007-12-27) | Limit on clinic opening by holders of more than one medical licence | Nonconforming to the Constitution (헌법불합치) |
+| 2021헌마374·743·1043 (2023-02-23) | Reporting and disclosure of non-covered (비급여) fees | Complaint rejected, partly dismissed as inadmissible (기각·일부 각하) |
+
+**2017헌바30 in detail.** Two hygienists employed at a dental clinic took intraoral radiographs and removed calculus without the dentist's supervision, and also went beyond their scope by trimming teeth, applying medication to sensitive teeth and issuing a prescription. The hygienists and the dentist were fined, and the dentist's licence was suspended for 3 months. The Court held that "medical practice" (의료행위) covers any act that could cause a health hazard unless performed by a qualified practitioner, not only treatment and prevention of disease, and that the provision under review does not violate the principle of clarity.
+
+- Decisions containing the word "치과의사" up to December 2022: 193, of which 105 (54.4%) were 헌마 cases.
+- The Discussion also cites 2018헌바504 (2022-07-21), Medical Dispute Mediation Act (의료분쟁조정법) Art. 47(2), nonconforming, with amendment required by 2023-12-31.
 
 ## Limitations
-- Full-text not machine-readable here; single-jurisdiction (Korea); narrative review.
+- Single jurisdiction (Korea); narrative review; six selected decisions, so not a complete list. The PDF text layer is broken (CID font), so the text was read from page images.
 
 ## Related Papers
 - [[practice-management/jkda-2024-62-6-001]] — Korean dentist workforce regional distribution (policy)

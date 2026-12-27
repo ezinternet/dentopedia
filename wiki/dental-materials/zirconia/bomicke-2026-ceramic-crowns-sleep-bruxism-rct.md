@@ -24,7 +24,7 @@ relations:
 
 3-year RCT (n=109, Heidelberg) stratifying molar crown patients by EMG-confirmed sleep bruxism (BruxOff device) and randomizing 1:1 to monolithic lithium disilicate (IPS e.max Press) vs 3Y-TZP zirconia (Prettau), with occlusal guards deliberately withheld.
 
-Zero technical complications (no ceramic fractures or chipping) occurred across all 4 groups; survival did not differ significantly by bruxism status (LiDi-SB 96.3% vs LiDi-no-SB 100%, p>0.999; Zir-SB 95.2% vs Zir-no-SB 95.8%, p>0.999); all observed failures were biological.
+Zero technical complications (no ceramic fractures or chipping) occurred across all 4 groups; survival did not differ significantly by bruxism status (LiDi-SB 96.3% vs LiDi-no-SB 100%, p>0.999; Zir-SB 95.2% vs Zir-no-SB 95.8%, p>0.999); of 3 failures, 2 followed vertical root fracture and 1 was a crown removed for a new bridge after adjacent tooth loss.
 
 EMG-confirmed sleep bruxism did not increase ceramic fracture risk at 3 years — both monolithic ceramics appear safe in bruxers without splint protection, though the study is underpowered for rare fracture events and both VRFs occurred in bruxers.
 
@@ -32,7 +32,7 @@ EMG-confirmed sleep bruxism did not increase ceramic fracture risk at 3 years �
 
 하이델베르크대학 교합장치 미허용 3년 RCT(n=109): BruxOff EMG로 확인한 수면 이갈이(Sleep Bruxism, SB) 여부로 계층화 후, 모놀리식 리튬디실리케이트(IPS e.max Press) vs 3Y-TZP 지르코니아(Prettau) 대구치 단관 크라운에 1:1 무작위 배정.
 
-4개 군 모두에서 기술적 합병증(세라믹 파절·치핑) 0건; 수면 이갈이 유무에 따른 생존율 차이 없음(LiDi-SB 96.3% vs 무이갈이 100%, p>0.999; Zirconia-SB 95.2% vs 무이갈이 95.8%, p>0.999); 모든 실패는 생물학적 합병증이었다.
+4개 군 모두에서 기술적 합병증(세라믹 파절·치핑) 0건; 수면 이갈이 유무에 따른 생존율 차이 없음(LiDi-SB 96.3% vs 무이갈이 100%, p>0.999; Zirconia-SB 95.2% vs 무이갈이 95.8%, p>0.999); 실패 3건 중 2건은 수직 치근 파절, 1건은 인접치 상실로 브릿지를 만들려고 크라운을 제거한 경우였다.
 
 EMG로 확진된 수면 이갈이는 3년 시점에서 세라믹 파절 위험을 증가시키지 않았으며, 두 모놀리식 세라믹 모두 교합안정장치 없이도 이갈이 환자에서 사용 가능해 보이나 희귀한 파절에 대한 검출력 부족과 치근파절 2건이 모두 이갈이군에서 발생한 점은 한계이다.
 

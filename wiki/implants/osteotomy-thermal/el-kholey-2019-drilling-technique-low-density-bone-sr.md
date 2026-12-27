@@ -54,6 +54,6 @@ Systematic review; MEDLINE/PubMed to April 2018; animal + clinical studies on dr
 
 ## Related Papers
 - [[implants/osteotomy-thermal/tabassum-2021-undersized-axial-compression-primary-stability]] — refines; an experimental primary-stability gain whose long-term value this SR leaves unproven.
-- [[implants/osseodensification/fontes-pereira-2023-osseodensification-osteotomy-alternative-sr]] — refines; osseodensification SR whose survival claims this review qualifies.
+- [[implants/osseodensification/fontes-pereira-2023-osseodensification-osteotomy-alternative-sr]] — refines; osseodensification SR; it reports survival study by study without a pooled result.
 - [[implants/osteotomy-thermal/yu-2022-primary-implant-stability-alternative-site-preparation-sr-ma]] — related; later SR-MA on alternative site preparation.
 - [[overviews/osseodensification-clinical-applications]] — supports the "primary stability ≠ long-term success" caution.

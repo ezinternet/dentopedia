@@ -19,7 +19,7 @@ relations:
 > - 핵심 명제: ITI 2023 consensus(Hamilton SR+MA) 중심 13편 통합 — 즉시식립+즉시부하(ITI Type 1A) 적응증의 정량화 및 단계 의사결정 알고리즘.
 > - Type 1A 6개 충족 조건: 협측 jump space(facial gap) ≥2mm + 근관 감염 부재 + 두꺼운 생체형(thick biotype) + 협측 골판 두께 (Buccal Bone Thickness, BBT) ≥1mm + 1차 안정성 ≥35 Ncm + ISQ ≥70 + 무외상(atraumatic) 발치.
 > - Hamilton 2023 정량 효과: facial gap ≥2mm는 +3.1pp(p=0.04), 근관 감염 부재는 +2.6pp(p=0.004) — 단 조정 효과만 보고하므로 selection bundle 전체 충족 시에만 "Type 1A가 안전"이라 결론.
-> - 임상 성능: 5년 생존율 ~97.1%, 1년 변연골소실 (Marginal Bone Loss, MBL) −0.32mm, 전치부 분홍심미점수 (Pink Esthetic Score, PES) 평균 7.2/10(Wittneben 2023).
+> - 임상 성능: 임플란트 생존율 1·3·5년 99.2%·97.5%·95.8%, 분홍심미점수 (Pink Esthetic Score, PES) 1년간 개선(효과크기 0.82), 중안면 퇴축 변화는 유의하지 않음(Wittneben 2023 SR+MA, 63편).
 > - 부위 편중: 데이터는 주로 상악 전치부 single tooth에 누적(생존율 97.5-99.6%, Zhou 2021), 구치부·하악 전치부 Type 1A는 evidence base가 얇음.
 > - 심미 위험 근거: 얇은 협측 골판(≤1mm)은 8주 수직 골소실 중앙값 7.5mm vs 두꺼운 골판 1.1mm(약 7배, Chappuis 2013) — BBT만이 유의한 예측인자.
 > - Type 1(즉시) 중안면 퇴축(midfacial recession) ≥1mm 발생률 9-41%(중앙값 26%, Chen 2014), 위험 3인자는 얇은 생체형·안면측 부정위치·얇은/손상된 협측 골판.
@@ -32,13 +32,13 @@ relations:
 
 Synthesis of 13 wiki entries centered on the ITI 2023 consensus (Hamilton 2023 SR+MA, n=3,118 screened) into a staged decision algorithm for Type 1A (immediate placement + immediate loading): the quantified selection bundle requires facial gap ≥2 mm (+3.1 PP survival, p=0.04), absence of endodontic infection (+2.6 PP, p=0.004), thick biotype, intact buccal plate BBT ≥1 mm, primary stability ≥35 Ncm / ISQ ≥70, and atraumatic extraction.
 
-When the full bundle is met, Type 1A yields ~97.1% 5-year survival, −0.32 mm 1-year MBL, and PES ~7.2/10 (Wittneben 2023 SR); thin buccal walls (≤1 mm) risk ~7.5 mm vertical bone loss at 8 weeks (Chappuis 2013); buccal shoulder position triples midfacial recession (1.8 vs 0.6 mm; Evans 2008); large defects (≥5 mm) remain feasible with concurrent GBR + deferred provisionalization at 10 years (Meijer 2024 RCT, n=40).
+Pooled Type 1A implant survival in the maxillary esthetic zone is 99.2% / 97.5% / 95.8% at 1 / 3 / 5 years with PES improving over the first year (Wittneben 2023 SR+MA, 63 studies; not restricted to cases meeting the full bundle); thin buccal walls (≤1 mm) risk ~7.5 mm vertical bone loss at 8 weeks (Chappuis 2013); buccal shoulder position triples midfacial recession (1.8 vs 0.6 mm; Evans 2008); large defects (≥5 mm) remain feasible with concurrent GBR + deferred provisionalization at 10 years (Meijer 2024 RCT, n=40).
 
 If any criterion is unmet → downgrade to Type 1B (immediate + delayed loading) or Type 2A (early, 4–8 weeks); evidence base is concentrated in the maxillary anterior single-tooth site; molar Type 1A evidence rests on one RCT (Botros 2025, n=30, atraumatic flapless guided surgery, 100% survival); long-term (≥10-year) multicenter RCT data remain the key gap.
 
 ## 세줄요약
 
-ITI 2023 consensus(Hamilton SR+MA) 중심으로 13편 종합 — Type 1A(즉시식립+즉시부하) 적응증 정량화: facial gap ≥2 mm·근관 감염 부재·thick biotype·intact buccal plate(BBT ≥1 mm)·1차 안정성 ≥35 Ncm 충족 시 5년 생존율 ≥97%·midfacial recession 위험 허용 범위.
+ITI 2023 consensus(Hamilton SR+MA) 중심으로 13편 종합 — Type 1A(즉시식립+즉시부하) 적응증 정량화: facial gap ≥2 mm·근관 감염 부재·thick biotype·intact buccal plate(BBT ≥1 mm)·1차 안정성 ≥35 Ncm 충족이 선택 기준; 상악 심미부 Type 1A 통합 5년 생존율은 95.8%(Wittneben 2023, 선택 기준 충족군만의 값은 아님).
 
 Hamilton 2023 SR+MA 정량 효과: facial gap ≥2 mm +3.1 pp(p=0.04), 근관 감염 부재 +2.6 pp(p=0.004); 얇은 협측 골판(≤1 mm)은 8주 수직 골소실 7.5 mm vs 두꺼운 골판 1.1 mm(Chappuis 2013); 협측 결손 ≥5 mm도 GBR 동반 시 가능(Meijer 2024 10년 RCT).
 
@@ -50,7 +50,7 @@ Hamilton 2023 SR+MA 정량 효과: facial gap ≥2 mm +3.1 pp(p=0.04), 근관 �
 | Stem | Type | Anchor 역할 |
 |---|---|---|
 | immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma | sr+ma | ITI 2023 consensus — selection criteria 정량화 anchor |
-| immediate-implant/wittneben-2023-immediate-implant-loaded-single-crown-sr | sr | Type 1A clinical performance — 5년 생존율/MBL/PES |
+| immediate-implant/wittneben-2023-immediate-implant-loaded-single-crown-sr | sr+ma | Type 1A clinical performance — 1–5년 생존율·PES·퇴축 |
 | implants/loading-protocol/zhou-2021-placement-loading-protocols-single-implants-sr | sr | site-specific (4부위) × placement × loading matrix |
 | immediate-implant/qian-2024-anterior-maxillary-implants-placement-loading-nma | sr+ma | 상악 전치부 전 protocol 조합 NMA |
 | immediate-implant/botros-2025-early-conventional-loading-immediate-molar | rct | 구치부 즉시식립 6주 vs 3개월 부하 |
@@ -76,10 +76,11 @@ ITI 2023 consensus (Hamilton SR+MA)가 Type 1A selection criteria를 처음으�
 | 근관 감염 부재 | +2.6 PP | 0.004 | 만성 근첨 병변·급성 감염 동반 시 osseointegration 실패 risk 증가 |
 | 연구 발표 시기 (≥2012) | 유의한 시기 효과 | — | 술자 학습 곡선·재료 진보 반영 |
 
-**Wittneben 2023 (sr) — Type 1A clinical performance**
-- 5년 생존율 ~97.1%
-- 1년 MBL −0.32 mm
-- 전치부 PES 평균 7.2/10
+**Wittneben 2023 (sr+ma, 63편) — Type 1A clinical performance**
+- 임플란트 생존율 1·3·5년 99.2%·97.5%·95.8% (5년 95% CI 93.3–97.4)
+- 보철물 생존율 1·2·5년 98.9%·96.8%·94.8%
+- PES 1년간 개선(효과크기 0.82, 0.37–1.28), 중안면 퇴축 −0.15 mm (NS)
+- 변연골 소실 통합값과 ISQ·삽입토크 기준은 제시하지 않음
 
 이 두 편이 Type 1A의 양적 anchor. 단 Hamilton은 selection criteria의 *조정 효과*만 보고하므로 어느 한 criterion만 충족할 때의 절대 생존율은 제공하지 않는다. 따라서 "Type 1A가 안전한가"는 selection bundle 전체를 충족했을 때만 결론낼 수 있다. [미검증]
 
@@ -94,7 +95,7 @@ ITI 2023 consensus (Hamilton SR+MA)가 Type 1A selection criteria를 처음으�
 
 Type 1A는 *주로 상악 전치부 single tooth*에서 데이터가 누적되었다. 구치부·하악 전치부 Type 1A는 evidence base가 얇음을 명시. [확인]
 
-**Qian 2024 NMA** — 상악 전치부 placement (type 1–4) × loading (immediate/early/conventional) 모든 조합 직접·간접 비교. 결론: type 2 + conventional 또는 type 3 + early가 가장 안전한 baseline; type 1A는 *조건부* 권고. [확인]
+**Qian 2024 NMA** — 상악 전치부 placement (type 1–4) × loading (immediate/early/conventional) 모든 조합 직접·간접 비교. 결론: 생존율·MBL은 프로토콜 간 유의차가 없고, type 1A가 PES·WES·만족도 1위(PES는 4C 대비 MD −1.74, 95% CrI −2.34 ~ −1.15). 저자는 임상 기준을 충족할 때 1A를 강하게 권고하며, type 2/3을 더 안전한 기본값으로 제시하지는 않는다. [확인]
 
 **Botros 2025 (RCT, n=27/30)** — 구치부 즉시식립 atraumatic flapless + 가이드 수술 시 6주 부하 vs 3개월 부하 양군 생존 100%. *구치부에서도 적절한 1차 안정성 확보 시 6주 조기 부하 가능*하다는 직접 RCT 근거. 단, 표본 작고 short follow-up. [확인]
 
@@ -158,7 +159,7 @@ Hamilton selection criteria의 *근거 근간*이 되는 페이지들이다.
         ↓
 [Step 4] 부위·심미 risk 평가
         ├── 상악 전치부 + thick biotype + Hamilton criteria 모두 충족
-        │      → Type 1A 시행 (5yr 생존 ~97%, midfacial recession risk 9–26%)
+        │      → Type 1A 시행 (5yr 생존 ~96%, midfacial recession risk 9–26%)
         │      → Jump space ≥2 mm 시 xenograft + CTG 동반 강력 권장
         │      → 즉시임시치관 (IP)으로 emergence profile 형성
         ├── 상악 구치부 + atraumatic flapless 가능 + ISQ 높음
@@ -178,7 +179,7 @@ Hamilton selection criteria의 *근거 근간*이 되는 페이지들이다.
 | 치료 기간 | 최단 | 중간 | 장기 |
 | 임시치관 추가 술식 | 1회 (즉시) | 1회 (3mo 후) | 2회 |
 | Midfacial recession risk | 9–41% (median 26%) | 5–15% | <10% |
-| 5년 생존율 (selection 충족) | ~97% | ~97% | ~98% |
+| 5년 생존율 | 95.8% (Wittneben 2023) | ~97% [미검증] | ~98% [미검증] |
 | 1차 안정성 요구 | ≥35 Ncm | ≥20 Ncm | 무관 (delayed) |
 | BBT 요구 | ≥1 mm (이상적 ≥2 mm) | ≥1 mm | 무관 (regen 가능) |
 | Soft tissue conditioning | 즉시 형성 (장점) | 지연 형성 | 지연 형성 |

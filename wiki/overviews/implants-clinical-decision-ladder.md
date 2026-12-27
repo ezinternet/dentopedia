@@ -176,7 +176,7 @@ Risk Tier 결정
 |---|---|---|
 | [[implants/kim-2026-proximal-contact-loss-implants-10years]] | retrospective 10y | Proximal Contact Loss (PCL) 10y 발생률·위험인자 |
 | [[implants/yook-2025-single-implant-effects-antagonistic-adjacent-teeth]] | retrospective | 단일 임플란트가 대합치·인접치 골에 미치는 영향 |
-| [[implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested]] | nested case-control | 상악동거상 동시 식립 early failure 위험인자 |
+| [[implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested]] | nested case-control | 상악동 증대 부위의 early failure 위험인자 — 중증 치주염 병력 OR 7.5·토크 <8 Ncm 5.8·잔존골 <3 mm 3.8 |
 
 → 임상 적용: **PCL은 단일 임플란트 10y 추적에서 흔함**. 환자 설명 시 "양측 인접치에 contact 회복 위한 보철 조정이 5–10y 사이 필요할 수 있다" 포함.
 

@@ -60,7 +60,7 @@ Synthesis of 26 papers (the original 19 — 6 SR+MAs, 2 umbrella reviews, 1 PROM
 
 Across all 6 independent meta-analyses, survival equivalence is non-significant (representative: Toledano 2022 RR 1.02, p=0.09; Chaware 2021 RR 1.01, I²=0%; Thoma 2024 10-year RCT 96.0% vs 100%, p=0.24); short implants show consistently less marginal bone loss (Mester 2023 WMD −0.29 mm, p=0.005; Alenezi 2025 MD −0.26 mm, p<0.001) and lower biological complication rates (Mester RR 0.46, p=0.03; Alenezi OR 0.39, p=0.02).
 
-The decision shifts from survival to four gates: (1) residual bone height — RBH ≥5–6 mm favors 6–8 mm short implants; RBH <4–5 mm favors sinus augmentation (benchmark >97% survival, Derbishi 2026); (2) non-splinted ultra-short ≤6 mm single crowns show inferior long-term survival (Xu 2020 RR 0.94, p=0.01); (3) the ≥5-year evidence pool is thin and low-certainty; (4) when equivalent, short implants win on morbidity, cost, and time.
+The decision shifts from survival to four gates: (1) residual bone height — RBH ≥5–6 mm favors 6–8 mm short implants; RBH <4–5 mm favors sinus augmentation (benchmark >97% survival, Derbishi 2026); (2) non-splinted ultra-short ≤6 mm single crowns show inferior long-term survival (Xu 2020 RR 0.94, p=0.01), and a 16-article RCT meta-analysis of ≤6 mm vs >6 mm implants in any posterior site also found lower survival (Emfietzoglou 2024: 95.1% vs 99.4%, p<0.001); (3) the ≥5-year evidence pool is thin and low-certainty; (4) when equivalent, short implants win on morbidity, cost, and time.
 
 ## 세줄요약
 
@@ -88,7 +88,7 @@ Two cautions keep this from collapsing into "always place short": (1) the pooled
 | Menini 2025 | SR+MA (PROM) | 12 RCT +1 | — | — | graftless < grafted, transcrestal < lateral for post-op pain (abstract-only) | sr+ma |
 | **Thoma 2024** | **RCT, 10-year** | 77 pt / 105 impl | **96.0% vs 100% (p=.24)** | median 0.00 mm both (p=.73) | peri-implantitis 4.2% vs 13.3% (NS); OHIP comparable | rct |
 | Xu 2020 | SR+MA, ≥5y | posterior | mandible short≈long; maxilla short possibly lower | — | fewer biological complications with short | sr+ma |
-| Emfietzoglou 2024 | SR (RCT) | ≤6 mm vs >6 mm | survival comparable (alternative to regeneration) | assessed | peri-implantitis/technical compl. assessed | sr |
+| Emfietzoglou 2024 | SR (RCT) | ≤6 mm vs >6 mm | **lower with ≤6 mm (pooled means 95.1% vs 99.4%, difference 95% CI 2–5%, p<0.001)** | NS | peri-implantitis and technical complications NS; authors: select with caution | sr+ma |
 | Arbildo-Vega 2025 | Umbrella (60 SR) | — | no diff. survival/failure/prosthetic (high-conf.) | less with short | fewer biological complications with short | sr+ma |
 | **Vetromilla 2021** | Umbrella (7 SR / 66 studies) | — | RR 1.08, p=.79 (NS) | short lower, MD −0.22 (p<.01) | biologic favor short (RR 0.16); AMSTAR-2 mostly critically-low | sr |
 | **Alenezi 2025** | SR+MA RCT (to Jun 2025) | 7 RCT / 393 pt / 474 impl | OR 0.96 (0.74–1.25) NS | short lower, MD −0.26 (p<.001) | biological compl. OR 0.39 fewer short (p=.02) | sr+ma |

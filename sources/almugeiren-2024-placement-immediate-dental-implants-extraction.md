@@ -81,7 +81,7 @@ Key individual studies:
 
 ## 6. Related Work
 
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA confirming similar conclusions; explicitly mentions acute purulent exudate as contraindication
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA confirming similar conclusions; 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication
 - [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — SR+MA with comprehensive clinical parameter analysis
 
 ## 7. Glossary

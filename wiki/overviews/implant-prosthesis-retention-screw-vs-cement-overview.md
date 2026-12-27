@@ -89,7 +89,7 @@ Three papers added in September 2026 upgrade this framework from FEA + anatomy t
 
 | Paper | Type | Finding |
 |---|---|---|
-| [[prosthetic-materials/abutment-screw/hamed-2020-screw-vs-cement-implant-sr]] | SR, 12 studies | no significant survival difference; more biological complications with cement (peri-implantitis, mucositis, remnants), more mechanical ones with screws (loosening, fracture); marginal bone loss trended lower with screws |
+| [[prosthetic-materials/abutment-screw/hamed-2020-screw-vs-cement-implant-sr]] | SR, 12 studies | no significant survival difference; more biological complications with cement (peri-implantitis, mucositis, remnants), more mechanical ones with screws (loosening, fracture); marginal bone loss not significantly different |
 | [[prosthetic-materials/sheykhian-2026-survival-biological-complications-ceramic-veneered]] | SR+MA, 7 studies, 663 screw-retained ceramic-veneered prostheses, 3–12 years | pooled survival 97%, success 82% (I²=55.3%), complications 13%; mostly chipping, screw loosening and screw or prosthesis fracture |
 | [[prosthetic-materials/tomar-2026-prosthetic-complications-complete-arch-umbrella]] | umbrella, 7 SRs, complete arch, ≥5 years | prosthetic survival 89.5–100%; screw loosening 5–15%; peri-implantitis 4–18%, higher with cement retention |
 | [[prosthetic-materials/tooth-preparation/gehrke-2019-influence-margin-location-luting]] | in-vitro, 20 abutments | cement remnants at every margin depth from 0 to 3 mm, increasing with depth; authors advise no deeper than 1.5 mm submucosally in proximal and oral regions |

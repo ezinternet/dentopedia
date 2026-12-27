@@ -65,7 +65,7 @@ Short(6mm) 임플란트는 적절한 외과·보철 프로토콜 적용 시 stan
 
 ## 6. Related Work
 - Arbildo-Vega et al. 2025 (umbrella review, 60 SRs): highest-tier evidence for short-vs-standard equivalence in survival/MBL — this paper supplies long-term (>6y) primary cohort data reinforcing that thesis. See [[implants/arbildo-vega-2025-short-vs-standard-implants-edentulous-umbrella-review]].
-- Emfietzoglou & Dereka 2024 (SR of RCTs, ≤6 mm implants): this paper's insertion-depth finding refines/qualifies the "short implants comparable" conclusion by identifying a specific surgical parameter (not length) as the driver of residual MBL variance. See [[implants/emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr]].
+- Emfietzoglou & Dereka 2024 (SR of RCTs, ≤6 mm implants): this paper's insertion-depth finding refines that review's null MBL result (its survival result favors longer implants) by identifying a specific surgical parameter (not length) as the driver of residual MBL variance. See [[implants/emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr]].
 
 ## 7. Glossary
 - **MBL (Marginal Bone Loss)**: Radiographic loss of peri-implant crestal bone measured from a baseline (prosthesis-delivery) reference.

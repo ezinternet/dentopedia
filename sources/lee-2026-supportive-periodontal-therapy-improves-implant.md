@@ -36,7 +36,7 @@ Regular SPT largely offsets the periodontitis survival penalty in periodontitis-
 
 ## 2. Key Contributions
 - 단일 임플란트 시스템 (Osstem TSIII SA, bone-level internal connection tapered)의 대규모·현실 세계 (real-world) 다기관 5년 생존 코호트 — 3,555개 임플란트·1,757명.
-- SPT 순응도의 용량-반응 (dose–response) 효과 정량: 연 2–3회 대비 연 1회 SPT는 HR 12.56, 불규칙 SPT는 HR 4.26 (단변량); 다변량에서는 비순응 통합 aHR 2.35.
+- SPT 빈도 범주별 위험(단변량, 연 2–3회 대비): 연 1회 HR 12.56, 불규칙(연 1회 미만) HR 4.26 — 더 드문 불규칙군의 HR이 더 낮아 용량-반응 (dose–response) 관계는 아님; 다변량에서는 비순응 통합 aHR 2.35.
 - SPT × 치주염 이질성 상호작용 발견: SPT의 생존 이득은 치주염 관련 치아상실 부위에 집중 (98.8% vs 96.3%, p=0.004), 비치주염 부위에서는 없음 (p=0.64).
 - GBR 연관 위험의 해석 제시: GBR 미시행 부위는 제거위험 유의 감소 (aHR 0.42) — 시술 자체의 해가 아니라 기저 숙주/부위 복잡성 (구왜·치주염 결손)을 반영한 적응증 편향 (confounding by indication)으로 해석.
 - peri-implantitis의 군집 (clustering) 입증: 환자 수준에서는 제거 위험 유의 (RR 2.47, p<0.01)이나 임플란트 수준에서는 부유의 (RR 1.54, p=0.30) — 환자 단위 위험평가 필요성.

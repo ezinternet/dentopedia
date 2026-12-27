@@ -80,7 +80,7 @@ SR+MA (PROSPERO CRD42018092156; 2018년 5월까지 7개 DB; 사람 임상연구 
 ## 6. Related Work
 
 - [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — later SR+MA (9 cohorts, 2,281 sockets): survival RR 0.99, no difference.
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — larger 2024 SR+MA: comparable survival with debridement and antibiotics; acute purulence remains a contraindication.
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — larger 2024 SR+MA: comparable survival with debridement and antibiotics; 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication.
 - [[immediate-implant/infected-socket/lee-2018-comparison-immediate-implant-placement-infected]] — earlier SR+MA, survival difference NS.
 - [[immediate-implant/infected-socket/chrcanovic-2015-immediate-placement-implants-infected-sites]] — foundational SR of protocol requirements.
 - [[overviews/immediate-implant-infected-sites-decision]] — overview whose survival-equivalence conclusion this paper contrasts.

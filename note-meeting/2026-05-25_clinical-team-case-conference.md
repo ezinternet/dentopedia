@@ -46,7 +46,7 @@ tags: [case-conference, dbbm, implant-failure, sop-decision, 2026-05]
 ## 분석 (원장)
 
 - [근거강함] ISQ 58은 [[implants/isq/andersson-2019-rfa-factors-5year-neoss-survival|Andersson 2019]] 권고 threshold(≥65 for immediate/early loading) 미달이었음. 3개월 시점 ISQ 60도 임계 미달.
-- [합의수준] MSFA + 즉시식립 + ISQ <65에서 정상적 osseointegration 실패 위험은 [[implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested|Bonsmann 2025]]에서 sinus aug 후 early failure OR 상승으로 확인.
+- [합의수준] MSFA + 즉시식립 + ISQ <65에서 정상적 osseointegration 실패 위험은 [[implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested|Bonsmann 2025]](상악동 증대 부위 내 분석)에서 삽입토크 <8 Ncm OR 5.8, 잔존골 <3 mm OR 3.8로 뒷받침됨. ISQ <65 자체를 평가한 연구는 아님. (2026-12-27 정정)
 - [claude해석] Bio-Gide 차폐막 단독 + buccal redness 2주 시점이 occult infection 신호였을 가능성. 위생사가 redness 보고했으나 protocol 부재로 경과관찰만 진행 — SOP에 "post-op 2-week buccal soft tissue 평가 체크리스트" 추가 필요.
 
 ## 결정

@@ -59,5 +59,5 @@ AO/AAP 합의 문헌고찰로서 임플란트 치과의 예방 전략 수립에 
 
 ## 6. Related Work
 - Derks 2015: earlier SR+MA showing mucositis 43%, peri-implantitis 22%
-- Berglundh 2018: case definitions applied throughout
+- Berglundh 2018: 2017 World Workshop case definitions, used by only 19 (mucositis) and 21 (peri-implantitis) of the included studies
 - Herrera 2023 EFP guideline: uses this risk factor profile for prevention recommendations

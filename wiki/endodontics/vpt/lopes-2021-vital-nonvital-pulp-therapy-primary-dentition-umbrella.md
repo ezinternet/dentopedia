@@ -67,6 +67,6 @@ For NPT/pulpectomy, no single obturation medicament (ZOE, Vitapex, Sealapex, Met
 
 ## Related Papers
 
-- [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] — the 2024 AAPD consensus guideline that translates much of this umbrella review's evidence base (MTA as first-choice pulpotomy medicament, ~93% 24-month success) into a clinical protocol.
+- [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] — the 2024 AAPD consensus guideline that translates much of this umbrella review's evidence base (MTA as first-choice pulpotomy medicament, 94% vs 86% for formocresol at 24 months) into a clinical protocol.
 - [[endodontics/vpt/smail-faugeron-2018-pulp-treatment-primary-teeth-cochrane]] — a high-quality Cochrane SR on primary-tooth pulp treatment synthesized as one of the 33 constituent reviews in this umbrella review.
 - [[endodontics/vpt/chawla-2026-pulpotomy-vs-pulpectomy-primary-teeth-sr-ma]] — a later, narrower SR+MA on pulpotomy vs. pulpectomy for irreversible pulpitis in primary teeth, extending this umbrella review's pulpotomy-vs-pulpectomy comparison with more recent primary-study data.

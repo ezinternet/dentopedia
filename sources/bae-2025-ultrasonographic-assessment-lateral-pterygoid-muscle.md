@@ -14,7 +14,7 @@ source_collection: external
 
 Cross-sectional ultrasonographic anatomy study (Clinical Anatomy 2025, 60 healthy Korean female volunteers, 120 hemifaces, 15 MHz linear transducer) establishing layer depths and surface-landmark coordinates of the lateral pterygoid muscle (LPM) for extraoral BoNT-A injection via the mandibular-notch window.
 
-LPM was visualized in 100% of subjects; its depth from skin at the mandibular-notch midpoint (MP) was 30.9 ± 1.9 mm; MP lies 39.6 ± 3.3 mm anterior and 7.8 ± 1.6 mm inferior to the tragus, enabling a 35–40 mm needle to reach LPM safely under US guidance.
+LPM was visualized in 100% of subjects; its depth from skin at the mandibular-notch midpoint (MP) was 30.9 ± 1.9 mm; MP lies 39.6 ± 3.3 mm anterior and 7.8 ± 1.6 mm inferior to the tragus. No injection was performed, so needle size and safety were not tested.
 
 These landmark coordinates provide a reproducible, radiation-free US-guided injection protocol for LPM; extrapolation to males, elderly, or TMD patients with altered anatomy requires further study.
 
@@ -22,7 +22,7 @@ These landmark coordinates provide a reproducible, radiation-free US-guided inje
 
 횡단면 초음파 해부 연구 (Clinical Anatomy 2025, 한국인 건강 여성 자원자 60명, 120개 반면부, 15 MHz 선형 탐촉자) — 하악 절흔 창(Mandibular Notch Window)을 통한 외측익돌근(LPM) 외구강 BoNT-A 주입 경로의 조직 층 두께 및 표면 랜드마크 좌표 확립.
 
-전 60명(100%)에서 LPM 가시화 성공; 하악 절흔 중간점(MP)에서 피부~LPM 깊이 30.9 ± 1.9 mm; MP 위치: 이주(Tragus) 전방 39.6 ± 3.3 mm·하방 7.8 ± 1.6 mm — 35~40 mm 바늘로 초음파 유도 하 안전하게 도달 가능.
+전 60명(100%)에서 LPM 가시화 성공; 하악 절흔 중간점(MP)에서 피부~LPM 깊이 30.9 ± 1.9 mm; MP 위치: 이주(Tragus) 전방 39.6 ± 3.3 mm·하방 7.8 ± 1.6 mm. 주사는 시행하지 않아 바늘 규격과 안전성은 평가되지 않음.
 
 이 랜드마크 좌표는 방사선 피폭 없는 재현 가능한 초음파 유도 LPM 주입 프로토콜을 제공하나, 남성·고령·TMD 환자 등 해부 변이군으로의 외삽에는 추가 연구 필요.
 
@@ -80,7 +80,7 @@ These landmark coordinates provide a reproducible, radiation-free US-guided inje
 | ConP | 25.2 ± 3.0 | 4.9 ± 1.9 |
 
 ### Practical takeaway
-The mandibular-notch window is **39.6 ± 3.3 mm anterior and 7.8 ± 1.6 mm inferior to the tragus**, with the LPM lying ~31 mm deep beneath the skin. A 35–40 mm 22-G needle can therefore reach the LPM center safely via this corridor under US guidance.
+The mandibular-notch window is **39.6 ± 3.3 mm anterior and 7.8 ± 1.6 mm inferior to the tragus**, with the LPM lying ~31 mm deep beneath the skin. These are anatomical measurements only; no injection was performed, and needle gauge, length and safety were not evaluated.
 
 ## 5. Limitations and Future Work
 - Korean female-only sample — sex differences and ethnicity-related variation in fossa size and overlying tissue thickness are not addressed.

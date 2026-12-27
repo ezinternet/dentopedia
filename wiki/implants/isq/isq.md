@@ -63,7 +63,7 @@ tags: [navigation, category-index, isq]
 | [[chatvaratthana-2017-cortical-bone-crestal-buccolingual-isq|Correlation between the thickness of the crestal and buccolingual cortical bone at varying depths and implant stability quotients]] |
 | [[de-elio-2023-insertion-torque-resonance-frequency-tapered-parallel-implants|Insertion Torque and Resonance Frequency Analysis in Tapered and Parallel Dental Implants]] |
 | [[debruyne-2017-isq-laser-vibrometry-resonance-frequency|ISQ calculation evaluation of in vitro laser scanning vibrometry-captured resonance frequency]] |
-| [[di-stefano-2021-stability-dental-implants-cortical-bone|Implant Stability and Cortical Bone Thickness: Systematic Review]] |
+| [[di-stefano-2021-stability-dental-implants-cortical-bone|Stability of Dental Implants and Thickness of Cortical Bone: Clinical Research and Future Perspectives. A Systematic Review]] |
 | [[diehl-2022-narrow-diameter-implant-stability-hyperglycemic|Implant stability of narrow diameter implants in hyperglycemic patients—A 3-month case–control study]] |
 | [[diehl-2024-restoration-posterior-teeth-narrow-diameter|Restoration of posterior teeth by narrow diameter implants in hyperglycemic and normoglycemic patients – 4-year results of a case-control study]] |
 | [[do-vale-souza-2021-relation-insertion-torque-implant-stability|Relation Between Insertion Torque and Implant Stability Quotient: A Clinical Study]] |

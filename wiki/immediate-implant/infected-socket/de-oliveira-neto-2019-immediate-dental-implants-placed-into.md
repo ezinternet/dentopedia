@@ -81,7 +81,7 @@ Survival ranged 90.8–100% across the eight studies. Weighted per-year means (m
 ## Related Papers
 
 - [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — 2020 SR+MA (9 cohorts, 2,281 sockets): survival RR 0.99, no difference; the direct counter-result.
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA (22 studies): comparable survival with debridement + antibiotics; acute purulence remains a contraindication.
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA (6 controlled studies, 22 full texts reviewed): comparable survival with debridement + antibiotics; 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication.
 - [[immediate-implant/infected-socket/lee-2018-comparison-immediate-implant-placement-infected]] — earlier SR+MA (survival difference NS) that this paper's authors cite as unable to prove a difference.
 - [[immediate-implant/infected-socket/chrcanovic-2015-immediate-placement-implants-infected-sites]] — foundational SR of decontamination protocols.
 - [[immediate-implant/infected-socket/tabrizi-2020-dental-implant-survival-postoperative-infection]] — postoperative-infection failure predictors, complementary angle.

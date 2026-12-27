@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-기존 [[implants/emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr]]는 ≤6mm short implant를 RCT-only로 정성 비교했으나 meta-analysis와 10년 추적은 없었다. 본 논문(Lin 2026)은 동일한 ≤6mm 정의로 8개 연구(RCT 4 + PCS 4)를 pooled meta-analysis하고, 결측(loss-to-follow-up) 데이터에 interpolation model을 적용한 sensitivity 분석까지 수행해 10년 생존율·합병증·MBL의 정량적 수치를 처음으로 제공한다.
+기존 [[implants/emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr]]는 ≤6mm short implant를 RCT-only 메타분석(추적 1–10년)으로 비교해 ≤6mm의 생존율이 유의하게 낮다고 보고했으나 10년 시점만의 통합값은 없었다. 본 논문(Lin 2026)은 동일한 ≤6mm 정의로 8개 연구(RCT 4 + PCS 4)를 pooled meta-analysis하고, 결측(loss-to-follow-up) 데이터에 interpolation model을 적용한 sensitivity 분석까지 수행해 10년 생존율·합병증·MBL의 10년 시점 정량값을 제공한다.
 
 ## Three-line Summary
 
@@ -65,7 +65,7 @@ Short(≤6mm) 임플란트는 심하게 위축된 후방 치조제에서 10년 �
 - Future work: larger prospective RCTs with ≥10-year follow-up, standardized complication reporting, subgroup analyses by jaw location and parafunction (bruxism), and optimal restorative strategy (splinted vs single crown, screw- vs cement-retained).
 
 ## 6. Related Work
-- Emfietzoglou & Dereka 2024 (RCT-only SR, ≤6 mm vs >6 mm, posterior partial edentulism): qualitative predecessor without meta-analysis or 10-year data — see [[implants/emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr]].
+- Emfietzoglou & Dereka 2024 (RCT-only SR, ≤6 mm vs >6 mm, posterior partial edentulism): earlier RCT-only meta-analysis (1–10 years of follow-up) that already found lower ≤6 mm survival — see [[implants/emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr]].
 - Ravida et al. 2019 (extra-short ≤6mm vs ≥10mm RCT meta-analysis) and Papaspyridakos et al. 2018 (≤6mm vs >6mm SR meta-analysis) are cited as prior shorter-follow-up (≤5y) meta-analyses this paper extends to 10 years.
 - Vazouras et al. 2020 (effect of time-in-function on short-implant predictability): corroborates this paper's finding that failures accelerate beyond 3 years.
 

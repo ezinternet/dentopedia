@@ -40,7 +40,7 @@ tags: [navigation, category-index, short-narrow]
 | [[barbosa-2021-narrow-implants-one-two-piece-fea|Comparative analysis of stress distribution in one-piece and two-piece implants with narrow and extra-narrow diameters: A finite element study]] |
 | [[cao-2023-titanium-zirconium-narrow-diameter-single-crown|Clinical outcomes of titanium-zirconium alloy narrow-diameter implants for single-crown restorations: a systematic review and meta-analysis]] |
 | [[coskunses-2021-narrow-diameter-implants-full-arch-fixed|Narrow-Diameter Ti-Zr Implants in Immediately Loaded Fixed Full-Arch Prostheses: 2-Year Clinical Study]] |
-| [[emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr|Survival of Short (≤6 mm) vs Longer (>6 mm) Implants in Posterior Partial Edentulism: Systematic Review of RCTs]] |
+| [[emfietzoglou-2024-short-implants-6mm-survival-posterior-edentulism-sr|Survival Rates of Short Dental Implants (≤6 mm) Used as an Alternative to Longer (>6 mm) Implants for the Rehabilitation of Posterior Partial Edentulism: A Systematic Review of RCTs]] |
 | [[hockova-2025-short-implants-microvascular-free-flaps|Quality of life of patients receiving short dental implants in microvascular free flaps: a five year prospective study]] |
 | [[kavitha-2023-outcome-implant-diameter-length-distribution|Outcome of Implant Diameter and Length on the Distribution of Stress with Immediate Loaded Implants: A 3D Finite Element Analysis]] |
 | [[kim-2026-long-term-outcomes-short-standard-implants|Long-term clinical outcomes in short (6 mm) versus standard (8.5 mm) implants: a retrospective cohort study]] |

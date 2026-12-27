@@ -44,4 +44,4 @@ tags: [navigation, category-index, loading-protocol]
 | [[shibly-2010-bone-regeneration-around-implants-in|Bone Regeneration Around Implants in Periodontally Compromised Patients: A Randomized Clinical Trial of the Effect of Immediate Implant With Immediate Loading]] |
 | [[shibly-2010-immediate-implants-immediate-loading-conventional|Immediate Implants with Immediate Loading vs. Conventional Loading: 1-Year Randomized Clinical Trial]] |
 | [[suarez-2012-timing-restoration-implant-marginal-bone-loss-sr-ma|Effect of the timing of restoration on implant marginal bone loss: a systematic review]] |
-| [[wittneben-2023-immediate-implant-loaded-single-crown-sr|Clinical performance of immediately placed and immediately loaded single-tooth implant-supported restorations: A systematic review]] |
+| [[wittneben-2023-immediate-implant-loaded-single-crown-sr|Clinical performance of immediately placed and immediately loaded single implants in the esthetic zone: A systematic review and meta-analysis]] |

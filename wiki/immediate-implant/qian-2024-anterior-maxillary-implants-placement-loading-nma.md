@@ -16,35 +16,52 @@ tags: ['anterior maxilla', 'placement timing', 'loading timing', 'network meta-a
 
 ## Three-line Summary
 
-Systematic review and network meta-analysis (Semmelweis group; PRISMA-NMA; Bayesian/frequentist framework with SUCRA ranking) comparing all placement timing (types 1–4) × loading protocol (immediate/early/conventional) combinations for single anterior maxillary implants on survival, MBL, PES, and patient satisfaction.
+Systematic review and network meta-analysis (43 RCT articles, 1–5 years of follow-up) comparing implant placement (types 1–4) × loading (A immediate, B early, C conventional) protocols for single anterior maxillary implants on survival, marginal bone loss (MBL), esthetics and satisfaction.
 
-Type 1A (immediate placement + immediate loading) and Type 1B (immediate placement + delayed loading) achieved equivalent outcomes to conventional protocols under appropriate case selection, but Type 1A showed higher operator and case-selection dependency.
+All protocols had high survival, with no significant difference in 1-year or 2-year MBL; immediate placement with immediate loading (1A) ranked first in pink esthetic score (PES), white esthetic score and satisfaction, and its PES was significantly better than 1C, 3C, 4A and 4C (vs 4C: MD −1.74, 95% CrI −2.34 to −1.15).
 
-For anterior maxillary single implants, Type 2/3 + conventional or early loading is the safest general recommendation; Type 1A applies when the Hamilton 2023 ITI selection criteria are fully met.
+The authors conclude that 1A has a considerable esthetic advantage and highly recommend it when the clinical criteria are fulfilled; only the 1A–4C PES difference stayed beyond the clinical-relevance threshold of 1 across its whole credible interval.
 
 ## 세줄요약
 
-SR+NMA (Semmelweis 그룹; PRISMA-NMA; Bayesian/frequentist 프레임워크, SUCRA 순위): 상악 전치부 단일 임플란트에서 식립 시기(Type 1–4) × 부하 시기(즉시/조기/통상) 조합 전체를 생존율·MBL·PES·PROMs로 비교.
+SR+NMA (RCT 논문 43편, 추적 1–5년): 상악 전치부 단일 임플란트에서 식립 시기(Type 1–4) × 부하 시기(A 즉시·B 조기·C 통상) 조합을 생존율·변연골소실 (Marginal Bone Loss, MBL)·심미·만족도로 비교.
 
-Type 1A(즉시식립+즉시부하)와 Type 1B(즉시식립+지연부하) 모두 적절한 증례 선택 하에 통상 프로토콜과 동등한 결과; 단, Type 1A는 술자 및 증례 의존도가 높음.
+모든 프로토콜의 생존율이 높고 1년·2년 MBL에 유의차 없음; 즉시식립+즉시부하(1A)가 분홍심미점수 (Pink Esthetic Score, PES)·백색심미점수·만족도 1위이며 PES는 1C·3C·4A·4C보다 유의하게 우수(4C 대비 MD −1.74, 95% CrI −2.34 ~ −1.15).
 
-상악 전치부 단일치에서 Type 2/3 + 통상/조기 부하가 가장 안전한 일반 권고; Type 1A는 Hamilton 2023 ITI 선택 기준을 완전히 충족하는 경우에만 적용한다.
+저자 결론은 1A의 심미 이점이 상당하며 임상 기준을 충족하면 1A를 강하게 권고한다는 것; 신용구간 전체가 임상적 유의 기준(1점)을 넘은 것은 1A–4C 비교뿐.
 
 ## Summary
 Systematic review + network meta-analysis comparing all implant placement and loading protocol combinations for single anterior maxillary implants. Outcomes include survival, MBL, PES, patient satisfaction.
 
 ## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+
+- Ranks placement × loading protocols from RCTs only, using Bayesian network meta-analysis and SUCRA.
+- Immediate placement with immediate loading (1A) ranks first for pink and white esthetics and for patient satisfaction.
+- Survival and MBL do not separate the protocols.
 
 ## Methodology
-PRISMA-NMA. Bayesian/frequentist NMA framework. SUCRA ranking. Risk of bias.
+
+Systematic review with pairwise and network meta-analysis of RCTs with at least 1 year of follow-up; random-effects Bayesian model, mean differences with 95% credible intervals, SUCRA ranking; Cochrane RoB 2 and CINeMA for certainty.
 
 ## Results
-(본문 기반: type 1A (immediate + immediate loading)와 type 1B (immediate + delayed loading) 모두 적절한 case selection 하에서 conventional protocols와 동등; 그러나 type 1A는 술자/case 의존도 높음.)
+
+| PES comparison (1-year) | MD (95% CrI), favoring 1A |
+|---|---|
+| 1A vs 1C (immediate placement, conventional loading) | −1.11 (−1.91 to −0.25) |
+| 1A vs 4A (late placement, immediate loading) | −1.53 (−2.65 to −0.32) |
+| 1A vs 4C (late placement, conventional loading) | −1.74 (−2.34 to −1.15) |
+| 1A vs 3C | −2.17 (−3.37 to −0.93) |
+
+- Survival: high in all protocols.
+- 1-year MBL (18 studies, N=1055, 7 protocols) and 2-year MBL (5 studies, N=209, 5 protocols): no statistically or clinically significant difference.
+- PES clinical-relevance threshold was 1; only 1A–4C stayed beyond it across the whole CrI.
+- 1-year white esthetic score (4 studies, N=310): 1A better than 4C (MD −1.41, CrI −2.66 to −0.15), statistically significant but not clinically relevant.
 
 ## Clinical Relevance
-상악 전치부 단일치에서 timing 결정 시 NMA 근거: 일반적으로 type 2/3 + conventional/early loading이 안전; type 1A는 ITI Hamilton 2023 selection criteria 충족 시 적용.
+
+- For single anterior maxillary implants this NMA favors 1A on esthetics and satisfaction, not on survival or MBL, where protocols did not differ.
+- The recommendation is conditional: "Immediate implant placement and loading is highly recommended when the clinical criteria are fulfilled." The review excluded participants with acute periapical or periodontal infection, so it does not cover those sites.
+- The review does not name Type 2/3 with conventional or early loading as the safest default.
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma]] — ITI Type 1A selection criteria

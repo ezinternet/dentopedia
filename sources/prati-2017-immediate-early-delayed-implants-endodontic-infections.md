@@ -83,7 +83,7 @@ Complications: zero wound infections, osteitis, bone graft sequestration, or imp
 
 ## 6. Related Work
 
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA citing this type of protocol; confirms acute infection as contraindication
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA; 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication, so the "avoid immediate placement in acute abscess" rule rests on this paper's protocol
 - [[immediate-implant/infected-socket/munoz-camara-2020-immediate-implants-acute-periapical-infected]] — contradicts: placed immediately in acute sites (with different protocol) and found 100% survival
 - [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — SR+MA providing broader context for infected vs non-infected outcomes
 - [[immediate-implant/infected-socket/chrcanovic-2015-immediate-placement-implants-infected-sites]] — SR that also reviewed placement in infected sites (cited in Prati 2017 ref 15)

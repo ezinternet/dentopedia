@@ -24,7 +24,7 @@ relations:
 > - ISQ는 논쟁적이다. 1차 ISQ는 두 SR+MA(Mohammadi 2025 MD=4.13 p=0.13, Shilpi 2025)에서 비유의였고, CCW-only를 모은 Marzorati 2026에서 처음 유의했지만(MD 3.24, 95% CI 0.72–5.95, P=0.024) 효과가 작다. 이득은 2차 안정성에 있을 가능성이 있다(토끼 3개월 ISQ↑; Nabih 2025 RCT 6개월 79.60 vs 72.10, P=0.0268, 단 술전 폭경 혼입). [확인]
 > - 변연골 소실과 생존: Kalra 2025 SR+MA(5편/198개)에서 CBL 변화는 어느 시점에서도 차이가 없었고, 생존율은 OD와 conventional이 같다(단기). 따라서 IT·ISQ 이득이 변연골 보호로 이어진다는 근거는 없다. [확인]
 > - 극저밀도의 바닥: 소 늑골 극저밀도에서 세 군 모두 비유의였다(de Agostinho Neto 2026, n=5–8). 압축할 해면골이 없는 한계(threshold of utility)인지 검정력 부족인지 구별할 수 없다. [확인]
-> - 근거 한계: spine SR(Fontes Pereira 2023)은 근거 질이 low–moderate이고 RCT가 적으며 추적이 짧다. Versah 후원 연구가 많고 5년 이상 자료가 없다. 이 문서는 새 RCT와 SR+MA가 들어올 때마다 confidence를 재평가하는 living document다. [확인]
+> - 근거 한계: spine SR(Fontes Pereira 2023)은 포함 연구의 질이 고 5편·중 5편·저 7편으로 섞여 있고 생존율 통합 결과가 없다. Versah 후원 연구가 많고 5년 이상 자료가 없다. 이 문서는 새 RCT와 SR+MA가 들어올 때마다 confidence를 재평가하는 living document다. [확인]
 > - 천장 근거 6편 추가(2026-10-28): 쥐 응축(Wang 2017)과 미니돼지 오스테오톰(Büchter 2005)에서 압축은 골밀도를 높였지만 미세골절·파골 활성을 만들었고 안정성은 오르지 않거나 오히려 낮았다(7일 제거 토크 대조군 우위, P=0.004). 쥐 고토크(Cha 2015)는 골세포 사멸 구역을 2배 이상 넓혔다. [확인]
 > - 유한요소 (Finite Element Analysis, FEA)(Ceddia 2025): 초단 임플란트를 D4 골에 75 N·cm로 넣으면 피질골 응력이 142 MPa로 90 MPa 임계를 넘었고 35 N·cm에서는 안에 머물렀다. 고밀도 소뼈(Romanos 2022)에서는 티타늄 나사산 마모와 지르코니아 나사산 미세균열이 생겼다. [확인]
 > - 피질골 무효과(Munkwitz 2025, 양 16마리·64개): 하악 피질골에서 OD와 일반 드릴링의 삽입 토크·BIC·BAFO가 모든 시점에 차이가 없었다. OD 이득은 해면골 현상이다. [확인]
@@ -96,14 +96,14 @@ How to read them together:
 | ISQ (식립 시점, 1차) | OD ↑ 일부 / **인체 SR+MA·임상에서는 NS** | **Low–Moderate ↓ (하향)** | [확인, 논쟁적] | althobaiti 2023 SR·bergamo 2021은 ↑; **mohammadi 2025 SR+MA (7편) 1차 MD=4.13 p=0.13 NS + shilpi 2025 SR+MA (인체 6편) ISQ 즉시 SMD=2.13 p=0.06·추적 SMD=1.81 p=0.11 둘 다 NS — 2025년 두 독립 SR+MA가 같은 결론**; al-ahmari 2022 split-mouth NS; **Moghaddas 2025 인체 전향연구도 ISQ 식립·3개월 NS (양 군 ISQ 68↑) — IT↑/ISQ NS 해리를 임상에서 재현**; **Tao 2025 bench도 ISQ NS (47.1 vs 46.7, p=0.86)**; Rittipakorn 2025 CW-OD도 ISQ 67.5 vs 62.9 p=0.077 NS trend; **de Lima 2026 ex vivo Type IV — ISQ 79–82 across all groups (Versah 82.40·WF 80.68·conventional 79.42), p=0.157 NS — torque↑/ISQ NS 해리를 두 번째 ex vivo 키트 비교에서 재현**. 단 Barberá-Millán 2021은 OD ISQ 69.75 vs UD 65.16 p=0.001로 ↑ (대조군이 under-drilling); **신규: marzorati-2026 SR+MA(CCW-only, 555명/685개) ISQ MD 3.24(95% CI 0.72–5.95, P=0.024) — 오스테오톰 제외 시 인체 SR+MA 최초 유의; 단 CI 하한 0.72로 임상적 효과 작음; 이전 NS(mohammadi·shilpi)는 기법 혼입 때문일 수 있음** |
 | ISQ (2차/치유 후) | OD ↑ (동물 RCT·CCT + 저밀도 SR+MA) | Moderate | [확인] | arpudaswamy 2025 (rabbit, 3mo ISQ↑), bergamo 2021 (전 기간 ISQ≥68) — **이득은 1차보다 2차 안정성에 있을 가능성**; **신규: kalra-2025 SR+MA(5편/198개, 저밀도골) ISQ 기저치·추적관찰 모두 OD 유의 우위(P<.05) 확인** |
 | BIC / peri-implant 골밀도 | OD ↑ (인비트로 ×3, 인비보 초기에 국한) | Low–Moderate | [확인, in-vitro] / [확인, in vivo] | 인비보 휴먼 데이터 부족; 척추 모델 lopez 2017·torroni 2021이 OD BIC·pullout 우위 보강(외삽 주의); **Mercier 2022 CBCT 사체 골밀도 유의↑(p=0.026); shilpi 2025 SR+MA 식립 직후 골밀도 SMD=2.14 p=0.004 유의↑이나 3–7개월엔 NS — 압축 효과는 초기에 국한, remodeling으로 정상화**; Koutouzis 2025 조직계측은 NS(초기 효과는 기계적 압축, 조직학적 구별 불가) |
-| Survival rate | OD = Conventional | High | [확인] | 단기 follow-up |
+| Survival rate | 통합 결과 없음 | — | [확인] | Fontes Pereira 2023은 개별 연구 결과로만 언급. OD가 생존율을 높인다거나 같다는 결론은 없음 |
 | **피질골 (dense cortical)** | **OD = Conventional** | Low (동물 1편) | [확인] | Munkwitz 2025 양 하악 피질골: IT·BIC·BAFO 전 시점 NS, 괴사·미세골절 없음 → OD 이득은 해면골 현상 |
 | 술기 시간 | OD ↓ (특히 sub-antral) | Moderate | [확인] | Starch-Jensen 2025 |
 | MBL / CBL (변연골 소실) | 차이 없음 (단기 SR+MA 확인) | Low | [확인, 단 n 소규모] | **신규: kalra-2025 SR+MA(5편/109명/198개, 저밀도골 특이)**: CBL 변화량 어느 시점도 유의차 없음(P>.05) — **OD의 IT·ISQ 이득이 변연골 보호로 전이되지 않음을 CBL-pooling 최초 SR+MA로 확인**; n=198으로 진짜 null vs 검정력 부족 미결. 장기 RCT 필요 |
 | **좁은 치조정 — BD / CE / ISQ** | **BE·BC·OD 실험군 ↑ (대조 대비)** | **BD 견고 / CE·ISQ 취약** | **[확인, 단 출판편향 고위험]** | López-Valverde 2025 SR+MA (10편/241명): BD SMD −0.71 (I²=0%, 견고) · CE −1.12 (I²≥75%, **민감도 분석 전엔 NS**) · ISQ −8.88 (I²=96%). **세 기법 합산 vs 대조이지 OD vs BE head-to-head가 아님** — §3-2 |
 | **과잉 압축 (harm ceiling)** | **densification → destruction 전환점이 존재** | **Low–Moderate (전임상 4편 + FEA 1편, 2026-10-28)** | **[확인, 단 쥐·초록 전용]** | Coyac 2019: 고미스핏 → 골밀도화 → 미세골절 → 골세포 사멸 → 흡수 우세 → 조기 실패. **크기 미상** (초록에 미스핏 크기·토크·p값 없음) — 천장이 *있다*고만 말하고 *어디인지* 말하지 않음. 독립 임상 신호: Rizk 2024 RCT 과잉 밀도화 실패 3건 — §1. **추가(2026-10-28)**: Wang 2017·Büchter 2005(오스테오톰)·Cha 2015(고토크)가 같은 순서를 재현, Ceddia 2025 FEA는 D4 75 N·cm에서 피질골 임계 초과 — 단 Densah 버 연구는 없음 |
 
-Fontes Pereira 2023의 명시적 limitation: "evidence quality low–moderate, RCT 부족, follow-up 짧음" — 본 overview는 living document로 갱신.
+Fontes Pereira 2023의 연구 질 평가: 고 5편·중 5편·저 7편. 저자는 추가 RCT가 필요하다고 봄 — 본 overview는 living document로 갱신.
 
 ---
 

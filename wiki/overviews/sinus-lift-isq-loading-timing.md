@@ -234,4 +234,4 @@ RBH 확인
 
 Papers that cite this overview but were not yet covered above.
 
-- [[implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested]] [retrospective] — nested case-control study in 8 German centres (129 early failures within 12 months, 273 matched controls) restricted to augmented sinuses. It examined simultaneous versus delayed placement with adjustment; see the linked page before linking loading time to failure risk.
+- [[implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested]] [retrospective] — nested case-control study in 8 German centres (129 early failures within 12 months, 273 matched controls) restricted to augmented sinuses. Adjusted risk factors were severe periodontitis history (OR 7.5), insertion torque <8 Ncm (5.8) and residual bone height <3 mm (3.8) or 3 to <5 mm (2.4). Staging is not among the reported risk factors, and loading time was not the question.

@@ -48,7 +48,7 @@ Clinical implication: non-intact sockets may yield similar immediate implant out
 ## Clinical Relevance
 - 비온전 소켓도 즉시식립 시 유사한 결과 가능성 — 근거 제한적
 - **임플란트 위치(구개/설측, 적절한 깊이)**가 가장 결정적
-- 가이드 수술: 비전문가 대비 순측 퇴축 3배 감소
+- 술자 경험: 숙련자는 비숙련자보다 순측 퇴축이 3배 적음(인용 문헌). 프리핸드로는 위치 오차를 완전히 피할 수 없어 심미부에서 가이드 수술을 권장하며, 가이드 수술 자체의 3배 감소 효과를 보인 것은 아님
 - flapless + 소켓 이식 조합 권고
 - 비온전 소켓 고품질 RCT 절실히 필요
 

@@ -71,6 +71,6 @@ Overall: 98 patients, mean age 58.0 +/- 14.6 y, 22 smokers. Baseline imbalances:
 ## Related Papers
 
 - [[immediate-implant/infected-socket/chrcanovic-2015-immediate-placement-implants-infected-sites]] - review of disinfection protocols; this study adds a laser-based protocol with a control group.
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] - SR+MA on periapical pathology, including acute purulent as a contraindication that this paper does not address.
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] - SR+MA on periapical pathology; 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication.
 - [[immediate-implant/infected-socket/lee-2018-comparison-immediate-implant-placement-infected]] - SR+MA cited by the authors as conventional-debridement evidence.
 - [[immediate-implant/infected-socket/amato-2025-single-tooth-immediate-implant-esthetic-infected]] - acute vs chronic infected sockets over long follow-up, with no laser.

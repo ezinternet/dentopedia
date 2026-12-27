@@ -79,7 +79,7 @@ Selected RCT results:
 
 ## Related Papers
 
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA with broader scope; explicitly mentions acute purulent as contraindication
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA with broader scope; 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication
 - [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — 2020 SR+MA with time-stratified secondary parameter analysis
 - [[immediate-implant/infected-socket/tabrizi-2020-dental-implant-survival-postoperative-infection]] — postoperative acute infection failure risk
 - [[immediate-implant/infected-socket/colak-2023-immediate-implant-periapical-pathology-retrospective]] — retrospective cohort, chronic periapical lesion

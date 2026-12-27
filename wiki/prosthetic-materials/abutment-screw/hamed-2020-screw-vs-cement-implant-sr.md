@@ -1,5 +1,5 @@
 ---
-title: "Screw vs Cement-Retained Implant-Supported Reconstructions: A Systematic Review"
+title: "A Systematic Review of Screw versus Cement-Retained Fixed Implant Supported Reconstructions"
 authors: Hamed MT, Mously HA, Alamoudi SK, Hashem ABH, Naguib GH
 year: 2020
 date: 2020-01-01
@@ -18,7 +18,7 @@ tags: [screw-retained, cement-retained, implant-crown, systematic-review, biolog
 
 Systematic review (12 studies) comparing screw-retained (SR) vs cement-retained (CR) implant-supported reconstructions across survival, biological complications, mechanical complications, and marginal bone loss.
 
-No significant difference in survival rate; CR showed more biological complications (peri-implantitis, cement remnants, peri-implant mucositis); SR showed more mechanical complications (screw loosening, screw fracture); SR trended toward lower marginal bone loss.
+No significant difference in survival rate; CR showed more biological complications (peri-implantitis, cement remnants, peri-implant mucositis); SR showed more mechanical complications (screw loosening, screw fracture); marginal bone loss did not differ meaningfully between the two.
 
 Retention-type selection should be driven by complication profile — peri-implant disease risk favors SR, while esthetic constraints around the access hole favor CR with retrievable cement protocols.
 
@@ -26,7 +26,7 @@ Retention-type selection should be driven by complication profile — peri-impla
 
 나사(SR) vs 시멘트(CR) 유지형 임플란트 보철물을 생존율·생물학적·기계적 합병증·변연골 소실로 비교한 SR(12편).
 
-생존율 차이 없음; 생물학적 합병증(주위염·시멘트 잔류·주위점막염)은 CR 多; 기계적 합병증(나사 풀림·파절)은 SR 多; 변연골 소실은 SR에서 낮은 경향.
+생존율 차이 없음; 생물학적 합병증(주위염·시멘트 잔류·주위점막염)은 CR 多; 기계적 합병증(나사 풀림·파절)은 SR 多; 변연골 소실은 두 방식 간 의미 있는 차이 없음.
 
 합병증 프로파일 기반 선택 — 주위염 고위험군엔 SR, 심미 구역 접근공 문제 시엔 가역성 시멘트 활용 CR.
 
@@ -41,9 +41,11 @@ Systematic review of 12 studies comparing screw-retained (SR) vs cement-retained
 | Biological complications | **SR better** | CR: peri-implantitis, cement remnants, peri-implant mucositis |
 | Mechanical complications | **CR better** | SR: screw loosening, screw fracture |
 | Retrievability | **SR clearly better** | Easier re-intervention, repair |
-| Marginal bone loss | **SR trend** | Lower MBL trend in SR (not always significant) |
+| Marginal bone loss | **Equal** | The included Brandão review found greater loss with SR, but the difference was not substantial; other included studies found no difference |
 
 ## Complication Profile
+
+> Internal inconsistency in the paper: the abstract conclusion says screw-retained reconstructions had fewer technical and biological complications, whereas the body attributes more technical complications to screw retention. This page follows the body.
 
 **Cement-retained biological complications:**
 - Excess cement remnants → subgingival inflammation
