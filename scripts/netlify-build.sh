@@ -31,6 +31,7 @@ python3 scripts/build-category-map.py
 rm -rf quartz/content
 mkdir -p quartz/content
 cp -r wiki/. quartz/content/
+python3 scripts/overview-h1.py strip quartz/content/overviews
 
 (cd quartz && npm ci && npx quartz build)
 

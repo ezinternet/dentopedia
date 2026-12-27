@@ -67,7 +67,7 @@ These rules prevent hallucination and keep every claim traceable. They apply to 
 - **왜 코드가 아니라 규칙인가**: pii-guard는 주민번호·전화·이메일·차트번호만 잡고 **성명은 못 잡는다**(한국어 이름은 결정론적 패턴 매칭 불가). 이름 금지는 정규식으로 강제할 수 없으므로 이 규칙이 유일한 방어선이다.
 - 이 규칙은 `AGENTS.md` §1에 동일하게 있다 — **OpenCode V2는 `CLAUDE.md`를 읽지 않으므로 의도적 미러**다. 수정 시 양쪽을 함께 고칠 것.
 
-**Overview Korean digest (mandatory for `wiki/overviews/`)**: 영어 본문은 한국어로 훑기엔 너무 빽빽하므로, 모든 overview/synthesis 페이지는 **`## 한국어 핵심요약` 블록을 최상단**(frontmatter 바로 아래, `## Three-line Summary` 위)에 싣는다. Obsidian callout `> [!summary] 한국어 핵심요약` 형식, **~10 bullets**(더 길어도 됨): 결론/thesis, 핵심 수치, 주요 분기·결정 지점, 대비·예외, 임상 takeaway. bullet 안에서도 term notation rule 적용. 영어 본문은 그대로 둔다 (RAG 정책 불변) — 이건 위에 얹는 한국어 독해 보조다.
+**Overview Korean digest (mandatory for `wiki/overviews/`)**: 영어 본문은 한국어로 훑기엔 너무 빽빽하므로, 모든 overview/synthesis 페이지는 **`## 한국어 핵심요약` 블록을 최상단**(frontmatter와 `# 제목` 줄 바로 아래, `## Three-line Summary` 위)에 싣는다. `# 제목` 줄은 qmd 색인용으로 `python3 scripts/overview-h1.py add`가 `title:`에서 넣는다. Obsidian callout `> [!summary] 한국어 핵심요약` 형식, **~10 bullets**(더 길어도 됨): 결론/thesis, 핵심 수치, 주요 분기·결정 지점, 대비·예외, 임상 takeaway. bullet 안에서도 term notation rule 적용. 영어 본문은 그대로 둔다 (RAG 정책 불변) — 이건 위에 얹는 한국어 독해 보조다.
 
 ---
 

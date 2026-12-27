@@ -100,6 +100,9 @@ def check_a(path: str, body: str, ptype: str) -> list[str]:
     #           heading이 아니라 `> [!summary] 한국어 핵심요약` 콜아웃이므로 본문 substring으로 검사.
     if ptype == "overview" and REQ_KO_DIGEST not in body:
         out.append(f"A/MISSING-SECTION '한국어 핵심요약' 콜아웃 (overview 필수): {path}")
+    # overview: 본문 첫 줄 H1이 없으면 qmd가 '한국어 핵심요약'을 문서 제목으로 색인한다.
+    if ptype == "overview" and not re.match(r"\n*# \S", body):
+        out.append(f"A/MISSING-H1 본문 첫 줄 '# 제목' 없음 → python3 scripts/overview-h1.py add: {path}")
     # NOTE: '## Summary'/7섹션 템플릿은 강제하지 않는다 — 오버뷰는 주제별 구조(Scope/Cluster/…),
     #       source는 압축형 섹션을 정당하게 쓰므로 강제 시 오탐만 늘고 signal 신뢰도가 깨진다.
     #       무조건 필수인 이중언어 세줄요약 쌍만 전 페이지 공통으로 검사한다.

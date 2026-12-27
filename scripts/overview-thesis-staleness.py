@@ -77,15 +77,18 @@ WIKILINK_LINE_RE = re.compile(
 # 빈 line (whitespace only)
 BLANK_LINE_RE = re.compile(r"^\s*$")
 
+# 본문 첫 줄 제목(H1). title:에서 기계적으로 복사한 줄(scripts/overview-h1.py)이라 결론 편집이 아니다.
+H1_LINE_RE = re.compile(r"^# \S")
+
 # frontmatter 경계
 FRONTMATTER_DELIM_RE = re.compile(r"^---\s*$")
 
 
 def is_wikilink_only_change_line(line: str) -> bool:
-    """line은 git diff의 +/- prefix 없는 본문. blank 또는 wikilink 패턴이면 True."""
+    """line은 git diff의 +/- prefix 없는 본문. blank·wikilink·H1 제목 줄이면 True."""
     if BLANK_LINE_RE.match(line):
         return True
-    if WIKILINK_LINE_RE.match(line):
+    if WIKILINK_LINE_RE.match(line) or H1_LINE_RE.match(line):
         return True
     return False
 
