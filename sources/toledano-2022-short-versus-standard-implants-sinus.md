@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review and meta-analysis (14 RCTs, 597 patients, 901 implants, PROSPERO #295642) comparing short implants ≤6 mm without sinus augmentation vs standard implants ≥8 mm plus sinus lift in atrophic posterior maxilla; search through February 2022.
+Systematic review and meta-analysis (14 RCTs, 597 patients, 901 implants) comparing short implants ≤6 mm without sinus augmentation and implants ≥8 mm with sinus floor augmentation in the atrophic posterior maxilla.
 
-Implant survival was equivalent (RR=1.02, p=0.09, I²=0%), but short implants produced significantly less marginal bone loss at both ≤1 year (0.11 mm less, p=0.03) and >1 year (0.23 mm less, p=0.005); short implants also showed less postoperative discomfort, shorter surgical time, and better patient satisfaction.
+Implant survival did not differ significantly (RR 1.02, 95% CI 1.00–1.05, p=0.09). Marginal bone loss was lower with short implants by 0.11 mm at ≤1 year (p=0.03) and 0.23 mm at >1 year (p=0.005), a difference the authors say may have only slight clinical significance.
 
-High MBL heterogeneity (I²=74–78%) limits precision of bone-loss conclusions, long-term (>5 year) data remain sparse, and the strict ≤6 mm definition may not reflect the full clinical range of short implants; however, evidence supports short implants as a valid first-line alternative to sinus grafting in appropriate cases.
+The authors conclude that short implants can be an alternative to longer implants with sinus elevation, while noting more technical complications with short implants and the need for long-term studies.
 
 ## 세줄요약
 
-체계적 문헌고찰 및 메타분석 (RCT 14편, 환자 597명, 임플란트 901개, PROSPERO #295642) — 위축된 상악 구치부에서 짧은 임플란트 (Short Implant, ≤6 mm) 대 표준 임플란트 (≥8 mm) + 상악동거상술 (Sinus Lift) 비교; 2022년 2월까지 검색.
+체계적 문헌고찰·메타분석(RCT 14편, 597명, 임플란트 901개): 위축된 상악 구치부에서 상악동거상 없는 짧은 임플란트(≤6 mm)와 상악동거상 병행 임플란트(≥8 mm) 비교.
 
-임플란트 생존율은 동등 (RR=1.02, p=0.09, I²=0%), 그러나 짧은 임플란트가 ≤1년 (0.11 mm 적음, p=0.03) 및 >1년 (0.23 mm 적음, p=0.005) 모두에서 유의하게 적은 변연골 소실 (Marginal Bone Loss, MBL); 짧은 임플란트가 수술 후 불편감·수술 시간·환자 만족도에서도 우세.
+임플란트 생존율은 유의한 차이 없음(RR 1.02, 95% CI 1.00–1.05, p=0.09). 변연골 소실(Marginal Bone Loss, MBL)은 짧은 임플란트가 1년 이하 0.11 mm(p=0.03), 1년 초과 0.23 mm(p=0.005) 적었으나 저자들은 임상적 의미가 작을 수 있다고 봄.
 
-MBL 이질성이 높아 (I²=74–78%) 골소실 결론의 정밀도가 제한되며, 장기(>5년) 데이터가 부족하고 엄격한 ≤6 mm 기준이 실제 임상 범위를 완전히 반영하지 못하나, 적절한 증례에서 상악동 이식 대신 짧은 임플란트가 1차 선택지로 지지됨.
+저자들의 결론은 짧은 임플란트가 상악동거상 병행 임플란트의 대안이 될 수 있다는 것이며, 짧은 임플란트에서 기술적 합병증이 더 많을 수 있고 장기 연구가 필요하다고 했다.
 
 ## 1. Document Information
 - **Journal**: Clinical Oral Investigations (2022) 26:6681–6698
@@ -31,12 +31,6 @@ MBL 이질성이 높아 (I²=74–78%) 골소실 결론의 정밀도가 제한�
 - **PICO**: Short implants ≤6 mm without sinus augmentation (I) vs. standard implants ≥8 mm + sinus lift (C) in posterior atrophic maxilla patients (P); implant survival + MBL (O)
 - **Only RCTs included**
 - **Sample**: 14 studies, 597 patients, 901 implants; search up to February 2022
-
-## 2. Key Contributions
-- Implant survival is **equivalent** between short implants and standard+sinus lift
-- Short implants produce **significantly less MBL** at both ≤1 year and >1 year
-- Short implants offer reduced postoperative discomfort, minimal invasiveness, shorter treatment time, lower cost
-- Supports paradigm shift: sinus grafting with long implants → short implants as first-line
 
 ## 3. Methodology and Architecture
 - **Search**: PubMed, Cochrane Oral Health, EMBASE, Web of Science (1993–Feb 2022)
@@ -48,28 +42,22 @@ MBL 이질성이 높아 (I²=74–78%) 골소실 결론의 정밀도가 제한�
 
 ## 4. Key Results and Benchmarks
 
-### Implant Survival (IS)
-- RR = 1.02 (CI 95%: 1.00–1.05), p = 0.09
-- **No significant difference** — short implants and standard+sinus lift are equivalent in survival
-- Heterogeneity: I² = 0% (low)
+| Outcome | Effect | p | I² | Direction |
+|---|---|---|---|---|
+| Implant survival | RR 1.02 (1.00–1.05) | 0.09 | 0% | Not significant; ratio is standard + lift / short |
+| MBL ≤1 year | MD 0.11 mm (0.01–0.20) | 0.03 | 78% | Less with short implants |
+| MBL >1 year | MD 0.23 mm (0.07–0.39) | 0.005 | 74% | Less with short implants |
 
-### Marginal Bone Loss (MBL)
-- ≤1 year: MBL difference = **0.11 mm** (CI 0.01–0.20), p = 0.03 — favors short implants
-- >1 year: MBL difference = **0.23 mm** (CI 0.07–0.39), p = 0.005 — favors short implants
-- High heterogeneity: I² = 78% (≤1 yr), 74% (>1 yr)
-
-### Secondary Outcomes
-- Postoperative discomfort: less with short implants
-- Surgical time: shorter with short implants
-- Patient satisfaction: favors short implants
-- Complications: sinus lift associated with up to 38% complication rate; implant failure up to 17% within 3 years
+- The authors describe the bone-loss difference as statistically significant but possibly of slight clinical significance.
+- Less postoperative discomfort and shorter surgery were reported with short implants.
+- The authors cite more technical complications with shorter implants and recommend closer monitoring after loading.
+- The figures of up to 38% sinus-lift complications and up to 17% implant failure within 3 years are background citations in the introduction, not results of this review.
 
 ## 5. Limitations and Future Work
-- Relatively small total sample (597 patients)
-- High MBL heterogeneity limits precision
-- Short-term follow-up dominant; long-term (>5 years) data sparse
-- Strictly ≤6 mm definition may not reflect clinical range
-- Need high-quality long-term RCTs to confirm findings
+
+- High heterogeneity for marginal bone loss.
+- Few data beyond 5 years; the authors call for further high-quality long-term studies.
+- No equivalence test was performed for survival.
 
 ## 6. Related Work
 - Saenz-Ravello 2023 (this wiki): mandible-focused umbrella review; short implants vs. BA

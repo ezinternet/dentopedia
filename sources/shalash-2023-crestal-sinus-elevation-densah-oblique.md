@@ -11,37 +11,42 @@ source_collection: external
 
 ## Three-line Summary
 
-Prospective study (n=16, RBH 4–7mm, oblique sinus floor): Densah bur osseodensification achieves mean lift 4.42mm, seating torque 35.5 Ncm
+Prospective single-arm study (16 patients, residual bone height 4–7 mm, oblique sinus floor) of crestal sinus floor elevation with Densah burs, allograft and simultaneous implant placement.
 
-1/16 perforation
+Mean elevation was 4.42 mm and mean insertion torque 35.5 Ncm; one membrane perforation occurred (1/16, 6.25%) and clinical success at 1 year was 100%.
 
-100% 1-year success.
+The authors consider the technique safe and effective for oblique floors, but there was no control group (no osteotome comparison), the sample was small, and the amount of elevation was measured on immediate postoperative CBCT.
 
 ## 세줄요약
 
-Prospective study (n=16, RBH 4–7mm, oblique sinus floor): Densah bur osseodensification achieves mean lift 4.42mm, seating torque 35.5 Ncm
+전향적 단일군 연구(16명, 잔존골 높이(Residual Bone Height, RBH) 4–7 mm, 경사진 상악동저): Densah 버와 동종골 이식을 이용한 치조정 상악동거상 + 동시 식립.
 
-1/16 perforation
+평균 거상 4.42 mm, 평균 삽입토크 35.5 Ncm, 상악동막 천공 1례(1/16, 6.25%), 1년 임상 성공률 100%.
 
-100% 1-year success.
+저자들은 경사진 상악동저에서 안전하고 효과적이라고 보았으나 대조군(오스테오톰 비교)이 없고 표본이 작으며, 거상량은 수술 직후 CBCT로 측정했다.
 
 ## 1. Document Information
 - **Journal**: International Journal of Implant Dentistry 2023; 9:41
 - **Study type**: Prospective clinical study
 
-## 2. Key Contributions
-- First study specifically addressing osseodensification CSFE in oblique sinus floor cases
-- Demonstrates feasibility of OD technique in RBH 4–7mm with oblique anatomy
-- Low perforation rate (6.25%) compared to osteotome technique in oblique floors
-
 ## 3. Methodology
-- 16 patients; Group I: RBH 4–5.5mm, Group II: RBH 5.5–7mm
-- Densah burs (counterclockwise, non-excavating OD technique) for CSFE
-- Primary outcomes: membrane perforation, lift height, insertion torque
-- CBCT verification of membrane integrity and bone gain at 1 year
+
+- 16 patients; group I RBH 4–5.5 mm, group II RBH 5.5–7 mm.
+- Densah burs, 0.5 cc hydrated allograft added in increments (not in the perforated case), simultaneous implant.
+- Primary outcome: elevation of the sinus floor on CBCT taken immediately after surgery. Secondary: insertion torque. Clinical follow-up 1 year.
 
 ## 4. Key Results
-- Mean sinus lift: 4.42 mm
-- Mean insertion torque: 35.5 Ncm
-- 1 perforation (6.25%) — repaired intraoperatively
-- All 16 cases: clinical success at 1-year follow-up, no sinus pathology
+
+| Parameter | All | RBH 4–5.5 mm | RBH 5.5–7 mm |
+|---|---|---|---|
+| Mean elevation | 4.42 mm | 3.90 mm | 4.94 mm (p = 0.002) |
+| Mean insertion torque | 35.5 Ncm | 33.71 Ncm | 37.38 Ncm (p = 0.001) |
+
+- The authors call both group differences clinically insignificant.
+- One perforation (6.25%), in the lower-RBH group (4.08 mm).
+- Clinical success at 1 year: 100%.
+
+## Limitations
+
+- No control group; perforation risk relative to the osteotome technique was not tested.
+- 16 patients; the authors recommend larger studies.

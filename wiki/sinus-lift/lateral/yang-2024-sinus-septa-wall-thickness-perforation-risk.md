@@ -16,35 +16,38 @@ tags: [sinus-septa, lateral-wall-thickness, perforation-risk, cbct, sinus-lift, 
 
 ## Three-line Summary
 
-SR+MA examining anatomical risk factors for Schneiderian membrane perforation during maxillary sinus lift surgery, focusing on sinus septa presence and lateral wall thickness as CBCT-measurable predictors.
+Systematic review and meta-analysis of sinus septa and lateral wall thickness as risk factors for Schneiderian membrane perforation in maxillary sinus lift surgery.
 
-Sinus septa presence more than doubles perforation odds (OR >2); lateral wall thickness >2 mm is associated with increased perforation risk due to difficulty of osteotomy through thick cortical bone.
+Septa were associated with a higher risk of perforation (OR 4.03, 95% CI 1.77–9.19), with high heterogeneity (I² = 87%) and very low certainty of evidence. Data on lateral wall thickness were too heterogeneous to pool, and the individual studies disagreed.
 
-Preoperative CBCT assessment of both septa location/morphology and lateral wall thickness is essential; when septa are present, the lateral window position should be adjusted or two separate windows planned.
+Checking for septa on preoperative CBCT is reasonable; a relationship between wall thickness and perforation is not established.
 
 ## 세줄요약
 
-상악동거상술 시 슈나이더 막 천공 (Schneiderian Membrane Perforation, SMP) 의 해부학적 위험인자에 관한 체계적 문헌고찰·메타분석 (SR+MA): 콘빔 전산화 단층촬영 (CBCT)으로 측정 가능한 상악동 격벽 (Sinus Septa)과 측벽 두께 (Lateral Wall Thickness)를 중점 평가.
+상악동거상술 중 상악동막 천공(Schneiderian Membrane Perforation)의 위험인자로 상악동 격벽(Sinus Septa)과 측벽 두께(Lateral Wall Thickness)를 본 체계적 문헌고찰·메타분석.
 
-격벽 존재 시 천공 교차비 (Odds Ratio, OR) >2배; 측벽 두께 >2 mm는 두꺼운 피질골 골절단 어려움으로 천공 위험 증가.
+격벽이 있으면 천공 위험이 높았으나(OR 4.03, 95% CI 1.77–9.19) 이질성이 크고(I² = 87%) 근거 확실성은 매우 낮음. 측벽 두께는 자료가 이질적이라 합성하지 못했고 개별 연구 결과도 엇갈렸다.
 
-수술 전 CBCT에서 격벽 위치·형태와 측벽 두께 양측 평가 필수; 격벽 확인 시 측창 위치를 격벽 앞뒤로 조정하거나 두 개 창을 계획해야 함.
+수술 전 CBCT에서 격벽을 확인하는 것은 타당하지만, 측벽 두께와 천공의 관계는 확립되지 않았다.
 
 ## Summary
-SR+MA: 상악동 **중격 존재 → 천공 위험 OR >2배** 증가. **측벽 두께 >2mm → 천공 위험 증가** (두꺼운 피질골에서 osteotomy 어려움). 수술 전 CBCT 평가의 근거 강화.
 
-## Risk Factors
-
-| 인자 | 천공 위험 | 대응 |
-|---|---|---|
-| 상악동 중격 존재 | OR >2배 ↑ | 창 위치 조정, piezo 사용 |
-| 측벽 두께 >2mm | ↑ | 신중한 osteotomy |
-| 얇은 측벽 | 상대적 낮음 | — |
+Systematic review and meta-analysis of sinus septa and lateral wall thickness as risk factors for Schneiderian membrane perforation in maxillary sinus lift surgery. Septa were associated with a higher risk of perforation (OR 4.03, 95% CI 1.77–9.19), with high heterogeneity (I² = 87%) and very low certainty of evidence. Data on lateral wall thickness were too heterogeneous to pool, and the individual studies disagreed.
 
 ## Clinical Relevance
-- **수술 전 CBCT 필수**: 중격 위치·형태 + 측벽 두께 확인
-- 중격 확인 시: 측창 위치를 중격 앞·뒤로 조정 또는 두 개 창
-- Piezo 사용: 연조직 손상 최소화, 천공 위험 감소
+
+Examine preoperative CBCT for septa and plan accordingly. The review does not test window repositioning, double windows or piezoelectric surgery.
+
+## Results
+
+- Septa: OR 4.03 (95% CI 1.77–9.19), I² = 87%, certainty very low.
+- Lateral wall thickness: not pooled. Three studies found more perforations with thicker walls (for example Basma: ≥2 mm 54.6% vs ≤1 mm 12.1%) and two found no association.
+- No subgroup analysis by septum location or size was possible.
+
+## Limitations
+
+- Mostly retrospective studies with uncontrolled confounders and different thickness cut-offs, instruments and protocols.
+- The authors state that the results cannot reliably confirm a strong association between wall thickness and perforation.
 
 ## Related Papers
 - [[sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift]] — 천공 후 임플란트 생존율

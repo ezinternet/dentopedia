@@ -12,47 +12,42 @@ source_collection: external
 
 ## Three-line Summary
 
-상악동 거상술 3가지 주요 술식(측창 이식술, 경치조 이식술, 짧은 임플란트) 비교 리뷰: 모두 높은 임플란트 생존율 및 신생골 형성 보고
+Narrative review of three maxillary sinus floor augmentation techniques: lateral window with graft material, lateral membrane elevation without graft, and osteotome-mediated (transcrestal) elevation with or without graft.
 
-막 천공이 주요 합병증
+All three are described with high implant survival and new bone formation. The authors' decision figure uses the lateral window with graft at residual bone height ≤5 mm and the osteotome technique at >5 mm.
 
-술식별 적응 골높이 기준 제시.
+Membrane perforation was the most common complication across the techniques (mean 3.8% with osteotomes) without affecting the final outcome; short implants (≤6 mm) with osteotome elevation lowered survival; and better long-term evidence is needed before one technique can be called superior.
 
 ## 세줄요약
 
-상악동 거상술 3가지 주요 술식(측창 이식술, 경치조 이식술, 짧은 임플란트) 비교 리뷰: 모두 높은 임플란트 생존율 및 신생골 형성 보고
+상악동저 거상술 세 가지를 다룬 내러티브 리뷰: 이식재를 쓰는 측방 접근, 이식재 없는 측방 상악동막 거상, 오스테오톰(치조정) 거상(이식재 유무 모두).
 
-막 천공이 주요 합병증
+세 술식 모두 높은 임플란트 생존율과 신생골 형성을 보고. 저자들의 결정 도식은 잔존골 높이(Residual Bone Height, RBH) ≤5 mm에서 이식재를 쓰는 측방 접근, >5 mm에서 오스테오톰 술식을 제시.
 
-술식별 적응 골높이 기준 제시.
+상악동막 천공은 세 술식에서 가장 흔한 합병증(오스테오톰 평균 3.8%)이지만 최종 결과에는 영향이 없었다. 오스테오톰 거상에 짧은 임플란트(≤6 mm)를 쓰면 생존율이 낮아졌고, 우열을 가리려면 장기 근거가 더 필요하다.
 
 ## 1. Document Information
 - **Journal**: Journal of Oral & Maxillofacial Research 2017;8(3):e3
 - **Institution**: Aalborg University Hospital, Denmark
 - **Type**: 문헌 고찰
 
-## 2. Key Contributions
-- 측창법(LSA), 경치조법(VSA/osteotome), 짧은 임플란트 3가지 전략 체계적 비교
-- 각 술식의 적응 잔존 골높이 기준 정리
-- 막 천공이 공통적인 주요 합병증임을 강조
-- 잔존 골높이에 따른 술식 선택 알고리즘 제공
-
 ## 3. Key Results
 
-### 술식별 적응 기준
-| 술식 | 잔존 골높이 | 특징 |
-|---|---|---|
-| 측창법 (LSA) | <5mm | 넓은 시야, 다양한 이식재 사용 가능 |
-| 경치조법 (VSA/osteotome) | 5-8mm | 최소 침습, 동시 임플란트 식립 |
-| 짧은 임플란트 | ≥5mm | 이식 불필요, 술식 단순화 |
+| Technique | Indication given by the authors |
+|---|---|
+| Lateral window with graft | Residual bone height ≤5 mm (Figure 4 and conclusion; the body text also mentions <6 mm) |
+| Lateral membrane elevation without graft | Only for a single implant when limited bone regeneration is needed; long-term studies are scarce |
+| Osteotome-mediated elevation | Residual bone height >5 mm (the body text also mentions >6 mm) |
 
-- 모든 술식에서 **높은 임플란트 생존율** 및 신생골 형성 보고
-- 막 천공: 모든 측창 술식의 공통 합병증
+- High implant survival and new bone formation are reported for all three.
+- Schneiderian membrane perforation was the most common complication; osteotome mean 3.8% (range 0–21.4). It did not influence the final outcome.
+- Implants ≤6 mm with osteotome elevation significantly lowered survival.
 
-## 4. Clinical Implications
-- 잔존 골높이 <5mm → 측창법 원칙
-- 5-8mm → 경치조법 or 짧은 임플란트 고려
-- ≥8mm → 짧은 임플란트 우선 고려 (이식 회피)
+## Limitations
+
+- Narrative review.
+- The authors state that further high-quality long-term studies are needed before one technique can be considered superior.
+- Short implants are mentioned only as an alternative to consider for the individual patient; no height criterion is given.
 
 ## 5. Related Work
 - Toledano 2022 (this wiki): 짧은 임플란트 vs 표준 임플란트+상악동 거상 비교 메타분석

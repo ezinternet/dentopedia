@@ -15,21 +15,24 @@ tags: [ISQ, RBH, sinus-floor-elevation, macro-design, tapered-effect, in-vitro, 
 ---
 
 ## Three-line Summary
-In vitro study (160 bovine-rib specimens simulating type-IV bone, 4 residual bone heights × 4 Straumann implant macro-designs) assessing placement stability in sinus floor elevation scenarios.
 
-ISQ rose with increasing residual bone height (RBH), and at RBH 6–9 mm the Tapered Effect (TE) design yielded significantly higher ISQ than SP, BL, and BLT designs (p<0.01), attributed to apical engagement compressing low-density cancellous bone.
+In vitro study (160 bovine-rib specimens simulating type IV bone; residual bone height 3, 6, 9 and 15 mm × four Straumann macro-designs) measuring placement stability for sinus floor elevation.
 
-This in vitro model cannot replicate clinical conditions, but it supports selecting a tapered/apically-condensing macro-design to maximize primary stability when RBH is 6–9 mm.
+ISQ rose with residual bone height. The across-design difference was significant at 6 and 9 mm (p<0.01), where Tapered Effect (TE) had the highest mean, followed by Bone Level Tapered (BLT) (TE 70.18 and 74.14; BLT 69.30 and 72.41); differences at 3 and 15 mm were reported as not significant.
+
+The paper concludes only that stability is affected by residual bone height and macro-design; it gives no pairwise results, no mechanism and no implant-selection advice.
 
 ## 세줄요약
-인체외(In vitro) 연구 (소 늑골 시편 160개, 4종 잔존골 높이(Residual Bone Height, RBH) × 4종 Straumann 매크로 디자인, 제4형 골 모사): 상악동거상술 (Sinus Floor Elevation, SFE) 상황의 식립 안정성 평가.
 
-임플란트 안정성 지수 (Implant Stability Quotient, ISQ) ∝ RBH 증가; RBH 6–9 mm에서 테이퍼드 이펙트 (Tapered Effect, TE) 디자인의 ISQ가 SP·BL·BLT 대비 유의하게 높음 (p<0.01) — 첨단부 골 압축 기전.
+체외 연구(제4형 골을 모사한 소 갈비뼈 시편 160개, 잔존골 높이(Residual Bone Height, RBH) 3·6·9·15 mm × Straumann 매크로 디자인 4종): 상악동거상 상황의 식립 안정성 측정.
 
-인체외 모델로 임상 조건 재현에 한계가 있으나, RBH 6–9 mm 상악동거상 증례에서 초기 안정성 극대화를 위한 테이퍼드·첨단 응축형 매크로 디자인 선택을 뒷받침함.
+임플란트 안정성 지수(Implant Stability Quotient, ISQ)는 RBH가 높을수록 증가. 6 mm와 9 mm에서 디자인 간 차이가 유의했고(p<0.01) 평균은 Tapered Effect(TE)가 가장 높고 Bone Level Tapered(BLT)가 그다음(TE 70.18·74.14, BLT 69.30·72.41). 3 mm와 15 mm는 비유의로 보고됨.
+
+논문의 결론은 잔존골 높이와 매크로 디자인이 안정성에 영향을 준다는 것까지이며, 쌍별 비교·기전·임플란트 선택 권고는 없다.
 
 ## Summary
-In vitro bovine rib (type-IV bone mimic), 160 specimens, 4 RBH × 4 Straumann macro-designs. **ISQ rises with RBH**; at RBH 6–9 mm **Tapered Effect (TE) design yields highest ISQ** vs SP/BL/BLT (p<0.01). Joint effect of RBH + macro-design on placement stability.
+
+In vitro study (160 bovine-rib specimens simulating type IV bone; residual bone height 3, 6, 9 and 15 mm × four Straumann macro-designs) measuring placement stability for sinus floor elevation. ISQ rose with residual bone height. The across-design difference was significant at 6 and 9 mm (p<0.01), where Tapered Effect (TE) had the highest mean, followed by Bone Level Tapered (BLT) (TE 70.18 and 74.14; BLT 69.30 and 72.41); differences at 3 and 15 mm were reported as not significant.
 
 ## RBH × Macro-design Map
 
@@ -40,14 +43,18 @@ In vitro bovine rib (type-IV bone mimic), 160 specimens, 4 RBH × 4 Straumann ma
 | 9 mm | **TE > SP, BL, BLT** (p<0.01) |
 | 15 mm | All high (no design dominance reported) |
 
-## Mechanism
-- Tapered design: **apical engagement compresses cancellous bone** → higher peri-apical density → higher ISQ in low-density type-IV bone
-- Parallel-walled (SP, BL) and BLT show less mechanical compression in atrophic sites
+## Results
 
-## Clinical Relevance
-- For sinus lift cases with RBH 6–9 mm, **tapered/apically-condensing macro-design** preferred to maximize placement ISQ
-- Below 4 mm RBH (LSA range): macro-design effect smaller; bone graft consolidation determines later ISQ
-- Combine with [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]]: technique inventory only; that review does not test an RBH cut-off for choosing VSA or LSA
+- ISQ increased with residual bone height.
+- 6 mm: TE 70.18, BLT 69.30; 9 mm: TE 74.14, BLT 72.41 (highest and second-highest means; across-design p<0.01).
+- 3 mm (p = 0.51) and 15 mm (p = 0.62): reported as not significant. These p values are hard to reconcile with the small standard deviations in Table 2.
+- Table 2 gives only across-design p values, so superiority of TE over each other design is not shown.
+- Insertion torque values are not reported in the results.
+
+## Limitations
+
+- Bovine rib, placement measurement only, one manufacturer.
+- No pairwise comparisons and no measurement of bone compression.
 
 ## Related Papers
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — ISQ determined by bone quality + BIC + exposed length
