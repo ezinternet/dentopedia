@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-임플란트 골삭제(Osteotomy)에서 열괴사(Thermal Necrosis) 역치(47 °C/1 min, 50 °C/30 s, 56 °C)와 드릴 기하·이송속도·관주의 상호작용을 정량화한 공학 근거. 비절삭(골밀도화, Osseodensification) 접근의 합리적 근거를 제공해, 구강외과·골삭제 의사결정 종합의 기초 물리를 채운다. See [[overviews/oral-surgery-decision-ladder]].
+임플란트 골삭제(Osteotomy)에서 열괴사(Thermal Necrosis) 역치(47 °C/1 min, 50 °C/30 s, 56 °C)와 드릴 기하·이송속도·관주의 상호작용을 정량화한 공학 근거. 비절삭(골밀도화, Osseodensification)는 이 챕터에서 다루지 않는다. 구강외과·골삭제 의사결정 종합의 기초 물리를 채운다. See [[overviews/oral-surgery-decision-ladder]].
 
 ## Three-line Summary
 
-Orthopaedic-engineering narrative review (InTech 2011) synthesizing 30+ years of bone-drilling biomechanics literature on heat generation, drill-bit geometry, feed-rate, and irrigation across orthopaedics, neurosurgery, craniomaxillofacial, and ENT applications.
+Book chapter (narrative review, InTech 2011) on bone drilling: heat generation, drill-bit geometry, speed, feed-rate, irrigation and complications, mainly from orthopaedics but including several dental and implant-site studies.
 
-Established thermal-necrosis thresholds: 47 °C × 1 min reduces regenerative capacity, 50 °C × 30 s causes cellular necrosis, 56 °C causes osteonecrosis; without coolant, k-wire and cortical drilling routinely exceed 100 °C; principal heat determinants are geometry, diameter, rpm, feed-rate, and irrigation.
+The chapter cites 47 °C for 1 minute as strongly osteonecrotic, cellular necrosis after 30 s above 50 °C, and osteonecrosis above 56 °C, while stating there is no definitive consensus on critical values or durations. Temperatures of 100 °C are not uncommon during k-wire insertion and cortical drilling. Drill wear is the most consistently reported geometric cause of heat; point and helix angle have little effect.
 
-Key limitation for dentistry: orthopaedic/engineering focus; direct translation to 2–6 mm dental drill diameters and slow-speed (50–1500 rpm) implant protocols requires interpretation; predates osseodensification.
+Evidence on rotational speed is contradictory, and clinical evidence linking thermonecrosis to implant failure is described as largely anecdotal.
 
 ## 세줄요약
 
-정형외과 공학 서술 고찰(InTech 2011) — 30년 이상의 골 삭제 생체역학 문헌(정형외과·신경외과·두개악안면·이비인후과)을 열 발생, 드릴 형상, 이송 속도, 관주 측면에서 종합.
+골 드릴링을 다룬 책 챕터(서술적 고찰, InTech 2011): 열 발생, 드릴 형태, 회전 속도, 이송 속도, 관주, 합병증. 정형외과 중심이지만 치과·임플란트 부위 연구도 여러 편 포함.
 
-열괴사(Thermal Necrosis) 역치: 47 °C×1분 → 재생 능력 감소, 50 °C×30초 → 세포 괴사, 56 °C → 골괴사; 냉각 없는 상태에서 K-와이어·피질골 삭제 시 100 °C 초과; 주요 열 결정 인자는 형상·직경·rpm·이송속도·관주.
+47 °C 1분은 강한 골괴사 효과, 50 °C 초과 30초는 세포 괴사, 56 °C 초과는 골괴사(Osteonecrosis)로 인용하면서도 임계값과 시간에 확정된 합의는 없다고 밝힘. K-강선 삽입과 피질골 드릴링에서 100 °C에 이르는 일이 드물지 않다. 형태 요인 중 드릴 마모가 가장 일관되게 열을 올리고, 끝각과 나선각의 영향은 작다.
 
-치의학 적용의 핵심 한계: 정형외과 공학 초점으로 2–6 mm 임플란트 드릴·저속(50–1,500 rpm) 프로토콜 직접 적용 시 해석 필요; 골밀도화(Osseodensification, OD) 이전 발표.
+회전 속도의 영향은 연구마다 엇갈리고, 열괴사와 임플란트 실패를 잇는 임상 근거는 대부분 일화 수준이라고 적었다.
 
 ## 1. Document Information
 - **Type**: Book chapter / narrative review (engineering biomechanics, not dental-specific)
@@ -37,34 +37,25 @@ Key limitation for dentistry: orthopaedic/engineering focus; direct translation 
 - **Sample**: Narrative — not an original empirical study
 - **Primary Question**: How do drill-bit geometry, rotational speed, feed-rate, and cooling interact to determine thermal damage and mechanical outcome when drilling cortical and cancellous bone across surgical disciplines?
 
-## 2. Key Contributions
-- Establishes the thermal-necrosis thresholds that govern all bone drilling, including dental osteotomy: 47 °C for 1 minute reduces regenerative capacity (Eriksson & Albrektsson 1983); 50 °C for 30 s causes cellular necrosis (Lundskog 1972); 50 °C cortical exposure reduces healing capacity; 56 °C causes osteonecrosis (Matthews & Hirsch 1972).
-- Documents how temperatures during k-wire insertion and cortical drilling routinely reach 100 °C without irrigation, and oscillating saw blades in total knee arthroplasty exceed 100 °C — providing the thermal context for why irrigation and feed-rate control matter in implant surgery.
-- Identifies the principal determinants of heat generation: drill geometry (point angle, helix angle, flute design), diameter, rotational speed (rpm), feed-rate (mm·s⁻¹), axial thrust force (N), initial drill-bit temperature, and internal/external cooling.
-- Notes that necrotic bone is resorbed by osteoclastic activity — explaining why thermally damaged osteotomy walls cause early implant failure even when primary stability is initially achieved.
-- Sets the rationale for non-cutting (compaction / osseodensification) approaches: any conventional drill converts mechanical work to thermal energy via plastic deformation and shear failure at the machining face, and the only ways to limit this are tool design, kinematics, and irrigation.
-
 ## 3. Methodology and Architecture
-This is a synthesis chapter, not an experimental study. The authors review 30+ years of bone-drilling biomechanics literature spanning orthopaedics, neurosurgery, craniomaxillofacial, and ENT applications. They organise the chapter around (1) the thermodynamics of bone drilling (where heat comes from), (2) the biology of thermal damage (necrosis thresholds and time–temperature dependence), (3) drill-bit design parameters (geometry, flute, helix, point), (4) operational variables (rpm, feed-rate, thrust), (5) measurement modalities (thermocouples vs infrared imaging), and (6) complications (osteonecrosis, drill-bit breakage, soft-tissue injury).
 
-The dental relevance is indirect but foundational: every implant osteotomy is a controlled drilling operation governed by the same thermodynamics, and the chapter's thresholds underpin all guidance on irrigation, drill sharpness, sequential drilling, and intermittent drilling for dental implants. The compaction / osseodensification literature can be read as a partial answer to this chapter's central problem: how to prepare a bony site without converting work energy into damaging heat.
+Narrative synthesis of bone-drilling literature (orthopaedics, neurosurgery, craniomaxillofacial, ENT, dental), with a small drilling comparison by the authors.
 
 ## 4. Key Results and Benchmarks
-- **Necrosis thresholds**:
-  - 47 °C × 1 min — reduced regenerative capacity (Eriksson & Albrektsson 1983)
-  - 50 °C × 30 s — cellular necrosis (Lundskog 1972)
-  - 50 °C cortical — implicated in reduced regenerative capacity
-  - 56 °C — osteonecrosis (Matthews & Hirsch 1972)
-- **Observed temperatures without coolant**: k-wire / cortical drilling routinely exceeds 100 °C; oscillating saws in TKA > 100 °C.
-- **Variables governing heat**: geometry, diameter, rpm, feed-rate, axial thrust force, initial temperature, irrigation.
-- No effect sizes or confidence intervals — this is a narrative review.
+
+- Thresholds as cited: 47 °C for 1 min, potent osteonecrotic effect (Eriksson and Albrektsson); above 50 °C, reduced regenerative capacity; above 50 °C for 30 s, cellular necrosis (Lundskog 1972); above 56 °C, osteonecrosis (Matthews and Hirsch 1972). The chapter states there is no definitive consensus on critical values or durations.
+- Temperatures of 100 °C are not uncommon in k-wire insertion and cortical drilling.
+- Drill wear: marked, consistent rise in temperature with repeated use; maximum 54.5 °C with a used theatre drill in one study.
+- Point angle and helix angle: little effect on temperature. The authors' own 2- vs 3-fluted 3.2 mm comparison showed no significant reduction.
+- Speed: little agreement in vitro. One dental study (1225 to 2500 rpm) found lower temperature at higher speed. Dental drilling and burring is described as 10,000–400,000 rpm, orthopaedic drilling as under 1000 rpm.
+- In vivo cortical temperatures with cooling varied by species: rabbit 40 °C, dog 56 °C, human 89 °C.
+- Drill breakage: 0.14–0.3%.
+- Alternatives named: Er:YAG laser and piezoelectric devices. Osseodensification is not discussed.
 
 ## 5. Limitations and Future Work
-- Orthopaedic and engineering focus; dental implant osteotomy is mentioned only in passing — direct translation to 2–6 mm dental drill diameters and slow-speed (50–1500 rpm) protocols requires interpretation.
-- No quantitative comparison of drill geometries — qualitative discussion only.
-- Predates osseodensification (Huwais 2017); the compaction-drilling paradigm is not covered.
-- No discussion of bone density classification (Misch / Lekholm-Zarb), which dominates dental decision-making.
-- As an InTech open-access chapter, peer-review rigour is lighter than a journal-level review.
+
+- Narrative review; mostly in vitro, animal and orthopaedic data.
+- Few clinical reports attribute implant failure to thermonecrosis; the evidence is described as anecdotal.
 
 ## 6. Related Work
 - Eriksson & Albrektsson (1983, 1984) — thermal injury thresholds in bone

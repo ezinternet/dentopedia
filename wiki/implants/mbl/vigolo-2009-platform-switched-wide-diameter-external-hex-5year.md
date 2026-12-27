@@ -66,7 +66,7 @@ The 5-year stabilization finding is clinically important: for external-hexagon i
 
 ## Related Papers
 
-- [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]] — 3-year RCT PS vs PM (internal connection)
+- [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]] — 3-year within-patient RCT (25 patients): 0.69 vs 0.74 mm, p=0.363, no significant PS benefit
 - [[implants/mbl/pinto-2025-external-hex-morse-taper-ps-pm-3year-rct]] — 3-year split-mouth RCT: EH+PS, EH+PM, MT+PS, MT+PM
 - [[implants/mbl/canullo-2012-inward-inclined-platform-switching-18month]] — 18-month RCT: EH control 1.6 mm vs PS 0.5 mm
 - [[implants/mbl/kim-2022-abutment-connection-mbl-survival]] — retrospective EH 1.23 mm vs internal conical 0.72 mm at 1 year

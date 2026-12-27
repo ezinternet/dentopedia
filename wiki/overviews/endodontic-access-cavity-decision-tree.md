@@ -18,7 +18,7 @@ source: synthesis
 > - 근관 접근와동(access cavity) 설계 결정 트리 — 세 전략 TEC(전통 직선 접근, Traditional Endodontic Cavity)·MIA(최소침습 접근, Minimally Invasive Access)·유도 근관치료(Guided Endodontics)의 적응증·근거·한계를 정리.
 > - 결론 한 줄: 정상 해부 → TEC 표준 / 보존 MIA는 근거 불충분 → TEC 대체 불가 / 석회화(PCO)·복잡 해부 → 유도 근관치료(정적 SN 또는 동적 DN).
 > - TEC 원칙: 치수강 지붕 + 경부 상아질 돌출 제거 후 직선 진입(straight-line access) — 회전 NiTi 기구 원활·세정액 균등 침투·근관 형성 예측 가능.
-> - MIA(닌자 와동·트러스 와동)는 치관 구조 보존이 목표이나, 파절 저항성 이득은 **조건부**다 — 변연능선(marginal ridge)이 모두 온전할 때만 유의하고 1개라도 소실되면 소멸(Ballester 2021); 임상 RCT는 여전히 없고 잔류 debris↑·근관구 탐지↓·천공 위험↑(Kapetanaki 2021, Dioguardi 2024) → 숙련 술자의 단순 단근관 케이스에서만 선택적. 생역학 근거 전체는 → [[overviews/conservative-access-cavity-biomechanics-overview]]
+> - MIA(닌자 와동·트러스 와동)는 치관 구조 보존이 목표이나, 파절 저항성 이득은 **조건부**다 — 변연능선(marginal ridge)이 모두 온전할 때만 유의하고 1개라도 소실되면 소멸(Ballester 2021); 임상 RCT는 여전히 없고 잔류 debris↑·근관구 탐지↓·천공 위험↑(Kapetanaki 2021; Dioguardi 2024에서는 닌자·트러스에 한정되고, 현미경을 쓰면 보존적 와동(ConsAC)과 전통 와동의 근관구 탐지 차이가 없음) → 숙련 술자의 단순 단근관 케이스에서만 선택적. 생역학 근거 전체는 → [[overviews/conservative-access-cavity-biomechanics-overview]]
 > - 유도 근관치료 적응증: 근관강 석회화(Pulp Canal Obliteration, PCO)·근관구 비가시·MB2·변이 해부(C-shape, dens invaginatus)·경험 부족 술자.
 > - 정적(Static, SN, CBCT→3D 프린팅 템플릿) vs 동적(Dynamic, DN, 실시간 추적): SN은 예측 가능 해부·중간 비용, DN은 술중 경로 수정 가능·고비용·가파른 학습곡선·변이 해부에 적합(Ribeiro 2022, 63편).
 > - 우산 고찰(Umbrella Review) 추가 — Puri 2024(체계적 문헌고찰 SR 6편, 메타분석 MA 2편): 접근와동 근관 위치 성공률 98.1%(SN 98.5% vs DN 94.5%, 유의차 없음), 평균 드릴팁 편차(drill-tip deviation) 0.46 mm — 이 편차 때문에 SN은 C-shape 같은 복잡 해부에서 불리할 수 있음. SN vs DN의 *성공률* 차이는 확인되지 않음(Ribeiro의 "DN=변이 해부" 구분은 비용·유연성 논리이지 결과 차이 근거는 아님).
@@ -31,7 +31,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis decision tree comparing three endodontic access cavity strategies: traditional straight-line access (Traditional Endodontic Cavity, TEC) is the evidence-established standard for normal anatomy — removes pulp chamber roof and coronal dentin triangles to achieve straight-line instrument access; minimally invasive access (MIA — "ninja" or "truss" cavity) aims to preserve coronal structure but has no clinical RCT evidence, produces more residual debris, worse canal-orifice detection, and increased perforation risk (Kapetanaki 2021; Dioguardi 2024); select MIA only for simple single-rooted teeth in experienced hands.
+Synthesis decision tree comparing three endodontic access cavity strategies: traditional straight-line access (Traditional Endodontic Cavity, TEC) is the evidence-established standard for normal anatomy — removes pulp chamber roof and coronal dentin triangles to achieve straight-line instrument access; minimally invasive access (MIA — "ninja" or "truss" cavity) aims to preserve coronal structure but has no clinical RCT evidence, produces more residual debris, worse canal-orifice detection, and increased perforation risk (Kapetanaki 2021; in Dioguardi 2024 the detection and debris signals are limited to ninja/truss designs, with no ConsAC–traditional difference under the microscope); select MIA only for simple single-rooted teeth in experienced hands.
 
 Guided endodontics (static navigation, SN, using CBCT-guided 3D-printed templates; or dynamic navigation, DN, using real-time tracking) is indicated for: pulp canal obliteration (PCO), non-visible canal orifices, MB2 detection, complex anatomy (C-shape, dens invaginatus), and inexperienced operators; SN is preferable for predictable anatomy at moderate cost; DN allows intraoperative path correction and is suited to variable/complex anatomy at higher cost with steeper learning curve (Ribeiro 2022, 63 papers); an umbrella review of 6 SRs (Puri 2024) reports canal-location success of 98.1% with no significant SN-vs-DN difference and a mean drill-tip deviation of 0.46 mm, but re-aggregates the same case-report/case-series base rather than adding higher-level evidence; intraoperative CBCT with GP-point insertion is the backup for detection failure (Floratos 2017, 3 cases, no perforations).
 
@@ -39,7 +39,7 @@ Evidence levels: TEC — established (basic + clinical); MIA fracture resistance
 
 ## 세줄요약
 
-근관 접근와동(Access Cavity) 3전략 결정 트리: 전통 접근와동(Traditional Endodontic Cavity, TEC)은 정상 해부학에서 확립된 표준(직선 진입, 잔류 debris 최소); 최소침습 접근(Minimally Invasive Access, MIA — 닌자/트러스 와동)은 임상 무작위대조시험(Randomized Controlled Trial, RCT) 없음·잔류 debris↑·근관구 탐지↓·천공↑(Kapetanaki 2021·Dioguardi 2024) — 숙련 술자의 단순 단근관치만 선택적.
+근관 접근와동(Access Cavity) 3전략 결정 트리: 전통 접근와동(Traditional Endodontic Cavity, TEC)은 정상 해부학에서 확립된 표준(직선 진입, 잔류 debris 최소); 최소침습 접근(Minimally Invasive Access, MIA — 닌자/트러스 와동)은 임상 무작위대조시험(Randomized Controlled Trial, RCT) 없음·잔류 debris↑·근관구 탐지↓·천공↑(Kapetanaki 2021; Dioguardi 2024는 닌자·트러스에서만, 현미경 사용 시 ConsAC는 차이 없음) — 숙련 술자의 단순 단근관치만 선택적.
 
 유도 근관치료(Guided Endodontics) 적응증: 근관강 석회화(Pulp Canal Obliteration, PCO)·근관구 비가시·MB2·C-shape·dens invaginatus·경험 부족 술자; 정적 유도(Static Navigation, SN, CBCT→3D 프린팅 템플릿)는 예측 가능 해부·중간 비용, 동적 유도(Dynamic Navigation, DN, 실시간 추적)는 술중 경로 수정 가능·고비용·가파른 학습 곡선(Ribeiro 2022 63편); 우산 고찰(Puri 2024, SR 6편)은 근관 위치 성공률 98.1%·SN vs DN 유의차 없음·드릴팁 편차 0.46 mm를 보고하나 같은 증례 수준 근거의 재집계라 근거 수준은 그대로; 탐지 실패 시 GP point 삽입+술중 CBCT 백업(Floratos 2017 3증례, 천공 없이 성공).
 
@@ -233,7 +233,7 @@ TEC 표준        CBCT 처방 (술전 3D 파악)
 | 주장 | 수준 | 출처 |
 |---|---|---|
 | TEC: 직선 접근이 기구 조작·세정 우수 | 확립 (기초 + 임상) | Kapetanaki 2021 |
-| ConsAC: debris 증가, 근관구 탐지 저하 | 낮음 (scoping, 10편, 이질성↑) | Dioguardi 2024 |
+| 닌자: 근관구 탐지 저하(연구 1편), 트러스: 치수강 잔사 증가(연구 1편). ConsAC는 현미경 사용 시 전통 와동과 차이 없음 | 낮음 (scoping, 10편, 이질성↑) | Dioguardi 2024 |
 | MIA: 파절 저항성 이득은 변연능선 온전 시에만 유의 | 중간 (MA 33편, 전부 in vitro) | Ballester 2021 |
 | MIA: 풀링 순위·효과크기에서 CEC > TEC | 낮음–중간 (NMA/MA, 전부 in vitro) | Motiwala 2022, Mrinalini 2024 |
 | MIA: 미형성 근관면·충전 공극 증가 (무조건부 대가) | 낮음 (in vitro 3편, 방향 일치) | Barbosa 2020, Lima 2021, Rover 2020 |

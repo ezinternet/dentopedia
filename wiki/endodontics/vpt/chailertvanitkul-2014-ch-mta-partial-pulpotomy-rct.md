@@ -10,39 +10,49 @@ evidence_level: rct
 pdf_path: /Users/oracleneo/llm-wiki/papers/chailertvanitkul-2014-ch-mta-partial-pulpotomy-rct.pdf
 pdf_filename: chailertvanitkul-2014-ch-mta-partial-pulpotomy-rct.pdf
 source_collection: external
+full_text: false
 tags: [partial-pulpotomy, MTA, calcium-hydroxide, RCT, pediatric, permanent-molar]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-RCT (n=84 teeth, 80 children aged 7–10 years) comparing Ca(OH)₂ and MTA for partial pulpotomy in cariously exposed pulps of permanent molars, providing foundational pediatric VPT data for a population including teeth with immature roots.
+Randomized trial (84 permanent molars with carious exposure and reversible pulpitis in 80 children aged 7–10 years) comparing calcium hydroxide (Dycal) and ProRoot MTA for partial pulpotomy, followed up to 2 years. Only the abstract is held.
 
-MTA showed a directional advantage over Ca(OH)₂ on clinical and radiographic follow-up outcomes; the small sample size limits definitive conclusions, and detailed numeric results require the full text.
+Both materials gave favourable outcomes; median survival was 24 months in both. The incidence of unfavourable outcome was 0.20 per 100 tooth-months with MTA (95% CI 0.02–0.71) and 0.11 with Dycal (0.001–0.60).
 
-This trial is an early foundational study supporting the subsequent guideline shift toward biocompatible calcium-silicate cements (MTA, Biodentine) over Ca(OH)₂ in vital pulp therapy of permanent teeth in children.
+Unfavourable outcomes tended to be more frequent with exposures larger than 5 mm² (2.38 vs 0.05 per 100 tooth-months). The abstract reports no advantage for MTA.
 
 ## 세줄요약
 
-소아(7–10세) 80명, 영구 구치 우식 노출 84개에서 partial pulpotomy 후 Ca(OH)₂ vs MTA를 비교한 RCT — 미성숙 치근 포함 소아 VPT 기초 데이터.
+7–10세 어린이 80명의 우식 노출·가역성 치수염 영구 대구치 84개에서 부분 치수절단술(Partial Pulpotomy) 재료로 수산화칼슘(Dycal)과 ProRoot MTA를 비교한 무작위 시험, 최대 2년 추적. 초록만 보유.
 
-MTA가 임상·방사선 추적 결과에서 방향성 우위를 보였으나 소규모 한계로 명확한 수치 결론은 전문 확인 필요.
+두 재료 모두 결과가 좋았고 중앙 생존기간은 모두 24개월. 불량 결과 발생률은 100 치아-월당 MTA 0.20(95% CI 0.02–0.71), Dycal 0.11(0.001–0.60).
 
-본 연구는 이후 영구치 VPT 가이드라인에서 Ca(OH)₂를 MTA·Biodentine으로 대체하는 흐름을 뒷받침하는 초기 근거 중 하나.
+노출 면적이 5 mm²를 넘으면 불량 결과가 더 잦은 경향(100 치아-월당 2.38 대 0.05). 초록에 MTA가 더 낫다는 결과는 없다.
 
 ## Summary
-IEJ 2014 RCT. 소아(7–10세) 80명 84개 구치; 가역성 치수염 우식 노출; Ca(OH)₂(n=42) vs MTA(n=42); partial pulpotomy; 방사선·임상 추적.
 
-## Key Contributions
-- 소아 영구치(미완성 치근 포함) partial pulpotomy RCT
-- MTA: Ca(OH)₂ 대비 우위 방향성 (소규모 한계)
-- 소아 VPT 근거 기반 초기 연구
+Randomized trial (84 permanent molars with carious exposure and reversible pulpitis in 80 children aged 7–10 years) comparing calcium hydroxide (Dycal) and ProRoot MTA for partial pulpotomy, followed up to 2 years. Only the abstract is held. Both materials gave favourable outcomes; median survival was 24 months in both. The incidence of unfavourable outcome was 0.20 per 100 tooth-months with MTA (95% CI 0.02–0.71) and 0.11 with Dycal (0.001–0.60).
 
 ## Methodology
-RCT; 84 teeth (80 pts, 7–10yrs); reversible pulpitis; partial pulpotomy; Ca(OH)₂ vs MTA; radiographic + clinical f/u
+
+Randomized into two groups (group sizes not given in the abstract). Follow-up at 24 hours, 3 months, 6 months, 1 year and 2 years.
 
 ## Results
-- MTA 군 우위 방향 (상세 수치 full text 필요)
-- 소규모 한계
+
+| | MTA | Dycal |
+|---|---|---|
+| Unfavourable outcome per 100 tooth-months (95% CI) | 0.20 (0.02–0.71) | 0.11 (0.001–0.60) |
+| Median survival | 24 months | 24 months |
+
+By exposure size: <5 mm² 0.05, >5 mm² 2.38 per 100 tooth-months.
+
+## Limitations
+
+- Abstract only; group sizes, success percentages and p-values are not available here.
 
 ## Related Papers
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — 성인 DPC RCT

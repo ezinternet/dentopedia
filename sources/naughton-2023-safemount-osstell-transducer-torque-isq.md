@@ -97,7 +97,7 @@ Bone density accounted for 36% of ISQ variance — the dominant factor — while
 ## 6. Related Work
 - [[implants/isq/kastel-2019-smartpeg-torque-isq-rfa]] — concluded hand tightening (2–11 Ncm) has no effect on ISQ; this study found a significant difference
 - [[implants/isq/lee-2024-primary-implant-stability-isq-devices-invitro]] — Osstell vs Anycheck comparison; SmartPeg torque variability as operator-sensitivity source
-- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — ICC=0.97 for Osstell ISQ; one measurement sufficient
+- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — ICC=0.97 for Osstell ISQ; one measurement may be enough (one examiner)
 - [[implants/isq/parmar-2024-dependability-osstell-isq-measuring]] — ICC=0.96; <3 ISQ variability in 46–59% of cases
 
 ## 7. Glossary

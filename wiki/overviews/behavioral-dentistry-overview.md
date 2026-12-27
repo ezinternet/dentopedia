@@ -21,7 +21,7 @@ tags: [behavioral-dentistry, patient-communication, motivational-interviewing, p
 > - 행동치의학(Behavioral Dentistry) 카테고리 30편을 4축(동기면담·커뮤니케이션과 관계·환자보고결과·치과불안)으로 묶은 마스터 통합 페이지. 술식이 완벽해도 환자가 행동을 안 바꾸거나·소통이 어긋나거나·결과를 나쁘게 인식하거나·불안으로 협조 못 하면 임상 outcome이 무너진다는 명제가 전체 spine.
 > - 동기면담(Motivational Interviewing, MI)은 의료 일반에서 견고한 효과 — Lundahl 2013 SR+MA(48 RCT, n=9,618)에서 교차비(Odds Ratio, OR) 1.55 (95% CI 1.40–1.71), 짧은 상담에서도 작동. 치과 한정 RCT도 5/5 전부 양성(Kay 2016).
 > - 그러나 성인 구강건강으로 좁히면 효과 약화 — Cartes-Velasquez 2024 SR+MA(성인 7 RCT, 전부 치주)에서 치은출혈지수(Bleeding on Probing, BoP) −6.41pp만 유의, 치태·치은지수는 비유의.
-> - 반면 영유아 우식(Early Childhood Caries, ECC) 예방은 MI 효과 있음(Jahanshahi 2022 SR+MA, 6 RCT n=2,776) — 단 세션 횟수보다 quality와 ≥3년 추적이 결정.
+> - 반면 영유아 우식(Early Childhood Caries, ECC) 예방은 MI 효과 있음(Jahanshahi 2022 SR+MA, 6 RCT n=2,776): dmfs −0.93(95% CI −1.33~−0.52), 6편 중 2편은 비유의.
 > - 효과(efficacy)와 정착(implementation)은 별개 — 위생사 95%가 MI를 쓰지만 실제 환자 변화엔 회의적(Rogers 2022). 계획행동이론(Theory of Planned Behavior, TPB) 3요소(태도·규범·지각된 통제)가 사용을 예측 → 교육·환경 설계 lever.
 > - 커뮤니케이션이 의사-환자 관계(Dentist–Patient Relationship, DPR)의 최대 결정요인 — Choi 2024 scoping에서 "communication"(8회) > "trust"(6회). Ho 2025가 중요성·장벽·전략·교육 4축으로 실무화.
 > - 선택지가 갈리는 결정엔 공유의사결정(Shared Decision-Making, SDM)과 기대관리 필수 — 임플란트·심미에서 소셜미디어發 비현실적 기대를 투명한 소통·사전동의로 정렬하지 않으면 인지부조화·불만·술자 소진으로 귀결(Dawood 2025, Elwyn 2025).
@@ -64,11 +64,11 @@ The clinical implication is a staged approach: screen for past negative dental e
 핵심 명제 8개 (7·8은 2026-12 추가):
 
 1. **MI는 의료 일반에서 견고한 효과(OR 1.55, 95% CI 1.40–1.71), 짧은 상담에서도 작동** — Lundahl 2013 SR+MA(48 RCT, n=9,618). 치과 한정 subset도 일관(Kay 2016 SR, 8편/5 RCT 전부 양성). [확인]
-2. **그러나 성인 구강 outcome으로 좁히면 효과는 약화** — Cartes-Velasquez 2024 SR+MA(성인 7 RCT, 전부 치주)에서 BoP −6.41pp만 유의, plaque·gingival index는 비유의. 반면 영유아 우식(ECC) 예방은 효과(Jahanshahi 2022 SR+MA, 6 RCT n=2,776), 단 세션 횟수보다 quality·≥3년 follow-up이 결정. [확인]
+2. **그러나 성인 구강 outcome으로 좁히면 효과는 약화** — Cartes-Velasquez 2024 SR+MA(성인 7 RCT, 전부 치주)에서 BoP −6.41pp만 유의, plaque·gingival index는 비유의. 반면 영유아 우식(ECC) 예방은 효과(Jahanshahi 2022 SR+MA, 6 RCT n=2,776, dmfs −0.93), 상담 질의 영향은 분석되지 않음. [확인]
 3. **효과(efficacy)와 정착(implementation)은 별개** — Rogers 2022 단면조사: 위생사 95%가 MI 사용·98%가 효과 인식하나 "환자가 정말 바뀌나"에 회의. 계획행동이론 3요소(태도·규범·지각된 통제)가 사용을 예측 → 교육·환경 설계 lever. MI는 영양상담(Anderson 2025, NRACT 도구)·일반건강증진(Bonetti 2018 ENGAGE, <5분·signposting)으로 적응증 확장. [확인]
 4. **커뮤니케이션이 의사-환자 관계의 최대 결정요인** — Choi 2024 scoping(서울대, 1,727→16편)에서 "communication"(8회) > "trust"(6회), 결정요인 대부분이 clinical-process domain. Ho 2025가 그 communication을 중요성·장벽·전략·교육 4축으로 실무화(환자중심 전제 + jargon-free 언어 + 비언어 + 구조화 교육). Khalifah 2019 SR이 26 skill × 4 범주 taxonomy 제공. [확인]
 5. **선택지가 갈리는 결정엔 SDM과 기대관리가 필수** — Elwyn 2025 consensus primer(13개국 25인 ISDM)가 임상의 관점 SDM 실행틀을 제시, Dawood 2025가 임플란트·심미에서 소셜미디어發 비현실적 기대를 투명한 소통·사전동의로 정렬(미정렬 시 cognitive dissonance·불만·술자 burnout). [미검증]
-6. **환자보고결과(PRO)는 술식 성공과 다른 성공 척도이고, 불안이 그 모두를 gating** — Doğramacı 2023(endo)·Arunyanak 2024(perio/implant)가 PROM/PREM 틀을 정의(단, OHRQoL 측정도구 미검증 문제). 불안은 소아(Al Homoud 2023, n=150; 연령 효과 유의·성별 무의)·성인 생리지표(Pandey 2025, 국소마취·드릴링서 HR 유의 상승, 과거 부정경험이 불안↑ p=0.018)로 실측되며, tell-show-do·modeling·VR distraction 등 비약물 전략이 일관 효과(Cristea 2026; 성인 phobia는 jkda-2021 단계적 framework). [확인]
+6. **환자보고결과(PRO)는 술식 성공과 다른 성공 척도이고, 불안이 그 모두를 gating** — Doğramacı 2023(endo)·Arunyanak 2024(perio/implant)가 PROM/PREM 틀을 정의(단, OHRQoL 측정도구 미검증 문제). 불안은 소아(Al Homoud 2023, n=150; 연령 효과 유의·성별 무의)·성인 생리지표(Pandey 2025, 국소마취·드릴링서 HR 유의 상승, 과거 부정경험이 불안↑ p=0.018)로 실측되며, tell-show-do·modeling·VR distraction 등 비약물 전략이 일관 효과(Cristea 2026; 성인 phobia는 jkda-2021이 단계적 노출과 개별 판단을 권함). [확인]
 
 7. **(2026-12) 성인 구강위생 행동개입은 기법을 막론하고 효과가 입증되지 않았다** — O'Malley 2026 Cochrane(25 RCT, n=1,422; BCT 분류): 모든 임상지표 매우 낮은 확실성, pooling 불가(SWiM). Dannewitz 2026 다기관 RCT(n=194): 디지털 동반 앱 추가 시 GBI·BOP·PCR 모두 무차이. Zhan 2024 SR+MA(7 RCT): MI = 일반 OHI. 개별 양성 신호는 치태 지표에 한정되거나(Baumann 2025 HAPA: PCR만) 접촉시간으로 교란된다(Lin 2025: 약 180 vs 30분). [확인]
 8. **(2026-12) 불안 치료의 1차는 CBT, VR은 근거 있는 보조** — Wolf 2022 SR+MA(성인 19편): 15종 측정도구 때문에 최면 효과 pooling 불가, CBT가 가장 일관. VR: 소아 몰입형 22 RCT 전부 양성이나 신경차단 중엔 태블릿과 같거나 못함(Barros-Padilha 2023); 성인 임플란트 교차 RCT에서 통증·불안·생리지표 모두 감소, 술자 스트레스는 증가(Ghobadi 2024). [확인]
@@ -135,7 +135,7 @@ The clinical implication is a staged approach: screen for past negative dental e
 | [[behavioral-dentistry/dental-anxiety/alhomoud-2023-behavior-anxiety-levels-pediatric-patient]] | cross-sectional (n=150) | 소아 불안; 연령 효과 유의, 성별 무의 |
 | [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]] | narrative-review | 소아 평가도구 + 비약물 관리(VR distraction 포함) |
 | [[behavioral-dentistry/dental-anxiety/pandey-2025-monitoring-patient-anxiety-pain-physiological-rct]] | prospective (관찰, n=76) | 성인 RCT(근관치료) 중 HR↑(국소마취·드릴링); 과거 부정경험 p=0.018 |
-| [[behavioral-dentistry/dental-anxiety/jkda-2021-60-1-003]] | narrative-review | 성인 dental phobia 단계적 외래·진정·전신마취 framework |
+| [[behavioral-dentistry/dental-anxiety/jkda-2021-60-1-003]] | narrative-review | 성인 dental phobia: 단계적 노출, 외래 진료가 안 되면 진정, 진정으로도 안 되면 전신마취. 중증도 범주로 정하지 않음 |
 | [[behavioral-dentistry/dental-anxiety/appukuttan-2016-strategies-manage-dental-anxiety-phobia]] | narrative-review (PMC full) | 성인 단계틀: 식별(scale+생리지표)→심리치료(CBT 최강)→약물(진정/GA) |
 | [[behavioral-dentistry/dental-anxiety/ashley-2018-sedation-children-undergoing-dental-treatment]] | sr+ma (Cochrane, 50 RCT/n=3,704) | 소아 경구 midazolam 0.25–1mg/kg 협조도↑ (SMD 1.96, 중등도); 타 진정제 pooling 불가 |
 | [[behavioral-dentistry/dental-anxiety/melini-2020-conscious-sedation-dental-anxiety-third-molar]] | sr (17 RCT/n=1,788) | 사랑니 의식하진정 — 결과지표 비표준화로 비일관·결론 보류 |

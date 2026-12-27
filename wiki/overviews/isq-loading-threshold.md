@@ -102,7 +102,7 @@ Oh & Chang (2008, in-vivo, 한국 임상 가이드) 는 부하 시기를 다음�
 | **retrospective(n=557)** | [[implants/isq/huang-2017-multivariate-regression-isq-prediction]] | 557 implants (2 brands, 2 surgeons) | T1 일반 예측인자: 골이식 여부 (β=−4~−5); T2 일반 예측인자: 직경 (β=+3.4~+4.2); 길이·성별·연령·골질 T2에서 NS | 직경과 골이식이 시스템 독립적 ISQ 인자 |
 | **retrospective(n=745)** | [[implants/isq/andersson-2019-rfa-factors-5year-neoss-survival]] | 745 implants, 5yr | **ISQ < 70 at placement = 유의한 실패 예측 (p<0.05)** | **<70 위험, <75 주의, ≥75 저위험** |
 | **prospective** | [[implants/isq/bavetta-2024-isq-osstell-osseo-device-comparison]] | 80 implants, 1yr | D1–D2 vs D3–D4 모든 시점 유의차 (p<0.05) | 골질이 임계값 결정 |
-| **cross-sectional** | [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] | 85 implants | Osstell ICC=0.97, 단회 측정 충분 | 측정 신뢰성 확보 |
+| **cross-sectional** | [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] | 85 implants | Osstell ISQ ICC=0.97, 단회 측정으로 충분할 수 있음. 반복 6회 중 3 ISQ 초과 차이 34.1% | 1인 검사자·협측 측정만 |
 | **narrative** | [[implants/isq/huang-2020-isq-clinical-significance-literature-review]] | — | 17 영향인자 중 6개 임상적 예측력, 2개(골질·거시디자인)만 근거 충분 | ISQ 단독 해석 금지 |
 
 **합성 결론** [확인]: **ISQ ≥70 at placement = 표준 부하 안전선, ISQ <70 = 위험 신호로 지연·재평가**. 단, 이 임계값은 골질이 D1–D2일 때의 기준이며, D3–D4에서는 다른 보정이 필요.
@@ -277,7 +277,7 @@ T0(식립) 63.8 → T2(3mo) 73.5 → T3(6mo) 74.65 [BBM 이식]
 
 | 항목 | 결론 | 근거 |
 |---|---|---|
-| Osstell Mentor 신뢰성 | ICC=0.97 (탁월), 단회 측정 충분 | [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] (cross-sectional) |
+| Osstell ISQ 신뢰성 | ICC=0.97, 단회 측정으로 충분할 수 있음(1인 검사자; 3 ISQ 초과 차이 34.1%) | [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] (cross-sectional) |
 | Osstell vs Osseo 100 | r>0.95, 호환 가능 | [[implants/isq/bavetta-2024-isq-osstell-osseo-device-comparison]] (prospective) |
 | SmartPeg type I vs II | 동등 | Herrero-Climent 2013 |
 | 측정 방향 (협설 vs 근원심) | 임상적 유의차 없음 | Herrero-Climent 2013 |

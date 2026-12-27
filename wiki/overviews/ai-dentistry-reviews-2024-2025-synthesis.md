@@ -113,7 +113,7 @@ Clinical takeaway: staged adoption — image-assisted diagnosis now (with regula
 
 치과 특화가 아닌 의료 AI 리뷰 3편(Faiyazuddin 2025, Iqbal 2025, Mizna 2025)은 치과 임상에 직접 적용은 어렵지만 두 가지 기능이 있다.
 
-**기능 1 — 메타-증거 품질 audit (Iqbal 2025).** ChatGPT 의료 활용 umbrella review (17편, SR 15 + MA 2). AMSTAR-2 평가 결과 중간 5편 / 낮음 12편. 즉 현재 출간된 ChatGPT-in-healthcare SR 대다수의 방법론적 품질이 낮다. 결함은 연구 설계 정당화·연구비 출처 보고. [확인 for AMSTAR-2 results]
+**기능 1 — 메타-증거 품질 audit (Iqbal 2025).** ChatGPT 의료 활용 umbrella review (17편, SR 15 + MA 2). AMSTAR-2 평가 결과 중간 5편 / 낮음 12편. 즉 2024년 2월까지 검색된 SR 대다수의 방법론적 품질이 낮다. 결함은 연구 설계 정당화·연구비 출처 보고, 결과 해석 시 비뚤림 위험 고려, 이질성 설명. [확인 for AMSTAR-2 results]
 
 **임상 함의** — ChatGPT/LLM 관련 단일 SR을 인용할 때 방법론 검증 없이 무비판적으로 옮기면 안 된다. Zhang 2025처럼 PRISMA + QUADAS-2를 명시한 sr+ma가 현재 가장 신뢰할 만한 정량 근거.
 
@@ -214,7 +214,7 @@ Clinical takeaway: staged adoption — image-assisted diagnosis now (with regula
 - **임상 결과 RCT 부재** — 9편 어디에도 AI 도입 vs 미도입을 비교한 환자-결과 RCT가 등장하지 않는다. 지금까지의 evidence는 "AI 단독 정확도" 또는 "AI 보조 진단 정확도"에 머문다. 임플란트 영역 리뷰 계보(Revilla-Leon 2021 sr, Altalhi 2023·Srinivasan 2025·Saeed 2023 narrative)도 같은 한계를 공유한다 — 진단·식별 정확도는 축적됐으나 도입 후 임플란트 생존·합병증을 비교한 전향 비교연구는 부재.
 - **한국어/한국 인구 검증 부재** — Zhang sr+ma 25편 중 한국어 LLM 평가는 명시되지 않음. 한국 우식 검출 AI(예: PointCare, VisualDX 류) 성능 직접 비교 데이터 별도 검색 필요.
 - **장기 추적 데이터 부재** — 영상 진단 AI를 적용한 환자군의 5년 이상 임상 결과 데이터는 본 9편에 없음.
-- **윤리·법적 운영 가이드 부재** — Iqbal 2025가 17편 ChatGPT SR 중 윤리·법적 우려를 다룬 비중을 명시하지만 *어떻게 운영할지*에 대한 구체적 가이드는 거의 없음.
+- **윤리·법적 운영 가이드 부재** — Iqbal 2025는 윤리·법적·정확성 우려 때문에 신중한 도입이 필요하다고 하지만 *어떻게 운영할지*에 대한 구체적 가이드는 거의 없음.
 
 ## Related Papers
 

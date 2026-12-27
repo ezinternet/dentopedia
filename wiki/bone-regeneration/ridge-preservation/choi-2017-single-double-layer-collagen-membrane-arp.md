@@ -15,38 +15,38 @@ tags: [alveolar-ridge-preservation, collagen-membrane, open-healing, cbct, pilot
 
 ## Three-line Summary
 
-Prospective randomized pilot (n=11 molar sockets, 9 patients) comparing single-layer (SL) vs. double-layer (DL) collagen membrane coverage in open-healing ARP with CBCT and clinical follow-up.
+Prospective randomized pilot (11 extraction sites in 9 patients) comparing single-layer (SL) and double-layer (DL) collagen membrane coverage in open-healing alveolar ridge preservation, with cone-beam CT immediately after surgery and at 4 months.
 
-No significant difference between SL and DL in horizontal width reduction (SL −1.7±0.5 mm vs DL −1.8±0.4 mm) or any other vertical or horizontal dimensional outcome; all sites received implants with acceptable initial stability.
+Width loss 1 mm below the crest was 1.7 ± 0.5 mm (SL) and 1.8 ± 0.4 mm (DL). Results are descriptive: the authors made no statistical comparison and report no substantial differences.
 
-Membrane layering (1 vs 2 layers) is not a driver of ARP outcome in open-healing — single-layer coverage is sufficient, reducing material cost without compromising ridge preservation.
+The pilot cannot show that one layer is enough. Periodontitis severity and suture method were not standardized, and the authors note that a double layer could have potential advantages.
 
 ## 세줄요약
 
-전향적 무작위 파일럿 (Prospective Randomized Pilot, n=11 대구치, 9명): 개방 치유 (Open-healing) 치조제 보존술 (ARP)에서 단층 (Single-layer, SL) vs 이중층 (Double-layer, DL) 콜라겐 막 피개, 콘빔 전산화 단층촬영 (CBCT) 및 임상 평가.
+개방 치유 치조제 보존술(Alveolar Ridge Preservation, ARP)에서 콜라겐 차단막 1겹(SL)과 2겹(DL)을 비교한 전향적 무작위 예비연구(발치와 11개, 9명), 수술 직후와 4개월 CBCT.
 
-SL vs DL 수평 폭 감소: SL −1.7±0.5 mm, DL −1.8±0.4 mm; 기타 수직·수평 치수 결과 모두 유의차 없음; 전 부위 임플란트 식립 성공.
+치조정 1 mm 아래 폭 감소는 1겹 1.7 ± 0.5 mm, 2겹 1.8 ± 0.4 mm. 통계 비교를 하지 않은 기술 자료이며, 저자들은 뚜렷한 차이가 없었다고만 적었다.
 
-개방 치유 ARP에서 콜라겐 막 층수는 결과에 영향 없음 — 단층으로 충분하며 재료 비용 절감 가능; 다만 n=11로 소규모 파일럿이어서 확정 결론에 한계.
+1겹으로 충분하다는 증거는 아니다. 치주염 정도와 봉합 방법이 표준화되지 않았고, 저자들은 2겹의 잠재적 장점도 언급했다.
 
 ## Summary
-Park-group open-healing ARP series. Variable isolated: membrane layering. Single vs double collagen-membrane coverage made no substantial dimensional or healing difference — membrane layer count is not a driver of ARP outcome here.
 
-## Key Contributions
-- Tests membrane layering (1 vs 2) in open-healing ARP
-- Equivalence finding; both suitable
-- All sites implanted with acceptable initial stability
+Pilot from a series on open-healing ridge preservation, isolating the number of collagen membrane layers. Dimensional change and healing looked similar with one or two layers, without statistical testing.
 
 ## Methodology
-- Prospective randomized pilot; 11 molars / 9 patients; SL vs DL collagen membrane; CBCT + clinical outcomes.
+
+Prospective randomized pilot, 11 sites in 9 patients. The text says all were molars, but the per-site tables include two premolars (#34, #35). CBCT immediately after surgery and at 4 months.
 
 ## Results
-- Width reduction 1 mm apical to crest: SL −1.7 ± 0.5 mm, DL −1.8 ± 0.4 mm; other horizontal/vertical changes comparable.
-- No complications; implants at all sites.
-- Conclusion: SL ≈ DL for open-healing ridge preservation.
+
+- Width loss 1 mm below the crest: SL 1.7 ± 0.5 mm, DL 1.8 ± 0.4 mm; other horizontal and vertical changes were similar.
+- No complications; implants were placed at all sites with acceptable initial stability.
 
 ## Limitations
-- Small pilot (n=11) — underpowered to exclude small effects; short follow-up.
+
+- No sample size calculation and no statistical test.
+- Severity of periodontitis was not fully standardized; suture method varied (X or hidden X).
+- 4-month observation.
 
 ## Related Papers
 - [[bone-regeneration/ridge-preservation/park-2016-hidden-x-suture-ridge-preservation]] — same group, suture technique

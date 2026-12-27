@@ -79,7 +79,7 @@ This 2011 narrative review from Isfahan University of Medical Sciences (Iran) co
 
 ## Related Papers
 
-- [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR+MA (15 RCTs, 1,439 implants) quantitatively confirming PLS MBL reduction
+- [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR of 15 RCT publications (1,439 implants): less bone loss with PS in 11 of 15; no pooled effect size reported.
 - [[implants/mbl/rocha-2016-platform-switching-crestal-bone-3year-rct]] — RCT with 3-year PS vs PM controlled comparison (PS 0.28 mm vs PM 0.68 mm)
 - [[implants/mbl/desai-2013-platform-switching-bone-loss-review]] — contemporaneous narrative review of similar scope (2013)
 - [[implants/mbl/messias-2019-platform-switching-mbl-5year-rct]] — 5-year equivalence RCT on PLS MBL

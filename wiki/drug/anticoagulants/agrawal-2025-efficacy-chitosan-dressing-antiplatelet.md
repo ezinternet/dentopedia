@@ -64,6 +64,6 @@ This prospective randomized study enrolled 100 adults on uninterrupted antiplate
 
 ## Related Papers
 
-- [[drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct]] — chitosan vs cellulose in DAPT; smaller n, same direction; this extends and corroborates
+- [[drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct]] — chitosan vs oxidized regenerated cellulose in DAPT (60 patients, 120 extractions): shorter bleeding time, same direction
 - [[drug/anticoagulants/singh-jolly-2025-chitosan-dressing-deranged-coagulation]] — extends chitosan evidence to higher-risk coagulopathy patients (INR 1.5–4)
 - [[drug/anticoagulants/patil-2025-comparative-evaluation-local-hemostatic]] — establishes chitosan ranking among agents in healthy patients; provides healthy baseline

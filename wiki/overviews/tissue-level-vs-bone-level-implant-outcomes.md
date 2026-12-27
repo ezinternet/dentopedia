@@ -27,7 +27,7 @@ relations:
 > - **pirc 2026 추가 (15–17년 RCT, n=60, 151개)**: 1-piece(Straumann SLA) 변연골소실(MBL) 압도적으로 적음(0.08 mm vs 1.53 mm), 그러나 기술적 합병증(Technical Complication) 6배 높음(35.4% vs 5.8%); 전체 생존율 95%. 생물학적 이점 vs 기술적 부담의 trade-off가 가장 장기간 추적된 근거.
 > - 중심 역설: 최고근거(SR/SR+MA)는 유의차 없음을 보이나, 매칭된 통제 임상연구들은 일관되게 TL을 선호 — SR은 이질적 시스템·시대를 묶어 신호가 희석되고, head-to-head는 임플란트-지대주 접합부(IAJ) 위치라는 단일 변수를 분리하기 때문.
 > - 생존: TL·BL 모두 모든 시나리오에서 동등(>90–100%) — 임플란트 타입만으로 실패 예측 불가[확인].
-> - MBL: SR 수준에선 유의차 없으나(Cosola 2020, Atieh 2025의 12·24개월; 60개월은 1편에서 BL이 유리), 동질적 head-to-head에선 TL이 0.25–0.66mm 적게 소실 — Agustín-Panadero 2021 TL 0.31 vs BL 0.97mm(p<0.001, 3배차), Lombardi 2025 TL 0.30 vs BL 0.55mm(p=0.003).
+> - MBL: SR 수준에선 방향이 일정하지 않고(Cosola 2020은 시점마다 엇갈림, Atieh 2025는 12·24개월 유의차 없음·60개월은 1편에서 BL이 유리), 동질적 head-to-head에선 TL이 0.25–0.66mm 적게 소실 — Agustín-Panadero 2021 TL 0.31 vs BL 0.97mm(p<0.001, 3배차), Lombardi 2025 TL 0.30 vs BL 0.55mm(p=0.003).
 > - 기전: TL 이점은 microgap 위치 — IAJ를 치은연상(supragingival)에 두면 세균 계면·생물학적 폭경 형성이 치조정골에서 멀어짐; BL에선 플랫폼 스위칭(platform-switching)이 부분적 유사 효과.
 > - 주위염: TL 위험 감소 방향성(RR 0.59)은 있으나 유일한 SR+MA(5편, 501개)에서 통계적 유의 미달(95% CI 0.14–2.48, p=0.47) — underpowered, 1차 선택 기준 삼지 말 것.
 > - 즉시식립(동물, Zhang 2021): TL vs BL 경부설계가 수직 치조정 흡수를 유의하게 바꾸지 않으나, BL을 1mm 치조정하방(subcrestal) 식립 시 설측 생물학적 폭경이 유의하게 넓음(3.16 vs 2.43mm, p=0.009); 협측 흡수 > 설측.
@@ -63,7 +63,7 @@ The central paradox of this literature: the **highest-evidence studies find no s
 
 1. **Survival does not differ significantly between TL and BL implants in the held studies.** Cosola 2020 SR (1427 TL vs 1506 BL, >90% both groups); Atieh 2025 SR+MA (failure RR 0.59, p=0.62 — NS); Lombardi 2025 (100% TL and BL at 1 yr, n=71). [확인]
 
-2. **At the SR level (heterogeneous systems), TL and BL show no significant radiological MBL difference — but homogeneous head-to-head studies consistently favor TL by 0.25–0.66 mm.** Cosola 2020 SR found no significant between-group radiological difference. Atieh 2025 SR+MA found no significant MBL difference at 12 or 24 months; at 60 months one study favoured BL (MD 0.81 mm, 95% CI 0.60–1.02). Conversely, Agustín-Panadero 2021 retrospective (same-brand, matched prosthetics) found TL 0.31 vs BL 0.97 mm at 2 years (p<0.001, 3-fold difference); Lombardi 2025 found TL 0.30 vs BL 0.55 mm at 1 year (p=0.003). [확인]
+2. **At the SR level (heterogeneous systems), TL and BL show no consistent radiological MBL difference — but homogeneous head-to-head studies consistently favor TL by 0.25–0.66 mm.** Cosola 2020 SR: most studies found no difference, 3 favoured BL and 1 TL; crude weighted means reversed by time point (BL better at 6 and 60 months, TL at 12), which the authors attribute to confounding. Atieh 2025 SR+MA found no significant MBL difference at 12 or 24 months; at 60 months one study favoured BL (MD 0.81 mm, 95% CI 0.60–1.02). Conversely, Agustín-Panadero 2021 retrospective (same-brand, matched prosthetics) found TL 0.31 vs BL 0.97 mm at 2 years (p<0.001, 3-fold difference); Lombardi 2025 found TL 0.30 vs BL 0.55 mm at 1 year (p=0.003). [확인]
 
 3. **The biological mechanism for TL advantage is microgap position: placing the IAJ supragingivally moves the bacterial interface and biologic-width establishment away from crestal bone.** Mortazavi 2021 SR frames this as the key conceptual distinction (BL: crestal microgap → bacterial contamination at bone; TL: supracrestal microgap → less crestal inflammation). Platform-switching achieves a partial analog in BL implants by displacing the interface inward. [확인]
 
@@ -86,9 +86,9 @@ The central paradox of this literature: the **highest-evidence studies find no s
 | Axis | Spine paper | Evidence | Key finding |
 |---|---|---|---|
 | 1-piece vs 2-piece — 15–17yr RCT | [[implants/pirc-2026-one-piece-two-piece-implants-15year-rct]] | RCT (60 pts, 151 implants) | 1-piece MBL 0.08 vs 2-piece 1.53 mm (p<0.001); Tech complication 35.4% vs 5.8%; overall survival 95%; trade-off: bone preservation vs technical burden |
-| Survival | [[implants/mbl/cosola-2020-bone-tissue-level-radiological-sr]] | SR (2933 implants) | >90% survival both TL and BL; no between-group difference |
+| Survival | [[implants/mbl/cosola-2020-bone-tissue-level-radiological-sr]] | SR (2933 implants) | survival mostly >90% in both; no formal equivalence test |
 | Survival — 1 yr short implants | [[implants/short-narrow/lombardi-2025-bone-level-tissue-level-short-implants-maxilla]] | Case-control (71 implants) | 100% TL and BL; zero complications |
-| MBL — SR level | [[implants/mbl/cosola-2020-bone-tissue-level-radiological-sr]] | SR (17 quantitative) | No statistically significant radiological MBL group difference |
+| MBL — SR level | [[implants/mbl/cosola-2020-bone-tissue-level-radiological-sr]] | SR (17 quantitative) | Direction varies by time point (6 mo BL 0.33 vs TL 0.42; 12 mo 0.25 vs 0.18; 60 mo 0.29 vs 0.38 mm); no consistent difference |
 | MBL — SR+MA level | [[implants/peri-implantitis/atieh-2025-tissue-vs-bone-level-peri-implantitis-sr-ma]] | SR+MA (5 studies, 501 implants) | No significant MBL difference at 12 or 24 months; one study at 60 months favoured BL (MD 0.81 mm) |
 | MBL — matched clinical (posterior) | [[implants/peri-implantitis/agustin-panadero-2021-tissue-level-convergent-neck-peri-implant]] | Retrospective (120 implants, 2 yr) | TL 0.31 vs BL 0.97 mm (p<0.001); 3-fold difference |
 | MBL — short implants posterior maxilla | [[implants/short-narrow/lombardi-2025-bone-level-tissue-level-short-implants-maxilla]] | Prospective case-control (1 yr) | TL 0.30 vs BL 0.55 mm (p=0.003); ΔPbR 0.25 mm less for TL |
@@ -104,7 +104,7 @@ The central paradox of this literature: the **highest-evidence studies find no s
 | Evidence tier | Finding | Papers |
 |---|---|---|
 | SR+MA (highest) | Survival NS; peri-implantitis RR 0.59 (NS, low certainty); MBL NS at 12/24 mo, BL favoured at 60 mo (one study) | Atieh 2025 |
-| SR | Survival >90% both; no radiological MBL difference | Cosola 2020; Mortazavi 2021 (modifiers) |
+| SR | Survival mostly >90% both; no consistent radiological MBL difference | Cosola 2020; Mortazavi 2021 (modifiers) |
 | RCT (15–17 yr) | 1-piece MBL 0.08 vs 2-piece 1.53 mm (p<0.001); 1-piece tech complication 6×; survival 95% both | Pirc 2026 |
 | Prospective / case-control (matched) | TL consistently 0.25–0.66 mm less MBL; thin mucosa = key predictor | Lombardi 2025; Spinelli 2023; Agustín-Panadero 2021 |
 | Retrospective | TL MBL 0.93–1.04 mm (1–3 yr); smoking and jaw significant | Solderer 2025 |
@@ -128,7 +128,7 @@ Papers that cite this overview but were not yet covered above.
 
 - [[implants/pirc-2026-one-piece-two-piece-implants-15year-rct]] — RCT 15–17-year follow-up (60 pts, 151 implants): 1-piece MBL 0.08 vs 2-piece 1.53 mm; technical complications 35.4% vs 5.8%; survival 95%; longest published RCT for 1-piece vs 2-piece design; note: 2-piece group uses older-generation Brånemark TiUnite (not modern internal connection)
 - [[implants/peri-implantitis/atieh-2025-tissue-vs-bone-level-peri-implantitis-sr-ma]] — SR+MA (5 studies, 501 implants): peri-implantitis RR 0.59 and failure RR 0.59 — both directionally favoring TL but NS; highest-evidence anchor for peri-implantitis axis
-- [[implants/mbl/cosola-2020-bone-tissue-level-radiological-sr]] — SR (2933 implants, 20 qualitative / 17 quantitative studies): survival and radiological MBL no significant between-group difference; largest SR to date
+- [[implants/mbl/cosola-2020-bone-tissue-level-radiological-sr]] — SR (2933 implants, 20 qualitative / 17 quantitative studies): survival mostly >90% in both; MBL direction varies by time point, no consistent difference
 - [[implants/mbl/mortazavi-2021-bone-loss-tissue-bone-level-implants]] — SR (38 clinical trials): conceptual BL vs TL microgap framework; platform-switching and Morse taper as key MBL modifiers for BL implants; first-year MBL dominance
 - [[implants/mbl/solderer-2025-tissue-level-implant-bone-loss-factors]] — Retrospective (106 TL implants, 1–3 yr): TL MBL 0.93 mm at 1yr / 1.04 mm at 3yr; smoking and jaw of treatment as significant risk factors
 - [[implants/short-narrow/lombardi-2025-bone-level-tissue-level-short-implants-maxilla]] — Prospective case-control (71 short implants, posterior maxilla, 1 yr): TL 0.30 vs BL 0.55 mm MBL (p=0.003); thin mucosa dominant predictor; 100% survival both groups

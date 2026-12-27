@@ -51,6 +51,6 @@ Prospective 1-year study comparing Osstell ISQ and Osseo 100 RFA devices simulta
 - ISQ monitoring over time confirms osseointegration trajectory regardless of device
 
 ## Related Papers
-- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — Osstell reliability (ICC=0.97); one measurement sufficient
+- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — Osstell ISQ intra-examiner ICC 0.97 (one examiner, buccal side); one measurement may be enough, SmartPeg I and II similar.
 - [[implants/isq/bavetta-2019-insertion-torque-isq-immediate-loading-extraction-socket]] — same group's 2019 fresh socket study
 - [[implants/isq/andersson-2019-rfa-factors-5year-neoss-survival]] — ISQ thresholds and 5-year survival outcomes

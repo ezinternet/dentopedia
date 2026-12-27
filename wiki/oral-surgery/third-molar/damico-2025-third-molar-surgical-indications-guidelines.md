@@ -15,48 +15,46 @@ tags: [third-molar, wisdom-tooth, impaction, nice-guidelines, aaoms, pericoronit
 
 ## Three-line Summary
 
-Narrative guideline review (proceedings paper, 5th Int'l Electronic Conference on Applied Sciences, 2025) summarizing NICE (UK) and AAOMS (USA) frameworks for third molar management, referencing Pell & Gregory (depth) and Winter (angulation) classifications for risk-benefit decision making.
+Short narrative review (conference proceedings paper) on indications for third molar removal, tabulating published indications by author and contrasting guideline positions.
 
-Absolute extraction indications are recurrent pericoronitis, abscess/cellulitis, cyst or tumor formation, and adjacent second molar root resorption; relative indication for prophylactic extraction favors younger patients (<25 years) before root completion; asymptomatic fully-impacted teeth with no pathology may be monitored.
+Listed indications include pericoronitis, non-restorable caries, distal cervical caries of the second molar, cysts and tumours, and complicated impaction. Guidelines diverge on asymptomatic teeth: NICE advises against routine removal of disease-free teeth, whereas the AAOMS 2008 position supports early removal.
 
-Coronectomy is increasingly accepted when CBCT/OPG shows intimate IAN–root contact (high injury risk) — intentional root retention reduces IAN paresthesia risk; general anesthesia/sedation is reserved for deeply impacted, anxious, or complex surgical cases.
+CBCT is suggested for planning when roots are close to the inferior alveolar nerve. The paper does not discuss coronectomy, absolute versus relative indications, or an age cut-off.
 
 ## 세줄요약
 
-가이드라인 검토 논문(Proceedings, 2025; 5th Int'l Electronic Conf. on Applied Sciences) — NICE(영국)·AAOMS(미국) 제3대구치(Third Molar) 처치 지침 및 Pell & Gregory(깊이)·Winter(경사) 분류 체계 요약.
+제3대구치 발치 적응증을 저자별로 정리하고 지침 간 입장을 비교한 짧은 서술 고찰(학회 프로시딩).
 
-절대 발치 적응증: 반복 관주위염(Pericoronitis)·농양/봉와직염·낭종·종양·인접 제2대구치 흡수; 상대 적응증: <25세 예방적 발치(치근 완성 전 유리); 완전 매복·무증상·병변 없음 → 경과 관찰.
+적응증으로 지치주위염, 수복 불가 우식, 제2대구치 원심 치경부 우식, 낭종·종양, 복잡 매복을 제시. 무증상 치아는 지침이 갈린다: NICE는 질환 없는 치아의 일상적 발치를 피하라고 하고, AAOMS 2008은 조기 발치를 지지한다.
 
-CBCT/파노라마에서 하치조신경관(Inferior Alveolar Canal, IAC)과 치근 밀접 접촉 확인 시 치관절제술(Coronectomy) 점차 수용 — 의도적 치근 잔류로 하치조신경(IAN) 손상 감소; 전신마취·진정은 깊은 매복·불안 환자·복잡 증례에 한정.
+치근이 하치조신경에 가까우면 CBCT로 계획하도록 제안. 관상절제술, 절대·상대 적응증 구분, 연령 기준은 다루지 않는다.
 
 ## Summary
-Proceeding paper (published at 5th Int'l Electronic Conference on Applied Sciences, December 2024) reviewing current clinical and surgical indications and guidelines for third molar removal. Reviews NICE (UK) and AAOMS (USA) guideline frameworks. Addresses clinical and radiographic evaluation criteria including angulation, depth of impaction, and presence of symptoms.
 
-Clinical decision to extract third molars is based on a risk-benefit analysis: extraction reduces future pathology risk (pericoronitis, cysts, adjacent tooth resorption) while carrying risk of complications (IAN injury, dry socket, trismus). Coronectomy is indicated when IAC is in intimate contact with roots (high IAN injury risk on OPG/CBCT).
-
-## Key Contributions
-- Summarizes current multi-guideline consensus on third molar management
-- Absolute extraction indications: recurrent pericoronitis, abscess/cellulitis, cyst formation, adjacent root resorption, orthodontic necessity
-- Relative indications: prophylactic extraction in younger patients (before root completion, age <25) when impaction pattern predicts future problems
-- Coronectomy: increasingly accepted when IAC-root contact is high risk; intentional retention of roots to preserve nerve
-- General anesthesia/sedation: indicated for deeply impacted, anxious patients, or complex surgical cases
+Short narrative review (conference proceedings paper) on indications for third molar removal, tabulating published indications by author and contrasting guideline positions. Listed indications include pericoronitis, non-restorable caries, distal cervical caries of the second molar, cysts and tumours, and complicated impaction. Guidelines diverge on asymptomatic teeth: NICE advises against routine removal of disease-free teeth, whereas the AAOMS 2008 position supports early removal.
 
 ## Methodology
-- **Type**: Guideline review / proceeding paper
-- **Guidelines reviewed**: NICE guidelines; AAOMS position paper
-- **Classification systems referenced**: Pell & Gregory (depth); Winter (angulation: mesioangular, horizontal, vertical, distoangular)
+
+Narrative proceedings paper; no search method for guidelines beyond the cited literature.
 
 ## Results
 
-| Indication | Category |
+| Indication or topic | Management as listed |
 |---|---|
-| Recurrent pericoronitis | Absolute |
-| Abscess / cellulitis | Absolute |
-| Cyst or tumor associated | Absolute |
-| Adjacent second molar root resorption | Absolute |
-| Orthodontic (space/crowding) | Absolute/Relative |
-| Asymptomatic fully impacted, no pathology | Relative / monitor |
-| High IAN contact on imaging | Consider coronectomy |
+| Pericoronitis | Surgical removal |
+| Non-restorable caries of the third or adjacent second molar | Extraction of the carious tooth |
+| Distal cervical caries of the second molar | Removal of the impacted third molar |
+| Cysts and tumours | Enucleation and extraction |
+| Complicated deep impaction (persistent symptoms, risk of adjacent resorption) | Surgical extraction, often with bone removal or sectioning |
+| Asymptomatic, disease-free (NICE) | No routine removal; regular clinical and radiographic review |
+| Radiographic proximity to the nerve | CBCT for surgical planning |
+
+- AAOMS 2008 advocates early removal even in asymptomatic cases.
+- Younger patients typically have fewer complications and recover faster.
+
+## Limitations
+
+- Short proceedings paper without quality appraisal; guideline positions are summarized, not reconciled.
 
 ## Related Papers
 - [[oral-surgery/nerve-injury/li-2022-ian-position-nerve-injury-sr-ma]] — IAC lingual position = highest IAN injury risk

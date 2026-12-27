@@ -74,7 +74,7 @@ Narrative review, PubMed + Google Scholar, 2005–2017, with stated inclusion/ex
 - [[implants/mbl/strietzel-2015-platform-switching-mbl-sr-ma]] — independent, later, higher-rigor SR+MA reinforcing the same directional conclusion with formal meta-analysis.
 - [[overviews/platform-switching-marginal-bone-preservation-synthesis]] — the dedicated PS synthesis this page's offset-magnitude data extends; that overview previously had no data on mismatch dimension itself.
 - [[implants/mbl/juan-montesinos-2022-platform-switching-conventional-sr-ma]] — 2022 quantitative SR+MA (9 studies, 475 PS vs 462 conventional; MD 0.255mm less MBL with PS, p<0.05). Where this page explains the *mechanism*, Juan-Montesinos supplies the *pooled effect size* this narrative review lacks.
-- [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR+MA of 15 RCTs quantitatively confirming the PS bone-loss benefit.
+- [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR of 15 RCT publications (1,439 implants): less bone loss with PS in 11 of 15; no pooled effect size reported.
 - [[implants/mbl/desai-2013-platform-switching-bone-loss-review]] — narrative review of PS and bone loss, closest in design (non-meta-analytic) to this paper.
 - [[implants/mbl/salimi-2011-platform-switching-current-results]] — earlier narrative review of PS results; the same qualitative-review lineage this paper extends toward 2017.
 - [[implants/mbl/bhatt-2025-effect-platform-switching-peri-implant]] — 2025 RCT (PS 0.32mm vs PM 0.81mm CBL at 12 months) showing the Table 1 pattern holding in more recent, better-controlled trials.

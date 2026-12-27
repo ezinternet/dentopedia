@@ -130,7 +130,7 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 | [[periodontics/nibali-2016-tooth-loss-furcation-involvement-sr-ma]] | sr+ma (21편) | 치근분지부 침범 — SPT 10-15y 치아상실 위험 2.21배(10년 이하는 비유의). 3도 포함 대부분 보존 가능 |
 | [[implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] | prospective (20y) | 20년 생존 치주염력 91.8–93.1% vs 건강군 94.9% (p=.29); 유지관리 불순응 치주염 환자 상실 OR 14.59 (1.30–164.29) |
 | [[implants/survival/marty-2024-implant-treated-periodontitis-sr-ma]] | sr+ma (10편) | 치주염력 환자 — peri-implantitis OR 4.80(위험비 아님) |
-| [[periodontics/blyleven-2024-periodontal-implant-surgery-complications]] | retrospective (1135건) | 치주·임플란트 외과 합병증 — 술중 2.8%, 술후 15.2%. Lateral SES가 가장 강력한 예측인자 |
+| [[periodontics/blyleven-2024-periodontal-implant-surgery-complications]] | retrospective (1135건) | 치주·임플란트 외과 합병증 — 술중 2.8%, 술후 15.2%. 술중 합병증은 측방 상악동 거상(SES, OR 102.5), 술후는 결합조직이식(OR 3.2)·골유도재생(OR 3.0)과 관련 |
 | [[periodontics/host-modulation/lee-2017-oxysterol-periodontal-regeneration-pdlsc-alveolar-bone]] | animal + in-vitro | 오옥시스테롤(SS) → PDLSC 골분화 (LXR↔Hh) + rat 발치와 골재생 ≈ rhBMP-2 (μCT NS) |
 | [[periodontics/host-modulation/liu-2019-periodontal-bone-ligament-cementum-regeneration]] | sr (전임상) | 뼈-PDL-백악질 *동시* 재생 — 줄기세포+지지체, 내인성 세포유도(SDF-1α/BMP7), 유전자치료(Ad-PDGF-B), LBL 구조물; 배향성 Sharpey 섬유 생성이 핵심 난제 (PCL/PGA 섬유유도 3D 프린팅) |
 | [[periodontics/demolon-2026-periodontitis-bone-loss-signaling-pathways]] | narrative-review | 치조골 소실 분자기전 — RANKL/OPG → NF-κB·JAK/STAT·MAPK·PI3K/Akt → NFATc1 수렴; "trained osteoclastogenesis"; denosumab·JAK억제제·천연화합물 치료 후보 |

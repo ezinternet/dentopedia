@@ -7,21 +7,27 @@ category: [resin]
 pdf_path: /Users/oracleneo/llm-wiki/papers/chaple-gil-2026-bulk-fill-incremental-class-ii-sr-nma.pdf
 pdf_filename: chaple-gil-2026-bulk-fill-incremental-class-ii-sr-nma.pdf
 source_collection: external
+full_text: false
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-SR and network meta-analysis (PROSPERO CRD420251170292) of 12 RCTs comparing bulk-fill subtypes (ormocer, overlay, flowable, sculptable) versus incremental layering for Class II posterior composite restorations at 6, 12, and 24 months.
 
-No statistically significant differences were found between any bulk-fill subtype and incremental layering for marginal adaptation, fractures, or retention at any timepoint; P-score ranking showed ormocer-based and overlay bulk-fill composites highest at 12–24 months (non-significantly).
+Systematic review and network meta-analysis (12 RCTs, PROSPERO CRD420251170292) comparing bulk-fill subtypes with incremental layering in Class II restorations at 6, 12 and 24 months. Only the abstract is held.
 
-Bulk-fill composites — regardless of viscosity or curing mode — are clinically equivalent to incremental layering for Class II restorations up to 24 months, supporting their routine use as a time-saving alternative.
+No statistically significant differences were found for marginal adaptation, fracture or retention; risk ratios clustered around 1. Ormocer-based and overlay bulk-fill composites had the highest ranking probabilities at 12 and 24 months, without statistical superiority.
+
+The authors describe outcomes as comparable regardless of viscosity or curing mode. The abstract does not report an equivalence test.
 
 ## 세줄요약
-Class II 구치부 복합레진 수복에서 bulk-fill(4가지 하위유형) 대 적층충전을 비교한 RCT 12편의 SR+네트워크 메타분석 (PROSPERO CRD420251170292).
 
-6·12·24개월 시점에서 변연 적합성·파절·유지력 모두 bulk-fill과 적층충전 간 유의한 차이 없음; P-score 순위에서 ormocer계·overlay bulk-fill이 12–24개월에 비유의적으로 높음.
+2급 수복에서 벌크필(Bulk-fill) 아형들과 적층법을 비교한 체계적 문헌고찰·네트워크 메타분석(RCT 12편, 6·12·24개월). 초록만 보유.
 
-점도나 중합 방식과 무관하게 bulk-fill이 적층충전과 임상적으로 동등해 24개월까지 시간 절약형 대안으로 사용 가능함.
+변연 적합, 파절, 유지 모두 통계적 유의차가 없었고 위험비는 1 근처. 오모서(Ormocer) 기반과 오버레이형 벌크필이 12·24개월 순위 확률은 가장 높았지만 통계적 우월성은 없다.
+
+저자들은 점도나 중합 방식과 상관없이 결과가 비슷하다고 기술. 초록에 동등성 검정은 없다.
 
 ## 1. Document Information
 - **Type**: Systematic Review and Network Meta-Analysis
@@ -30,43 +36,25 @@ Class II 구치부 복합레진 수복에서 bulk-fill(4가지 하위유형) 대
 - **Protocol**: PRISMA 2020 guidelines; RoB2 for risk of bias; CINeMA for confidence in evidence
 - **Data availability**: Zenodo (https://zenodo.org/records/17401097)
 
-## 2. Key Contributions
-- First NMA (network meta-analysis) approach for this clinical question — allows simultaneous comparison and ranking of multiple bulk-fill subtypes against each other and incremental layering
-- P-score ranking across 6, 12, and 24-month timepoints — minimal separation between techniques overall
-- Ormocer-based and overlay bulk-fill composites showed highest (non-statistically superior) ranking probabilities at 12 and 24 months
-- CINeMA evaluation showed predominantly low concerns for indirectness and risk of bias — robust transitivity of the network
-- Confirmed equivalence regardless of bulk-fill viscosity or curing mode
-
 ## 3. Methodology and Architecture
-- **Databases**: 5 databases searched following PRISMA 2020
-- **Inclusion**: RCTs on Class II posterior restorations comparing bulk-fill vs. incremental layering
-- **Studies included**: 12 RCTs
-- **Risk of bias**: RoB2 (Cochrane)
-- **Evidence quality**: CINeMA framework
-- **Statistical models**: Random-effects NMA at 6, 12, and 24 months follow-up
-- **Outcomes**: Marginal adaptation, fractures, retention (relative risks)
-- **Ranking**: P-scores for treatment ranking
+
+PRISMA 2020; five databases; RoB 2 and CINeMA; P-scores for ranking.
 
 ## 4. Key Results and Benchmarks
-- No statistically significant differences between bulk-fill and incremental techniques at any timepoint (6, 12, 24 months)
-- Risk ratios clustered around unity for all primary outcomes (marginal adaptation, fractures, retention)
-- P-scores: minimal ranking variability overall
-- **Ormocer-based** bulk-fill: highest ranking probability at 12 and 24 months (not statistically superior)
-- **Overlay bulk-fill**: also high ranking at 12 and 24 months (not statistically superior)
-- Most evidence rated low risk of bias; acceptable indirectness
-- Viscosity and curing mode of bulk-fill do not significantly affect comparative outcomes
+
+- Marginal adaptation, fractures and retention: no significant difference between any bulk-fill subtype and incremental layering at 6, 12 or 24 months.
+- P-scores varied little; ormocer-based and overlay bulk-fill composites ranked highest at 12 and 24 months.
+- CINeMA: predominantly low concerns for indirectness and risk of bias.
 
 ## 5. Limitations and Future Work
-- Network geometry limited by 12 RCTs — indirect comparisons between some subtypes less reliable
-- Follow-up limited to 24 months; long-term data on Class II restorations lacking
-- Subtype classification (ormocer, overlay, flowable, sculptable) may not be consistently applied across trials
-- Absence of standardized outcome reporting (CONSORT extensions) limits pooling precision
+
+- Abstract only; risk ratios per subtype, network geometry and the authors' limitations are not available here.
 
 ## 6. Related Work
-- Zailai et al. 2025: SR+MA on Class I and II posterior restorations (RR = 0.82, no significant difference)
-- Boaro et al. 2019: earlier SR+MA including physicochemical and clinical data
-- Sengupta et al. 2023 (Evidence-Based Dentistry): SR on bulk-fill vs. incremental layering clinical performance
-- Veloso et al. 2019 (Clinical Oral Investigations): earlier SR+MA for Class II (223–233 pages)
+
+Wiki cross-links (not cited in the held text):
+- Zailai et al. 2025: SR+MA on Class I and II posterior restorations
+- Boaro et al. 2019: earlier SR+MA with physicochemical and clinical data
 
 ## 7. Glossary
 - **NMA (Network Meta-Analysis)**: Meta-analytic method allowing simultaneous comparison of multiple treatments using both direct and indirect evidence

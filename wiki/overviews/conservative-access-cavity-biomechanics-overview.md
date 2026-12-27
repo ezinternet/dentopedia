@@ -122,7 +122,7 @@ These follow from the propositions above; each carries the evidence caveat that 
 
 - [[overviews/endodontic-access-cavity-decision-tree]] — 접근와동 전략 선택 알고리즘(TEC vs MIA vs 유도 근관치료), 석회화 근관·MB2 경로. 이 페이지는 그 결정 트리의 생역학 근거층에 해당한다
 - [[endodontics/anatomy/kapetanaki-2021-access-cavity-designs-endodontic-review]] — 2021년 서술적 고찰; MIA 파절저항 이득을 "상충·불충분"으로 판정한 근거. 본 페이지의 Motiwala 2022·Mrinalini 2024·Ballester 2021이 그 판정을 조건부 이득으로 정밀화한다
-- [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]] — ConsAC의 잔류 debris·근관구 탐지 저하 scoping review; 본 페이지 명제 5·6과 같은 방향
+- [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]] — scoping review(10편): 잔사 증가·근관구 탐지 저하는 트러스·닌자 와동에서 보고, 현미경 사용 시 ConsAC와 전통 와동은 차이 없음
 - [[overviews/mb2-detection-strategy]] — 근관 미발견 위험의 구체적 대응 축(명제 6의 실행판)
 - [[post-and-core/izadi-2020-core-materials-fracture-resistance-parapost]] — 코어 재료별 파절저항 비교; 명제 8의 수복 레버 축
 - [[post-and-core/reeh-1989-reduction-tooth-stiffness-result-endodontic]] — 능선 소실이 강성 저하의 주원인(MOD ~63% vs 근관치료 ~5%); 명제 1의 독립 지지

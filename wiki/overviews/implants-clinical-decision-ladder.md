@@ -55,7 +55,7 @@ Peri-implantitis management follows a stepwise ladder: mucositis (BoP+, no bone 
 본 페이지는 wiki/implants/ 92 top-level paper + implants/surface 19 + implants/isq 23 paper의 통합 spine. ISQ 깊이는 [[overviews/implants-isq-stability-ladder]], 표면처리 깊이는 [[overviews/implant-surface-comparison]], OD 술식 깊이는 [[overviews/osseodensification-clinical-applications]]로 위임. 본 ladder는 임상 의사결정 흐름을 다룸.
 
 핵심 명제 8개 (이전 6개 + 2개 갱신):
-1. **Peri-implant mucositis 43–46% / peri-implantitis 21–22% prevalence — 치주염력과 흡연이 두 질환 모두의 강한 위험인자** — Galarraga-Vinueza 2025 SR-MA (102편 n=13,030), Derks 2015 SR-MA, Carra 2023 EFP/AAP. [확인]
+1. **Peri-implant mucositis 43–46% / peri-implantitis 21–22% prevalence — 치주염력과 흡연이 두 질환 모두의 강한 위험인자** — Galarraga-Vinueza 2025 SR-MA (102편 n=13,030); 유병률은 Derks 2015 SR-MA(편의 표본, 95% CI 32–54%·14–30%)도 비슷. Carra 2023(예방 SR)은 정기 유지관리와 혈당 조절의 이득을 보였고 금연 효과는 결론을 내리지 못했다. [확인]
 2. **Type IV 골에서 실패 위험 1.5–1.9배** — Rosa 2024 SR-MA (49편, 29,905 implants). [확인]
 3. **흡연은 임플란트 조기 실패 OR 2.59. dose-dependent** — Fan 2024 SR-MA (32편, 59,246 implants), Naseri 2020 SR-MA. [확인]
 4. **Short implants (≤6mm) — augmentation+long과 1–3y 생존 유의차 없음. 5y는 임플란트 단위에서 long이 높음(RR 0.970). 생물학적 합병증은 골증대 비교군에서 적으나(RR 0.321) 5y엔 비유의.** — Yu 2021 SR-MA (21 RCT), Saenz-Ravello 2023 umbrella, Sivolella 2025 (후향 코호트 34명 56개, 긴 임플란트와 비교하지 않음), **Barausse 2024 8y RCT**. [확인]
@@ -143,7 +143,7 @@ Risk Tier 결정
 | [[implants/mbl/strietzel-2015-platform-switching-mbl-sr-ma]] | sr-ma (22편) | PS MBL 0.49 vs PM 1.01 mm |
 | [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] | sr-ma | PS MBL 유의 낮음 |
 | [[implants/mbl/juan-montesinos-2022-platform-switching-conventional-sr-ma]] | sr-ma (9편) | PS SMD −0.255mm |
-| [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]] | RCT 3y | PS 3y MBL 보존 |
+| [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]] | RCT 3y (환자 내, 25명) | PS 0.69 vs 표준 0.74 mm, 유의차 없음 |
 | [[implants/mbl/rocha-2016-platform-switching-crestal-bone-3year-rct]] | RCT 3y | crestal bone 유지 |
 | [[implants/mbl/messias-2019-platform-switching-mbl-5year-rct]] | RCT 5y | PS 5y 유지 — 장기 confirmation |
 | [[implants/mbl/desai-2013-platform-switching-bone-loss-review]] | narrative | 기전·임상 적용 |

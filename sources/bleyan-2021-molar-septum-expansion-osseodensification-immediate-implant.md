@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-대구치 즉시식립(Immediate Implant)에서 골밀도화(Osseodensification, OD)로 치근간 중격(Interradicular Septum)을 확장해 일차 안정성을 얻는 술식의 최대 다기관 근거(145 implants). 통상 드릴이 중격에서 미끄러지는 난제를 OD가 해결함을 보여, 즉시식립 의사결정과 OD 임상응용 종합의 핵심 자료가 된다. See [[overviews/immediate-implant-decision-ladder]] and [[overviews/osseodensification-clinical-applications]].
+대구치 즉시식립(Immediate Implant)에서 골밀도화(Osseodensification, OD)로 치근간 중격(Interradicular Septum)을 확장해 일차 안정성을 얻는 술식의 다기관 후향 자료(145 implants, 대조군 없음, 중격 ≥2.5 mm). 즉시식립 의사결정과 OD 임상응용 종합에서 참고한다. See [[overviews/immediate-implant-decision-ladder]] and [[overviews/osseodensification-clinical-applications]].
 
 ## Three-line Summary
 
-Retrospective multicenter cohort (5 centers, 131 patients, 145 immediate molar implants, August 2015–September 2020, up to 5-year follow-up) evaluating osseodensification (OD) for interradicular septum expansion and immediate molar implant placement; also introduces a new molar socket classification.
+Retrospective multicentre study (5 centres, 131 patients, 145 immediate molar implants, mean follow-up 36 months, range 12–60) of osseodensification (OD) used to expand the interradicular septum.
 
-OD expanded the mean septum from 3.3 mm to 4.65 mm osteotomy diameter; cumulative implant survival was 93.1% with 10 failures (7 during healing, 3 post-loading).
+Mean septum width of 3.3 mm was expanded to a 4.65 mm osteotomy. The Kaplan–Meier estimate of implant survival was 93.1% at 12 months; 10 implants failed (7 during healing, 3 after loading). Mean insertion torque was 44.48 Ncm and ISQ 72.82 at surgery.
 
-OD addresses the conventional-drill limitation of skidding off the interradicular septum in molar sockets; however, no comparator group exists and inventor/licensor co-authorship represents a conflict of interest.
+Only septa at least 2.5 mm wide were included, 254 of 437 implants were excluded for short follow-up, and there was no conventional-drilling group. The study cannot show superiority, and it does not cover thinner septa.
 
 ## 세줄요약
 
-후향적 다기관 코호트(5기관, 131명, 즉시 대구치 임플란트 145개, 2015–2020, 최장 5년 추적) — 골밀도화(OD)를 이용한 치근간 중격 확장 및 즉시식립; 새로운 대구치 소켓 분류체계 제안.
+후향적 다기관 연구(5개 기관, 131명, 발치 즉시 구치부 임플란트 145개, 평균 추적 36개월, 12–60개월): 골밀도화(Osseodensification, OD)로 치근간 중격을 확장.
 
-OD가 평균 중격 폭 3.3 mm → 골절개 직경 4.65 mm로 확장; 누적 임플란트 생존율 93.1%, 실패 10개(치유 중 7개, 부하 후 3개).
+평균 중격 폭 3.3 mm에서 4.65 mm 직경까지 확장. Kaplan–Meier 추정 생존율은 12개월 93.1%, 실패 10개(치유기 7, 부하 후 3). 평균 삽입토크 44.48 Ncm, 수술 시 ISQ 72.82.
 
-OD는 기존 드릴이 치근간 중격에서 미끄러지는 문제를 해결 — 단, 비교군 없음, 발명가·Versah 관계 공저자의 이해충돌 있음.
+중격 폭 2.5 mm 이상만 포함했고 437개 중 254개는 추적 부족으로 제외했으며 일반 드릴 대조군이 없다. 우월성을 말할 수 없고 더 얇은 중격에는 적용할 수 없다.
 
 ## 1. Document Information
 - **Type**: Retrospective multicenter cohort study
@@ -36,33 +36,28 @@ OD는 기존 드릴이 치근간 중격에서 미끄러지는 문제를 해결 �
 - **Sample**: 131 patients receiving 145 immediate molar implants across 5 centers, August 2015 – September 2020, follow-up up to 5 years
 - **Primary Question**: Is osseodensification a predictable method for immediate molar implant placement via interradicular septum expansion, and can a new molar-socket classification organize case selection?
 
-## 2. Key Contributions
-- Largest multicenter dataset to date on OD for immediate molar implant placement (n = 145 implants).
-- Quantifies septum geometry change: baseline mean septum width 3.3 mm → mean post-instrumentation osteotomy diameter 4.65 mm.
-- Reports cumulative implant survival 93.1% with up-to-5-year follow-up.
-- 10 total failures: 7 during healing, 3 post-loading.
-- Introduces a new molar socket classification system for immediate implant case selection (specific class definitions in the body of the paper, not extractable from front/back).
-- Positions OD as alternative to standard drilling in the interradicular septum where conventional drills tend to skid off the septum into a root socket.
-
 ## 3. Methodology and Architecture
-Retrospective multicenter chart review across five centers. Inclusion criterion: molar tooth extraction followed by immediate implant placement using the osseodensification technique. Primary outcome: pre-instrumentation septum width and post-instrumentation osteotomy diameter (mm). Secondary outcomes: insertion torque (text labels this "(ISQ)" but the context indicates IT and ISQ recorded), implant survival rate. Follow-up between August 2015 and September 2020 (up to 5 years). No comparator group, no blinding, no formal randomization. Survival reported as cumulative rate.
+
+Retrospective chart review, five centres. Inclusion: immediate molar implants with OD, interradicular septum ≥2.5 mm, follow-up ≥12 months after loading. Exclusions included radiotherapy, bisphosphonates, active periodontal disease, uncontrolled diabetes, more than 20 cigarettes a day and acute apical abscess. Of 437 implants, 254 were excluded for short follow-up and 38 for incomplete records. The survival curve was cut at 12 months, the minimum follow-up common to all implants.
 
 ## 4. Key Results and Benchmarks
-- Mean baseline septum width: 3.3 mm.
-- Mean post-instrumentation osteotomy diameter: 4.65 mm.
-- Implants placed: 145 (in 131 patients).
-- Cumulative implant survival: 93.1%.
-- Failures: 10 total — 7 within the healing period, 3 after loading.
-- Insertion torque and ISQ values were collected but specific mean values are not extractable from front/back text.
+
+| Measure | Result |
+|---|---|
+| Septum width → osteotomy diameter | 3.3 mm → 4.65 mm |
+| Insertion torque | 44.48 ± 8.2 Ncm (mandible 46.72, maxilla 41.12) |
+| ISQ | 72.82 at surgery, 78.86 at restoration |
+| Survival (Kaplan–Meier, 12 months) | 93.1% |
+| Failures | 10 (7 in healing, 3 after loading) |
+
+Proposed classes by septum width: S-I >4 mm, S-II 3–4 mm, S-III 2–3 mm, S-IV <2 mm or no bone.
 
 ## 5. Limitations and Future Work
-- Retrospective; no comparator (no head-to-head vs conventional drilling or vs delayed placement).
-- Cumulative survival 93.1% is below typical molar-implant benchmarks reported in cited literature (Smith & Tarnow 97.3%, Ketabi SR 98%, Ragucci SR+MA 93.3% at 1 year). Bleyan's 93.1% with up-to-5-year follow-up is broadly in line with the 1-year SR+MA figure but below the high-end retrospective reports.
-- "Up to 5 years" mixes follow-up windows — the survival curve over time is not given in extractable text.
-- Inventor/licensor (Huwais) and Versah-affiliated authors are co-authors — conflict of interest.
-- New molar socket classification introduced but no inter-rater reliability data extractable.
-- Septum-width-to-osteotomy-diameter difference (3.3 → 4.65 mm = ~1.35 mm expansion) is modest; for sockets with very thin septa this may still be insufficient for primary stability without additional augmentation.
-- No MBL data foregrounded in extractable text.
+
+- No conventional-drilling or delayed-placement group.
+- Septa <2.5 mm were excluded, and 254 of 437 implants were left out for short follow-up.
+- Inclusion required 12 months after loading, yet 7 of the 10 failures occurred before the final impression.
+- One author (S.H.) invented the burs and the technique; the others declared no conflict.
 
 ## 6. Related Work
 - [[implants/huwais-2017-novel-osseous-densification-osteotomy-primary-stability]] — origin of OD technique.

@@ -69,7 +69,7 @@ Interpretation: the review's output is a **decision framework and a hypothesis**
 ## Related Papers
 
 - [[bone-regeneration/ridge-preservation/lopez-pacheco-2021-socket-seal-surgery-esthetic-zone-sr]] — SR+MA of socket seal surgery techniques (FGG, collagen matrix, sponge, ADM, PTFE): the quantitative seal evidence for *substitute* materials that native IRT would be weighed against.
-- [[bone-regeneration/ridge-preservation/del-fabbro-2022-sealing-materials-post-extraction]] — NMA ranking sealing materials; supplies the comparative ranking this review's qualitative IRT-as-seal proposal lacks.
+- [[bone-regeneration/ridge-preservation/del-fabbro-2022-sealing-materials-post-extraction]] — NMA of sealing materials: sealing beat no sealing, but the material ranking was not conclusive; reactive tissue was not included.
 - [[bone-regeneration/ridge-preservation/fok-2024-alveolar-socket-healing-evolving-knowledge]] — socket-healing biology and ARP evidence quality: the healing timeline in which residual IRT would exert its effect.
 - [[immediate-implant/gap-grafting/liu-2020-reactive-soft-tissue-primary-closure-posterior]] — prospective cohort (n=33) using reactive soft tissue as primary closure: the cohort-level test of the preservation option.
 - [[immediate-implant/gap-grafting/liu-2022-reactive-soft-tissue-primary-closure-2year]] — 2-year retrospective extension of RST closure in dual-defect posterior sockets; durability data for the preservation route.

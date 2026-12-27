@@ -15,40 +15,42 @@ tags: []
 
 ## Three-line Summary
 
-Multi-center 3-year RCT (universities of Berne, Witten, Bonn) randomizing two-piece dental implants to platform switching (PS) vs platform matching (PM), with radiographic bone level measurements at 1, 2, and 3 years post-loading.
+Within-subject randomized trial (25 patients, two adjacent posterior mandibular implants each) comparing platform switching (3.3 mm abutment on a 4 mm implant) with a standard platform, followed to 38 months after placement.
 
-PS group showed significantly less crestal bone loss over 36 months vs PM; the bone-preserving benefit of platform switching was maintained throughout follow-up; no significant difference in implant survival between groups.
+Bone-level change at 3 years was 0.69 ± 0.43 mm (platform switching) vs 0.74 ± 0.57 mm (standard); difference 0.05 mm (95% CI −0.19 to 0.29), p = 0.363. The bone-preserving hypothesis was not confirmed.
 
-This trial extends the predominantly 12-month PS evidence base to 3 years, confirming that PS crestal bone preservation is durable rather than a transient early effect.
+The authors conclude that either platform can be chosen by clinician preference. Bone levels were read on standardized panoramic radiographs without examiner blinding.
 
 ## 세줄요약
 
-다기관 3년 RCT (베른·비텐·본 대학) — 2피스 임플란트를 플랫폼 스위칭(PS) vs 플랫폼 매칭(PM)으로 무작위 배정, 부하 후 1·2·3년 시점 표준화 방사선 변연골 소실 측정.
+환자 25명의 하악 구치부에 인접 임플란트 2개씩 심어 플랫폼 스위칭(Platform Switching, 4 mm 임플란트에 3.3 mm 지대주)과 표준 플랫폼을 비교한 환자 내 무작위 시험, 식립 후 38개월까지.
 
-PS군이 36개월에 걸쳐 변연골 소실 유의하게 적음; 골보존 이점은 추적 전 기간 유지; 두 군 간 임플란트 생존율 차이 없음.
+3년 골 높이 변화는 스위칭 0.69 ± 0.43 mm, 표준 0.74 ± 0.57 mm, 차이 0.05 mm(95% CI −0.19~0.29), p = 0.363. 골 보존 가설은 확인되지 않았다.
 
-대부분의 PS 근거가 12개월에 국한되어 있는 상황에서 이 연구는 PS의 치조정 골보존 효과가 3년간 지속됨을 확인함.
+저자들은 술자 선호에 따라 고르면 된다고 결론. 골 높이는 표준화 파노라마로 쟀고 평가자 눈가림은 없었다.
 
 ## Summary
-Three-year RCT testing the hypothesis that platform switching reduces peri-implant crestal bone loss compared to platform matching in two-piece dental implants. Most published data at the time were limited to 12 months; this trial extended to 36 months. Results supported platform switching as beneficial for preserving crestal bone levels.
 
-## Key Contributions
-- 3-year follow-up extending beyond the typical 12-month studies
-- Randomized controlled trial design with PS vs PM groups
-- Platform switching: significantly less crestal bone loss
-- Multi-center university collaboration (Berne, Witten, Bonn)
-- Addresses controversy around platform switching clinical evidence
+Three-year randomized trial testing whether platform switching reduces peri-implant bone loss. It did not.
 
 ## Methodology
-Randomized clinical trial. Two-piece dental implants randomized to PS or PM abutment configurations. Follow-up at 1, 2, and 3 years post-loading. Radiographic bone level changes measured on standardized periapical radiographs.
+
+Within-subject randomization; two neighbouring 4 mm implants in the posterior mandible; circular step 0.35 mm; loading at 4 months. Digital panoramic radiographs at baseline, 3, 4, 12, 25 and 38 months.
 
 ## Results
-- PS group: significantly less crestal bone loss over 3 years vs PM
-- Benefit of platform switching maintained through 36-month follow-up
-- No significant difference in implant survival between groups
-- Results extend and confirm short-term PS advantages to 3 years
+
+| | Platform switching | Standard | Difference |
+|---|---|---|---|
+| Bone-level change, 38 months | 0.69 ± 0.43 mm | 0.74 ± 0.57 mm | 0.05 mm (−0.19 to 0.29) |
+
+Bone change depended on time (p < 0.001), not on platform type (p = 0.363). With a margin of ±0.4 mm the two were statistically equivalent at every time point.
+
+## Limitations
+
+- Examiner blinding was not possible.
+- Panoramic rather than intraoral radiographs.
 
 ## Related Papers
 - [[implants/mbl/rocha-2016-platform-switching-crestal-bone-3year-rct]] — another 3-year multicenter RCT: PS 0.28 vs PM 0.68 mm
-- [[implants/mbl/messias-2019-platform-switching-mbl-5year-rct]] — 5-year follow-up of same PS/PM RCT cohort
-- [[implants/mbl/strietzel-2015-platform-switching-mbl-sr-ma]] — SR+MA confirming PS benefit across 22 studies
+- [[implants/mbl/messias-2019-platform-switching-mbl-5year-rct]] — separate 5-year multicentre RCT
+- [[implants/mbl/strietzel-2015-platform-switching-mbl-sr-ma]] — SR+MA reporting less bone loss with PS across 22 studies

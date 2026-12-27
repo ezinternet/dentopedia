@@ -1,8 +1,8 @@
 ---
 title: "Treatment of recurrent aphthous stomatitis: a literature review"
-authors: Irene Belenguer-Guallar, Yolanda Jiménez-Soriano, Ana Claramunt-Lozano
+authors: Irene Belenguer-Guallar, Yolanda Jiménez-Soriano, Ariadna Claramunt-Lozano
 year: 2014
-doi: null
+doi: 10.4317/jced.51401
 category: [oral-medicine]
 pdf_path: /Users/oracleneo/llm-wiki/papers/belenguer-guallar-2014-recurrent-aphthous-stomatitis-review.pdf
 pdf_filename: belenguer-guallar-2014-recurrent-aphthous-stomatitis-review.pdf
@@ -11,45 +11,53 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review (PubMed search, 2014) of treatment options for recurrent aphthous stomatitis (RAS), covering topical agents (corticosteroids, CHX, NSAIDs), systemic immunomodulators (colchicine, dapsone), and adjuncts including low-level laser therapy (LLLT).
+Narrative review (PubMed, Cochrane and Scopus, articles published 2008–2012) of topical and systemic treatment for recurrent aphthous stomatitis (RAS).
 
-Topical corticosteroids have the highest evidence level for reducing pain and healing duration; LLLT is a safe and effective complementary option; systemic agents (colchicine, dapsone) are reserved for severe/refractory cases; CHX mouthwash provides modest adjunctive benefit.
+First-line options are antiseptics and anti-inflammatory/analgesic agents such as 0.2% chlorhexidine three times a day; 5% amlexanox (2–4 times a day) or topical corticosteroids such as 0.1% triamcinolone acetonide are advised in the prodromal phase. Systemic treatment is for constant, aggressive outbreaks that topical agents do not control; prednisone 25 mg/day and thalidomide 50–100 mg/day are the most used.
 
-RAS management should start with topical corticosteroids; LLLT is a reasonable non-pharmacological adjunct; heterogeneity in study methodology limits direct comparisons across therapeutic categories.
+Systemic drugs carry important adverse effects (thalidomide: adverse effects in 84% of patients in one cited series, and teratogenicity). The review does not grade evidence by treatment, and no treatment is definitively curative.
 
 ## 세줄요약
 
-2014년 서술적 문헌고찰(PubMed 검색) — 재발성 아프타성 구내염(Recurrent Aphthous Stomatitis, RAS) 치료 옵션 정리: 국소 약물(스테로이드·CHX·NSAIDs), 전신 면역조절제(콜히친·답손), LLLT 등 포함.
+재발성 아프타성 구내염(Recurrent Aphthous Stomatitis, RAS)의 국소·전신 치료를 다룬 서술적 고찰(PubMed·Cochrane·Scopus, 2008–2012년 발표 논문).
 
-국소 스테로이드가 통증 감소·치유 기간 단축에서 근거수준 최고; LLLT는 안전하고 효과적인 보완 치료; 전신 약물(콜히친·답손)은 중증·난치 증례에 한정; CHX는 소폭의 보조 효과.
+1차 선택은 0.2% 클로르헥시딘(Chlorhexidine, 하루 3회) 같은 소독제와 소염·진통제. 전구기에는 5% 암렉사녹스(Amlexanox, 하루 2–4회)나 0.1% 트리암시놀론 아세토나이드 같은 국소 스테로이드를 권한다. 전신 치료는 국소제로 조절되지 않는 지속적이고 심한 경우에 쓰며, 프레드니손 25 mg/일과 탈리도마이드 50–100 mg/일이 가장 많이 쓰인다.
 
-RAS 관리는 국소 스테로이드를 1차 선택으로 시작하고, LLLT는 합리적인 비약물 보조 수단이며; 연구 방법론 이질성으로 치료 범주 간 직접 비교가 제한된다.
+전신 약물은 부작용이 중요하다(탈리도마이드는 인용 연구에서 84%에 부작용, 기형 유발). 치료별 근거 수준은 매기지 않았고 완치 치료는 없다.
 
 ## 1. Document Information
 - **Title**: Treatment of recurrent aphthous stomatitis: a literature review
-- **Authors**: Irene Belenguer-Guallar, Yolanda Jiménez-Soriano, Ana Claramunt-Lozano
+- **Authors**: Irene Belenguer-Guallar, Yolanda Jiménez-Soriano, Ariadna Claramunt-Lozano
 - **Year**: 2014
 - **Journal**: Journal of Clinical and Experimental Dentistry
-- **DOI**: 10.4317/jced
+- **DOI**: 10.4317/jced.51401
 - **Study Type**: narrative-review
 - **Category**: oral-medicine
 
-## 2. Key Contributions
-- 국소 스테로이드, 항균제(chlorhexidine), NSAIDs 비교 근거 정리
-- 저출력 레이저치료(LLLT) 통증 경감·치유 촉진 효과
-- 전신 면역조절제(colchicine, dapsone) 적응증
-
 ## 3. Methodology and Architecture
-PubMed 문헌 고찰.
+
+Narrative review. PubMed, Cochrane and Scopus, limited to articles published 2008–2012.
 
 ## 4. Key Results and Benchmarks
-국소 스테로이드가 통증·지속기간 단축에 가장 근거 수준 높음. LLLT는 안전하고 효과적인 보완 치료.
+
+### Topical
+- Antiseptic / anti-inflammatory: 0.2% chlorhexidine rinse or gel three times a day; triclosan gel; 3% diclofenac; 5% amlexanox 2–4 times a day (reported to speed healing and reduce pain, erythema and lesion size).
+- Corticosteroids: triamcinolone acetonide 0.05–0.5% (0.1% suggested), fluocinolone acetonide 0.025–0.05%, clobetasol propionate 0.025% for more aggressive lesions.
+- 0.2% hyaluronic acid gel; 2% lidocaine for pain.
+- Nd:YAG laser: immediate pain relief and faster healing, few side effects (one cited study). Low-level laser therapy is not reviewed.
+
+### Systemic (when topical treatment is not enough)
+- Corticosteroids are the first-choice systemic treatment: prednisone 25 mg/day with stepwise reduction over 2 months.
+- Colchicine 0.5 mg/day rising to 1.5 mg/day; dapsone 25 mg/day rising to 100 mg/day; clofazimine 100 mg/day; pentoxifylline 400 mg three times a day; levamisole 150 mg three times a week.
+- Thalidomide 50–100 mg/day: 85% (78/92) responded in one cited series, with adverse effects in 84%; teratogenic.
 
 ## 5. Limitations and Future Work
-연구 방법론 이질성.
+
+- Narrative review without graded evidence.
+- Search limited to 2008–2012.
 
 ## 6. Related Work
 - [[oral-medicine/aphthous-stomatitis/manfredini-2021-recurrent-aphthous-stomatitis-treatment]] — related
 
 ## 7. Glossary
-LLLT: Low Level Laser Therapy 저출력 레이저치료; chlorhexidine: 클로르헥시딘
+chlorhexidine: 클로르헥시딘

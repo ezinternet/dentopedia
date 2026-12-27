@@ -36,7 +36,7 @@ tags: [bone-regeneration, arp, ridge-preservation, gbr, socket-seal, graft, memb
 
 Synthesis decomposing the post-extraction alveolar ridge preservation (ARP) decision into a 4-axis protocol ladder: untreated sockets lose ≈−3.79 mm horizontal width (29–63%) and ≈−1.24 to −1.67 mm buccal vertical height at 6 months with horizontal loss dominant (Tan 2012, Vanderweijden 2009, Couso-Queiruga 2021 SRs); ARP reduces horizontal resorption by ≈1.86–2.19 mm vs natural healing (Bassir 2018, Troiano 2018 SR+MAs), making ARP first-line when immediate placement is not possible.
 
-Graft materials (allograft/xenograft/alloplast) differ minimally in clinical outcomes — DBBM/Bio-Oss ≈ autogenous bone (Majzoub 2019, Pezzella 2026) — so material selection is driven by cost and resorption profile; collagen membrane + DBBM is the standard combination, with autologous soft-tissue grafts (FGG) best for esthetic-zone height preservation (Lopez-Pacheco 2021 SR+MA, Del-Fabbro 2022 NMA).
+Graft materials (allograft/xenograft/alloplast) differ minimally in clinical outcomes — DBBM/Bio-Oss ≈ autogenous bone (Majzoub 2019, Pezzella 2026) — so material selection is driven by cost and resorption profile; collagen membrane + DBBM is the standard combination, with autologous soft-tissue grafts (FGG) a candidate for esthetic-zone height preservation (Lopez-Pacheco 2021 SR+MA, where superiority evidence was insufficient); Del-Fabbro 2022 NMA could not recommend one sealing material over another.
 
 December 2026 update: a component network meta-analysis of 31 RCTs (Zhang 2026, low/very-low certainty) attributes the largest horizontal-width effect to the barrier membrane (MD −1.31 mm), then allograft and PRF, with alloplast null — while an RCT in thick-buccal-bone sockets found no added benefit from a collagen membrane (Khehra 2025), flap vs flapless ARP did not differ dimensionally (Siu 2023), and ARP extends to adjacent-tooth extractions (Cecchinato 2026: width loss 23.0% vs 57.7%) and the posterior maxilla, where it roughly halved the need for lateral sinus elevation (Lam 2024).
 
@@ -59,7 +59,7 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 2. **ARP는 자연 치유 대비 수평 흡수 1.86-2.19 mm 감소** — Bassir 2018 SR+MA (21편), Troiano 2018 SR+MA + TSA (7편), Avila-Ortiz 2014/2019 SR+MA. [확인]
 3. **Graft material 간 차이 적음 — allograft·xenograft·alloplast 비교 임상 outcome 유의차 미미. Bio-Oss = 자가골** — Majzoub 2019 SR, Akbarzadeh-Baghban 2009 SR+MA, Pezzella 2026 β-TCP SR. [확인]
 4. **Membrane + graft 조합 (특히 dPTFE 또는 collagen + DBBM) 이 자연치유 대비 width −1.18 mm, height −1.35 mm 감소** — Atieh 2021 Cochrane update (16 RCT). [확인]
-5. **Soft tissue seal (특히 free gingival graft, FGG) — 심미부위 협/설측 높이 보존 최우수** — Lopez-Pacheco 2021 SR+MA (6 RCT), Del-Fabbro 2022 NMA. [확인]
+5. **Soft tissue seal (특히 free gingival graft, FGG) — 심미부위 협/설측 높이 보존 후보** — Lopez-Pacheco 2021 SR+MA (6 RCT, 우월성 근거 불충분). Del-Fabbro 2022 NMA는 덮는 편이 낫다고 했지만 특정 재료는 권하지 못했다. [확인]
 6. **(2026-12) Component view — the membrane carries the largest horizontal effect, but not in every socket.** Zhang 2026 component NMA (31 RCTs): barrier membrane MD −1.31 mm (95% CI −2.18 to −0.44), allograft −0.77 mm, PRF adjunct −0.40 mm; xenograft −0.57 mm and collagen scaffold −0.42 mm non-significant; alloplast 0.01 mm. Low/very-low certainty with global inconsistency (Q = 19.90, P = 0.006). In sockets with thick buccal bone, adding a non-crosslinked collagen membrane to a collagenated xenograft changed nothing (Khehra 2025 RCT, n=20). [확인]
 7. **(2026-12) ARP generalizes beyond the single anterior socket.** Adjacent two-tooth extractions: DBBM-C + resorbable membrane width loss 23.0% vs 57.7% (Cecchinato 2026, 4-centre RCT, n=42). Posterior maxilla: DBBM ARP cut the share of sites needing lateral sinus floor elevation from 89% to 40.0–42.8% (Lam 2024 pilot RCT, n=28). [확인]
 
@@ -140,7 +140,7 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[bone-regeneration/ridge-preservation/lee-2018-flap-management-alveolar-ridge-preservation]] | sr+ma (11편) | Flap vs flapless ARP — flap이 일부 outcome에서 유의. 1차 봉합 가능하면 권장 |
-| [[bone-regeneration/ridge-preservation/del-fabbro-2022-sealing-materials-post-extraction]] | sr+ma (NMA, IAO consensus) | Autologous soft tissue graft — horizontal preservation 최우수 |
+| [[bone-regeneration/ridge-preservation/del-fabbro-2022-sealing-materials-post-extraction]] | sr+ma (NMA, IAO consensus) | 덮는 쪽이 유리(수평 p<0.00001, 수직 p=0.03). 자가 연조직이 수평 순위 1위였으나 비교는 비유의, 특정 재료 권고 없음 |
 | [[bone-regeneration/ridge-preservation/lopez-pacheco-2021-socket-seal-surgery-esthetic-zone-sr]] | sr+ma (6 RCT, 심미부위) | FGG 협/설측 높이 보존 최우수. CM vs FGG NS |
 | [[bone-regeneration/ridge-preservation/ionescu-2022-open-healing-flapless-ridge-preservation]] | prospective (5y, n=104) | Flapless 개방치유 (DBBM + 노출 collagen 막) — 5y 임플란트 생존율 98.5% |
 | [[bone-regeneration/ridge-preservation/elizalde-mota-2024-bartee-bio-col-ridge-preservation-xenograft]] | prospective (6mo) | Bartee (결손 socket + dPTFE) vs Bio-Col (4벽 intact + collagen). 결손 정도별 선택 |

@@ -239,7 +239,7 @@ OPG 판독
 
 ### 6-3. 치근 이동 (Root Migration)
 
-Until 2026-11 this subsection rested on a single source: [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] (SR+MA, 12 studies) — retained roots migrate **~2 mm coronally within 2 years** and rarely need re-intervention. [[oral-surgery/third-molar/mathew-2026-root-migration-coronectomy-umbrella-review]] (umbrella review, 13 SRs / 178 primary studies) now makes migration itself the unit of analysis:
+Until 2026-11 this subsection rested on a single source: [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] (SR+MA, 12 studies) — retained roots migrate; the abstract says a mean of 2 mm at 2 years, individual studies in the text about 3–4 mm. Re-intervention occurred but was not pooled. [[oral-surgery/third-molar/mathew-2026-root-migration-coronectomy-umbrella-review]] (umbrella review, 13 SRs / 178 primary studies) now makes migration itself the unit of analysis:
 
 | Parameter | Mathew 2026 umbrella | Prior held figure |
 |---|---|---|
@@ -250,7 +250,7 @@ Until 2026-11 this subsection rested on a single source: [[oral-surgery/third-mo
 | Predictors of greater migration | **younger age, female sex**, specific root/impaction features | — |
 | Clinical consequence | mostly asymptomatic; excessive displacement **occasionally** → root exposure, pain, secondary surgery | re-intervention 4.45%, driven by root exposure 16.76% (Di Spirito 2025) |
 
-- **Refines the held claim**: the 2 mm figure from [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] sits at the low end of the umbrella's 2–4 mm range, so counselling should quote a range, not a point value.
+- **Refines the held claim**: the 2 mm figure from [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] comes from its abstract, while its own text lists about 3–4 mm; both fit the umbrella's 2–4 mm range, so counselling should quote a range, not a point value.
 - **Qualifies "most within tolerance"**: migration is expected (a sequela, not a failure) and usually self-limiting, but it is not uniformly benign — excessive displacement is the mechanism behind root exposure, the leading re-intervention indication in [[oral-surgery/third-molar/di-spirito-2025-re-intervention-rate-timing-indications]].
 - **The 12.20% vs "nearly 100%" gap is definitional**, not a contradiction: Di Spirito counts migration as a reported complication/re-intervention cause, Mathew counts any radiographic movement.
 - **Appraisal caveats (Mathew 2026)**: abstract-only (full text not retrieved); no pooled effect sizes, no AMSTAR 2 appraisal and no overlap statistics reported; the proposed "controlled root migration" risk-stratification model is **conceptual and unvalidated**; primary studies very likely overlap with [[oral-surgery/third-molar/di-spirito-2025-re-intervention-rate-timing-indications]], so the two umbrellas are not independent confirmation.

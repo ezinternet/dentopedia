@@ -16,7 +16,7 @@ relations:
     target: implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year
   - type: extends
     target: implants/mbl/canullo-2012-inward-inclined-platform-switching-18month
-  - type: reinforces
+  - type: contradicts
     target: implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct
   - type: refines
     target: overviews/platform-switching-marginal-bone-preservation-synthesis
@@ -75,6 +75,6 @@ The trial asked whether the bone-loss advantage of platform switching over platf
 
 - [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]] — 5yr EH PM 0.9mm vs PS 0.6mm at 1yr; stable after year 1
 - [[implants/mbl/canullo-2012-inward-inclined-platform-switching-18month]] — 18mo RCT EH control 1.6±0.3mm vs PS 0.5±0.1mm
-- [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]] — 3yr multicenter RCT PS benefit maintained (internal connection)
+- [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]] — 3-year within-patient RCT (25 patients): 0.69 vs 0.74 mm, p=0.363, no significant PS benefit (this trial differs)
 - [[implants/mbl/kim-2022-abutment-connection-mbl-survival]] — EH 1.23mm vs internal conical 0.72mm at 1yr; converges at 5yr
 - [[overviews/platform-switching-marginal-bone-preservation-synthesis]] — synthesis page

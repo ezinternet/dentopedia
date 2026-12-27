@@ -22,10 +22,10 @@ source_collection: synthesis
 > - **5–14년 근거가 이 규칙의 "유지율" 부분을 약화시킨다 (2026-12-15 갱신)**: Omoto 5년 보고에서는 4년차의 "무산부식군 유지율 하락" 신호가 사라지고 4군 생존이 동등 — 유지 손실을 가른 것은 접착 전략이 아니라 **소구치·경화 상아질·치은퇴축**. Naupari-Villasante 7.5년 RCT는 SE 단독 72.7% vs SEE 76.5% vs E&R 76.5–79.4%(유의차 없음), Peumans 14년 RCT는 1단계 SE 80.6% vs 3단계 E&R 80.4%로 유지율 동일. **남는 차이는 법랑질 변연 품질**이다 — 14년에서 SE군이 법랑질측 변연 변색(OR 0.356)·과민(18.9% vs 6.8%)이 더 많았다. 74 RCT 네트워크 메타분석(Network Meta-Analysis, NMA, Chaple-Gil 2026 NCCL)도 SEE/E&R + 유니버설 + 나노복합레진이 가장 일관되게 유리하나 대부분 비교의 신뢰구간이 1을 포함.
 > - **Oza 2022의 SE 실패는 제품 특이적일 수 있다**: 82편 NMA(Karaduman 2026, in-vitro 결합강도)에서 그 제품(Clearfil Universal Bond Quick, CUBQ)은 노화 후 결합 저하가 가장 큰 축. 결론: 법랑질 산부식은 **여전히 기본값**(변연 변색·적합 이득, 저비용)이지만 근거가 말하는 이득은 "수년 뒤 탈락 방지"보다 **법랑질 변연의 심미·적합**이며, 장기 유지는 병소·환자 인자와 제품 선택이 더 좌우한다. 또 SEE는 정확하게 하기 어렵다 — 시뮬레이션에서 정확도 61–87%, 인접 상아질 오염 흔함(Amran 2023).
 > - 순수 상아질(dentin) 표적(NCCL·깊은 상아질 변연)은 두 전략 모두 임상 허용, SE가 술후 민감 더 낮음(Assis 2023).
-> - 유니버설 접착제 결합강도 향상: 매트릭스 금속단백분해효소 (Matrix Metalloproteinase, MMP) 억제(클로르헥시딘 2% 세척)·능동 도포·선택적 상아질 산부식·다층 도포·소수성 레이어·에탄올 습윤 접착(Hardan 2021, 모두 p≤0.02) — 단축 도포·접착 직전 탈감작제는 결합강도 저하.
+> - 유니버설 접착제 결합강도 향상: 매트릭스 금속단백분해효소 (Matrix Metalloproteinase, MMP) 억제(클로르헥시딘 2% 세척)·능동 도포·선택적 상아질 산부식(상아질에 인산 3초)·다층 도포(즉시 강도에서만 유의)·소수성 레이어·에탄올 습윤 접착(Hardan 2021, 모두 p≤0.02) — 단축 도포·접착 직전 탈감작제는 결합강도 저하.
 > - **단, 이 중 두 항목은 임상에서 무너졌다 (2026-12-15 갱신)**: 클로르헥시딘(Chlorhexidine, CHX) 전처리 — SR+MA(RCT/CCT 11편, 최대 4년)에서 유지·술후과민·2차우식 모두 효과 없음(위험차 RD 0.00–0.01, I²=0%, Bourgi 2026); 에탄올 습윤 접착 (Ethanol-Wet Bonding Technique, EWBT) — 6년 RCT에서 친수성 접착제엔 이득 없고 소수성 레진 단독엔 유지율 48.7%로 해로움(Souza 2026). 둘 다 "bench 결합강도 ≠ 임상 수명"의 실례 — 일상 프로토콜에 넣지 말 것.
 > - 즉시 상아질 봉쇄 (Immediate Dentin Sealing, IDS)는 간접 수복 한정(노화 후까지 남는 효과는 3-step EAR 또는 접착제+유동성 레진에서만), 직접 수복엔 비적용 — 임상 전환(술후 민감·수명 개선)은 미입증(Reis 2024 비판).
-> - 축 2 충전 — 벌크필(bulk-fill)과 적층충전(incremental)은 9 RCT MA·12 RCT 네트워크 메타분석(NMA)·우산형 리뷰 모두에서 ≥24개월 임상 동등(Zailai 2025 실패 RR 0.82, Chaple-Gil 2026 차이 없음). NCCL에서는 6년 RCT까지 동등(유지 85.7–91.4%, p=0.961; de Oliveira-Correia 2026) — 단 비교합면이라 아래의 교합면 마모 문제는 답하지 못한다.
+> - 축 2 충전 — 벌크필(bulk-fill)과 적층충전(incremental)은 9 RCT MA·12 RCT 네트워크 메타분석(NMA)·우산형 리뷰 모두에서 24개월 안팎까지 임상 유의차 없음(Zailai 2025 실패 RR 0.82, 95% CI 0.33–2.01; Chaple-Gil 2026 초록). NCCL에서는 6년 RCT까지 동등(유지 85.7–91.4%, p=0.961; de Oliveira-Correia 2026) — 단 비교합면이라 아래의 교합면 마모 문제는 답하지 못한다.
 > - **단, 이 동등성엔 조건이 붙는다** — 비피복 벌크필은 나노하이브리드의 2–4배로 마모된다(59–118 µm vs 31 µm/200k회, SDR은 임시재 수준; Osiewicz 2022 in-vitro). 0.5–1.0 mm 통상 레진으로 덮으면 마모가 나노하이브리드 단독과 같아진다(monoblock). 즉 **피복은 유동성 벌크필만의 각주가 아니라 모든 벌크필에 걸리는 조건**이며, 동등성 RCT가 24개월에서 멈춘다는 점과 함께 읽어야 한다.
 > - 근관치료 (Endodontically Treated Tooth, ETT) 대구치도 벌크필 적용 범위 안 — 24개월 RCT(n=240)에서 폴리에틸렌 섬유강화는 일반 벌크필 대비 추가 이득 0(Metwaly 2024).
 > - "저수축 = 임상 우월" 명제는 21 RCT MA로 부정 — 유일한 차이는 12개월 변연적합에서 통상 메타크릴레이트가 우세(Kruly 2018), silorane도 동등(Magno 2016).
@@ -41,7 +41,7 @@ source_collection: synthesis
 
 Synthesis of Cochrane SR, umbrella reviews, multiple SR+MA/NMA, large RCTs, and the German S3 guideline on two decisions in every direct composite restoration — adhesion strategy and placement technique; the discriminating variable is not etch-and-rinse (EAR) versus self-etch (SE) but **whether enamel receives phosphoric acid at all** (Hong 2021 SR+MA; Oza 2022 RCT SE-mode failure at 24 mo; Peumans 2023 3-yr RCT EAR ≈ selective-etch) — though 5- to 14-year RCTs show retention converging whether or not enamel is etched (Omoto 5-yr; Naupari-Villasante 7.5-yr 72.7–79.4%, NS; Peumans 14-yr 80.6% vs 80.4%), so enamel etching's lasting payoff is enamel-margin quality (less marginal discoloration), while long-term retention tracks lesion and patient factors (premolar, sclerosis, recession) and product choice.
 
-Bulk-fill and incremental placement are clinically equivalent through ≥24 months (9-RCT MA RR 0.82 NS; 12-RCT NMA no significant difference; umbrella review; Zailai 2025, Chaple-Gil 2026) — conditional on a conventional occlusal cover layer, since uncovered bulk-fills wear 2–4× a nanohybrid (Osiewicz 2022) — and the claim "low-shrinkage = clinically superior" is refuted by 21-RCT MA (Kruly 2018).
+Bulk-fill and incremental placement show no significant clinical difference through about 24 months (9-RCT MA RR 0.82 NS; 12-RCT NMA no significant difference; umbrella review; Zailai 2025, Chaple-Gil 2026) — conditional on a conventional occlusal cover layer, since uncovered bulk-fills wear 2–4× a nanohybrid (Osiewicz 2022) — and the claim "low-shrinkage = clinically superior" is refuted by 21-RCT MA (Kruly 2018).
 
 Protocol execution, not material generation, drives outcome; repair outperforms replacement for localized defects (15-year anterior survival 69% with repair as non-failure; Van de Sande 2019); no SR+MA at any follow-up length finds indirect composite superior to direct (Angeletaki 2016, Josic 2023, Tennert 2024), and the German S3 guideline positively prefers direct in the posterior — so escalation to indirect is an anatomic judgment about remaining structure and load, not an evidence-mandated step.
 
@@ -49,7 +49,7 @@ Protocol execution, not material generation, drives outcome; repair outperforms 
 
 Cochrane SR·우산형 리뷰·SR+MA/NMA·대규모 RCT·독일 S3 가이드라인을 아우르는 직접 복합레진 수복의 두 축 종합; 갈림길은 EAR이냐 SE냐가 아니라 **법랑질에 인산을 대느냐**다(Hong 2021 SR+MA; Oza 2022 SE 단독 24개월 부적합; Peumans 2023 3년 RCT E&R≈SEE 동등) — 단 5–14년 RCT에서는 산부식 여부와 무관하게 유지율이 수렴하므로(Omoto 5년; Naupari-Villasante 7.5년 72.7–79.4% 유의차 없음; Peumans 14년 80.6% vs 80.4%), 법랑질 산부식의 장기 이득은 변연 품질(변색 감소)이고 장기 유지는 병소·환자 인자(소구치·경화·퇴축)와 제품 선택이 좌우한다.
 
-벌크필과 적층충전은 ≥24개월 임상 동등(9-RCT MA RR 0.82 NS·12-RCT NMA 차이 없음; Zailai 2025·Chaple-Gil 2026) — 단 통상 레진 피복층이 전제(비피복 벌크필 마모 2–4배, Osiewicz 2022); "저수축=임상 우월" 명제는 21-RCT MA로 부정(Kruly 2018).
+벌크필과 적층충전은 24개월 안팎까지 임상 유의차 없음(9-RCT MA RR 0.82 NS·12-RCT NMA 차이 없음; Zailai 2025·Chaple-Gil 2026) — 단 통상 레진 피복층이 전제(비피복 벌크필 마모 2–4배, Osiewicz 2022); "저수축=임상 우월" 명제는 21-RCT MA로 부정(Kruly 2018).
 
 "재료 선택"보다 "프로토콜 실행"이 결과를 좌우; 국소 결함은 교체보다 수리 우선(15년 전치 생존 69%, Van de Sande 2019); SR+MA 3편 어디서도 간접이 우월하지 않고 독일 S3는 후방부 직접을 적극 선호하므로, 간접 에스컬레이션은 근거가 강제하는 단계가 아니라 잔존 치질·교합하중에 대한 해부학적 판단이다.
 
@@ -118,12 +118,11 @@ Read together: **etching enamel remains the default** — it is cheap, it protec
 **Increase bond strength (all p ≤ 0.02)**
 - Prior MMP-inhibitor application (chlorhexidine 2% rinse, EDC primer)
 - Scrubbing (active) application — supports manufacturer instructions
-- Selective dentin etching
-- Multiple-layer application
+- Selective dentin etching (phosphoric acid on dentin for about 3 s; this is not selective enamel etching)
+- Multiple-layer application (immediate strength only; not significant after aging)
 - Hydrophobic-layer overlay (especially with 1-step systems)
 - Ethanol-wet bonding ([[resin-bonding/mortazavi-2012-ethanol-wet-bonding-clinical-trial]])
-- Adequate (not shortened) application time
-- Adequate air-blowing and light-curing time
+- Extended application time and extended air-drying (immediate strength only; not significant after aging)
 
 **Decrease bond strength**
 - Shortened application time
@@ -155,7 +154,7 @@ Posterior composite **baseline failure rate**: **1.55 lost restorations per 100 
 
 | Source | Design | n | Outcome | Confidence |
 |---|---|---|---|---|
-| [[resin/boaro-2019-bulk-fill-composites-clinical-properties-sr-ma]] | SR+MA, lab + RCT 1–10 yr | 103 articles | BF: less shrinkage/stress/cusp deflection; lower microhardness ≤2mm; **clinical equivalent** | [확인] sr+ma |
+| [[resin/boaro-2019-bulk-fill-composites-clinical-properties-sr-ma]] | SR+MA, lab + RCT 1–10 yr | 103 articles | BF: less shrinkage/stress/cusp deflection; lower microhardness ≤2mm; RCT clinical performance similar (abstract only) | [확인] sr+ma |
 | [[resin/silva-2023-bulk-fill-vs-conventional-resins-umbrella]] | Umbrella review (AMSTAR-2 low–moderate) | multiple SRs | Overall pooled trend toward conventional ~5× (NS); abrasion/microleakage/elastic modulus/shrinkage — **similar** | [확인] |
 | [[resin/zailai-2025-bulk-fill-vs-conventional-composites-clinical-sr-ma]] | SR+MA, RCTs ≥12 mo | 9 RCT / 632 restorations | Failure RR 0.82 (0.33–2.01), p=0.67; equivalent <24mo and ≥24mo | [확인] sr+ma |
 | [[resin/chaple-gil-2026-bulk-fill-incremental-class-ii-sr-nma]] | SR+NMA Class II | 12 RCT, 6/12/24 mo | No significant difference at any timepoint; ormocer-based / overlay BF non-significantly top-ranked | [확인] sr+nma |
@@ -166,7 +165,7 @@ The longest held comparison now reaches 6 years, but on cervical lesions: [[resi
 
 **Three caveats remain**:
 1. **Bulk-fill needs a conventional occlusal cover layer — and not only the flowables.** [[resin/osiewicz-2022-wear-of-bulk-fill-resin]] (in-vitro ACTA three-body wear, ISO/TS 14569) tested four bulk-fills *uncovered* against a nanohybrid control: **59–118 µm/200k cycles vs 31 µm**, with SDR reaching the wear level of a temporary material (~118 µm vs ~100 µm for Protemp), and Vickers hardness 40–70 vs 124. Crucially, a **0.5–1.0 mm conventional cover layer made the stack wear like the nanohybrid alone** (monoblock behaviour) — the low-modulus substrate underneath does not compromise it. So the capping rule is not a flowable-only footnote to the IFU; it is the condition under which the clinical-equivalence finding above should be read, since the RCTs pooled in Zailai 2025 / Chaple-Gil 2026 stop at 24 months, which is short relative to how wear accumulates. Uncovered bulk-fill on a load-bearing occlusal surface — and especially in a bruxer — is where the equivalence claim stops applying. [확인 — in-vitro]
-2. **Cavity geometry**: in very wide MOD cavities with high C-factor, incremental oblique 2 mm layers reduce bonded:free surface ratio better than a single 4 mm increment. Direct head-to-head evidence is in [[resin/chaple-gil-2026-bulk-fill-incremental-class-ii-sr-nma]] — equivalent — but mechanistic prudence still applies for the most extreme geometries.
+2. **Cavity geometry**: in very wide MOD cavities with high C-factor, incremental oblique 2 mm layers reduce bonded:free surface ratio better than a single 4 mm increment. The Class II network meta-analysis [[resin/chaple-gil-2026-bulk-fill-incremental-class-ii-sr-nma]] found no significant difference, but its abstract does not analyse cavity geometry, so mechanistic prudence applies for the most extreme geometries.
 3. **Endodontically treated molars with moderate remaining structure are inside the envelope, and showed no gain from reinforcing.** [[resin/metwaly-2024-clinical-performance-polyethylene-fiber-reinforced-resin]] (24-month double-blind RCT, n=240 ETT lower molars, Class II) found **no difference on any modified USPHS parameter** between polyethylene-fiber-reinforced bulk-fill and plain bulk-fill, both holding Alpha for retention, gross fracture, and secondary caries throughout. Two readings matter here: plain bulk-fill performs acceptably in the high-risk ETT indication, and the fiber-reinforcement step buys nothing measurable at 2 years. (Both arms are bulk-fill — this is not an incremental comparison.) [확인] rct
 
 ### 2.3 Polymerization shrinkage and "low-shrinkage" composites

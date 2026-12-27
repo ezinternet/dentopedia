@@ -11,24 +11,34 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro micro-shear bond strength study (Sci Rep 2026;16:11237) testing 5 surface treatment combinations on 3D-printed hybrid ceramic (Saremc Print Crowntec): non-thermal atmospheric pressure plasma (NTAP) alone, 50 µm sandblasting, 110 µm sandblasting, 50 µm sandblasting + NTAP, and 110 µm sandblasting + NTAP; bonded with universal adhesive and composite.
+In-vitro study (Sci Rep 2026) of micro-shear bond strength (µSBS) of a dual-cure self-adhesive resin cement (TheraCem) to a 3D-printed hybrid ceramic after five surface treatments: plasma (NTAP), 50 or 110 µm sandblasting, and each sandblasting plus plasma.
 
-Combined 50 µm sandblasting + NTAP (SP50) produced the highest bond strength (2.70 ± 0.49 MPa), significantly higher than sandblasting alone; NTAP alone achieved 2.35 MPa (comparable to sandblasting); all values were low (2.12–2.70 MPa).
+Descriptive means were 8.35 MPa for 50 µm sandblasting plus plasma (SP50), 6.40 for plasma alone, 6.29 for 110 µm plus plasma, 5.50 for 50 µm and 5.28 for 110 µm. SP50 was significantly higher than sandblasting alone but not than plasma alone or 110 µm plus plasma.
 
-3D-printed hybrid ceramics are a challenging substrate for adhesive bonding; combining fine sandblasting with NTAP plasma is the best current strategy but the low absolute bond strengths indicate this material class requires further adhesive protocol optimization.
+The abstract's 2.12–2.70 values are square-root transformed, although labelled MPa. There were only three discs per group (five cylinders each, analysed as 15) and no untreated control.
 
 ## 세줄요약
 
-In vitro 미세전단결합강도 연구(Sci Rep 2026;16:11237) — 3D 프린팅 하이브리드 세라믹(Saremc Print Crowntec)에 비열 대기압 플라즈마(Non-Thermal Atmospheric Pressure Plasma, NTAP) 단독·50 µm 샌드블라스팅·110 µm 샌드블라스팅·50 µm SB+NTAP·110 µm SB+NTAP 5가지 표면처리를 비교.
+3D 프린팅 하이브리드 세라믹에 자가접착 이중중합 레진 시멘트(TheraCem)를 붙인 미세전단결합강도(Micro-shear Bond Strength, µSBS) 시험관 연구(Sci Rep 2026): 플라즈마(NTAP), 50·110 µm 샌드블라스팅, 각각에 플라즈마 병용, 5개 군.
 
-50 µm SB+NTAP(SP50)군이 2.70 ± 0.49 MPa로 가장 높음(p<0.05 vs SB 단독); NTAP 단독 2.35 MPa로 샌드블라스팅과 유사; 전 군 2.12–2.70 MPa의 낮은 절대값.
+평균은 50 µm+플라즈마(SP50) 8.35 MPa, 플라즈마 단독 6.40, 110 µm+플라즈마 6.29, 50 µm 5.50, 110 µm 5.28. SP50은 샌드블라스팅 단독보다 유의하게 높았지만 플라즈마 단독이나 110 µm+플라즈마와는 유의차가 없었다.
 
-3D 프린팅 하이브리드 세라믹은 접착이 어려운 기질 — 미세 샌드블라스팅+NTAP 병용이 현재 최선이나 낮은 절대 결합강도는 추가 프로토콜 최적화 필요를 시사.
+초록의 2.12–2.70은 MPa로 적혀 있지만 제곱근 변환값이다. 군당 원판 3개(각 5개 기둥을 15개로 분석)이고 무처리 대조군이 없다.
 
 ## 1. Key Results
-- 5 groups: NTAP alone, 50µm SB, 110µm SB, SB50+NTAP, SB110+NTAP
-- SP50 (50µm SB + NTAP): 2.70 ± 0.49 MPa (highest, p<0.05 vs S110 and S50)
-- NTAP alone: 2.35 MPa — comparable to sandblasting
-- All values relatively low (2.12–2.70 MPa) vs conventional zirconia/ceramic bonding
-- 3D-printed hybrid ceramics: challenging substrate for adhesive bonding
-- Thermocycling: performed before testing
+
+| Group | µSBS, MPa (Table 2) | Transformed value (Table 3, abstract) |
+|---|---|---|
+| 50 µm + plasma (SP50) | 8.35 ± 3.12 | 2.70 |
+| Plasma alone | 6.40 ± 3.01 | 2.35 |
+| 110 µm + plasma (SP110) | 6.29 ± 2.06 | 2.37 |
+| 50 µm | 5.50 ± 3.96 | 2.12 |
+| 110 µm | 5.28 ± 1.57 | 2.18 |
+
+Only SP50 vs 50 µm and SP50 vs 110 µm were significant. The authors place the values within the range reported for resin–ceramic bonding.
+
+## Limitations
+
+- Cylinders from the same disc were treated as independent.
+- No untreated control, milled ceramic or zirconia comparator; one material, one cement, one device.
+- Synergy between sandblasting and plasma was not tested.

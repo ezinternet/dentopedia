@@ -14,42 +14,38 @@ tags: [AI, machine-learning, deep-learning, ANN, diagnostic-imaging, multi-speci
 ---
 
 ## Three-line Summary
-Narrative review (Med Sci Monit 2025;31:e946676, Zhejiang Chinese Medical University) covering AI (ML/ANN/DL) applications across 6 dental specialties — endodontics, periodontics, implantology, orthodontics, prosthodontics, and OMFS — mapped along the full treatment continuum from prevention to prognosis.
 
-Imaging-driven applications (radiographs, intraoral photography) are most mature; AI utility spans early screening, accurate diagnosis, treatment plan design, treatment execution, follow-up monitoring, and prognosis assessment, with CNN-dominant architectures for imaging tasks.
+Narrative review (Med Sci Monit 2025;31:e946676) of artificial intelligence (AI) in six dental specialties, from prevention to prognosis.
 
-Key limitations include inaccurate data annotation, lack of universally applicable models, algorithmic bias, and unresolved legal/malpractice and data privacy exposure that currently block routine clinical deployment.
+It gives study-by-study examples in endodontics, periodontics, implantology, orthodontics, prosthodontics and oral and maxillofacial surgery, and does not rank applications or architectures.
+
+The authors call AI integration nascent: precise in experiments, with open problems in clinical reliability, annotation quality, generalizability, bias, liability and privacy.
 
 ## 세줄요약
-서사 리뷰 (Med Sci Monit 2025;31:e946676, 절강중의약대학): AI(ML/ANN/DL)의 치과 6대 전공 — 근관, 치주, 임플란트, 교정, 보철, OMFS — 예방부터 예후까지 전체 치료 연속선에서의 적용 현황 정리.
 
-영상 기반 적용(방사선, 구강 내 사진)이 가장 성숙했으며, 조기 스크리닝·정확한 진단·치료계획·치료 실행·추적 관찰·예후 평가까지 전 단계에서 AI 활용이 입증됐고, 영상 과제에는 CNN 구조가 주류.
+치과 6개 전문 분야의 인공지능(Artificial Intelligence, AI)을 예방부터 예후까지 정리한 서술적 고찰(Med Sci Monit 2025;31:e946676).
 
-데이터 라벨링 오류, 범용 모델 부재, 알고리즘 편향, 미해결된 의료과실·개인정보 법적 위험이 일상적 임상 배포를 현재 가로막고 있는 핵심 한계다.
+근관, 치주, 임플란트, 교정, 보철, 구강악안면외과의 개별 연구를 소개하며, 어떤 응용이나 모형이 가장 앞섰는지는 비교하지 않았다.
+
+저자들은 치과 AI가 아직 초기 단계라고 평가. 실험에서는 정확하지만 임상 신뢰성, 자료 표시 품질, 일반화, 편향, 책임, 개인정보 문제가 남아 있다.
 
 ## Summary
-Narrative review (Med Sci Monit 2025) synthesising AI applications across six dental specialties. Authored by Zhejiang Chinese Medical University and Hangzhou Dianzi University teams. Frames AI not as a single technology but as a layered stack (ML, ANN, DL) and walks through deployment across the dental treatment continuum.
+
+Narrative review (Med Sci Monit 2025;31:e946676) of artificial intelligence (AI) in six dental specialties, from prevention to prognosis. It gives study-by-study examples in endodontics, periodontics, implantology, orthodontics, prosthodontics and oral and maxillofacial surgery, and does not rank applications or architectures.
 
 ## Key Contributions
-- **Specialty coverage**: endodontics, periodontics, implantology, orthodontics, prosthodontics, oral and maxillofacial surgery
-- **Continuum mapping**: prevention → early screening → diagnosis → treatment plan design → treatment execution → follow-up → prognosis
-- **Risk framing**: explicitly addresses legal/malpractice and data privacy exposure as deployment-blocking issues
-- **Architecture inventory**: CNN-dominant for imaging tasks; ANN broader use; DL distinguished as ML subset
+
+- Covers endodontics, periodontics, implantology, orthodontics, prosthodontics and oral and maxillofacial surgery.
+- Follows the sequence of prevention, screening, diagnosis, treatment planning, treatment, follow-up and prognosis.
 
 ## Methodology
-- Non-systematic narrative review; no PRISMA, no quality grading
-- Search keywords centered on AI, deep learning, dentistry
-- Specialty-by-specialty narrative organisation
+
+Narrative review, specialty by specialty. No search method, PRISMA flow or quality grading is reported.
 
 ## Results
-- AI utility documented in: prevention, early screening, accurate diagnosis, treatment plan design assistance, treatment execution, follow-up monitoring, prognosis assessment
-- Imaging-driven applications (radiographs, intraoral photography) most mature
-- Limitations: inaccurate annotation, limited fine-grained feature extraction, lack of universally applicable models, algorithmic bias, legal/privacy exposure
 
-## Clinical Implications [미검증]
-- Practical near-term deployment is image-driven (caries detection, periapical lesion detection, cephalometric analysis); workflow-level AI lags
-- Single-institution model performance not necessarily transferable — verify on local data before clinical adoption
-- Medical-malpractice attribution under AI-assisted decision making remains an open Korean legal question — pending Medical Devices Act/AI-related guidance
+- Examples use convolutional neural networks, artificial neural networks, support vector machines and U-Net; no architecture or application is ranked.
+- Limitations named: inaccurate annotation, limited fine-grained feature extraction, no universally applicable model, algorithmic bias, liability and privacy.
 
 ## Related Papers
 - [[digital-workflow/lee-2025-ai-dentistry-emerging-applications-narrative]] — parallel 2025 J Dent narrative review (120 articles, 3-pillar framework: education/care/management)

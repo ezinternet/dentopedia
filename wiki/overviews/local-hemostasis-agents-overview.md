@@ -169,7 +169,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 | TXA 국소 도포 항응고 환자 80%↓ | 낮음 (서술적 고찰) | Dinkova 2025 |
 | 피브린 실란트 고위험군 70–90%↓ | 낮음 (서술적 고찰) | Dinkova 2025 |
 | 항응고 발치와: Surgicel > Gelfoam | 낮음 (전향 분악 40명) | Al-Suliman 2025 |
-| DAPT: 키토산 > 산화셀룰로오스 | 낮음 (within-person RCT, 효과크기 미보유) | Guardieiro 2023 |
+| DAPT: 키토산 > 산화셀룰로오스 | 낮음 (within-person RCT, 60명; 출혈 시간 중앙값 2분 vs 5분, p=0.001; 초록만) | Guardieiro 2023 |
 | TXA 분말(250–500 mg)로 중단 없이 지혈 | 낮음 (scoping review 10편, 단독효과 미정량) | Bergo 2026 |
 | 젤라틴 스폰지+TXA 병용은 표준화 불가 | 낮음 (scoping review 16편) | Octavian 2026 |
 | 발생한 PEB의 치료(rescue) 개입 효과 | **RCT 0편** (Cochrane SR, 포함 연구 없음) | Kumbargere 2018 |

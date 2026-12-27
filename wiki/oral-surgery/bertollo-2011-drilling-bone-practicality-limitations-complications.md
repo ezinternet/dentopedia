@@ -15,47 +15,43 @@ tags: [bone-drilling, thermal-necrosis, drill-geometry, osseodensification-ratio
 
 ## Three-line Summary
 
-Orthopaedic engineering book chapter (narrative review; UNSW Sydney, 2011) synthesizing three decades of bone-drilling literature across orthopaedics, neurosurgery, craniomaxillofacial, and ENT surgery — no original experimental data presented.
+Book chapter (narrative review, InTech 2011) on bone drilling: heat generation, drill-bit geometry, speed, feed-rate, irrigation and complications, mainly from orthopaedics but including several dental and implant-site studies.
 
-The chapter codifies the classic time–temperature osteonecrosis thresholds — 47 °C sustained for 1 minute reduces bone regenerative capacity, 50 °C for 30 s causes cellular necrosis, 56 °C produces frank osteonecrosis — and documents that uncooled cortical drilling routinely exceeds 100 °C, establishing the physical case for mandatory irrigation and careful drill-sequencing.
+The chapter cites 47 °C for 1 minute as strongly osteonecrotic, cellular necrosis after 30 s above 50 °C, and osteonecrosis above 56 °C, while stating there is no definitive consensus on critical values or durations. Temperatures of 100 °C are not uncommon during k-wire insertion and cortical drilling. Drill wear is the most consistently reported geometric cause of heat; point and helix angle have little effect.
 
-Clinical translation to dental implants is plausible but limited: most data derive from large-diameter orthopaedic drills rather than dental implant burs (2–6 mm diameter, 50–1500 rpm); this chapter provides the thermodynamic rationale for osseodensification's compaction approach (displacing rather than cutting bone).
+Evidence on rotational speed is contradictory, and clinical evidence linking thermonecrosis to implant failure is described as largely anecdotal.
 
 ## 세줄요약
 
-정형외과 공학 단행본 챕터(Narrative Review; UNSW 시드니, 2011) — 정형외과·신경외과·악안면·이비인후과에 걸친 30년 골 드릴링(Bone Drilling) 문헌 종합; 자체 실험 데이터 없음.
+골 드릴링을 다룬 책 챕터(서술적 고찰, InTech 2011): 열 발생, 드릴 형태, 회전 속도, 이송 속도, 관주, 합병증. 정형외과 중심이지만 치과·임플란트 부위 연구도 여러 편 포함.
 
-골괴사(Osteonecrosis) 임계값 확립 — 47°C/1분(골 재생능 저하)·50°C/30초(세포 괴사)·56°C(골괴사); 비관주 피질골 드릴링은 100°C 초과 일상적 — 필수 관주(Irrigation) 및 드릴 순서 배열(Drill Sequencing)의 물리적 근거 제시.
+47 °C 1분은 강한 골괴사 효과, 50 °C 초과 30초는 세포 괴사, 56 °C 초과는 골괴사(Osteonecrosis)로 인용하면서도 임계값과 시간에 확정된 합의는 없다고 밝힘. K-강선 삽입과 피질골 드릴링에서 100 °C에 이르는 일이 드물지 않다. 형태 요인 중 드릴 마모가 가장 일관되게 열을 올리고, 끝각과 나선각의 영향은 작다.
 
-치과 임플란트 직접 적용 한계: 데이터 대부분이 정형외과용 대직경 드릴 기반(치과 임플란트 버 2–6mm·50–1500 rpm과 상이); 골밀도화(Osseodensification) 방식(절삭 대신 압축)의 열발생 회피 이론적 근거를 제공.
+회전 속도의 영향은 연구마다 엇갈리고, 열괴사와 임플란트 실패를 잇는 임상 근거는 대부분 일화 수준이라고 적었다.
 
 ## Summary
-This 2011 chapter from Bertollo and Walsh (UNSW Sydney's Surgical and Orthopaedic Research Laboratories) is a foundational reference on the biomechanics of bone drilling. Although written for an orthopaedic audience covering joint arthroplasty and fracture fixation, the physical principles transfer directly to dental implant osteotomy: any rotating drill bit converts mechanical work energy into thermal energy at the cutting face, and the resulting temperature spike — if above species- and exposure-dependent thresholds — produces osteonecrosis that compromises healing.
 
-The chapter consolidates the classic time–temperature thresholds that define every modern irrigation and drill-sequencing protocol: 47 °C sustained for 1 minute reduces bone's regenerative capacity (Eriksson & Albrektsson 1983); 50 °C for 30 s causes cellular necrosis (Lundskog 1972); 56 °C produces frank osteonecrosis (Matthews & Hirsch 1972). Without irrigation, k-wire insertion and cortical drilling routinely exceed 100 °C, and oscillating saws in total knee arthroplasty surpass that level — illustrating why cooling is non-negotiable.
-
-For the implant clinician, this chapter is most useful as the *engineering rationale* behind sequential dental drilling, saline irrigation, low rpm in cortical bone, and — by extension — the non-cutting compaction-drilling (osseodensification) paradigm of Huwais 2017, which sidesteps the heat-generation problem by displacing rather than excavating bone. It does not, on its own, dictate any dental protocol; it provides the thermodynamic substrate on which dental-specific osteotomy decisions rest.
-
-## Key Contributions
-- Codifies the time–temperature osteonecrosis thresholds (47 °C/1 min, 50 °C/30 s, 56 °C) that govern all bone drilling, dental included.
-- Identifies primary heat sources at the machining face: plastic deformation and shear failure of bone, plus friction.
-- Lists the operational variables surgeons can manipulate: drill geometry, diameter, rpm, feed-rate, axial thrust force, initial bit temperature, and irrigation.
-- Documents that uncooled cortical drilling and k-wire insertion routinely exceed 100 °C, providing the empirical case for mandatory cooling in implant osteotomy.
-- Sets the engineering precondition for non-cutting compaction approaches: any cutting drill inevitably generates heat in proportion to volumetric bone removal.
+Narrative book chapter on the biomechanics of bone drilling. It covers how plastic deformation, shear failure and friction at the machining face generate heat, which temperatures are thought to damage bone, how drill design and operating variables change temperature, and mechanical complications such as drill breakage.
 
 ## Methodology
-Narrative synthesis of three decades of bone-drilling literature spanning orthopaedics, neurosurgery, craniomaxillofacial, and ENT surgery. The authors organise the material thematically: thermodynamics of drilling, biology of thermal damage, drill-bit geometry and materials, operational variables (rpm, feed-rate, thrust, irrigation), and complications. No original experimental data are presented in the front section reviewed here; the chapter cites in vitro and in vivo animal data from the broader literature.
+
+Narrative synthesis of bone-drilling literature (orthopaedics, neurosurgery, craniomaxillofacial, ENT, dental), with a small drilling comparison by the authors.
 
 ## Results
-Numerical results in the extracted text are limited to thermal-necrosis thresholds and observed temperatures, not effect sizes:
-- 47 °C × 1 min — reduced bone regenerative capacity
-- 50 °C × 30 s — cellular necrosis
-- 50 °C cortical — implicated in reduced regenerative capacity
-- 56 °C — osteonecrosis
-- k-wire / uncooled cortical drilling: > 100 °C
-- Oscillating saws in TKA: > 100 °C
 
-Drill-geometry-specific effect sizes for dental implant osteotomy were not extractable from the available text.
+- Thresholds as cited: 47 °C for 1 min, potent osteonecrotic effect (Eriksson and Albrektsson); above 50 °C, reduced regenerative capacity; above 50 °C for 30 s, cellular necrosis (Lundskog 1972); above 56 °C, osteonecrosis (Matthews and Hirsch 1972). The chapter states there is no definitive consensus on critical values or durations.
+- Temperatures of 100 °C are not uncommon in k-wire insertion and cortical drilling.
+- Drill wear: marked, consistent rise in temperature with repeated use; maximum 54.5 °C with a used theatre drill in one study.
+- Point angle and helix angle: little effect on temperature. The authors' own 2- vs 3-fluted 3.2 mm comparison showed no significant reduction.
+- Speed: little agreement in vitro. One dental study (1225 to 2500 rpm) found lower temperature at higher speed. Dental drilling and burring is described as 10,000–400,000 rpm, orthopaedic drilling as under 1000 rpm.
+- In vivo cortical temperatures with cooling varied by species: rabbit 40 °C, dog 56 °C, human 89 °C.
+- Drill breakage: 0.14–0.3%.
+- Alternatives named: Er:YAG laser and piezoelectric devices. Osseodensification is not discussed.
+
+## Limitations
+
+- Narrative review; mostly in vitro, animal and orthopaedic data.
+- Few clinical reports attribute implant failure to thermonecrosis; the evidence is described as anecdotal.
 
 ## Related Papers
 - [[implants/osseodensification/huwais-2017-novel-osseous-densification-osteotomy-primary-stability]] — compaction-drilling alternative that bypasses heat-generation paradigm

@@ -19,7 +19,7 @@ tags: [behavioral-dentistry, motivational-interviewing, mi, patient-communicatio
 
 > [!summary] 한국어 핵심요약
 > - 본 페이지의 핵심 명제: 행동치의학은 외과·재료 결정과 다른 차원으로, 환자 행동변화·정기 내원(attendance)·커뮤니케이션 quality가 치료 결과를 좌우하는 동기면담 (Motivational Interviewing, MI)·커뮤니케이션·attendance 3축 decision ladder다.
-> - 축 1 — 동기면담 (MI): 영유아 우식 (Early Childhood Caries, ECC) 예방은 SR+MA 수준 효과 (Jahanshahi 2022, 6 RCT, n=2,776) — 세션 횟수보다 quality가 결정, ≥3년 추적 필요. [확인]
+> - 축 1 — 동기면담 (MI): 영유아 우식 (Early Childhood Caries, ECC) 예방은 SR+MA 수준 효과 (Jahanshahi 2022, 6 RCT, n=2,776; dmfs 차이 −0.93, 95% CI −1.33~−0.52). 12·36개월은 유의, 24개월은 비유의. [확인]
 > - 성인 MI는 7 RCT 모두 치주 outcome이며 치은출혈 (Bleeding on Probing, BoP)만 -6.41pp 유의, plaque·gingival index는 무의미 (Cartes-Velasquez 2024) — "효과 결론 보류"이지 "효과 없음"이 아니다.
 > - 일반 의료 MI는 OR 1.55 (95% CI 1.40-1.71)로 짧은 상담 (brief MI)에서도 작동 (Lundahl 2013, 48 RCT, n=9,618) — 모든 환자에 30분이 필요하진 않다. [확인]
 > - 축 2 — 커뮤니케이션: 치과 커뮤니케이션 스킬 26개 × 4 범주 (generic·case-specific·time-specific·emerging) framework (Khalifah 2019, SR 50편) — 단 교육법 비교 evidence는 부재. [확인]
@@ -54,7 +54,7 @@ MI는 ECC 예방에 SR+MA 수준 효과(Jahanshahi 2022, 6 RCT, n=2,776) + 일�
 행동치의학은 임상 외과·재료 결정과 다른 차원의 의사결정 — **환자 행동 변화·정기 attendance·커뮤니케이션 quality**가 결국 치료 outcome을 좌우. wiki/behavioral-dentistry/ 5 paper의 3-axis spine.
 
 핵심 명제 4개:
-1. **MI는 영유아 우식 (ECC) 예방에 SR+MA 수준 효과 — 6 RCT (n=2,776). 세션 횟수보다 quality가 결정, ≥3년 follow-up 필요** — Jahanshahi 2022 SR+MA. [확인]
+1. **MI는 영유아 우식 (ECC) 예방에 SR+MA 수준 효과 — 6 RCT (n=2,776), dmfs −0.93 (−1.33~−0.52)**. 상담의 질이 중요하다는 말은 저자 의견이고 분석하지 않았다 — Jahanshahi 2022 SR+MA. [확인]
 2. **성인 MI의 oral outcome — 7 RCT 전부 치주, BoP만 -6.41pp 유의. Plaque·gingival index NS. 표준 교육 대비 우월성은 미입증** — Cartes-Velasquez 2024 SR+MA, Zhan 2024 SR+MA(7 RCT, 세 지표 모두 NS). [확인]
 3. **MI 일반 의료에서 OR 1.55 (1.40-1.71). 짧은 상담에서도 작동. Dental outcome도 효과 영역** — Lundahl 2013 SR+MA (48 RCT n=9,618). [확인]
 4. **치과 커뮤니케이션 스킬 26개 × 4 범주 (generic·case-specific·time-specific·emerging) framework. 교육법 비교 evidence 부재** — Khalifah 2019 SR (50편). [확인]
@@ -70,7 +70,7 @@ MI는 ECC 예방에 SR+MA 수준 효과(Jahanshahi 2022, 6 RCT, n=2,776) + 일�
 | [[behavioral-dentistry/motivational-interviewing/lundahl-2013-motivational-interviewing-medical-care-settings]] | sr+ma (48 RCT n=9,618) | 의료 일반 OR 1.55 (1.40-1.71). 짧은 상담에서도 작동 |
 
 **임상 ladder (MI 적응)**:
-1. **소아·영유아 + 보호자 행동 변화 필요** → MI 강력 권고. Jahanshahi 2022가 SR+MA 효과 입증. 세션 quality 우선, 정기 reinforcement (≥3y) 필요.
+1. **소아·영유아 + 보호자 행동 변화 필요** → MI 권고. Jahanshahi 2022 SR+MA에서 우식 감소(6편 중 2편은 비유의). 정기 재강화와 상담 질 관리는 이 위키의 운영 제안.
 2. **성인 치주염 + 행동 변화 (plaque control·흡연·식이) 필요** → MI를 써도 되지만 표준 구강위생교육보다 낫다는 근거는 없음 (Zhan 2024). 목표설정·계획·자기점검·피드백 요소를 넣고 SRP·SPT와 병용.
 3. **의료 일반 적응 (당뇨 조절·금연·식이)** → Lundahl 2013 SR+MA가 효과 입증. 치과 진료 중 만성질환 동기부여 보조로 가능.
 4. **MI 교육** — 치과의사·위생사 모두 1-2일 워크숍으로 기본 skill 습득 가능. Rollnick textbook + 임상 supervision.

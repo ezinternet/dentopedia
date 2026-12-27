@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review with meta-analysis (15 RCTs; 1,439 implants, 642 patients; English-language studies with ≥12 months follow-up post-loading) comparing marginal bone level changes around platform-switching (PS) versus platform-matching (PM) implants.
+Systematic review (15 publications, 1,439 implants, 642 patients as counted by the authors) of randomized trials comparing platform switching (PS) and platform matching (PM).
 
-Platform-switching implants showed consistently and significantly lower marginal bone loss (MBL) compared to platform-matching implants across most included studies, with no statistically significant differences in implant failure rates between the two configurations.
+Eleven of 15 publications reported significantly less marginal bone loss with PS, and none found a difference in implant failure. No pooled effect size or heterogeneity statistic is reported in the text, although the title says meta-analysis.
 
-Platform switching is an effective technique to limit crestal bone resorption around implants; however, heterogeneity among included studies necessitates cautious interpretation of pooled results.
+Some publications are repeat reports of the same patients (Pozzi 2014a/b; Enkling 2011/2013), so 15 publications are not 15 independent trials. The authors advise caution because of heterogeneity.
 
 ## 세줄요약
 
-체계적 문헌고찰 및 메타분석(15편 RCT; 1,439개 임플란트, 642명; 부하 후 ≥12개월 추적 영어 문헌): 플랫폼 스위칭(Platform Switching, PS) 임플란트와 플랫폼 매칭(Platform Matching, PM) 임플란트의 변연골 수준 변화를 비교.
+플랫폼 스위칭(Platform Switching, PS)과 플랫폼 매칭(Platform Matching, PM)을 비교한 무작위 시험의 체계적 문헌고찰(논문 15편, 저자 집계 1,439개 임플란트, 642명).
 
-PS 임플란트는 대부분의 포함 연구에서 PM 대비 변연골소실(Marginal Bone Loss, MBL)이 유의하게 낮았으며, 임플란트 실패율에는 두 구성 간 통계적으로 유의한 차이가 없었음.
+15편 중 11편이 PS의 변연골 소실이 유의하게 적다고 보고했고, 임플란트 실패율 차이를 보고한 논문은 없다. 제목은 메타분석이지만 본문에 통합 효과 크기나 이질성 통계는 없다.
 
-플랫폼 스위칭은 임플란트 주변 치조골 흡수를 효과적으로 제한하는 술식으로 확인되나, 포함 연구 간 이질성이 높아 통합 결과 해석 시 주의가 필요.
+같은 환자를 되풀이 보고한 논문이 있어(Pozzi 2014a/b, Enkling 2011/2013) 독립된 시험 15개가 아니다. 저자들은 이질성 때문에 조심스러운 해석을 권했다.
 
 ## 1. Document Information
 - **Title**: Bone level changes around platform switching and platform matching implants: a systematic review with meta-analysis
@@ -34,25 +34,19 @@ PS 임플란트는 대부분의 포함 연구에서 PM 대비 변연골소실(Ma
 - **Study type**: sr+ma
 - **Category**: implants
 
-## 2. Key Contributions
-- 15 RCTs included; 1439 implants, 642 patients
-- PS implants: consistently lower MBL vs PM across most studies
-- No significant differences in implant survival/failure rates
-- Platform switching effective technique to prevent marginal bone resorption
-- Heterogeneity of included studies requires cautious interpretation
-
 ## 3. Methodology and Architecture
 Systematic review + meta-analysis. English-language RCTs only. Inclusion: ≥1 PS vs PM group, ≥12 months follow-up post-loading, ≥10 implants, quantitative MBL data provided. Outcomes: implant failure rates and marginal bone loss.
 
 ## 4. Key Results and Benchmarks
-- 15 publications met inclusion criteria (1439 implants, 642 patients)
-- Most studies: significantly less MBL around PS implants
-- No studies showed significantly worse outcomes for PS vs PM
-- Implant failure rates: no statistically significant differences
-- Conclusion: PS technique effectively limits crestal bone resorption
+
+- Marginal bone loss: 11 of 15 publications found significantly less loss with PS; none favoured PM.
+- Implant failure: no publication found a difference.
+- No pooled mean difference, confidence interval or heterogeneity statistic is given in the text.
 
 ## 5. Limitations and Future Work
-(See wiki page for details)
+
+- Heterogeneous studies.
+- Repeat reports of the same samples are counted separately (visible in Table 1), so totals probably include duplicates.
 
 ## 6. Related Work
 - [[implants/strietzel-2015-platform-switching-mbl-sr-ma]] — SR+MA: PS 0.49 mm vs PM 1.01 mm MBL (p<0.0001), 22 studies

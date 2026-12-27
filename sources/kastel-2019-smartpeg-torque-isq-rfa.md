@@ -69,7 +69,7 @@ Ncm당 조임 토크 증가에 따른 ISQ 감소는 근심 0.09, 협측 0.02에 
 - 1 SmartPeg fractured (supports manufacturer single-use recommendation)
 
 ## 6. Related Work
-- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]]: ICC=0.97, one measurement sufficient
+- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]]: ICC=0.97, one measurement may be enough (one examiner)
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]]: foundational RFA/ISQ principles
 - [[implants/isq/parmar-2024-dependability-osstell-isq-measuring]]: ICC=0.96, <3 ISQ variability in 46–59%
 - [[implants/isq/lee-2024-primary-implant-stability-isq-devices-invitro]]: SmartPeg torque variability as operator-sensitivity source

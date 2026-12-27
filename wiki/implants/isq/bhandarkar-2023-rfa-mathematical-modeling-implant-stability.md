@@ -57,5 +57,5 @@ A numerical model of an implant under electromagnetic excitation (MIT World Peac
 - [[implants/isq/zix-2008-osstell-periotest-implant-stability-clinical]] — clinical RFA vs Periotest comparison; Osstell more precise.
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — ISQ determinants (bone quality, BIC, exposed length); stability dip.
 - [[implants/isq/huang-2020-isq-clinical-significance-literature-review]] — 17 ISQ-influencing factors, bone-quality context required for interpretation.
-- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — Osstell ISQ ICC=0.97; single measurement sufficient.
+- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — Osstell ISQ intra-examiner ICC 0.97 (one examiner, buccal side); one measurement may be enough, SmartPeg I and II similar.
 - [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] — macro-design effects on ISQ in PU foam (4 bone densities).

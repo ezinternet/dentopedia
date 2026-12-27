@@ -123,4 +123,4 @@ The authors conclude that soft-tissue impacted teeth in vertical angulations sho
 
 ## Related Papers
 
-- [[oral-surgery/third-molar/damico-2025-third-molar-surgical-indications-guidelines]] — contemporary evidence-based guidelines for M3M extraction indications; this study provides impaction-pattern granularity supporting those recommendations
+- [[oral-surgery/third-molar/damico-2025-third-molar-surgical-indications-guidelines]] — narrative summary of extraction indications and guideline positions; this study adds impaction-pattern data.

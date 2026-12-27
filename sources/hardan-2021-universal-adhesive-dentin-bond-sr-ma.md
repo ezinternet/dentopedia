@@ -10,30 +10,26 @@ source_collection: external
 ---
 
 ## Three-line Summary
-Meta-analysis of 61 in vitro studies identifies 10 strategies that improve universal adhesive bond strength to dentin (MMP inhibitors, prolonged application, scrubbing, selective
 
-enamel etching, plasma, ethanol-wet bonding, prolonged blowing, multiple layers, prolonged curing, hydrophobic overlay) and 2 that impair it (shortened application time, dentin desensitizers).
+Meta-analysis of 61 in-vitro studies (search to September 2020) on strategies to improve the dentin bond strength of universal adhesives.
 
-(see methods).
+Ten strategies improved bond strength overall, including MMP inhibitors, scrubbing, a hydrophobic layer and selective dentin etching (phosphoric acid on dentin for only 3 seconds). Several gains were seen only immediately: multiple layers, longer blowing and longer application lost significance after ageing. Shortened application and desensitizers impaired bonding.
+
+All data are in vitro with high heterogeneity, and some strategies differ from manufacturer instructions.
+
 ## 세줄요약
-체계적 문헌고찰 + 메타분석(in vitro 61개 연구, 5671개 검색): universal adhesive의 상아질 접착 강도를 개선하는 전략 10가지 (MMP 저해제, 연장된 적용시간, 문지르기 도포, 선택적 법랑질 산식, 플라즈마, 에탄올-습식 접착, 연장된 송풍, 다층 도포, 연장된 광중합, 소수성 층) 확인.
 
-저해 전략 2가지: 단축된 도포시간, 상아질 탈감재.
+유니버설 접착제(Universal Adhesive)의 상아질 결합강도를 높이는 방법을 본 시험관 연구 61편의 메타분석(2020년 9월까지).
 
-임상적 의미: manufacturer 지침에 따른 능동적 도포 기법과 MMP 저해제가 universal adhesive의 접착력을 최적화하는 핵심 전략; desensitizer 병용은 피해야 함.
+전체로는 10가지 방법이 유효했다. MMP 억제제, 문지르며 도포, 소수성 층 추가, 선택적 상아질 산부식(Selective Dentin Etching, 상아질에 인산 3초) 등이다. 다만 여러 겹 도포, 긴 바람 불기, 긴 도포 시간의 효과는 즉시 강도에서만 유의했고 노화 뒤 사라졌다. 도포 시간 단축과 지각과민 처치제는 결합을 떨어뜨렸다.
+
+모두 시험관 자료이고 이질성이 크며, 일부 방법은 제조사 지침과 다르다.
 
 ## 1. Document Information
 - **Journal**: Polymers 2021, 13, 814 (MDPI)
 - **DOI**: 10.3390/polym13050814
 - **Search**: PubMed, ISI Web of Science, Scopus, EMBASE (through September 2020)
 - **Included**: 74 in SR; 61 in meta-analysis (5,671 initial hits)
-
-## 2. Key Contributions
-- Most comprehensive quantitative synthesis of strategies to improve universal adhesive dentin bond strength
-- Provides clinically actionable list of "do this" vs "avoid this"
-- Confirms MMP inhibition (chlorhexidine, EDC) consistently improves bond strength — mechanistic support for biomodification approaches
-- Confirms scrubbing technique (active application) improves bond — endorses manufacturer instructions
-- Identifies dentin desensitizers as bond-strength-impairing — important clinical note
 
 ## 3. Methodology and Architecture
 - **Design**: SR + meta-analysis
@@ -42,34 +38,27 @@ enamel etching, plasma, ethanol-wet bonding, prolonged blowing, multiple layers,
 - **Quality assessment**: Modified parameters from prior systematic review
 
 ## 4. Key Results and Benchmarks
-**Strategies IMPROVING universal adhesive bond to dentin**:
-| Strategy | p-value |
-|---|---|
-| Prior MMP inhibitor application (chlorhexidine, EDC) | <0.001 |
-| Prolonged application time | 0.007 |
-| Scrubbing (active) application technique | <0.001 |
-| Selective dentin etching (selective enamel etch + SE on dentin) | <0.001 |
-| Non-atmospheric (cold) plasma | 0.01 |
-| Ethanol-wet bonding | <0.01 |
-| Prolonged air-blowing time | 0.02 |
-| Multiple layer application | 0.005 |
-| Prolonged light-curing time | 0.006 |
-| Hydrophobic layer coating | <0.001 |
 
-**Strategies IMPAIRING bond**:
-| Strategy | p-value |
-|---|---|
-| Shortened application time | 0.006 |
-| Dentin desensitizers (before bonding) | 0.01 |
-
-- High heterogeneity in most analyses
+| Strategy | Effect overall | p | Note |
+|---|---|---|---|
+| MMP inhibitor before bonding | ↑ | <0.001 | |
+| Scrubbing | ↑ | <0.001 | |
+| Selective dentin etching (3 s phosphoric acid on dentin) | ↑ | <0.001 | |
+| Hydrophobic layer | ↑ | <0.001 | |
+| Ethanol-wet bonding | ↑ | <0.01 | Immediate strength only |
+| Multiple layers | ↑ | 0.005 | Lost after ageing |
+| Prolonged curing | ↑ | 0.006 | |
+| Prolonged application | ↑ | 0.007 | Lost after ageing |
+| Non-atmospheric plasma | ↑ | 0.01 | Aged strength only |
+| Prolonged blowing | ↑ | 0.02 | Lost after ageing |
+| Shortened application | ↓ | 0.006 | |
+| Dentin desensitizer | ↓ | 0.01 | |
+| Laser, air abrasion, crosslinkers | Not beneficial overall | | Laser impaired immediate strength; crosslinkers improved aged strength only |
 
 ## 5. Limitations and Future Work
-- All in vitro — no clinical translation
-- High heterogeneity in adhesive brands, substrates, test methods
-- Many strategies require clinical RCT validation
-- Aging conditions inconsistent across studies
-- Different products lumped within "universal adhesive" category
+
+- In vitro only; high heterogeneity in most analyses.
+- MMP inhibitors are named (chlorhexidine, EDC, green tea extract, galardin and others) without a recommended concentration.
 
 ## 6. Related Work
 - Companion to Hong 2021 (clinical etching-mode RCT meta-analysis)
@@ -82,7 +71,7 @@ enamel etching, plasma, ethanol-wet bonding, prolonged blowing, multiple layers,
 - **MMP (Matrix Metalloproteinase)**: Endogenous dentin enzyme degrading collagen
 - **EDC (1-Ethyl-3-(3-Dimethylaminopropyl)Carbodiimide)**: Collagen cross-linker; MMP inhibitor
 - **Scrubbing technique**: Active rubbing of adhesive against dentin surface during application
-- **Selective dentin etching**: Etch enamel with phosphoric acid, leave dentin unetched (self-etch on dentin)
+- **Selective dentin etching**: Phosphoric acid on dentin for about 3 seconds, leaving partially demineralized dentin
 - **Non-atmospheric plasma**: Cold plasma surface treatment to enhance wettability
 - **Ethanol-wet bonding**: Substitute ethanol for water on dentin surface to improve resin infiltration
 - **Hydrophobic layer coating**: Application of separate hydrophobic resin layer over adhesive

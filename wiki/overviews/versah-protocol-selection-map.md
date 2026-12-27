@@ -39,7 +39,7 @@ relations:
 > - 즉시식립 (⑤) vs IDR II (④) 의 갈림길은 협측벽 (buccal wall): 벽 보존 → apical engagement (⑤), 벽 전소실 + 얇은 biotype → 상악결절 (tuberosity) triple graft + 구개측 (palatal) anchorage (④).
 > - IDR II (④) 는 시멘트 보철 금기 (screw-retained만) 가 명시된 결정 차이이자 시험 포인트. [확인, 프로토콜 명시]
 > - ③ 구치 septum 확장은 septum 폭 ≥4mm를 게이트로 즉시식립 + 상악동 거상을 한 술식에 합친 hybrid.
-> - 근거 다리: Lift I/II는 Starch-Jensen 2025 SR+MA (TSFE-OD가 식립 시 ISQ 유의 ↑, 생존 동등) + Mazor 2024 (RBH 얇을수록 막 천공 ↑) 로, IDR/septum/즉시식립은 darosa 2019·bleyan 2021로 검증.
+> - 근거 다리: Lift I/II는 Starch-Jensen 2025 SR+MA (TSFE-OD가 식립 시 ISQ 유의 ↑, 생존 동등) + Mazor 2024 (RBH 얇을수록 막 천공 ↑) 로, septum/즉시식립은 bleyan 2021(대조군 없는 후향 145개), IDR은 darosa 2019(증례 2건, 초록)로 뒷받침되는 수준이며 비교 검증은 없다.
 > - 공통 한계: proprietary Densah® 버 종속, 술자 의존도 높음 (특히 ③④), 적응증 컷오프 (RBH 6/4–5mm, septum 4mm) 가 제조사 정의이지 독립 RCT 검증값 아님 ([미검증]).
 > - 원장 메모: chairside 1차 분기는 "상악동 거상? → 발치 동반? → RBH/septum/socket 벽" 순으로 기억하고, 전체 evidence 그림은 자매 overview [[osseodensification-clinical-applications]] 에서 본다.
 
@@ -128,9 +128,9 @@ graph TD
 | ① ② Sinus Lift I/II | [[starch-jensen-2025-transcrestal-sinus-osseodensification-meta-analysis]] (SR+MA, 6 RCT, GRADE low) | TSFE-OD가 osteotome·측방창 대비 식립시 ISQ 유의 ↑, 생존율 동등. 단 수직 골증대(ESBG)는 측방창보다 적음 |
 | ① ② 천공 위험 | [[mazor-2024-maxillary-sinus-membrane-perforation-osseodensification]] | RBH 얇을수록(특히 ≤3 mm) 막 천공 위험 ↑ → Lift II 적응 한계의 근거 |
 | ① ② 전반 | [[gaspar-2025-osseodensification-crestal-maxillary-sinus-elevation-narrative-review]] (narrative) | 경치조골 OD 거상 술기 개괄 |
-| ③ septum 확장 | [[bleyan-2021-molar-septum-expansion-osseodensification-immediate-implant]] (case series) | 구치 septum-OD 즉시식립 임상 결과 + socket 분류 |
+| ③ septum 확장 | [[bleyan-2021-molar-septum-expansion-osseodensification-immediate-implant]] (대조군 없는 후향 다기관, 145개) | 구치 septum-OD 즉시식립 결과, 중격 폭 ≥2.5 mm만 포함 |
 | ④ IDR | [[darosa-2019-immediate-dentoalveolar-restoration-osseodensification-periodontal]] | IDR의 peer-reviewed 임상 rationale |
-| ⑤ 즉시식립·apical engagement | [[bleyan-2021-molar-septum-expansion-osseodensification-immediate-implant]] · [[darosa-2019-immediate-dentoalveolar-restoration-osseodensification-periodontal]] | 즉시식립 OD 임상 데이터 |
+| ⑤ 즉시식립·apical engagement | [[bleyan-2021-molar-septum-expansion-osseodensification-immediate-implant]] · [[darosa-2019-immediate-dentoalveolar-restoration-osseodensification-periodontal]] | 즉시식립 OD 자료(후향 145개, 증례 2건) |
 | 전 프로토콜 메커니즘 | [[huwais-2017-novel-osseous-densification-osteotomy-primary-stability]] (in vitro 원위) · [[fontes-pereira-2023-osseodensification-osteotomy-alternative-sr]] (SR spine) | CCW compaction·autograft·IT↑/BIC↑ 기전과 evidence matrix |
 
 전체 근거 그림은 [[osseodensification-clinical-applications]] (evidence overview)에서 본다. 이 표는 "프로토콜 → 어느 paper로 검증"의 인덱스일 뿐이다.

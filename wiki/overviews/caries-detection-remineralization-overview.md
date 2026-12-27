@@ -27,7 +27,7 @@ relations:
 > - **백색반점(White Spot Lesion, WSL)**: 레진 침투(resin infiltration, Icon)와 P11-4+불소 바니시가 NMA 최상위(SUCRA 88.7%·89.7%, 둘 다 불소 바니시보다 유의하게 우수; Xie 2023). 레진 침투는 무처치 대비 표준화평균차(SMD) 1.24, 불소 바니시 대비 DIAGNOdent MD 4.76 (Bourouni 2021). 교정 후 WSL·불소증에도 효과.
 > - **재광화**: 불소 + CPP-ACP 병용이 가장 효과적; 유치는 불소 바니시/겔과 CPP-ACP 모두 유의하나 방법 간 차이 없음(NS) — 환자 협조도 위주 선택 (Malcangi 2023, Ancira-Gonzalez 2018).
 > - **근관거리(root) 우식**: 9개 RCT NMA에서 재료·접착 전략 간 통계적 차이 없음 (Schmidt 2024). 실무는 접근성·경부 민감도·구강위생으로 선택; 고령 hyposalivation 시 GIC 우선.
-> - **2차 우식 예방**: GIC = 레진 ≥ 아말감 (Ge 2023 SR+MA, 64 RCT). 고위험·저협조 환자엔 GIC 불소 방출 이점(ART) 활용.
+> - **2차 우식 예방**: GIC는 아말감보다 적고, 레진과는 유의차 없음 (Ge 2023 SR+MA, 64 RCT 중 45편 고위험 비뚤림). 우식 고위험군만 따로 본 분석은 없음.
 > - **추가 근거(2026-06)**: ADA NMA에서 SDF·sealant+fluoride 병용이 병소 정지·역전 최상위권 (Urquhart 2019); 제1대구치에선 치면열구전색 vs 불소바니시 상아질 우식 동등(19.6% vs 17.5%) → 집단검진 맥락에선 불소바니시가 비용효과 우위 (Chestnutt 2017 RCT).
 > - **임상 ladder(재광화)**: 성인 비활성 WSL → 불소 바니시(22,600 ppm) 3개월 + CPP-ACP 자가 + 식이 교육; 고위험 root caries → SDF 보조(변색 동의); 3–6개월 재평가 후 진행 시 수복.
 > - **확신도**: 축 1·2·5 = 근거강함(SR+MA 다수); 축 3 = 합의수준; 축 4 = "차이 없음" 결론에 근거강함.
@@ -36,7 +36,7 @@ relations:
 
 Synthesis of 8 caries SR/SR+MAs across 5 axes: for detection, DIAGNOdent Pen achieves sensitivity 0.81–0.89 while occlusal radiography is near-useless (0–0.29; Foros 2021 SR+MA), and ICDAS is the clinical standard (pooled ICC >0.65, SROC D1 >0.75; Ekstrand 2018 SR, 54 papers); for white spot lesion (WSL) esthetics, resin infiltration (Icon) and P11-4 + fluoride varnish are top-ranked in the NMA (SUCRA 88.7% and 89.7%; Xie 2023), and resin infiltration beats no treatment by SMD 1.24 (Bourouni 2021); for remineralization, fluoride + CPP-ACP combination is most effective.
 
-For root caries, 9-RCT NMA shows no statistical winner among restorative/adhesive strategies (Schmidt 2024) — select by access, hypersensitivity, and hygiene; for secondary caries prevention, GIC = composite ≥ amalgam (Ge 2023 SR+MA, 64 RCTs); adjunct SDF + sealant combination ranks top for lesion arrest/reversal (Urquhart 2019 ADA NMA); fissure sealant vs fluoride varnish for 1st molars is equivalent in dentin caries at high population prevalence, with fluoride varnish cost-effective in mass-screening contexts (Chestnutt 2017 RCT).
+For root caries, 9-RCT NMA shows no statistical winner among restorative/adhesive strategies (Schmidt 2024) — select by access, hypersensitivity, and hygiene; for secondary caries prevention, GIC shows less than amalgam and no significant difference from composite (Ge 2023 SR+MA, 64 RCTs, 45 at high risk of bias); adjunct SDF + sealant combination ranks top for lesion arrest/reversal (Urquhart 2019 ADA NMA); fissure sealant vs fluoride varnish for 1st molars is equivalent in dentin caries at high population prevalence, with fluoride varnish cost-effective in mass-screening contexts (Chestnutt 2017 RCT).
 
 Clinical takeaway: radiographs alone miss up to 71–100% of incipient occlusal lesions (Foros 2021 sensitivity range 0–0.29) — vision + ICDAS + DIAGNOdent is the validated detection sequence for first-line occlusal caries assessment; favor resin infiltration when esthetics drive WSL management; for high-risk root caries add SDF (accept staining); select root-caries restorative materials by patient factors, not efficacy ranking; re-evaluate non-cavitated active lesions at 3–6 months.
 
@@ -44,7 +44,7 @@ Clinical takeaway: radiographs alone miss up to 71–100% of incipient occlusal 
 
 우식 탐지·예방·관리 SR/SR+MA 8편 5축 통합: 탐지 — DIAGNOdent Pen 민감도 0.81–0.89(최고) vs 교합면 방사선 0–0.29(거의 무용; Foros 2021); ICDAS 임상 표준(ICC >0.65; Ekstrand 2018); 백색반점(White Spot Lesion, WSL) 외관 — 레진 침투(Resin Infiltration, Icon)와 P11-4+불소 바니시가 NMA 최상위(SUCRA 88.7%·89.7%; Xie 2023), 레진 침투는 무처치 대비 SMD 1.24(Bourouni 2021).
 
-재광화 = 불소 + CPP-ACP 병용이 최선; 근관거리(root) 우식 수복 전략 간 통계적 winner 없음(Schmidt 2024 NMA, 9 RCT) — 접근성·민감도·위생으로 선택; 2차 우식 예방 = GIC ≥ 레진 ≥ 아말감 (Ge 2023 SR+MA, 64 RCT); SDF+실란트 병용이 병소 정지·역전 최상위권(Urquhart 2019 ADA NMA).
+재광화 = 불소 + CPP-ACP 병용이 최선; 근관거리(root) 우식 수복 전략 간 통계적 winner 없음(Schmidt 2024 NMA, 9 RCT) — 접근성·민감도·위생으로 선택; 2차 우식은 GIC가 아말감보다 적고 레진과는 유의차 없음 (Ge 2023 SR+MA, 64 RCT); SDF+실란트 병용이 병소 정지·역전 최상위권(Urquhart 2019 ADA NMA).
 
 임상 결론: 방사선 단독이 아닌 시진+ICDAS+DIAGNOdent로 탐지; WSL 심미 목적 → 레진 침투; 고위험 root caries → SDF 추가(착색 동의); root caries 재료 선택은 환자 인자 기준; 비와동성 활동 병소는 3–6개월 재평가.
 

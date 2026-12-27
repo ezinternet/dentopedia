@@ -73,7 +73,7 @@ The Albrektsson success criteria — <1.5 mm bone loss in the first year, <0.2 m
 
 ## Related Papers
 
-- [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR+MA (15 RCT, 1,439 implants) on platform switching vs matching; directly supports PS benefit finding here
+- [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR of 15 RCT publications (1,439 implants): less bone loss with PS in 11 of 15; no pooled effect size reported.
 - [[implants/mbl/strietzel-2015-platform-switching-mbl-sr-ma]] — SR+MA on platform switching MBL; complements pooled estimate
 - [[implants/mbl/juan-montesinos-2022-platform-switching-conventional-sr-ma]] — SR+MA on PS vs conventional; more recent and larger, extends this evidence
 - [[implants/mbl/mortazavi-2021-bone-loss-tissue-bone-level-implants]] — bone loss comparison by implant type

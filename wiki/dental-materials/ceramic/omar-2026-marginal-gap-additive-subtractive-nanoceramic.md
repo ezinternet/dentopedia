@@ -68,6 +68,6 @@ Milling was significantly superior to 3D printing at every timepoint; the null h
 
 ## Related Papers
 
-- [[dental-materials/el-shazly-2026-3d-printed-hybrid-plasma-bonding]] — same 3D-printed hybrid ceramic material class shows low, challenging resin bond strength values; this paper's finding of larger marginal gaps for 3D-printed hybrid nanoceramic reinforces the broader picture of 3D-printed hybrid ceramics underperforming milled counterparts on multiple fit/adhesion metrics.
+- [[dental-materials/el-shazly-2026-3d-printed-hybrid-plasma-bonding]] — in vitro bond strength of a 3D-printed hybrid ceramic by surface treatment (5.28–8.35 MPa); no milled comparator, so it does not show that printed ceramics bond worse.
 - [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] — SR+MA (Lampl 2023) of CAD/CAM restoration survival and complications; clinical context for the marginal-gap findings here.
 - [[dental-materials/ceramic/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] — clinical CAD/CAM all-ceramic FDP outcomes context for interpreting in-vitro marginal fit results.

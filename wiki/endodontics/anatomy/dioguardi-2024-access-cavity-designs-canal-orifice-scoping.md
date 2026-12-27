@@ -16,38 +16,39 @@ tags: [access-cavity, ConsAC, TradAC, conservative-access, canal-orifice, debris
 
 ## Three-line Summary
 
-PRISMA-ScR scoping review (10 studies selected from 3,697 records) comparing conservative access cavities (ConsAC) versus traditional/guided access (TradAC) on canal orifice localization and residual debris presence.
+PRISMA-ScR scoping review (10 studies from 3,697 records) on how access cavity design affects canal orifice localization and debris.
 
-ConsAC showed a trend toward more residual debris and greater difficulty in canal orifice localization compared with TradAC, which offered superior detection precision; however, evidence is based on only 10 heterogeneous studies, mostly in vitro.
+With an operating microscope, orifice detection did not differ significantly between traditional (TradAC) and conservative (ConsAC) access; the disadvantage was mainly with ultraconservative designs. Guided techniques located canal openings most precisely.
 
-Clinically, ConsAC may be appropriate for simple single-canal teeth, but for complex anatomy (MB2, calcified canals) TradAC with magnification remains preferred to avoid missed orifices and iatrogenic complications.
+Debris rests on four studies: two found no significant difference and more remnants were linked to truss or ninja designs, not to ConsAC. The authors consider the data insufficient for firm conclusions.
 
 ## 세줄요약
 
-PRISMA-ScR 스코핑 리뷰(3,697건 → 10개 연구): 보존적(ConsAC)·전통적/유도(TradAC) 접근와동을 근관구 위치 파악·잔류 debris 측면에서 비교.
+근관와동 형태가 근관구 탐색과 잔사에 미치는 영향을 본 PRISMA-ScR 주제범위 고찰(3,697건 중 10편).
 
-ConsAC는 잔류 debris 증가 경향·근관구 탐색 어려움; TradAC는 근관구 위치 정확도 우위 — 단 10개 이질적 연구(대부분 in vitro)이므로 '경향성'에 그침.
+수술현미경을 쓰면 전통적 와동(TradAC)과 보존적 와동(Conservative Access Cavity, ConsAC)의 근관구 탐색에 유의차가 없었다. 불리한 쪽은 주로 초보존적 와동이고, 가이드 술식이 근관구 위치를 가장 정확히 찾았다.
 
-임상 의미: 단순 단일 근관치아에는 ConsAC도 가능하나, 복잡 해부(MB2, 석회화)에는 확대기구+TradAC가 표준.
+잔사 근거는 4편뿐이다. 2편은 유의차가 없었고, 잔사가 많다는 결과는 ConsAC가 아니라 트러스(Truss)·닌자(Ninja) 와동에서 나왔다. 저자들은 결론을 내리기에 자료가 부족하다고 했다.
 
 ## Summary
-PRISMA-ScR scoping review, 10 studies from 3,697 records. Compares **ConsAC vs TradAC** on canal orifice localization and debris presence. Trend: conservative = more debris; traditional/guided = superior orifice detection precision.
 
-## ConsAC vs TradAC
+PRISMA-ScR scoping review (10 studies from 3,697 records) on how access cavity design affects canal orifice localization and debris. With an operating microscope, orifice detection did not differ significantly between traditional (TradAC) and conservative (ConsAC) access; the disadvantage was mainly with ultraconservative designs. Guided techniques located canal openings most precisely.
 
-| Design | Canal Orifice Localization | Debris |
-|---|---|---|
-| **TradAC** (traditional/guided) | ↑ Superior precision | Less |
-| **ConsAC** (ninja/truss/contracted) | Harder — less dentin removed | **More** debris potential |
+## Results
 
-## Clinical Implication
-- Conservative access preserves tooth structure but may **compromise visibility of canal orifices** and leave more debris
-- When MB2 or calcified canals expected: traditional access + magnification preferred
-- ConsAC = appropriate for straightforward single-canal teeth; risk increases with complex anatomy
+### Canal orifice localization
+- MB2 and TradAC vs ConsAC: no significant difference with the microscope; without it, uncertain. One summary sentence says TradAC found more MB2 canals, which the study-level results do not support when a microscope is used.
+- Ultraconservative (ninja) access: lower detection than TradAC in Saygili; no difference for middle mesial canals in Mendes.
+- Guided or navigated access: superior precision, including calcified canals. Comparators were freehand or traditional access, not ConsAC.
 
-## Evidence Caveat
-- Only 10 studies, high heterogeneity — **trend, not conclusive evidence**
-- Most studies in vitro/ex vivo; clinical validity limited
+### Debris (4 studies)
+- Rover 2017 and 2020: no significant difference.
+- Neelakantan 2018: more pulp remnants with truss access, only in the pulp chamber.
+
+## Limitations
+
+- Ten studies, mostly in vitro or ex vivo.
+- The review makes no recommendation by tooth type.
 
 ## Related Papers
 - [[endodontics/anatomy/mohammadi-2016-methods-decrease-missed-root-canals]] — missed canal prevention strategies

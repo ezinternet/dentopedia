@@ -19,10 +19,10 @@ tags: [practice-management, korean-dentistry, constitutional-court, dentist-work
 
 > [!summary] 한국어 핵심요약
 > - 결론: 한국 치과 개원 환경을 다룬 2편(인력 분포 + 법적 판례)을 종합한 좁은 범위의 스냅샷 — 논문 추가에 따라 확장 예정.
-> - 인력(JKDA 2024, Yim & Jeon, 횡단연구, KDA 건강정책연구원): 활동 치과의사 수가 2012–2022 연평균 2.39% 증가.
+> - 인력(JKDA 2024, Yim & Jeon, 횡단연구, KDA 건강정책연구원): 인구 10만 명당 활동 치과의사가 2012–2022 42.96명에서 54.41명으로 연평균 2.39% 증가(인원은 연 2.49%).
 > - 지역 격차: 수도권 vs 비수도권 간 분포 불균형이 통계적으로 유의(ANOVA 확인). 국제 비교는 WHO 지표(인구 10만명당 활동 치과의사) 적용.
 > - 정책 맥락: 이 데이터셋은 치과대학 정원(quota) 확대 논쟁의 1차 정량 근거 — '공급 과잉'·'신설 필요' 양측이 공통 참조. 단, 횡단·기술적 연구라 인과 추론 불가.
-> - 개원의 함의: 2.39% 공급 증가가 대부분 지역의 인구 증가를 상회, 수도권 쏠림으로 경쟁 밀도가 도시에서 현저히 높음 → 분점 입지·전문 niche 선택에 지역 밀도 데이터 반영.
+> - 개원의 함의: 인구당 치과의사 수가 계속 늘고(연 2.39%) 구 지역 밀도가 군의 두 배 이상 → 분점 입지·전문 niche 선택에 지역 밀도 데이터 반영.
 > - 법적 테두리(Ha 2023, JKDA, 서술적 리뷰, 전북대): 치과의사 관련 헌법재판소 결정 6건 정리 — 치과위생사 관련 무면허 의료행위(2017헌바30, 합헌), 전문의 자격시험 불실시(위헌확인), 전문과목 표시 의원 진료범위 제한(위헌), 의료광고 사전심의(위헌), 복수면허자 개설 제한(헌법불합치), 비급여 보고·공개(기각·일부 각하).
 > - 추정 포함 범주: 치과의사 업무 범위 분쟁, 면허·자격, 환자권 vs 시술자권, 건강보험 규제 분쟁.
 > - 활용: 헌법 수준 판례의 구조적 카탈로그 — 법적 분쟁 대응·규제 준수 자문 시 유용. 개별 판례 원문은 korean-law-mcp와 교차 참조.
@@ -31,7 +31,7 @@ tags: [practice-management, korean-dentistry, constitutional-court, dentist-work
 
 ## Three-line Summary
 
-Synthesis of 2 practice-management papers covering the Korean dental landscape: active Korean dentist count grew at 2.39% annually (2012–2022), exceeding population growth in most regions, with statistically significant metropolitan-vs-non-metropolitan distribution disparity (ANOVA confirmed; Yim & Jeon, JKDA 2024 cross-sectional, KDA Health Policy Institute).
+Synthesis of 2 practice-management papers covering the Korean dental landscape: active Korean dentists per 100,000 population grew 2.39% annually (2012–2022, 42.96 to 54.41; headcount 2.49%), with significant differences between districts, cities and counties (66.52, 38.50, 29.91 per 100,000; Yim & Jeon, JKDA 2024 cross-sectional, KDA Health Policy Institute).
 
 The regional concentration (수도권 쏠림) means urban competitive density is markedly higher, making regional density data a necessary input for branch-clinic location and specialty-niche planning; the 2.39% annual-growth rate is the primary quantitative anchor in the ongoing dental-school-quota expansion debate, and at this trajectory per-capita dentist density approaches OECD high-income-country saturation levels by the early 2030s — the policy implication is a widening regional quality gap, not oversupply in absolute terms.
 
@@ -39,7 +39,7 @@ Ha 2023 (JKDA, Jeonbuk National University) catalogues Korean Constitutional Cou
 
 ## 세줄요약
 
-개원경영 2편 종합: 한국 활동 치과의사 수 연평균 2.39% 증가(2012–2022), 대부분 지역에서 인구 증가를 상회, 수도권 vs 비수도권 분포 불균형 통계적 유의(ANOVA; Yim & Jeon, JKDA 2024 횡단, KDA 건강정책연구원).
+개원경영 2편 종합: 인구 10만 명당 활동 치과의사 연평균 2.39% 증가(2012–2022, 42.96→54.41명; 인원은 연 2.49%), 구 66.52·시 38.50·군 29.91명으로 유의한 차이( Yim & Jeon, JKDA 2024 횡단, KDA 건강정책연구원).
 
 수도권 집중으로 도시 경쟁 밀도 현저히 높음 — 분점 입지·전문 niche 선택에 지역 밀도 데이터 반영 필요; 2.39% 증가율은 치과대학 정원 확대 논쟁의 1차 정량 근거.
 
@@ -56,15 +56,15 @@ This brief synthesis draws on the two papers currently held in the `practice-man
 **JKDA 2024 (Yim & Jeon, cross-sectional, KDA Health Policy Institute):**
 
 Key findings:
-- **Annual average growth rate: 2.39%** in active dentist count (2012–2022)
-- Significant regional distribution disparity exists (Seoul metropolitan vs non-metropolitan areas; ANOVA confirmed difference)
+- **Per 100,000 population: 42.96 to 54.41, +2.39% a year** (2012–2022); headcount 21,888 to 27,987, +2.49% a year
+- Regional disparity by municipality type: gu 66.52, si 38.50, gun 29.91 per 100,000 (p < 0.0001). Capital and non-capital regions were not compared
 - International metric: WHO indicator (active dentists per 100,000 population) applied for cross-national comparability
 
-Policy context: this is the primary quantitative anchor in current debates over dental school quota (치과대학 정원) expansion. Both the "supply surplus" and "new school needed" positions use this dataset as a common reference. [cross-sectional; descriptive only — causality not inferable]
+Policy context: the authors conclude that regional gaps are better addressed by using the existing workforce than by adding dentists. The study was published by the institute of the Korean Dental Association. [cross-sectional; descriptive only — causality not inferable]
 
 Clinical relevance for solo practitioners:
-- 2.39% annual supply growth outpaces population growth in most regions
-- Regional concentration (수도권 쏠림) means competitive density is markedly higher in metropolitan areas
+- Dentists per head of population rose 2.39% a year nationally
+- Dentist density is much higher in urban districts (gu) than in counties (gun)
 - Long-term planning (branch clinic location, specialty niche selection) should incorporate regional density data
 
 ---

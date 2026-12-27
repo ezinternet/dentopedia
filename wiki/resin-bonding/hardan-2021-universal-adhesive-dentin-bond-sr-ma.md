@@ -15,29 +15,23 @@ tags: [universal-adhesive, dentin-bonding, mmp-inhibitor, scrubbing, ethanol-wet
 
 ## Three-line Summary
 
-In vitro SR+MA (PubMed/ISI/Scopus/EMBASE through Sep 2020; 5,671 initial hits; 61 studies included) of strategies to improve universal adhesive bond strength to dentin, covering 10 augmentation strategies and 2 bond-reducing strategies.
+Meta-analysis of 61 in-vitro studies (search to September 2020) on strategies to improve the dentin bond strength of universal adhesives.
 
-Ten strategies significantly improved bond strength: prior MMP inhibitor (p<0.001), scrubbing (p<0.001), selective dentin etching (p<0.001), hydrophobic overlay (p<0.001), ethanol-wet bonding (p<0.01), multiple layers (p=0.005), prolonged application (p=0.007), prolonged curing (p=0.006), prolonged air-blowing (p=0.02), non-atmospheric plasma (p=0.01); pre-bonding desensitizers reduced bond strength (p=0.01).
+Ten strategies improved bond strength overall, including MMP inhibitors, scrubbing, a hydrophobic layer and selective dentin etching (phosphoric acid on dentin for only 3 seconds). Several gains were seen only immediately: multiple layers, longer blowing and longer application lost significance after ageing. Shortened application and desensitizers impaired bonding.
 
-Universal adhesive bond optimization is achievable through easily modifiable clinical steps (MMP inhibitor, scrubbing, selective etch, adequate application time and air-blowing); avoid dentin desensitizers immediately before bonding.
+All data are in vitro with high heterogeneity, and some strategies differ from manufacturer instructions.
 
 ## 세줄요약
 
-In vitro 체계적 문헌고찰+메타분석(PubMed·ISI·Scopus·EMBASE, 2020년 9월까지; 초기 5,671편; 61편 포함): 유니버설 접착제의 상아질 결합강도를 향상시키는 전략을 10가지 증가·2가지 감소 전략으로 정리.
+유니버설 접착제(Universal Adhesive)의 상아질 결합강도를 높이는 방법을 본 시험관 연구 61편의 메타분석(2020년 9월까지).
 
-10가지 전략이 결합강도를 유의하게 증가: 기질금속단백분해효소(Matrix Metalloproteinase, MMP) 억제제(p<0.001), 스크러빙(p<0.001), 선택적 상아질 산부식(p<0.001), 소수성 오버레이(p<0.001), 에탄올 습윤접착(p<0.01), 다층 도포(p=0.005), 연장 도포(p=0.007), 연장 광중합(p=0.006), 연장 에어블로우(p=0.02), 냉대기압 플라즈마(p=0.01); 접착 전 상아질 민감완화제는 결합강도 감소(p=0.01).
+전체로는 10가지 방법이 유효했다. MMP 억제제, 문지르며 도포, 소수성 층 추가, 선택적 상아질 산부식(Selective Dentin Etching, 상아질에 인산 3초) 등이다. 다만 여러 겹 도포, 긴 바람 불기, 긴 도포 시간의 효과는 즉시 강도에서만 유의했고 노화 뒤 사라졌다. 도포 시간 단축과 지각과민 처치제는 결합을 떨어뜨렸다.
 
-유니버설 접착제 결합강도 최적화는 임상에서 쉽게 수정 가능한 단계(MMP 억제제·스크러빙·선택적 산부식·충분한 도포·에어블로우 시간)로 달성 가능; 접착 직전 상아질 민감완화제 사용은 반드시 피해야 함.
+모두 시험관 자료이고 이질성이 크며, 일부 방법은 제조사 지침과 다르다.
 
 ## Summary
-SR+MA of 61 in vitro studies (5,671 initial hits) on strategies to improve universal adhesive bond strength to dentin. Ten strategies SIGNIFICANTLY IMPROVED bond strength: prior MMP inhibitor application (p<0.001), prolonged application time (p=0.007), scrubbing technique (p<0.001), selective dentin etching (p<0.001), non-atmospheric plasma (p=0.01), ethanol-wet bonding (p<0.01), prolonged air-blowing (p=0.02), multiple layer application (p=0.005), prolonged curing time (p=0.006), hydrophobic layer coating (p<0.001). Two strategies IMPAIRED bond strength: shortened application time (p=0.006) and dentin desensitizers (p=0.01). High heterogeneity in most analyses.
 
-## Key Contributions
-- Most comprehensive quantitative synthesis of universal adhesive bond strength modifiers
-- Provides "do this" and "avoid this" clinical checklist
-- Confirms MMP inhibition consistently improves bond — mechanistic support for biomodification
-- Confirms scrubbing (active application) improves bond — supports manufacturer instructions
-- Identifies dentin desensitizers as bond-impairing — important clinical caveat
+Synthesis of laboratory studies that added a step to, or changed, the application of universal adhesives on dentin.
 
 ## Methodology
 - **Design**: SR + MA
@@ -48,34 +42,26 @@ SR+MA of 61 in vitro studies (5,671 initial hits) on strategies to improve unive
 
 ## Results — Strategy Effects on Universal Adhesive Bond Strength
 
-| Strategy | Effect | p-value |
-|---|---|---|
-| Prior MMP inhibitor (CHX, EDC) | ↑ | <0.001 |
-| Prolonged application time | ↑ | 0.007 |
-| Scrubbing (active) application | ↑ | <0.001 |
-| Selective dentin etching | ↑ | <0.001 |
-| Non-atmospheric (cold) plasma | ↑ | 0.01 |
-| Ethanol-wet bonding | ↑ | <0.01 |
-| Prolonged air-blowing | ↑ | 0.02 |
-| Multiple layer application | ↑ | 0.005 |
-| Prolonged light-curing | ↑ | 0.006 |
-| Hydrophobic layer overlay | ↑ | <0.001 |
-| Shortened application time | ↓ | 0.006 |
-| Dentin desensitizers (pre-bonding) | ↓ | 0.01 |
+| Strategy | Effect overall | p | Note |
+|---|---|---|---|
+| MMP inhibitor before bonding | ↑ | <0.001 | |
+| Scrubbing | ↑ | <0.001 | |
+| Selective dentin etching (3 s phosphoric acid on dentin) | ↑ | <0.001 | |
+| Hydrophobic layer | ↑ | <0.001 | |
+| Ethanol-wet bonding | ↑ | <0.01 | Immediate strength only |
+| Multiple layers | ↑ | 0.005 | Lost after ageing |
+| Prolonged curing | ↑ | 0.006 | |
+| Prolonged application | ↑ | 0.007 | Lost after ageing |
+| Non-atmospheric plasma | ↑ | 0.01 | Aged strength only |
+| Prolonged blowing | ↑ | 0.02 | Lost after ageing |
+| Shortened application | ↓ | 0.006 | |
+| Dentin desensitizer | ↓ | 0.01 | |
+| Laser, air abrasion, crosslinkers | Not beneficial overall | | Laser impaired immediate strength; crosslinkers improved aged strength only |
 
-## Clinical Implications
-- Apply 2% chlorhexidine rinse before bonding (MMP inhibition)
-- Use scrubbing motion during application
-- Apply for full manufacturer-recommended time (don't shortcut)
-- Use selective enamel etching with phosphoric acid
-- Adequate air-blowing and light-curing time
-- Consider hydrophobic overlay for additional layer
-- Avoid dentin desensitizers immediately before bonding
+## Limitations
 
-## Caveats
-- All in vitro — clinical translation needed
-- High heterogeneity in most subgroups (different products, substrates)
-- "Universal adhesive" lumps different manufacturers and formulations
+- In vitro only; high heterogeneity in most analyses.
+- MMP inhibitors are named (chlorhexidine, EDC, green tea extract, galardin and others) without a recommended concentration.
 
 ## Related Papers
 - [[resin-bonding/breschi-2025-adhesive-dentistry-evolution-review]] — narrative review on adhesive evolution including these strategies

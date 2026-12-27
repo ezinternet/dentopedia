@@ -86,11 +86,11 @@ In vitro bovine rib study (30 XiVE S implants, D1 bone, 4 examiners) evaluating 
 Hand-tightening the SmartPeg is clinically acceptable. No need for a torque-controlled device. ISQ readings are reproducible regardless of tightening method or examiner skill level within the physiological torque range (2–11 Ncm).
 
 ## Related Papers
-- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — ICC=0.97; one measurement sufficient; SmartPeg I vs II equivalent
+- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — Osstell ISQ intra-examiner ICC 0.97 (one examiner, buccal side); one measurement may be enough, SmartPeg I and II similar.
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — foundational RFA/ISQ principles
 - [[implants/isq/parmar-2024-dependability-osstell-isq-measuring]] — ICC=0.96; <3 ISQ variability in 46–59% of cases
 - [[implants/isq/lee-2024-primary-implant-stability-isq-devices-invitro]] — Osstell vs Anycheck comparison; SmartPeg torque variability identified as operator-sensitivity source
 
 ## Related Papers
-- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — ICC=0.97; one measurement sufficient; SmartPeg I vs II equivalent
+- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — Osstell ISQ intra-examiner ICC 0.97 (one examiner, buccal side); one measurement may be enough, SmartPeg I and II similar.
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — foundational RFA/ISQ principles

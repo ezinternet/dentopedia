@@ -14,38 +14,43 @@ tags: [zirconia, monolithic, sandblasting, Ivoclean, saliva-contamination, bond-
 ---
 
 ## Three-line Summary
-In vitro study (J Adhes Dent 2025; n=105 specimens; 5,000 thermocycles) comparing 6 cleaning protocols for saliva-contaminated monolithic zirconia before self-adhesive resin cement bonding, measuring shear bond strength (SBS) after thermocycling.
 
-Sandblasting + Ivoclean achieved the highest SBS (9.3 MPa), followed by sandblasting alone (8.59 MPa) and Ivoclean alone (7.21 MPa); isopropyl alcohol produced the lowest SBS (3.04 MPa), even lower than the contaminated untreated control (3.65 MPa).
+In-vitro study (J Adhes Dent 2025; 105 specimens, 5,000 thermocycles) of six cleaning protocols for saliva-contaminated monolithic zirconia before bonding with an MDP-containing primer and self-adhesive resin cement. The control was uncontaminated and not sandblasted.
 
-Isopropyl alcohol is clinically contraindicated for zirconia cleaning; pumice and air-water spray are ineffective; sandblasting combined with Ivoclean represents the optimal decontamination protocol.
+Shear bond strength was highest with sandblasting plus Ivoclean (9.73 MPa in the table; 9.3 in the abstract), then sandblasting (8.59) and Ivoclean (7.21). Pumice (4.82), air-water spray (4.15) and isopropyl alcohol (3.04) stayed near the control (3.65).
+
+Alcohol was not effective in restoring bond strength, but it was not significantly worse than the control. Artificial saliva and short ageing limit transfer to the clinic.
 
 ## 세줄요약
-인비트로(J Adhes Dent 2025; n=105개 시편; 열순환 5,000회): 타액 오염된 단일체 지르코니아(Monolithic Zirconia)의 6가지 세정 프로토콜을 자기접착형 레진 시멘트 접착 후 전단접착강도(SBS)로 평가.
 
-샌드블라스팅+Ivoclean 최고 SBS(9.3 MPa); 샌드블라스팅 단독(8.59 MPa)·Ivoclean 단독(7.21 MPa) 순; 이소프로필알코올(Isopropyl Alcohol) 최저(3.04 MPa), 오염 무처리 대조군(3.65 MPa)보다도 낮음.
+타액에 오염된 단일구조 지르코니아의 세척법 6가지를 비교한 시험관 연구(J Adhes Dent 2025, 시편 105개, 열순환 5,000회). MDP 함유 프라이머와 자가접착 레진 시멘트로 접착. 대조군은 오염도 샌드블라스팅도 하지 않은 시편.
 
-이소프로필알코올은 지르코니아(Zirconia) 세정에 임상 금기; 퍼미스·물분사는 비효과적; 샌드블라스팅+Ivoclean 병용이 최적 오염제거 프로토콜.
+전단결합강도(Shear Bond Strength, SBS)는 샌드블라스팅+Ivoclean이 가장 높고(표 9.73 MPa, 초록 9.3), 샌드블라스팅 8.59, Ivoclean 7.21. 퍼미스 4.82, 물·공기 분사 4.15, 이소프로필 알코올 3.04는 대조군 3.65와 비슷했다.
+
+알코올은 결합강도 회복에 효과가 없었지만 대조군보다 유의하게 나쁘지는 않았다. 인공 타액과 짧은 노화 조건이라 임상 적용에는 한계가 있다.
 
 ## Summary
-In vitro study comparing 6 cleaning protocols for saliva-contaminated monolithic zirconia before self-adhesive resin cement bonding (5,000 thermocycles). Sandblasting + Ivoclean combination produced the highest shear bond strength (9.3 MPa), significantly better than sandblasting alone (8.59 MPa) or Ivoclean alone (7.21 MPa). Isopropyl alcohol was the worst performer, yielding lower SBS than untreated control — a critical clinical warning against routine alcohol wipe.
 
-## Key Contributions
-- Sandblasting + Ivoclean synergy: each step independently contributes to decontamination
-- Isopropyl alcohol contra-indicated: worsens bond strength below control
-- Pumice and air-water spray: equivalent to untreated control — ineffective
-- Ivoclean mechanism: zirconia oxide particles absorb phosphate contaminants from saliva
+Comparison of cleaning methods after saliva contamination of monolithic zirconia. Sandblasting and Ivoclean, alone or together, gave clearly higher bond strength than pumice, air-water spray or alcohol.
 
 ## Results
-| 세정법 (Cleaning method) | 전단접착강도 (SBS, MPa) |
-|--------------------------|----------------------|
-| 샌드블라스팅+Ivoclean | **9.3** ← 최우수 |
-| 샌드블라스팅 단독 | 8.59 |
-| Ivoclean 단독 | 7.21 |
-| 퍼미스 (Pumice) | 4.82 |
-| 물분사 (Air-water) | 4.15 |
-| 대조군 (무처리) | 3.65 |
-| 이소프로필알코올 | **3.04** ← 최열등 |
+
+| Cleaning method | Shear bond strength (MPa) |
+|---|---|
+| Sandblasting + Ivoclean | 9.73 (abstract: 9.3) |
+| Sandblasting | 8.59 |
+| Ivoclean | 7.21 |
+| Pumice | 4.82 |
+| Air-water spray | 4.15 |
+| Control (uncontaminated, not sandblasted) | 3.65 |
+| Isopropyl alcohol | 3.04 |
+
+The text says control, air-water, alcohol and pumice did not differ significantly; the letters in Table 3 separate pumice from the control and alcohol.
+
+## Limitations
+
+- Artificial saliva; surface roughness not measured.
+- Short ageing. The authors say more research is needed on whether cleaning solutions outperform sandblasting for long-term clinical bonding.
 
 ## Related Papers
 - [[dental-materials/zirconia/silva-2022-zirconia-saliva-cleaning-sr-ma]] — 세정법 SR+MA (Al₂O₃ 샌드블라스팅 최우수)

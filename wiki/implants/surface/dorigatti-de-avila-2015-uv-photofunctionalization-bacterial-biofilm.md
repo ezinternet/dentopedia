@@ -15,36 +15,38 @@ tags: [uv-photofunctionalization, biofilm, bacteria, peri-implantitis, superhydr
 
 ## Three-line Summary
 
-In vitro study (Biomaterials 2015) testing UV photofunctionalization (UV-PF) effect on oral polymicrobial bacterial attachment and biofilm formation on machined titanium under physiologically relevant saliva and blood conditions.
+In-vitro study (Biomaterials 2015) of UV photofunctionalization (12 minutes, TheraBeam) of machined titanium and attachment and biofilm formation by an oral polymicrobial community, with saliva and blood components.
 
-UV-PF rendered titanium superhydrophilic and significantly reduced both bacterial attachment at 2 h and biofilm formation at 24 h; bacterial viability was unchanged (anti-adhesion, not bactericidal), and anti-adhesion function was maintained after liquid (PBS) storage.
+UV-treated titanium showed less initial attachment at 3 hours and about threefold less biofilm biomass at 16 hours. Viability did not change, so the effect is anti-adhesive rather than bactericidal. The effect remained after 24 hours in saliva-containing medium.
 
-UV-PF delays oral biofilm formation but does not permanently prevent it — microbial community profiles converge as biofilm matures, limiting its peri-implantitis prevention role to early post-placement period.
+Community composition became identical by 16 hours, but biomass stayed lower. Later time points, animals and patients were not studied.
 
 ## 세줄요약
 
-인비트로(Biomaterials 2015): UV 광기능화 (Photofunctionalization, UV-PF) Ti 표면의 구강 다균종 생물막 형성 억제 효과를 타액·혈액 존재 조건에서 평가.
+기계 절삭 티타늄에 자외선 광기능화(UV Photofunctionalization, 12분, TheraBeam)를 하고 타액·혈액 성분이 있는 조건에서 구강 혼합 세균의 부착과 바이오필름을 본 시험관 연구(Biomaterials 2015).
 
-UV-PF → 초친수성 전환; 2시간 세균 부착 및 24시간 생물막 (Biofilm) 형성 유의 감소; 세균 생존율 변화 없음(살균 아닌 항부착 기전); PBS 보관 후에도 기능 유지.
+3시간 초기 부착이 줄고 16시간 바이오필름량은 약 3분의 1. 세균 생존율은 그대로여서 살균이 아니라 부착 억제 효과다. 타액이 든 배지에 24시간 담근 뒤에도 효과가 유지됐다.
 
-UV-PF는 구강 생물막 형성을 지연하지만 영구 차단하지는 않음 — 생물막 성숙에 따라 균종 구성 수렴; 임플란트 주위염 예방 효과는 초기에 한정.
+16시간에는 세균 구성이 같아졌지만 양은 계속 적었다. 그 이후 시점과 동물·환자 연구는 없다.
 
 ## Summary
-In vitro study demonstrating that UV photofunctionalization (UV-PF) of machined titanium creates superhydrophilic surfaces that significantly reduce oral polymicrobial bacterial attachment and biofilm formation in the presence of salivary and blood components. The mechanism is anti-adhesion (not bactericidal) — bacterial viability is unchanged. Liquid storage (PBS) post-UV maintains anti-adhesion function. Microbial community profiles differ initially but converge as biofilm matures, suggesting UV-PF delays rather than permanently prevents biofilm.
 
-## Key Contributions
-- First study on UV-PF effect on polymicrobial oral biofilm with physiologically relevant conditions (saliva + blood)
-- Confirms anti-adhesion (not bactericidal) mechanism
-- Liquid-storage maintenance of function: clinically relevant for pre-soaked storage strategies
-- Community convergence limitation: UV-PF does not provide permanent peri-implantitis protection
+Laboratory study of whether UV-treated, superhydrophilic titanium attracts fewer oral bacteria under conditions that include saliva and blood components.
 
 ## Results
-| Parameter | UV-treated Ti | Control Ti |
-|-----------|--------------|-----------|
-| Bacterial attachment (2h) | Significantly ↓ | Baseline |
-| Biofilm formation (24h) | Significantly ↓ | Baseline |
-| Bacterial viability | No change | No change |
-| Liquid-storage function | Maintained | N/A |
+
+| Parameter | UV-treated vs untreated titanium |
+|---|---|
+| Initial attachment, 3 h | Significantly lower |
+| Biofilm biomass, 16 h | About threefold lower |
+| Bacterial viability | No change |
+| Attachment after 24 h pre-immersion in saliva-containing medium | About fourfold lower |
+| Community composition | Different at first, identical at 16 h |
+
+## Limitations
+
+- In vitro; nothing beyond 16 hours.
+- The authors state that animal and clinical studies are needed to see whether the reduction improves long-term outcomes.
 
 ## Related Papers
 - [[implants/surface/park-2025-uv-photofunctionalization-osseointegration-soft-tissue]] — tri-interface UV-PF review

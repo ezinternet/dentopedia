@@ -15,39 +15,44 @@ tags: [coronectomy, third-molar, IAN, nerve-injury, dry-socket, root-migration]
 
 ## Three-line Summary
 
-SR+MA (PubMed + Cochrane; 12 studies, ≥10 cases, ≥6-month follow-up through 2014) of coronectomy vs complete extraction for impacted mandibular third molars in direct contact with the inferior alveolar canal (IAC).
+Systematic review and meta-analysis (PubMed and Cochrane, to 2014; 12 included articles, at least 10 cases and 6 months of follow-up) of coronectomy for mandibular third molars in contact with the inferior alveolar nerve (IAN).
 
-Coronectomy significantly reduced IAN sensory loss and dry socket compared with complete extraction; pain and infection rates were not significantly different between the two techniques.
+Only four comparative studies (two RCTs, two controlled trials) entered the odds ratios versus complete extraction: IAN sensory loss OR 0.11 (0.03–0.36) and dry socket OR 0.44 (0.20–0.96) favoured coronectomy; pain OR 0.87 (0.28–2.66) and infection OR 0.87 (0.41–1.84) were not significantly different.
 
-The retained root fragment migrates an average of ~2 mm coronally within 2 years but rarely requires reintervention — providing a clinically manageable outcome when IAN-contact risk is high on CBCT.
+Root fragments migrate: the abstract gives an average of 2 mm within 2 years, but individual studies in the results report about 3–4 mm at 2 years. Re-operation was not a pooled outcome, and several cases needed it.
 
 ## 세줄요약
 
-SR+MA (PubMed·코크란; 12편, ≥10증례·≥6개월 추적, 2014년까지) — 하치조신경관(Inferior Alveolar Canal, IAC)에 직접 접촉하는 매복 하악 제3대구치에서 관상절제술(Coronectomy) vs 완전 발치 비교.
+하치조신경(Inferior Alveolar Nerve, IAN)에 닿은 하악 제3대구치의 관상절제술(Coronectomy)을 다룬 체계적 문헌고찰·메타분석(PubMed·Cochrane, 2014년까지, 12편, 10례 이상·6개월 이상 추적).
 
-관상절제술은 완전 발치 대비 하치조신경(Inferior Alveolar Nerve, IAN) 감각 손실과 건조치조염(Dry Socket) 유의하게 감소; 동통과 감염은 두 기법 간 유의한 차이 없음.
+완전 발치와의 오즈비는 비교 연구 4편(RCT 2, 대조 임상시험 2)으로만 계산: 감각 소실 OR 0.11(0.03–0.36), 건성 발치와 OR 0.44(0.20–0.96)는 관상절제술이 유리. 통증 OR 0.87(0.28–2.66), 감염 OR 0.87(0.41–1.84)은 유의차 없음.
 
-잔류 치근편은 2년 내 평균 약 2mm 치관 방향 이동하나 재시술이 거의 필요 없어 임상적으로 관리 가능 — CBCT에서 IAN 접촉 위험 높을 때 유효한 대안.
+잔존 치근은 이동한다. 초록은 2년간 평균 2 mm라고 적었지만 본문 개별 연구는 2년에 약 3–4 mm. 재수술은 통합 분석한 결과가 아니며, 재수술이 필요했던 증례도 보고됐다.
 
 ## Summary
-Systematic review and meta-analysis of 12 studies evaluating 관상절제술 (coronectomy) for impacted mandibular third molars in contact with the 하치조신경관 (inferior alveolar canal, IAC). Coronectomy resulted in significantly less 하치조신경 (IAN) sensory loss and significantly fewer 건성발치창 (dry socket) compared to complete extraction. Pain and infection rates were not significantly different. Remaining root fragment migrates an average of 2 mm coronally within 2 years but rarely requires reintervention.
 
-## Key Contributions
-- Provides pooled quantitative evidence that coronectomy reduces IAN injury and dry socket
-- Documents root migration rate (2 mm/2yr) — clinically manageable in most cases
-- Strong indication: M3 in direct contact with IAN on CBCT
+Systematic review and meta-analysis (PubMed and Cochrane, to 2014; 12 included articles, at least 10 cases and 6 months of follow-up) of coronectomy for mandibular third molars in contact with the inferior alveolar nerve (IAN). Only four comparative studies (two RCTs, two controlled trials) entered the odds ratios versus complete extraction: IAN sensory loss OR 0.11 (0.03–0.36) and dry socket OR 0.44 (0.20–0.96) favoured coronectomy; pain OR 0.87 (0.28–2.66) and infection OR 0.87 (0.41–1.84) were not significantly different.
 
 ## Methodology
 - SR+MA; PubMed + Cochrane; 12 articles; ≥10 cases; ≥6 months follow-up; up to 2014
 
 ## Results
-| Outcome | Result |
-|---|---|
-| IAN sensory loss | Significantly less with coronectomy |
-| Dry socket | Significantly less with coronectomy |
-| Pain | No significant difference |
-| Infection | No significant difference |
-| Root migration | ~2 mm / 2 years |
+
+| Outcome (4 comparative studies) | OR (95% CI) | I² |
+|---|---|---|
+| IAN sensory loss | 0.11 (0.03–0.36), p<0.001 | 0% |
+| Dry socket | 0.44 (0.20–0.96), p=0.040 | 0% |
+| Pain | 0.87 (0.28–2.66), p=0.803 | 83.3% |
+| Infection | 0.87 (0.41–1.84), p=0.707 | 0% |
+
+- Root migration (not pooled, heterogeneous data): 2 mm on average within 2 years in the abstract; single studies report 2.88 mm at 1 year and about 2.9–4 mm at 2 years.
+- Re-operation: single cases reported (infection or root exposure). The low re-operation rate quoted in the discussion comes from another review.
+- Indication as worded by the authors: third molar in contact with the IAN when complete removal may cause nerve damage.
+
+## Limitations
+
+- Only four comparative studies; the authors ask for new RCTs with low risk of bias.
+- The uncontrolled case series had high levels of bias.
 
 ## Related Papers
 - [[oral-surgery/third-molar/povoa-2021-coronectomy-inferior-alveolar-nerve-sr]] — SR 2176 coronectomies, IAN 0.59%

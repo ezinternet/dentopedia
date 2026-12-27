@@ -47,4 +47,4 @@ Articaine buccal infiltration is a viable alternative to IANB for mandibular mol
 
 ## Related Papers
 - [[local-anesthesia/saatchi-2025-articaine-buccal-infiltration-mandibular-irreversible-pulpitis]] — 성인 BI vs IANB
-- [[behavioral-dentistry/dental-anxiety/jkda-2021-60-1-003]] — 소아 행동조절
+- [[behavioral-dentistry/dental-anxiety/jkda-2021-60-1-003]] — adult dental phobia management (not a paediatric behaviour paper).

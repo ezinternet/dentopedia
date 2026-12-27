@@ -19,7 +19,7 @@ tags: [endodontics, vital-pulp-therapy, regenerative-endodontics, dpc, pulpotomy
 
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 근관 의사결정을 4축(생활치수요법(Vital Pulp Therapy, VPT)·재생근관치료(Regenerative Endodontic Procedure, REP)·균열치·유치 치수치료)으로 묶은 21편 결정 사다리, 술기 깊이는 하위 카테고리로 위임.
-> - VPT 1차 재료는 Biodentine 또는 MTA, Ca(OH)₂는 대안적으로만 — Hatipoglu 2025 Bayesian NMR(21 RCT 1733명): Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂. [확인]
+> - VPT 1차 재료는 Biodentine 또는 MTA, Ca(OH)₂는 대안적으로만 — Hatipoglu 2025 Bayesian NMR(DPC만, 21 RCT 1733명): Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂. 확실성은 낮음~매우 낮음. [확인]
 > - "Ca(OH)₂가 표준 1차 약"은 오판 — ESE 2019·AAPD 2025·Hatipoglu 2025 모두 규산칼슘 시멘트(MTA·Biodentine 등) 우선(영구치; AAPD는 제품 순위 없음). 유치는 AAPD 2024가 치수절단술에서 MTA·Biodentine을 강하게 권고하나, DPC에서는 재료 간 차이가 없다고 봄.
 > - AAPD 2025(영구치 VPT 최초 가이드라인): 비가역 치수염도 case 신중 선택 시 VPT(pulpotomy) 고려 가능 — 지혈되고 치근단 병변이 없을 때.
 > - 유치: MTA pulpotomy 1차 권고(성공 약 93%, Smail-Faugeron 2018 Cochrane), Formocresol(85–92%) 대안 허용.
@@ -34,7 +34,7 @@ tags: [endodontics, vital-pulp-therapy, regenerative-endodontics, dpc, pulpotomy
 
 Synthesis decision-ladder over 21 endodontics papers on four axes — vital pulp therapy (VPT), regenerative endodontics (REP/revitalization), cracked tooth, and primary-tooth pulp therapy.
 
-First-line VPT material is Biodentine or MTA, not Ca(OH)₂ (Hatipoglu 2025 Bayesian NMR: Biodentine OR 4.41, MTA OR 3.02); for immature non-vital permanent teeth, REP is preferred over apexification because survival is similar and root development may continue (Stefanidou, Meschi SR+MA; Panda 2022 found no significant root-length difference).
+First-line VPT material is Biodentine or MTA, not Ca(OH)₂ (Hatipoglu 2025 Bayesian NMR: Biodentine OR 4.41, MTA OR 3.02 for direct pulp capping, low to very low certainty); for immature non-vital permanent teeth, REP is preferred over apexification because survival is similar and root development may continue (Stefanidou, Meschi SR+MA; Panda 2022 found no significant root-length difference).
 
 AAPD 2025 now permits VPT even for selected irreversible pulpitis; primary teeth receive MTA pulpotomy first-line (~93% success per Cochrane); and procedural depth is delegated to sub-categories (anatomy/eal/irrigation).
 
@@ -42,7 +42,7 @@ AAPD 2025 now permits VPT even for selected irreversible pulpitis; primary teeth
 
 근관 의사결정 4축(VPT·REP/revitalization·cracked tooth·유치 치수치료)을 21편으로 종합한 결정 사다리로, AAPD 2024/2025·AAE 2021·ESE 2019·Cochrane이 근간이다.
 
-1차 VPT 재료는 Biodentine 또는 MTA(Ca(OH)₂ 아님; Hatipoglu 2025 NMR: Biodentine OR 4.41, MTA OR 3.02); 미성숙 비활력 영구치는 치근 보존 우위(REP > apexification; 다수 SR+MA).
+1차 VPT 재료는 Biodentine 또는 MTA(Ca(OH)₂ 아님; Hatipoglu 2025 NMR: Biodentine OR 4.41, MTA OR 3.02, 직접치수복조, 확실성 낮음~매우 낮음); 미성숙 비활력 영구치는 치근 보존 우위(REP > apexification; 다수 SR+MA).
 
 AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA pulpotomy 1차(~93%); 술기 깊이는 anatomy·eal·irrigation 서브카테고리로 위임.
 
@@ -51,7 +51,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 본 페이지는 wiki/endodontics/ (top-level 7) + wiki/endodontics/regenerative/ (6) + wiki/endodontics/vpt/ (8) = 21 paper의 4-axis spine. Endodontics는 sub-category가 풍부 (anatomy·eal·irrigation) — 본 overview는 결정·치료 ladder 위주, 술기 깊이는 sub-category 페이지로 위임.
 
 핵심 명제 5개:
-1. **DPC·pulpotomy 1차 재료는 Biodentine 또는 MTA. Ca(OH)₂는 대안적으로만** — Hatipoglu 2025 Bayesian NMR (RCT 21편 1733명, Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂), Duncan 2019 ESE position. [확인]
+1. **DPC·pulpotomy 1차 재료는 Biodentine 또는 MTA. Ca(OH)₂는 대안적으로만** — Hatipoglu 2025 Bayesian NMR (직접치수복조 RCT 21편 1733명, Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂; 확실성 낮음~매우 낮음, pulpotomy는 다루지 않음). [확인]
 2. **AAPD 2025 — 영구치 비가역 치수염도 VPT 고려 가능. 단 case 신중 선택** — AAPD 2025 guideline (영구치 VPT 최초 가이드라인). [확인]
 3. **유치 — MTA pulpotomy 1차 권고 (24개월 MTA 94% vs formocresol 86%). Formocresol은 조건부** — AAPD 2024 유치 VPT, Smail-Faugeron 2018 Cochrane. [확인]
 4. **미성숙 비활력 영구치 — Revitalization (REP) > Apexification — 치근 발육 기대** — Stefanidou 2024 SR+MA, Meschi 2023 SR+MA. Panda 2022 SR+MA는 치근 길이 유의차 없음. [확인]
@@ -63,7 +63,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] | sr+ma (NMR, 21 RCT n=1733) | DPC 6 재료 — Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂ |
+| [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] | sr+ma (NMR, 21 RCT n=1733) | DPC 6 재료 — Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂; 확실성 낮음~매우 낮음 |
 | [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] | sr+ma | DPC/pulpotomy — MTA > Ca(OH)₂ (DPC OR 3.10, 성숙치 OR 3.34); NMA 불가로 Biodentine 순위 없음 |
 | [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] | consensus (ESE) | 치수 보존 우선. Biodentine·MTA 1차 권고. Ca(OH)₂ 대체 |
 | [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] | rct (3y, 70명) | 성인 구치 우식 DPC — MTA 생존율 우위 |

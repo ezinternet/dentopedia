@@ -20,28 +20,23 @@ tags: [peri-implantitis, peri-implant-mucositis, epidemiology, prevalence, super
 
 ## Three-line Summary
 
-SR+MA (11 studies, 15 articles, PRISMA) estimating population-level prevalence of peri-implant diseases in adults with dental implants.
+Systematic review and meta-analysis (11 studies in 15 articles, at least 100 subjects each) of the prevalence of peri-implant diseases.
 
-Weighted mean prevalence: peri-implant mucositis 43% (95% CI 32–54%) and peri-implantitis 22% (95% CI 14–30%), with extreme heterogeneity (I²=96–98%); both prevalences rise with longer implant function time.
+Weighted mean prevalence was 43% (95% CI 32–54%) for peri-implant mucositis and 22% (14–30%) for peri-implantitis, with I² of 94% and 97%. Peri-implantitis prevalence rose with function time and fell as the bone-loss threshold became stricter.
 
-Case definition choice (bone-loss threshold) strongly drives apparent peri-implantitis prevalence, underscoring the need for standardized definitions — addressed by the 2018 EFP/AAP consensus.
+All included studies used convenience samples and different case definitions. The authors ask for cautious interpretation because true prevalence may be misestimated.
 
 ## 세줄요약
 
-SR+MA (11개 연구, 15편, PRISMA) — 임플란트 보유 성인에서 임플란트 주위 질환의 인구 수준 유병률 추정.
+임플란트 주위 질환 유병률을 다룬 체계적 문헌고찰·메타분석(11개 연구, 논문 15편, 각 100명 이상).
 
-임플란트 주위 점막염 가중평균 유병률 43% (95% CI 32–54%), 임플란트 주위염 22% (95% CI 14–30%); 기능 기간이 길수록 유병률 증가; 이질성 극도로 높음 (I²=96–98%).
+가중 평균 유병률은 점막염(Peri-implant Mucositis) 43%(95% CI 32–54%), 주위염(Peri-implantitis) 22%(14–30%), I²는 94%와 97%. 주위염 유병률은 기능 기간이 길수록 높고, 골소실 기준을 엄격하게 잡을수록 낮았다.
 
-케이스 정의(골소실 기준값)에 따라 유병률이 크게 달라지므로 표준화된 진단 기준 적용이 필수임.
+포함 연구는 모두 편의 표본이고 증례 정의가 제각각이다. 저자들은 실제 유병률과 다를 수 있으니 조심해서 해석하라고 했다.
 
 ## Summary
-Systematic review and meta-analysis of 11 studies (15 articles) estimating population-level prevalence of peri-implant diseases. Weighted mean prevalence: peri-implant mucositis 43% (CI 32–54%), peri-implantitis 22% (CI 14–30%). Both estimates show extreme heterogeneity (I²=96–98%) attributed to inconsistent case definitions. Meta-regression confirms longer function time and higher bone-loss threshold both predict higher apparent peri-implantitis prevalence.
 
-## Key Contributions
-- Established benchmark prevalence figures: ~43% mucositis, ~22% peri-implantitis
-- Quantified effect of case definition choice on reported prevalence
-- Demonstrated prevalence of peri-implantitis increases with implant function time
-- Called for standardised case definitions — addressed by Berglundh 2018 consensus
+Systematic review and meta-analysis (11 studies in 15 articles, at least 100 subjects each) of the prevalence of peri-implant diseases. Weighted mean prevalence was 43% (95% CI 32–54%) for peri-implant mucositis and 22% (14–30%) for peri-implantitis, with I² of 94% and 97%. Peri-implantitis prevalence rose with function time and fell as the bone-loss threshold became stricter.
 
 ## Methodology
 - PRISMA-compliant SR; search March 2014 (MEDLINE, EMBASE, Cochrane)
@@ -50,13 +45,18 @@ Systematic review and meta-analysis of 11 studies (15 articles) estimating popul
 - Meta-regression: function time and bone-loss threshold as moderators
 
 ## Results
-| Outcome | Range across studies | Weighted mean (95% CI) | I² |
-|---------|---------------------|----------------------|-----|
-| Peri-implant mucositis | 19–65% | 43% (32–54%) | 96% |
-| Peri-implantitis | 1–47% | 22% (14–30%) | 98% |
 
-- Peri-implantitis prevalence increases with function time
-- Higher bone loss threshold used in definition → lower apparent prevalence
+| Outcome | Range | Weighted mean (95% CI) | I² |
+|---|---|---|---|
+| Peri-implant mucositis | 19–65% | 43% (32–54%) | 94% |
+| Peri-implantitis | 1–47% | 22% (14–30%) | 97% |
+
+- Meta-regression, peri-implantitis only: higher prevalence with longer function time; lower prevalence with a higher bone-loss threshold.
+
+## Limitations
+
+- Convenience samples in all studies; risk of misestimating true prevalence.
+- Heterogeneous case definitions, follow-up times and patient selection.
 
 ## Related Papers
 - [[implants/peri-implantitis/berglundh-2018-peri-implant-diseases-conditions-consensus]] — standardised case definitions in response to this review's findings

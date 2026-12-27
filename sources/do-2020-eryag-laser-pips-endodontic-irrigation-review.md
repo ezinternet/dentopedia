@@ -11,49 +11,46 @@ source_collection: external
 
 ## Three-line Summary
 
-Literature review (59 studies, PubMed-based) of Er:YAG laser-activated irrigation (LAI) and photon-induced photoacoustic streaming (PIPS) as endodontic irrigation activation methods, comparing bacterial reduction, smear layer removal, debris removal, and irrigant penetration against syringe irrigation, passive ultrasonic irrigation (PUI), and sonic activation (EndoActivator).
+Systematic literature review (PRISMA; 59 in-vitro or ex-vivo PubMed studies) of Er:YAG laser-activated irrigation (LAI) and photon-induced photoacoustic streaming (PIPS).
 
-Er:YAG LAI/PIPS outperformed other activation methods in 33/59 studies; PIPS uses sub-ablative energy (20 mJ, 15 Hz, 50 µs ultra-short pulses) generating cavitation and photoacoustic shockwaves; strongest evidence was for smear layer removal and debris reduction; antimicrobial efficacy was promising but highly heterogeneous.
+Laser activation was superior in 33 of 59 studies overall. By outcome it was better in 7 of 17 studies for smear layer, 4 of 11 for debris and 11 of 18 for disinfection. Results agreed only on removal of canal medication and sealer.
 
-No in vivo clinical studies were identified — all evidence came from in vitro/ex vivo models; large variability in laser parameters, bacterial incubation protocols, and irrigation sequences limits generalizability and prevents definitive clinical recommendations.
+Three of five studies found more apical extrusion with PIPS or LAI than with other methods. No in-vivo study was found, and most studies had medium or high risk of bias.
 
 ## 세줄요약
 
-문헌 검토(59편, PubMed) — Er:YAG 레이저 활성 관개(Laser Activated Irrigation, LAI)와 광유도 광음향 스트리밍(Photon-Induced Photoacoustic Streaming, PIPS)을 세균 감소·도말층(smear layer) 제거·이물 제거·세정액 침투 측면에서 주사기 관개·수동 초음파(PUI)·소닉 활성(EndoActivator)과 비교.
+Er:YAG 레이저 활성 세척(Laser Activated Irrigation, LAI)과 광유도 광음향 스트리밍(Photon-Induced Photoacoustic Streaming, PIPS)을 다룬 체계적 문헌고찰(PRISMA, 시험관·체외 연구 59편).
 
-59편 중 33편에서 Er:YAG LAI/PIPS가 다른 방법보다 우월; PIPS는 저조사 에너지(20 mJ, 15 Hz, 50 µs 초단 펄스)로 공동화(cavitation)·광음향 충격파 발생; 도말층 제거·이물 감소에 가장 강한 근거; 항균 효과는 유망하나 이질성 큼.
+전체 59편 중 33편에서 레이저가 우수. 결과별로는 도말층(Smear Layer) 17편 중 7편, 잔사 11편 중 4편, 소독 18편 중 11편. 결과가 일치한 것은 근관 내 약제와 실러 제거뿐이다.
 
-임상(in vivo) 연구 없음 — 모든 근거가 체외(in vitro/ex vivo); 레이저 매개변수·세균 배양 프로토콜·관개 순서의 큰 변동성이 일반화를 제한하며 확정적 임상 권고 불가.
+5편 중 3편에서 PIPS·LAI의 치근단 밖 밀려나감(Extrusion)이 다른 방법보다 많았다. 생체 내 연구는 없고 대부분 비뚤림 위험이 중간 이상이다.
 
 ## 1. Document Information
 - **Journal**: Journal of Lasers in Medical Sciences 2020;11(3):316–331
 - **DOI**: 10.34172/jlms.2020.53
 - **Institution**: CHU Nantes / University of Nantes, France
 
-## 2. Key Contributions
-- First comprehensive literature review of Er:YAG 레이저 활성 관개 (Laser Activated Irrigation, LAI) and 광유도 광음향 스트리밍 (Photon-Induced Photoacoustic Streaming, PIPS) for endodontic irrigation
-- PIPS parameters: sub-ablative energy (20 mJ, 15 Hz), ultra-short pulses (50 µs)
-- 33 of 59 studies showed Er:YAG LAI/PIPS superior to other methods
-- No in vivo studies identified
-
 ## 3. Methodology and Architecture
-- Literature review via PubMed keyword search
-- 59 articles selected by inclusion/exclusion criteria
-- Outcomes: bacterial reduction, smear layer removal, debris removal, irrigant penetration
-- Comparison methods: syringe irrigation, ultrasonic passive irrigation (PUI), sonic activation (EndoActivator)
+
+PubMed; PRISMA protocol, PICO question, two independent reviewers, risk-of-bias assessment; descriptive synthesis.
 
 ## 4. Key Results and Benchmarks
-- Er:YAG LAI/PIPS creates cavitation + shockwaves via photoacoustic/photomechanical effects
-- Superior in 33/59 articles vs other activation methods
-- Strong evidence for smear layer removal and debris reduction
-- Antimicrobial efficacy: promising but study heterogeneity is large
-- No clinical (in vivo) studies available to confirm bench results
+
+| Outcome | Studies in which LAI/PIPS was better |
+|---|---|
+| Smear layer removal | 7 of 17 |
+| Debris removal | 4 of 11 |
+| Canal disinfection | 11 of 18 |
+| All topics | 33 of 59 |
+
+- Consensus only for removal of canal medication and sealer.
+- Extrusion: more than most other methods in 3 of 5 studies.
+- Risk of bias in the text: 4 low, 45 medium, 10 high. Table 1 rates most studies high.
 
 ## 5. Limitations and Future Work
-- No in vivo studies: all evidence from in vitro / ex vivo models
-- Large variability: bacterial incubation time, laser parameters, irrigation protocols, irrigants used
-- Lack of standardized protocols
-- Future: need for standardized protocols and in vivo RCTs
+
+- No in-vivo studies.
+- Highly variable protocols; the authors say this makes the results less significant.
 
 ## 6. Related Work
 - Complements PUI/sonic irrigation literature (ANP, EndoActivator studies)

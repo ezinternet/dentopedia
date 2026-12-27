@@ -14,33 +14,42 @@ tags: []
 ---
 
 ## Three-line Summary
-Three-arm RCT (BMC Oral Health 2023) comparing jumping-gap fillers — PRF vs xenograft vs alloplastic bone substitute — at immediate implant placement in the anterior maxilla.
 
-No statistically significant difference was found between the three groups on buccal bone-change endpoints at follow-up; PRF showed outcomes comparable to bone substitutes.
+Three-arm randomized trial (36 maxillary anterior and premolar implants, 12 per group) comparing platelet-rich fibrin (PRF), xenograft and β-tricalcium phosphate as gap filler at immediate placement, followed for 18 months.
 
-Clinical implication: PRF is a viable low-cost, donor-site-free alternative to xenograft or alloplastic materials for jumping-gap management in immediate implant placement; long-term data beyond this study remain limited.
+PRF gave significantly more buccal bone loss: 1.53 mm vs 0.76 (xenograft) and 0.80 (alloplast) at 18 months (p < 0.001), and more loss of buccal bone thickness (1.56 vs 0.65 and 0.69 mm). ISQ, pocket depth and palatal bone loss did not differ.
+
+The authors say PRF can be used as gap filler, but the bone grafts gave superior results for buccal bone.
 
 ## 세줄요약
-3군 무작위대조시험 (BMC Oral Health 2023) — 상악 전치부 즉시식립 시 잔여갭(jumping gap) 충전재 비교: PRF vs 이종골 vs 동종합성골.
 
-세 군 모두 추적 시 협측골 변화 지표에서 통계적 유의차 없음 — PRF가 이종골과 동등한 결과.
+상악 전치·소구치 즉시 식립 36개(군당 12개)에서 간극 충전재로 혈소판 풍부 섬유소(Platelet-Rich Fibrin, PRF), 이종골, β-TCP를 비교한 3군 무작위 시험, 18개월 추적.
 
-임상 적용: PRF는 즉시식립 갭 관리에서 이차 채취 부위 없이 사용 가능한 비용 효율적 대안으로 비열등하나 장기 데이터는 부족.
+PRF군의 협측 골소실이 유의하게 컸다: 18개월 1.53 mm 대 이종골 0.76, 합성골 0.80(p < 0.001). 협측 골 두께 감소도 1.56 대 0.65·0.69 mm. ISQ, 탐침 깊이, 구개측 골소실은 차이가 없었다.
+
+저자들은 PRF를 충전재로 쓸 수는 있지만 협측 골에서는 골이식재가 더 낫다고 결론.
 
 ## Summary
-RCT comparing three jumping-gap fillers (PRF vs xenograft vs alloplastic) at immediate implant placement. All three yielded comparable clinical outcomes; PRF emerges as a low-cost autologous alternative without donor-site morbidity.
 
-## Key Contributions
-Direct head-to-head RCT data supporting PRF as a viable alternative to xenograft/alloplastic for jumping-gap management.
+Randomized comparison of three jumping-gap fillers at immediate implant placement. Bone graft materials preserved buccal bone better than PRF.
 
 ## Methodology
-Three-arm RCT. Standardized immediate implant placement, jumping gap filled per assignment, follow-up imaging for buccal bone changes and clinical implant outcomes.
+
+Three arms of 12 implants (sample size calculated as 10 plus 2 for attrition). Maxillary incisors, canines and first premolars. CBCT, ISQ and probing at baseline, 6 and 18 months.
 
 ## Results
-No statistically significant difference between the three groups on primary bone-change endpoints at follow-up. PRF arm showed comparable outcomes to bone substitutes.
+
+| | PRF | Xenograft | β-TCP | p |
+|---|---|---|---|---|
+| Buccal bone loss, 6 months (mm) | 0.79 | 0.41 | 0.43 | <0.001 |
+| Buccal bone loss, 18 months (mm) | 1.53 | 0.76 | 0.80 | <0.001 |
+| Buccal thickness change, 18 months (mm) | 1.56 | 0.65 | 0.69 | <0.001 |
+| Palatal bone loss, 18 months (mm) | 0.72 | 0.78 | 0.80 | 0.636 |
+| ISQ, 18 months | 73.5 | 73.9 | 74.9 | 0.216 |
 
 ## Limitations
-Short-term follow-up. Site-specific (anterior maxilla) generalization to molar sockets unclear.
+
+- Twelve implants per group; anterior and premolar maxilla only, so molar sockets are not covered.
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/qian-2023-iip-buccal-bone-dehiscence-anterior-maxilla]]

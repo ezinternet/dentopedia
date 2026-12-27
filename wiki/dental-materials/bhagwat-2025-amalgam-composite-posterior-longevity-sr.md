@@ -6,7 +6,7 @@ date: 2025-07-01
 doi: 10.7759/cureus.88836
 source: bhagwat-2025-amalgam-composite-posterior-longevity-sr.md
 category: [dental-materials]
-evidence_level: sr
+evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/bhagwat-2025-amalgam-composite-posterior-longevity-sr.pdf
 pdf_filename: bhagwat-2025-amalgam-composite-posterior-longevity-sr.pdf
 source_collection: external
@@ -15,45 +15,47 @@ tags: [amalgam, composite-resin, longevity, survival, posterior-teeth, secondary
 
 ## Three-line Summary
 
-Systematic review without meta-analysis (Cureus 2025; PubMed, Cochrane, Google Scholar, 1990–2024; CASP quality assessment; clinical trials + observational studies; ≥12 months; permanent posterior teeth) comparing longevity of amalgam versus composite resin restorations.
+Systematic review with meta-analysis (8 studies: 2 randomized, 2 prospective, 3 retrospective, 1 cross-sectional; databases to March 2025) comparing amalgam and composite restorations in permanent posterior teeth.
 
-Amalgam median survival exceeds 16 years versus composite ~11 years historically, though post-2015 composite studies show a narrowing gap as materials and bonding techniques have improved; secondary caries and marginal discoloration are primary composite failure modes, while fracture dominates amalgam failures.
+Pooled differences were not significant: secondary caries RR 0.89 (0.62–1.27), restoration fracture 0.01 (−0.02 to 0.05), tooth fracture 0.03 (0.00–0.06), aesthetics 0.05 (−0.24 to 0.34). Longevity results were mixed: one study of extensive restorations gave median survival >16 years (amalgam) vs 11 years (composite), while others found similar or better survival with composite.
 
-High caries-risk patients show significantly higher composite failure rates; single-surface restorations have comparable survival between materials — patient risk stratification is essential for material selection.
+Risk of bias was moderate to high. No caries-risk or single-surface subgroup was analysed.
 
 ## 세줄요약
 
-체계적 문헌고찰, 메타분석 미시행(Cureus 2025; PubMed·Cochrane·Google Scholar, 1990–2024; CASP 질 평가; 임상시험+관찰연구; 추적 ≥12개월; 영구 구치부): 아말감 vs 복합레진 수명 비교.
+메타분석을 포함한 체계적 문헌고찰(8편: 무작위 2, 전향 2, 후향 3, 단면 1; 2025년 3월까지 검색): 영구 구치부 아말감과 복합레진 비교.
 
-아말감 중앙 생존기간 >16년 vs 복합레진 ~11년(역사적 문헌 기준); 2015년 이후 연구에서 재료·접착 기술 발전으로 격차 축소 중; 복합레진 주요 실패: 이차우식(Secondary Caries)·변연 변색, 아말감: 파절.
+통합 결과는 모두 유의차 없음: 이차우식 RR 0.89(0.62–1.27), 수복물 파절 0.01(−0.02~0.05), 치아 파절 0.03(0.00–0.06), 심미 0.05(−0.24~0.34). 수명 결과는 엇갈림: 광범위 수복 연구 1편은 중앙 생존 아말감 16년 초과 대 레진 11년, 다른 연구들은 비슷하거나 레진이 더 나음.
 
-고우식위험군(High Caries-risk) 환자에서 복합레진 실패율 유의하게 높음; 단면(Single-surface) 수복은 두 재료 생존율 동등 — 재료 선택 시 환자 위험도 분류 필수.
+비뚤림 위험은 중등도에서 높음. 우식 위험군이나 단일면 수복 하위분석은 없다.
 
 ## Summary
-Systematic review without meta-analysis comparing longevity of amalgam and composite resin restorations in permanent posterior teeth. Databases: PubMed, Cochrane, Google Scholar (1990–2024). Inclusion: clinical trials and observational studies with ≥12 months follow-up; posterior permanent teeth; both materials compared. Quality assessment by CASP. No meta-analysis performed due to study heterogeneity.
 
-Amalgam demonstrates median survival time >16 years vs composite ~11 years in historical literature. Recent studies (post-2015) show a narrowing gap as composite technique and materials have improved. Secondary caries and marginal discoloration are primary failure modes for composite; fracture is primary for amalgam. High caries-risk patients show significantly higher composite failure risk.
-
-## Key Contributions
-- Amalgam median survival >16 years; composite ~11 years historically — amalgam still has longevity advantage in aggregate
-- Post-2015 composite data shows improvement; narrowing of the gap with better bonding and materials
-- High caries-risk patients: composite significantly worse — patient risk stratification is essential in material selection
-- Single-surface restorations: survival rates comparable between materials
+Systematic review and meta-analysis of eight studies (2003–2023) comparing amalgam and composite in permanent posterior teeth with at least 12 months of follow-up. Pooled outcomes did not differ significantly and longevity results were mixed.
 
 ## Methodology
-- **Databases**: PubMed, Cochrane, Google Scholar (1990–2024)
-- **Inclusion**: Clinical trials + observational studies; ≥12 months follow-up; permanent posterior teeth; both materials
-- **Quality**: CASP; no meta-analysis due to heterogeneity
-- **Study type**: Qualitative systematic review
+
+PubMed, Scopus, Web of Science, EBSCOhost, ScienceDirect and Google Scholar, inception to March 2025 (the appendix gives 30 March 2024 as the last search); English only. Quality: Newcastle-Ottawa Scale and RoB 2.
 
 ## Results
 
-| Material | Median Survival | Primary Failure Mode |
+| Pooled outcome | Estimate (95% CI) | Significant |
 |---|---|---|
-| Amalgam | >16 years | Fracture |
-| Composite | ~11 years (improving post-2015) | Secondary caries, marginal discoloration |
-| High caries-risk patients | Composite significantly worse | — |
-| Single-surface | Comparable | — |
+| Secondary caries | RR 0.89 (0.62–1.27) | No |
+| Restoration fracture | 0.01 (−0.02 to 0.05) | No |
+| Tooth fracture | 0.03 (0.00 to 0.06) | No |
+| Aesthetics | 0.05 (−0.24 to 0.34) | No |
+
+Survival in single studies:
+- Nieuwenhuysen 2003 (extensive restorations): median >16 years amalgam vs 11 years composite.
+- Opdam 2007: 10-year survival 79.2% amalgam vs 82.2% composite. Opdam 2010: composite better at 12 years.
+- Santos: 76.8% vs 78%, not significant. McCracken 2013: failure about 6% for both.
+
+## Limitations
+
+- Moderate to high risk of bias; eight studies, English only.
+- Mixed designs, restoration sizes and composite generations.
+- No subgroup by caries risk or number of surfaces.
 
 ## Related Papers
 - [[dental-materials/tobias-2024-amalgam-composite-survival-big-data]] — big-data retrospective; opposite direction, composite failed less than amalgam (11.87% vs 17.38%)

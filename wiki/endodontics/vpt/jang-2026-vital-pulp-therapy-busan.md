@@ -84,4 +84,4 @@ This 69-slide clinical lecture, presented in Busan on April 12, 2026, outlines a
 - [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] — AAPD 2025 guideline: international consensus on VPT in permanent teeth
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — CBCT confirmation of tertiary dentin after bioceramic capping
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — MTA vs Ca(OH)₂ RCT; supports bioceramic material choice
-- [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] — NMR-based RCT on direct pulp capping outcomes
+- [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] — network meta-regression of 21 RCTs on direct pulp capping materials

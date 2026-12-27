@@ -79,9 +79,9 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[dental-materials/ceramic/blatz-2018-resin-bonding-high-strength-ceramics-review]] | narrative-review | APC concept 원전. Air-abrade · Prime · Cement |
+| [[dental-materials/ceramic/blatz-2018-resin-bonding-high-strength-ceramics-review]] | narrative-review | 지르코니아: 공기분사 + MDP 계열 프라이머/시멘트. 실란 단독은 결합하지 않음 |
 | [[dental-materials/zirconia/silva-2022-zirconia-saliva-cleaning-sr-ma]] | sr+ma (11편) | 타액 오염 후 — sandblasting > Ivoclean > 물/알코올/인산 |
-| [[dental-materials/zirconia/genc-2025-cleaning-protocols-zirconia-bond-strength]] | in-vitro (n=105) | Sandblasting+Ivoclean 9.3 MPa, IPA 3.04 MPa, 물 단독 최저 |
+| [[dental-materials/zirconia/genc-2025-cleaning-protocols-zirconia-bond-strength]] | in-vitro (n=105) | Sandblasting+Ivoclean 9.3 MPa, IPA 3.04·물/공기 4.15 MPa는 대조군(3.65)과 유의차 없음 |
 | [[dental-materials/zirconia/al-akhali-2025-zirconia-cleaning-bonding-duration]] | in-vitro (150d, 37,500 thermocycle) | Ivoclean·알코올 장기 내구성 우수. **Katana Cleaner 금기** |
 | [[dental-materials/zirconia/awad-2022-mdp-cleaner-contaminated-zirconia]] | in-vitro | MDP 함유 세정제 (Clearfil Ceramic Primer Plus) 이중기능 — 세정 + primer |
 | [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] | in-vitro | 큐빅 지르코니아 접착법 4종 모두 열순환 후 유의 감소; Signum만 유의하게 높음 |
@@ -90,7 +90,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 
 **임상 ladder (chairside SOP)**:
 1. 시적 전: 인레이 내면 sandblasting 50µm Al₂O₃, 1-2 bar.
-2. 시적 후 타액 오염 시: 즉시 air-water spray → Ivoclean 20s → 세척 → 건조. 인산 부식·IPA 단독 금기. [확인]
+2. 시적 후 타액 오염 시: 즉시 air-water spray → Ivoclean 20s → 세척 → 건조. 인산 부식은 피하고 IPA 단독으로 끝내지 않는다(IPA는 결합 회복 효과 없음, Genc 2025). [확인]
 3. Primer: Clearfil Ceramic Primer Plus 또는 Monobond Plus 1회 도포 20s. 추가 도포 무효.
 4. 시멘트:
    - 단관·인레이 → Panavia V5 (MDP 함유) + 본 brand primer.
@@ -130,7 +130,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 
 **오판 패턴**: "지르코니아는 강해서 두께 무관" — 재료별 제조사 최소 두께 확인 필요.
 
-**보강 근거 — 대합치 법랑질 마모.** Monolithic 지르코니아 단관의 임상 trade-off 중 하나는 대합치 마모다. 핵심 결론은 일관된다 — **잘 폴리싱된 지르코니아가 글레이즈된 것보다 대합치 마모가 적고**, 장석질 도재보다도 유리하다([[dental-materials/zirconia/janyavula-2013-wear-polished-glazed-zirconia-enamel]], [[dental-materials/zirconia/lawson-2014-wear-enamel-zirconia-lithium-disilicate]], [[dental-materials/zirconia/park-2014-antagonist-wear-cad-cam-zirconia-enamel]], [[dental-materials/zirconia/stawarczyk-2013-two-body-wear-monolithic-veneered-zirconia]], [[dental-materials/zirconia/alfrisany-2019-occlusal-adjustments-zirconia-enamel-wear]], [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]], [[dental-materials/zirconia/miyazaki-2013-current-status-zirconia-restoration-review]]). 인레이/엔도크라운 형태에서도 같은 폴리싱-우선 원칙이 적용된다([[inlay/behera-2021-lithium-disilicate-vs-zirconia-inlays-1year]], [[inlay/bomicke-2025-3ytzp-inlay-enamel-wear-5year]], [[dental-materials/zirconia/badawy-2025-enamel-wear-zirconia-endocrowns-2year]]). 신소재로 3D 프린팅 하이브리드 + 플라즈마 본딩이 등장하고 있다([[dental-materials/el-shazly-2026-3d-printed-hybrid-plasma-bonding]]). → **임상 함의**: 교합 조정 후 반드시 재폴리싱(글레이즈 재도포보다 우선). [확인]
+**보강 근거 — 대합치 법랑질 마모.** Monolithic 지르코니아 단관의 임상 trade-off 중 하나는 대합치 마모다. 핵심 결론은 일관된다 — **잘 폴리싱된 지르코니아가 글레이즈된 것보다 대합치 마모가 적고**, 장석질 도재보다도 유리하다([[dental-materials/zirconia/janyavula-2013-wear-polished-glazed-zirconia-enamel]], [[dental-materials/zirconia/lawson-2014-wear-enamel-zirconia-lithium-disilicate]], [[dental-materials/zirconia/park-2014-antagonist-wear-cad-cam-zirconia-enamel]], [[dental-materials/zirconia/stawarczyk-2013-two-body-wear-monolithic-veneered-zirconia]], [[dental-materials/zirconia/alfrisany-2019-occlusal-adjustments-zirconia-enamel-wear]], [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]], [[dental-materials/zirconia/miyazaki-2013-current-status-zirconia-restoration-review]]). 연마한 3Y-TZP 접착성 고정성 보철도 5년 대합 법랑질 마모가 77 μm로 법랑질끼리의 54 μm보다 많았다([[inlay/bomicke-2025-3ytzp-inlay-enamel-wear-5year]], 6명). 엔도크라운 자료는 [[dental-materials/zirconia/badawy-2025-enamel-wear-zirconia-endocrowns-2year]], 인레이 1년 RCT는 마모를 재지 않았다([[inlay/behera-2021-lithium-disilicate-vs-zirconia-inlays-1year]]). 신소재인 3D 프린팅 하이브리드의 플라즈마 병용 접착은 시험관 자료뿐이다([[dental-materials/el-shazly-2026-3d-printed-hybrid-plasma-bonding]]). → **임상 함의**: 교합 조정 후 반드시 재폴리싱(글레이즈 재도포보다 우선). [확인]
 
 ### 축 3 — 아말감 vs 복합레진 후방부 수복
 

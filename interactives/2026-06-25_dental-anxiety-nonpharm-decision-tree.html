@@ -100,7 +100,7 @@ source_wiki:
   <div id="crumb" class="crumb"></div>
   <div id="app"></div>
   <div class="foot" id="foot">
-    골격: jkda-2021(성인 phobia 단계 ladder — 유일한 명시적 중증도 단계) · 소아 비약물: pediatric-2026, barros-padilha-2023, alhomoud-2023 ·
+    중증도 3단계 구분은 이 도구의 구분(jkda-2021은 중증도 범주로 치료를 정하는 방식은 거의 불가능하다고 봄) · 불안 정도에 맞춘 치료 원칙: appukuttan-2016 · 성인 진정·전신마취 고려 기준: jkda-2021 · 소아 비약물: pediatric-2026, barros-padilha-2023, alhomoud-2023 ·
     성인 CBT/hypnosis: cernega-2022 · 성인 VR RCT: ghobadi-2024 · 스크리닝: pandey-2025.<br>
     <span style="color:var(--gold)">⬤ inference</span> 배지 = 보유 논문에 직접 근거가 없는(추론) 분기. <span style="color:var(--ok)">⬤ evidence</span> = 논문 직접 근거.
   </div>
@@ -127,7 +127,7 @@ var LEAF = {
   'adult_mild': {
     title:'성인 · 경증',
     recs:[
-      { t:'의사소통 + 환경 개선 (음악·동행)', ev:'jkda-2021 ladder 1단계: 경증 → 의사소통·환경 개선; 시술 전 의사소통이 핵심', stem:'jkda-2021', badge:'ev' },
+      { t:'의사소통 + 환경 개선 (음악·동행)', ev:'jkda-2021: 시술 전 의사소통과 쉬운 술식부터 시작하는 단계적 노출을 먼저 권함', stem:'jkda-2021', badge:'ev' },
       { t:'CBT (인지행동치료)', ev:'성인 SR+MA에서 모든 기법 중 가장 강력·일관된 근거(1회기 포함)', stem:'cernega-2022', badge:'ev' },
       { t:'VR distraction (시술 중)', ev:'성인 RCT(임플란트수술): MDAS −4.548, STAI-S −3.452, NRS −1.712 (p<0.001); discrete-trigger 불안에 최적', stem:'ghobadi-2024', badge:'ev' }
     ],
@@ -140,14 +140,14 @@ var LEAF = {
       { t:'VR distraction (절차 중)', ev:'성인 RCT: 통증·불안 유의 감소, 90.4%가 재사용 희망. ※ 비통증 시술엔 효과 근거 약함', stem:'ghobadi-2024', badge:'ev' },
       { t:'Hypnosis / audiotape self-hypnosis', ev:'SR+MA: 유망하나 매우 이질적(−4.30~6.20); audiotape가 GDP 실용적(10편 중 7편 유의)', stem:'cernega-2022', badge:'ev' }
     ],
-    esc:'jkda-2021 ladder 2단계: 중등도 → conscious sedation (N2O, oral midazolam) 고려 — 비약물이 불충분하면 진정으로 escalation. 시술 전 충분한 협의 강조.'
+    esc:'jkda-2021: 외래 진료를 강하게 거부하거나, 외래 시도가 실패했거나, 이상적 진료가 불가능하다고 판단되면 의식하 진정 고려(흡입, 경구 diazepam 등 benzodiazepine·hydroxyzine, 근주·정주 midazolam). 감시 장비·금식·보호자, 정주 시 flumazenil 준비 필수.'
   },
   'adult_sev': {
     title:'성인 · 중증 · 공포증',
     recs:[
       { t:'CBT — dental phobia 치료선택', ev:'SR+MA: 한 연구는 CBT를 dental phobia의 treatment of choice로 명명', stem:'cernega-2022', badge:'ev' }
     ],
-    esc:'jkda-2021 ladder 3단계: 중증 phobia → IV sedation 또는 전신마취(GA), 필요시 전원(referral). 비약물 단독으로는 대개 불충분 — 사전 충분한 협의 필수.'
+    esc:'jkda-2021: 진정으로도 치료할 수 없으면 전신마취(GA) 고려. 사전 검사와 마취과 전문의가 필요하고 한 번에 모든 치료를 끝내지 못할 수 있음. 시행 여건이 없으면 전원.'
   },
   // ===== CHILD =====
   'child_mild': {
@@ -166,7 +166,7 @@ var LEAF = {
       { t:'몰입형 3D VR distraction', ev:'SR 22 RCT(n=2,558, ~5–12세): 불안·통증 감소, 타액 코르티솔↓(p<0.001). 경계: 비통증 시술엔 무효, IANB에선 tablet ≥ VR', stem:'barros-padilha-2023', badge:'ev' },
       { t:'TSD · modeling · AV distraction 병용', ev:'기본 행동관리 지속 적용', stem:'pediatric-2026', badge:'ev' }
     ],
-    esc:'소아 중증도→진정 단계 매핑은 보유 논문에 없음(추론). jkda-2021 ladder는 성인/phobia 기준 — 소아 진정/GA 결정은 별도 소아 진정 가이드라인 참조.',
+    esc:'소아 중증도→진정 단계 매핑은 보유 논문에 없음(추론). jkda-2021은 성인 공포증 기준 — 소아 진정/GA 결정은 별도 소아 진정 가이드라인 참조.',
     escInf:true
   },
   'child_sev': {
@@ -174,7 +174,7 @@ var LEAF = {
     recs:[
       { t:'기본 비약물(TSD·modeling·VR) 시도 + 행동관리 강화', ev:'pediatric-2026 비약물 카탈로그; 단 중증 소아 전용 근거는 본 페이지들에 제한적', stem:'pediatric-2026', badge:'ev' }
     ],
-    esc:'⚠️ 소아 중증 → 진정/전신마취 escalation은 보유 논문이 직접 다루지 않음(추론). 소아 진정·행동관리 전문 가이드라인/전문의 의뢰로 결정할 것. (참고: 성인 jkda-2021은 중증 phobia에 IV sedation/GA)',
+    esc:'⚠️ 소아 중증 → 진정/전신마취 escalation은 보유 논문이 직접 다루지 않음(추론). 소아 진정·행동관리 전문 가이드라인/전문의 의뢰로 결정할 것. (참고: 성인 jkda-2021은 진정으로도 치료가 안 될 때 GA)',
     escInf:true
   }
 };
@@ -193,7 +193,7 @@ function render() {
   // Step 1: age
   if (!state.age) {
     app.innerHTML = '<div class="panel"><div class="q">① 환자 연령대는?</div><div class="opts">' +
-      '<button class="opt" onclick="pick(\'age\',\'adult\')"><b>🧑 성인</b><small>성인 근거: jkda-2021 ladder · CBT/hypnosis · VR RCT</small></button>' +
+      '<button class="opt" onclick="pick(\'age\',\'adult\')"><b>🧑 성인</b><small>성인 근거: jkda-2021 · CBT/hypnosis · VR RCT</small></button>' +
       '<button class="opt" onclick="pick(\'age\',\'child\')"><b>🧒 소아</b><small>소아 근거: TSD·modeling·AV·VR (pediatric-2026, barros-padilha-2023)</small></button>' +
       '</div></div>';
     return;
@@ -203,7 +203,7 @@ function render() {
     var opts = reqAdultSeverity().map(function(s){
       return '<button class="opt" onclick="pick(\'sev\',\''+s.key+'\')"><b>'+s.label+'</b><small>'+s.desc+'</small></button>';
     }).join('');
-    var inf = (state.age==='child') ? '<div class="note">※ 중증도 단계 구분은 jkda-2021(성인 phobia 기준)에서 가져온 것으로, 소아 중증도→처치 매핑은 추론입니다. <span class="badge inf">inference</span></div>' : '';
+    var inf = '<div class="note">※ 경증·중등도·중증 구분은 이 도구가 정한 것이며 논문의 기준이 아닙니다' + (state.age==='child' ? '. 소아 중증도→처치 매핑도 추론입니다.' : '.') + ' <span class="badge inf">inference</span></div>';
     app.innerHTML = '<button class="back" onclick="back(\'age\')">← 연령 다시 선택</button>' +
       '<div class="panel"><div class="q">② 불안 중증도는?</div>' +
       '<div class="note">'+ASSESS[state.age]+'</div><div class="opts" style="margin-top:12px">'+opts+'</div>'+inf+'</div>';
