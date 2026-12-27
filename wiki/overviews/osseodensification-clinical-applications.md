@@ -143,7 +143,7 @@ Osseodensification (OD) uses a multi-flute bur that burnishes bone in counter-cl
 
 ## 2. Outcome Matrix — Fontes Pereira 2023 spine
 
-Compared with conventional drilling, OD consistently raises insertion torque (confirmed in human, cadaver, animal, and bench studies), but the ISQ benefit is inconsistent in humans and may be a secondary-stability effect, and marginal bone loss and survival do not differ. Full synthesis: [[overviews/osseodensification-mechanism-outcomes-limits-overview]].
+Compared with conventional drilling, OD consistently raises insertion torque (confirmed in human, cadaver, animal, and bench studies), but the ISQ benefit is inconsistent in humans and may be a secondary-stability effect, and marginal bone loss does not differ in the short-term pooled data. The spine SR gives no pooled survival result, so equal survival is not established. Full synthesis: [[overviews/osseodensification-mechanism-outcomes-limits-overview]].
 
 ## 3. 4개 적용 시나리오 — hub-and-spoke
 
@@ -171,7 +171,7 @@ The four application scenarios are summarized here; the full evidence for each i
 
 ## 5. Spine SR의 한계 — living document 갱신 포인트
 
-The spine SR (Fontes Pereira 2023) has low-to-moderate evidence quality, few RCTs, and short follow-up, and this overview is a living document updated as new SR+MAs and RCTs arrive; the dated update log is kept in the sub-overview. Full synthesis: [[overviews/osseodensification-mechanism-outcomes-limits-overview]].
+The spine SR (Fontes Pereira 2023) rated its included studies as high quality in 5, medium in 5 and low in 7, and this overview is a living document updated as new SR+MAs and RCTs arrive; the dated update log is kept in the sub-overview. Full synthesis: [[overviews/osseodensification-mechanism-outcomes-limits-overview]].
 
 ## 6. 원장 메모 체크리스트
 
@@ -181,7 +181,7 @@ The spine SR (Fontes Pereira 2023) has low-to-moderate evidence quality, few RCT
 - **좁은 ridge spoke는 2026-07-17 개통** (López-Valverde 2025 SR+MA) — 단 결론이 "OD 우선"이 아니다: 골밀도 이득은 2편뿐이고 확장량·ISQ는 출판편향 고위험이며, 인용된 Rizk 2024는 GBR·crestal split이 가능하면 그쪽을 먼저 권한다. 좁은 능선 술식 선택은 [[overviews/ridge-split-expansion-technique-selection-overview]]에서 결정
 - **즉시식립 spoke는 여전히 pending** — 추가 paper ingest 우선순위 P1 유지 (immediate implant OD SR)
 - **과잉 밀도화에 천장이 있다** (§1 Coyac 2019 + §3-2 Rizk 2024 실패 3건) — 다만 "몇 Ncm/몇 mm 미스핏부터"는 **보유 근거가 답하지 않는다.** 토크 상한 판단은 [[overviews/high-insertion-torque-primary-stability-crestal-bone-overview]]의 부위별 규칙을 따를 것 (숫자가 아니라 "무엇이 토크에 저항했는가")
-- 본 overview는 spine SR (Fontes Pereira 2023)의 evidence quality low–moderate를 항상 전제 — 환자 설명·동의서에 "근거 수준 낮음–중등" 언급 권장
+- 본 overview는 spine SR (Fontes Pereira 2023)의 연구 질이 섞여 있음(고 5·중 5·저 7편)을 전제 — 환자 설명·동의서에 장기 생존율 우위는 입증되지 않았음을 언급 권장
 
 ---
 

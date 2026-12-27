@@ -1,5 +1,5 @@
 ---
-title: "Screw vs Cement-Retained Implant-Supported Reconstructions: A Systematic Review"
+title: "A Systematic Review of Screw versus Cement-Retained Fixed Implant Supported Reconstructions"
 authors: Hamed MT, Mously HA, Alamoudi SK, Hashem ABH, Naguib GH
 year: 2020
 doi: 10.2147/CCIDE.S231070
@@ -47,7 +47,7 @@ screw = more mechanical complications.
 - **Overall survival**: No statistically significant difference between SR and CR
 - **Biological complications** (peri-implant mucositis, peri-implantitis, cement remnants): **higher in cement-retained**
 - **Mechanical complications** (screw loosening, screw fracture, crown fracture): **higher in screw-retained**
-- **Marginal bone loss**: Trend toward lower MBL in screw-retained (not always significant)
+- **Marginal bone loss**: no meaningful difference; the included Brandão review found greater loss with screw retention, but the difference was not substantial
 - **Retrievability**: Screw-retained significantly superior for re-intervention
 
 ## 5. Limitations and Future Work

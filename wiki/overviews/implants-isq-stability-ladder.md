@@ -59,7 +59,7 @@ relations:
 
 ## Three-line Summary
 
-Decision-ladder synthesis of ~40 ISQ/RFA papers across 3 axes: (1) measurement device — Osstell (ISQ 1–100) recommended over Periotest for interpretability, SmartPeg torque ≥10 Ncm required for accuracy; Anycheck (DCA) is a valid operator-independent alternative; (2) loading threshold — ISQ ≥70 at placement OR ≥65 after 4–6 weeks is the early/immediate-loading cutoff, with immediate loading additionally requiring IT ≥35 Ncm (Andersson 2019 n=745; Wittneben 2023 SR); Type IV bone normally runs ISQ 58–65 — do not auto-delay. In immediate flapless single molars, ISQ–IST agreement rose from 69.2% at placement to 92.3% at impression yet limits of agreement stayed ≈±10 — the DCA device is comparable but not interchangeable, so use the same device for longitudinal monitoring (Cha 2026 retrospective n=52).
+Decision-ladder synthesis of ~40 ISQ/RFA papers across 3 axes: (1) measurement device — Osstell (ISQ 1–100) recommended over Periotest for interpretability, SmartPeg torque ≥10 Ncm required for accuracy; Anycheck (DCA) is a valid operator-independent alternative; (2) loading threshold — ISQ ≥70 at placement OR ≥65 after 4–6 weeks is the early/immediate-loading cutoff, with immediate loading additionally requiring IT ≥35 Ncm (ISQ from Andersson 2019 n=745; IT from Bavetta 2019); Type IV bone normally runs ISQ 58–65 — do not auto-delay. In immediate flapless single molars, ISQ–IST agreement rose from 69.2% at placement to 92.3% at impression yet limits of agreement stayed ≈±10 — the DCA device is comparable but not interchangeable, so use the same device for longitudinal monitoring (Cha 2026 retrospective n=52).
 
 Cortical bone thickness at <3 mm depth is the dominant ISQ determinant (r=0.885; Chatvaratthana 2017 prospective n=19); tapered design and wider diameter (+3.4 to +4.2 per mm diameter at secondary stability; Huang 2017 n=557 multivariate regression) matter more than implant length; CBCT cortical-thickness assessment before placement allows ISQ prediction and loading-decision planning.
 
@@ -67,7 +67,7 @@ ISQ and insertion torque (IT) are complementary, not interchangeable — their c
 
 ## 세줄요약
 
-ISQ/RFA 40편 의사결정 ladder 3축: (1) 측정 도구 — Osstell(ISQ 1–100, 직관적) 1차 권장, SmartPeg 토크 ≥10 Ncm 표준화 필수, Anycheck(DCA)는 측정자 독립적 대안; (2) 임계값 — 식립 시 ISQ ≥70 또는 4–6주 후 ≥65가 조기/즉시 부하 기준, 즉시 부하는 추가로 IT ≥35 Ncm 필요(Andersson 2019 n=745; Wittneben 2023 SR); Type IV 골은 ISQ 58–65가 정상분포 — 자동 지연 결정 금지. 즉시 플랩리스 단일 구치에서 ISQ–IST 일치도는 식립 69.2%→인상 92.3%로 개선되나 일치한계는 ≈±10 유지 — **비교 가능하나 상호교환 불가, 종단 추적은 동일 기기** (Cha 2026 후향적 n=52).
+ISQ/RFA 40편 의사결정 ladder 3축: (1) 측정 도구 — Osstell(ISQ 1–100, 직관적) 1차 권장, SmartPeg 토크 ≥10 Ncm 표준화 필수, Anycheck(DCA)는 측정자 독립적 대안; (2) 임계값 — 식립 시 ISQ ≥70 또는 4–6주 후 ≥65가 조기/즉시 부하 기준, 즉시 부하는 추가로 IT ≥35 Ncm 필요(ISQ는 Andersson 2019 n=745, IT는 Bavetta 2019); Type IV 골은 ISQ 58–65가 정상분포 — 자동 지연 결정 금지. 즉시 플랩리스 단일 구치에서 ISQ–IST 일치도는 식립 69.2%→인상 92.3%로 개선되나 일치한계는 ≈±10 유지 — **비교 가능하나 상호교환 불가, 종단 추적은 동일 기기** (Cha 2026 후향적 n=52).
 
 피질골 두께(3 mm 이내)가 ISQ의 지배적 결정인자(r=0.885, Chatvaratthana 2017 전향적 n=19); 테이퍼 디자인·넓은 직경(직경 1 mm당 2차 안정성 ISQ +3.4~+4.2, Huang 2017 n=557 다변량)이 임플란트 길이보다 더 중요; CBCT로 식립 전 피질골 두께 평가 시 ISQ 예측 가능.
 

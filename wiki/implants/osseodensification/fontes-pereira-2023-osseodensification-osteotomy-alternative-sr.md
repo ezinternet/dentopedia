@@ -17,7 +17,7 @@ tags: [osseodensification, osteotomy, primary-stability, ISQ, insertion-torque, 
 
 Systematic review (JCM 2023, multiple study types) of osseodensification (OD) vs conventional drilling for implant site preparation; OD applications classified into four clinical scenarios: sub-antral augmentation, narrow ridge, low-density bone (D3/D4), and immediate placement.
 
-Insertion torque consistently higher with OD; ISQ advantage present but variable; greatest benefit in D3/D4 bone; implant survival rates do not differ between groups; evidence quality rated low-to-moderate.
+Insertion torque consistently higher with OD; ISQ advantage present but variable; the authors conclude that OD improves primary stability, bone-to-implant contact and clinical success in type IV bone; survival is mentioned only study by study, without a pooled result; study quality was high in 5, medium in 5 and low in 7.
 
 Calls for high-quality RCTs before strong recommendations; OD is a useful primary-stability tool in soft bone but long-term survival advantage remains unproven.
 
@@ -25,12 +25,12 @@ Calls for high-quality RCTs before strong recommendations; OD is a useful primar
 
 체계적 고찰 (JCM 2023) — 임플란트 식립 부위 준비를 위한 골밀도화(Osseodensification, OD) vs 전통 골절제의 임상 근거를 다중 연구 유형으로 합성; OD 임상 적용 4가지 시나리오(경치조골 상악동 거상, 좁은 치조제, 저밀도 골, 즉시 식립) 분류.
 
-삽입 토크(1차 안정성)는 OD에서 일관되게 더 높음; ISQ 이점은 있으나 가변적; D3/D4 골에서 OD 효과 가장 큼; 생존율은 두 술식 간 유의한 차이 없음.
+삽입 토크(1차 안정성)는 OD에서 일관되게 더 높음; ISQ 이점은 있으나 가변적; 저자 결론은 type IV 골에서 1차 안정성·골-임플란트 접촉률 (Bone-to-Implant Contact, BIC)·임상 성공이 좋아진다는 것; 생존율은 개별 연구 결과로만 언급되고 종합 결과는 없음; 연구 질은 고 5편·중 5편·저 7편.
 
-전반적 근거 수준 낮음–중등으로 고품질 RCT가 필요하며, OD는 1차 안정성 향상을 위한 임상 도구로 유용하나 장기 생존율 우위는 아직 불확실.
+포함 연구의 질이 고르지 않아 고품질 RCT가 필요하며, OD는 1차 안정성 향상을 위한 임상 도구로 유용하나 장기 생존율 우위는 아직 불확실.
 
 ## Summary
-Systematic review evaluating osseodensification (OD) as an alternative to conventional drilling for implant site preparation. Synthesises clinical evidence from multiple study types. Consistently confirms higher insertion torque with OD, while ISQ advantage is present but variable. Greatest benefit demonstrated in low-density bone. Evidence quality is low to moderate; calls for high-quality randomised controlled trials.
+Systematic review evaluating osseodensification (OD) as an alternative to conventional drilling for implant site preparation. Synthesises clinical evidence from multiple study types. Consistently confirms higher insertion torque with OD, while ISQ advantage is present but variable. Greatest benefit demonstrated in low-density (type IV) bone. Quality appraisal rated 5 studies high, 5 medium and 7 low; calls for high-quality randomised controlled trials.
 
 ## Evidence Summary
 | Outcome | Finding | Consistency |
@@ -38,7 +38,7 @@ Systematic review evaluating osseodensification (OD) as an alternative to conven
 | Insertion torque | OD significantly higher | High |
 | ISQ | OD higher in most studies | Moderate |
 | D3/D4 bone | Greatest OD benefit | Moderate |
-| Survival rates | No significant difference | High |
+| Survival rates | Reported only within individual studies; no pooled result | Not graded |
 | BIC (in vivo) | Limited human data | Low |
 
 ## Clinical Applications (SR taxonomy)

@@ -44,9 +44,9 @@ This retrospective multicenter cohort (STROBE-compliant) analyzed 3555 Osstem TS
 
 ## Key Contributions
 
-- Largest single-system multicenter real-world 5-year survival cohort for bone-level internal-connection SA implants (3555 implants / 1757 patients).
-- Dose–response quantification of SPT compliance: once/year HR 12.56, irregular HR 4.26 vs 2–3×/year (univariable); poor compliance aHR 2.35 multivariably.
-- First stratified interaction evidence that SPT's implant-survival benefit is conditional on periodontitis etiology (98.8% vs 96.3%, p=0.004 in periodontitis-related sites; p=0.64 elsewhere).
+- Large single-system multicenter real-world 5-year survival cohort for bone-level internal-connection SA implants (3555 implants / 1757 patients).
+- SPT frequency categories (univariable, vs 2–3×/year): once/year HR 12.56, irregular (<1×/year) HR 4.26 — not a monotonic dose–response, because the less frequent irregular category carries the lower HR; poor compliance aHR 2.35 multivariably.
+- Stratified Kaplan–Meier evidence that SPT's implant-survival benefit is conditional on periodontitis etiology (98.8% vs 96.3%, p=0.004 in periodontitis-related sites; p=0.64 elsewhere).
 - GBR association reframed as confounding by indication (no-GBR aHR 0.42) — augmentation marks site complexity, not graft harm; explicit "do not avoid, optimize GBR" reading.
 - Demonstrates peri-implantitis clusters within patients: removal risk significant at patient level (RR 2.47, p<0.01) but not implant level (RR 1.54, p=0.30) → patient-level risk assessment.
 
@@ -73,7 +73,7 @@ Retrospective multicenter cohort at two Korean university hospitals (IRB ERI2301
 ## Related Papers
 
 - [[implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] — 20-year prospective cohort (84 patients at 20 years): survival did not differ by periodontitis history alone (p = .29), while non-compliance with supportive care raised implant loss (OR 14.59). It supports the compliance finding here, not the periodontitis-history estimate (aHR 3.57).
-- [[implants/peri-implantitis/mojaver-2025-supportive-peri-implant-therapy-efficacy-sr]] — its 40–70% lower implant loss with risk-based supportive therapy is corroborated at a single aHR by this cohort's compliance gradient.
+- [[implants/peri-implantitis/mojaver-2025-supportive-peri-implant-therapy-efficacy-sr]] — its 40–70% lower implant loss with risk-based supportive therapy is corroborated at a single aHR by this cohort's poor-compliance finding (aHR 2.35).
 - [[overviews/supportive-peri-implant-therapy-maintenance-overview]] — adds the implant-survival endpoint and the etiology-conditional SPT interaction the overview did not carry.
 - [[implants/survival/gurbanov-2024-implants-grafted-nongrafted-sites-sr]] — qualifies that SR's "grafted ≈ non-grafted survival" with indication-confounding evidence: GBR sites carried ~2.4× removal risk attributable to underlying site compromise.
 - [[implants/peri-implantitis/barclay-2026-implant-maintenance-aftercare]] — provides quantitative backing for its patient-tailored maintenance argument.

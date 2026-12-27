@@ -78,7 +78,7 @@ Clinical decision protocol (Bologna):
 
 ## Related Papers
 
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA confirming acute infection as contraindication; this paper provides Level 2 prospective evidence for that conclusion
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA pointing the other way on acuity: 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication; avoiding immediate placement in acute abscess rests on this paper's protocol, not on that review
 - [[immediate-implant/infected-socket/munoz-camara-2020-immediate-implants-acute-periapical-infected]] — contradicts: Murcia group placed immediately in acute sites and found 100% survival; protocol difference (CHX debridement + AMOX/CLV vs Bologna's defer-to-early approach)
 - [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — SR+MA context: infected vs non-infected; Prati 2017 provides timing nuance missing from that comparison
 - [[immediate-implant/infected-socket/chrcanovic-2015-immediate-placement-implants-infected-sites]] — SR cited in Prati 2017; systematic context for infected-site placement

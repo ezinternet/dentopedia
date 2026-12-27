@@ -60,7 +60,7 @@ Narrative review (not systematic). Synthesizes classic pharmacokinetic studies (
 | Formulation | Max dose mg/kg (total mg) | Elimination t½β (min) | Pulpal duration (infiltration / block) | Soft-tissue duration |
 |---|---|---|---|---|
 | 2% lidocaine (plain) | 4.5 (300) | 96 | ~5 min / — | ~2 h |
-| 2% lidocaine + 1:100,000 or 1:50,000 epi | 7 (500) | 55–65 | 80–90 min | 3–5 h |
+| 2% lidocaine + 1:100,000 or 1:50,000 epi | 7 (500) | — | 55–65 min / 80–90 min | 3–5 h |
 | 3% mepivacaine (plain) | 6.6 (400) | 114 | 20–30 min / 45–65 min | 2–3 h |
 | 2% mepivacaine + 1:20,000 levonordefrin | 7 (550) | — | 40–60 min / 60–90 min | 3–5 h |
 | 4% prilocaine (plain) | 6 (400)* | 96 | 10–15 min / 45–65 min | 3–4 h |

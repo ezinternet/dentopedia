@@ -18,7 +18,7 @@ tags: [endodontics, vital-pulp-therapy, regenerative-endodontics, dpc, pulpotomy
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 근관 의사결정을 4축(생활치수요법(Vital Pulp Therapy, VPT)·재생근관치료(Regenerative Endodontic Procedure, REP)·균열치·유치 치수치료)으로 묶은 21편 결정 사다리, 술기 깊이는 하위 카테고리로 위임.
 > - VPT 1차 재료는 Biodentine 또는 MTA, Ca(OH)₂는 대안적으로만 — Hatipoglu 2025 Bayesian NMR(21 RCT 1733명): Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂. [확인]
-> - "Ca(OH)₂가 표준 1차 약"은 오판 — ESE 2019·AAPD 2024/2025·Hatipoglu 2025 모두 Biodentine·MTA 1차.
+> - "Ca(OH)₂가 표준 1차 약"은 오판 — ESE 2019·AAPD 2025·Hatipoglu 2025 모두 Biodentine·MTA 1차(영구치). 유치는 AAPD 2024가 치수절단술에서 MTA·Biodentine을 강하게 권고하나, DPC에서는 재료 간 차이가 없다고 봄.
 > - AAPD 2025(영구치 VPT 최초 가이드라인): 비가역 치수염도 case 신중 선택 시 VPT(full pulpotomy) 고려 가능.
 > - 유치: MTA pulpotomy 1차 권고(성공 약 93%, Smail-Faugeron 2018 Cochrane), Formocresol(85–92%) 대안 허용.
 > - VPT 사다리: 노출 없는 가역 치수염→IPC, 기계적 노출<1mm+출혈통제→DPC, 우식노출+출혈통제 곤란→partial pulpotomy(Cvek), 성숙치 깊은 노출→full pulpotomy, 실패→통상 근관치료 전환.
@@ -51,7 +51,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 핵심 명제 5개:
 1. **DPC·pulpotomy 1차 재료는 Biodentine 또는 MTA. Ca(OH)₂는 대안적으로만** — Hatipoglu 2025 Bayesian NMR (RCT 21편 1733명, Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂), Duncan 2019 ESE position. [확인]
 2. **AAPD 2025 — 영구치 비가역 치수염도 VPT 고려 가능. 단 case 신중 선택** — AAPD 2025 guideline (영구치 VPT 최초 가이드라인). [확인]
-3. **유치 — MTA pulpotomy 1차 권고 (성공 ~93%). Formocresol 대안 허용** — AAPD 2024 유치 VPT, Smail-Faugeron 2018 Cochrane. [확인]
+3. **유치 — MTA pulpotomy 1차 권고 (24개월 MTA 94% vs formocresol 86%). Formocresol은 조건부** — AAPD 2024 유치 VPT, Smail-Faugeron 2018 Cochrane. [확인]
 4. **미성숙 비활력 영구치 — Revitalization (REP) > Apexification — 치근 길이·상아질 벽 두께 보존** — Stefanidou 2024 SR+MA, Panda 2022 SR+MA, Meschi 2023 SR+MA. [확인]
 5. **REP 임상 프로토콜 — NaOCl 1.5% 세정 + TAP/DAP 약물 + 혈전 유도 + MTA 차폐. 성공률 85-90%** — Wei 2022 중국 expert consensus, AAE 2021. [확인]
 
@@ -68,7 +68,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 | [[endodontics/vpt/chailertvanitkul-2014-ch-mta-partial-pulpotomy-rct]] | rct (소아 84편) | Partial pulpotomy — MTA 방향성 우위 |
 | [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] | prospective (성인 52편) | 성인 영구치 MTA full pulpotomy — 단기 성공 ~80% |
 | [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] | consensus (AAPD 2025) | 영구치 VPT 최초 가이드라인. 비가역 치수염도 VPT 고려 |
-| [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] | consensus (AAPD 2024) | 유치 VPT — MTA 1차. Formocresol 대안 |
+| [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] | consensus (AAPD 2024) | 유치 VPT — IPT 또는 규산칼슘(MTA·Biodentine) 치수절단술이 DPC보다 우선. Formocresol은 조건부 |
 | [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] | in-vivo (4 재료 CBCT) | 상아질 교 부피: Ca(OH)₂·MTA·Biodentine > Single Bond Universal(유의); 부피 최고 Biodentine, 밀도 최고 MTA |
 | [[endodontics/vpt/jang-2026-vital-pulp-therapy-busan]] | narrative-review (한국 임상 강의) | VPT 임상 — Endoseem ≥3mm barrier, working length 근관 입구에서 2–3 mm 깊이 |
 | [[endodontics/vpt/smail-faugeron-2018-pulp-treatment-primary-teeth-cochrane]] | sr+ma (Cochrane, 유치) | 유치 치수 치료 — MTA 93%, FC 85-92%, IPC 유효 |
@@ -81,7 +81,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 5. **유치 (primary)** → MTA pulpotomy 1차. Formocresol 대안. Ca(OH)₂ IPC.
 6. **실패·증상 지속** → 통상 근관치료로 전환.
 
-**오판 패턴**: "Ca(OH)₂가 표준 1차 약" — Hatipoglu 2025 NMR + ESE 2019 + AAPD 2024/2025 모두 Biodentine·MTA 1차. Ca(OH)₂는 대안. [확인]
+**오판 패턴**: "Ca(OH)₂가 표준 1차 약" — Hatipoglu 2025 NMR + ESE 2019 + AAPD 2025 모두 Biodentine·MTA 1차(영구치). Ca(OH)₂는 대안. [확인]
 
 ### 축 2 — Regenerative Endodontics (REP / Revitalization)
 

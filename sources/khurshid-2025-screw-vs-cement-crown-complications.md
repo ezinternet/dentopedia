@@ -1,6 +1,6 @@
 ---
-title: "Assessment of Prosthodontic Complications in Screw-Retained vs Cement-Retained Implant Crowns"
-authors: Khurshid Z, Zafar MS, Najeeb S, Sefat F, Zohaib S
+title: "Assessment of Prosthodontic Complications in Screw-Retained and Cement-Retained Crowns in Dental Implants: An Original Study"
+authors: Khurshid G, Rani ML, Vaniya CR, Chamanthi P, Kanitkar A, Mohanty G, Rao M A
 year: 2025
 doi: 10.4103/jpbs.jpbs_1359_25
 journal: Journal of Pharmaceutical and Bioallied Sciences 17:S3316

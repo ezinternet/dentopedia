@@ -52,7 +52,10 @@ PDF re-read (2026-12-15, Rule #3):
 - No statistical heterogeneity across studies (Q/df = 2.632/5).
 
 ## 5. Clinical Relevance
-만성 치근단 병변이라도 atraumatic 발치 + curettage + 항생제 prophylaxis 동반 시 즉시식립 적응증 가능. 단, acute 감염·purulent exudate·sinus 천공은 금기. 본 SR이 'periapical pathology = 절대 금기'라는 통념을 완화.
+
+- The authors conclude that implants placed immediately into sockets of teeth with periapical pathology can osseointegrate successfully for an extended period, provided infection control is achieved, particularly thorough debridement of granulation tissue and decontamination.
+- Etiology of the test teeth: acute periapical pathology in 4 studies, chronic endodontic lesions in 2. The review does not report outcomes separately for acute and chronic lesions, and it does not name acute infection, purulent exudate or sinus perforation as a contraindication. That restriction has to come from other sources.
+- Antibiotics: the Discussion says supplementary antibiotics were used in all included studies, while the Results describe pre-operative antibiotics in 4 studies; the authors call routine prophylaxis in healthy patients still debatable.
 
 ## 6. Related Work
 - [[immediate-implant/infected-socket/colak-2023-immediate-implant-periapical-pathology-retrospective]] — 감염치 IIP retrospective

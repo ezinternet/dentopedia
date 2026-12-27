@@ -80,7 +80,7 @@ Masseter, temporalis, and LPM visualized in all 60 subjects (100%) via the mandi
 
 ## Clinical Implications
 - For US-guided extraoral LPM BoNT-A injection in a healthy Korean female chair-patient, plan needle entry approximately **40 mm anterior, 8 mm inferior to the tragus**, with **30–32 mm penetration depth** to reach the LPM center.
-- Use a 22-G needle of ≥35 mm length; advance under live US visualization rather than blind depth marking.
+- The study measured depth and position by ultrasound only: no injection was performed, and needle gauge, needle length and safety were not tested. Needle choice has to be made from other sources.
 - Switch on Doppler to identify and avoid the maxillary artery and pterygoid venous plexus before injecting — the paper notes Doppler capability but does not map vessels here, so this is a manual clinical step.
 - The numbers are derived from healthy young Korean females; **scale expectations** for males, older patients, or higher BMI (skin+subcutaneous likely thicker), and adjust for unilateral hypertrophy or atrophy.
 - US guidance complements (and may replace, in many indications) CT or MRI for repeated BoNT-A regimens because of zero ionizing radiation and immediate dynamic confirmation.

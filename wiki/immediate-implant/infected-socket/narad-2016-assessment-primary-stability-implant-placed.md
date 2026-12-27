@@ -61,6 +61,6 @@ Based on articles retrieved from PubMed ([DOI](https://doi.org/10.1016/j.jobcr.2
 
 ## Related Papers
 
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — SR+MA reaching the same debridement-plus-antibiotic conclusion; acute purulent remains a contraindication there
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — SR+MA reaching the same debridement-plus-antibiotic conclusion; 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication
 - [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — SR+MA, infected vs non-infected survival
 - [[immediate-implant/infected-socket/de-oliveira-neto-2019-immediate-dental-implants-placed-into]] — related case series in infected sockets

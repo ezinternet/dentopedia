@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Consensus guideline (AAPD, 2024 revision) for vital pulp therapy (VPT) in primary teeth — covers indirect pulp capping (IPC), direct pulp capping (DPC), partial pulpotomy, and pulpotomy using evidence-based SR methods.
+AAPD 2024 evidence-based guideline on vital pulp therapy (VPT) for primary teeth with deep caries — superseding the 2017 edition — covering indirect pulp treatment (IPT), direct pulp capping (DPC) and pulpotomy.
 
-MTA or Biodentine is recommended for DPC and pulpotomy; MTA-based pulpotomy is preferred over formocresol pulpotomy due to superior biocompatibility, with clinical success 90–95% for MTA/Biodentine VPT; formocresol remains acceptable when biocompatible alternatives are unavailable.
+IPT or calcium silicate cement pulpotomy (MTA or Biodentine) is preferred over DPC; calcium silicate pulpotomy is strongly recommended over formocresol, ferric sulfate and zinc oxide eugenol (24-month direct comparison: MTA 94% vs formocresol 86%, RR 1.07, 95% CI 1.01–1.13); for DPC the choice of medicament does not affect success (very low certainty).
 
-Long-term data for primary teeth are limited by inherent tooth-replacement biology; this guideline prioritizes biocompatible agents and marks a shift away from formocresol as the default.
+Selective caries removal with IPT is strongly recommended over complete or stepwise removal; IPT and pulpotomy are not indicated for pain from irreversible pulpitis, so the pre-operative pulpal diagnosis comes first.
 
 ## 세줄요약
 
-합의 가이드라인 (AAPD, 2024 개정판) — 유치 대상 생활치수치료(Vital Pulp Therapy, VPT): 간접치수복조(IPC)·직접치수복조(DPC)·부분 치수절단·치수절단 포함, SR 기반.
+AAPD 2024 유치 심부 우식 생활치수치료 (Vital Pulp Therapy, VPT) 근거 기반 가이드라인(2017년판 대체) — 간접치수치료 (Indirect Pulp Treatment, IPT)·직접치수복조 (Direct Pulp Capping, DPC)·치수절단술 (Pulpotomy)을 다룸.
 
-MTA 또는 Biodentine이 DPC 및 치수절단 1차 재료; MTA 기반 치수절단이 포름크레솔 대비 생체적합성 우수하여 권장; MTA/Biodentine VPT 임상 성공률 90–95%; 포름크레솔은 대안 없을 때 허용.
+IPT 또는 규산칼슘 시멘트(MTA·Biodentine) 치수절단술을 DPC보다 우선 권고; 규산칼슘 치수절단술을 formocresol·ferric sulfate·ZOE보다 강하게 권고(24개월 직접비교 MTA 94% vs formocresol 86%, RR 1.07, 95% CI 1.01–1.13); DPC는 재료에 따라 성공률이 달라지지 않음(근거 확실성 매우 낮음).
 
-유치의 생물학적 특성(교환치)으로 장기 데이터 제한 — 이 가이드라인은 생체적합 재료 우선 방향으로 전환을 공식화.
+선택적 우식 제거+IPT를 완전·단계적 제거보다 강하게 권고; IPT와 치수절단술은 비가역성 치수염 통증에는 적응증이 아니므로 술전 치수 진단이 먼저다.
 
 ## 1. Document Information
 - **Title**: AAPD Vital Pulp Therapy Guideline for Primary Teeth (2024)
@@ -35,15 +35,27 @@ MTA 또는 Biodentine이 DPC 및 치수절단 1차 재료; MTA 기반 치수절�
 - **Category**: endodontics
 
 ## 2. Key Contributions
-- 간접치수복조(IPC): 기저치수까지 우식 제거 후 MTA/Ca(OH)₂ 도포
-- 직접치수복조(DPC): 소규모 치수 노출 시 MTA 또는 Biodentine 권고
-- 치수절단(pulpotomy): 생활 치수절단 MTA > formocresol; FC의 임상 사용 제한 권고
+
+- Choice of VPT: for deep caries, IPT or calcium silicate cement pulpotomy (MTA or Biodentine) is preferred over DPC and over other pulpotomy medicaments.
+- IPT: liner choice does not affect success (high certainty); 24-month overall success 97%. Selective caries removal is strongly recommended over complete and stepwise removal.
+- DPC: medicament choice does not affect success (conditional, very low certainty; 24-month comparison RR 1.04, 95% CI 0.89–1.21, P=0.65). The guideline does not rank MTA or Biodentine above Ca(OH)₂ for DPC.
+- Pulpotomy: calcium silicate cement strongly recommended over formocresol, ferric sulfate, zinc oxide eugenol and other agents (high certainty, 24 months); calcium hydroxide pulpotomy is not recommended.
 
 ## 3. Methodology and Architecture
 체계적 문헌 고찰 기반 합의 가이드라인; 2024 개정.
 
 ## 4. Key Results and Benchmarks
-MTA/Biodentine 기반 VPT: 임상적 성공률 90–95%(유치). Formocresol pulpotomy: 여전히 수용 가능하나 생체적합성 우수 대안 권장.
+
+| Comparison / estimate | Result |
+|---|---|
+| MTA vs formocresol pulpotomy, 24 months, 9 RCTs, direct comparison | 94% vs 86%; RR 1.07 (95% CI 1.01–1.13), P=0.02, NNT 15 |
+| MTA pulpotomy, mean of 64 one-visit studies (indirect) | 92.6% |
+| IPT overall, 24 months | 97% |
+| DPC, calcium hydroxide vs alternate agents, 24 months, 3 RCTs | RR 1.04 (95% CI 0.89–1.21), P=0.65 |
+
+- Pre-operative reversible pulpitis pain: IPT and calcium silicate pulpotomy may be preferred over DPC (conditional, very low certainty). No study assessed DPC for this pain, so the gap is missing evidence rather than evidence of failure.
+- Irreversible pulpitis pain: IPT and pulpotomy are not indicated.
+- Formocresol: use is a conditional recommendation, below calcium silicate cement.
 
 ## 5. Limitations and Future Work
 유치 특성상 장기 자료 제한적.
@@ -52,4 +64,4 @@ MTA/Biodentine 기반 VPT: 임상적 성공률 90–95%(유치). Formocresol pul
 - [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] — related
 
 ## 7. Glossary
-VPT: Vital Pulp Therapy 생활치수치료; IPC: Indirect Pulp Capping; DPC: Direct Pulp Capping; pulpotomy: 치수절단; MTA: Mineral Trioxide Aggregate; Biodentine: 바이오덴틴
+VPT: Vital Pulp Therapy 생활치수치료; IPT: Indirect Pulp Treatment (= indirect pulp cap); DPC: Direct Pulp Capping; pulpotomy: 치수절단; MTA: Mineral Trioxide Aggregate; Biodentine: 바이오덴틴

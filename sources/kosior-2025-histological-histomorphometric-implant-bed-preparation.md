@@ -46,7 +46,8 @@ classical drilling can still match outcomes if rotation/cooling/load are optimal
 
 ## 4. Key Results and Benchmarks
 - Classical drilling: more microcracks, uneven margins, osteocyte damage, thermal injury, lower %BIC than alternatives.
-- Alternative methods (laser, piezo, osteotomes, osseodensification): fewer microcracks, less inflammation, lower thermal risk, denser/more regular bone, higher %BIC.
+- Alternative methods (laser, piezo, osteotomes, osseodensification): fewer microcracks, less inflammation, lower thermal risk, denser/more regular bone, comparable or higher %BIC.
+- Osseodensification: BIC not significantly different from drilling; bone density and coronal bone formation increased (one study [56]).
 - Classical drilling can match alternatives when rotation, cooling, and load are optimal.
 - Uniform methodology and clear parameter standards are absent across the field.
 

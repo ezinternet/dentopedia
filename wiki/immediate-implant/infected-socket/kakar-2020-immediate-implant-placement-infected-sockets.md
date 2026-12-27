@@ -72,7 +72,7 @@ Based on articles retrieved from PubMed ([DOI](https://doi.org/10.34172/jlms.202
 
 ## Related Papers
 
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA; comparable survival with debridement and antibiotics, acute purulence as contraindication; this cohort gives a laser-based single-arm data point.
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA; comparable survival with debridement and antibiotics, 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication; this cohort gives a laser-based single-arm data point.
 - [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — 2020 SR+MA, survival equivalence with non-infected sockets.
 - [[immediate-implant/infected-socket/de-oliveira-neto-2019-immediate-dental-implants-placed-into]] — 2019 SR+MA reporting a survival penalty; contrasts with this cohort's authors' conclusion.
 - [[immediate-implant/infected-socket/almugeiren-2024-placement-immediate-dental-implants-extraction]] — meta-analysis citing this study (as "Kakar").

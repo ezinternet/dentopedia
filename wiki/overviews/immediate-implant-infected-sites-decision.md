@@ -38,7 +38,7 @@ relations:
 > - **급성 농양 분기**: Prati 2017 (n=131)에서 급성 농양 → 8–12주 조기식립 → MBL 24개월 0.48 mm (최선), IIP 군 0.78 mm, 지연식립(Delayed) 군 1.02 mm. 이 결과는 Muñoz-Cámara 2020 (급성 감염 군 100% 생존)와 외관상 충돌하지만 대상 정의가 다름 — 자세한 논의는 '충돌 해석' 섹션 참조.
 > - **수술 후 감염**: 감염 발생 시 70.6% 실패 (Tabrizi 2020, n=34 감염 환자/980명). 항생제 투여 임계일: 비흡연자 9일, 흡연자 6일 초과 시 HR 기하급수 증가. 예방이 핵심.
 > - **공통 프로토콜 요소**: ① atraumatic 발치, ② 철저한 소파(curettage)·세척(saline·CHX), ③ 예방적 항생제(아목시실린 500 mg tid 5–7일 또는 아목시실린/클라불란산 625 mg bid), ④ 초기 안정성(Initial Stability) 확보 (삽입토크(Insertion Torque, IT) ≥35 N·cm 권장).
-> - **절대 금기**: 화농성 삼출(purulent exudate) 활동성 누공·봉와직염(cellulitis)·상악동 천공(sinus perforation) — Pranckeviciene 2024 합의. 단 이 금기의 이유("오염이 소파 능력을 넘는다")는 임상 원칙이지 직접 시험된 기전이 아니며, 발치 시점 pus 유무로 층화해 즉시식립 결과를 보고한 논문은 위키에 없다.
+> - **절대 금기**: 화농성 삼출(purulent exudate) 활동성 누공·봉와직염(cellulitis)·상악동 천공(sinus perforation) — 임상 원칙과 Prati 2017 프로토콜(급성 농양은 조기식립)에 근거한다. Pranckeviciene 2024는 이를 금기로 명시하지 않았고 포함 6편 중 4편이 급성 치근단 병변이었다. 또 이 금기의 이유("오염이 소파 능력을 넘는다")는 임상 원칙이지 직접 시험된 기전이 아니며, 발치 시점 pus 유무로 층화해 즉시식립 결과를 보고한 논문은 위키에 없다.
 > - **상충 근거 (갱신 2026-09-29)**: de Oliveira-Neto 2019 MA(8편·임플란트 935개)는 감염 부위 즉시식립의 **실패 RR 2.99**(95% CI 1.04–8.56, p=0.04)로 위 "차이 없음"과 반대다. 신뢰구간 하한이 1.04이고 전 연구가 비무작위 2군·비뚤림 위험 불명확~높음이며 감염 유형(급성/만성, 근관성/치주성)을 나누지 않아, 이 오버뷰의 핵심 명제(감염 **유형**이 변수)를 검증하지도 반박하지도 못한다 — 그 논문 저자도 유형별 층화를 향후 과제로 제시.
 > - **급성(Tier B) 판정의 근거는 얇다**: "급성 농양은 조기식립 권장"은 Prati 2017 단일 전향 연구(적응증이 다른 군 비교)에 의존한다. 반면 Amato 2025 후향(급성=농양 또는 누공 56개, 평균 7년, 생존 96.4%)·Blus 2015(급성 36개, 1년 94.4%)·Muñoz-Cámara 2020(급성 100%)은 "급성" 군에 즉시식립을 하고도 생존이 비감염과 차이 없었다. 이 논문들이 발치 시점 pus를 기록했는지는 위키에 없어, 조기식립은 "입증된 우월"이 아니라 **보수적 기본값**으로 읽는 것이 정확하다.
 > - **신규 논문은 전부 만성/정의 미상**: da Silva 2023(후향, 423개; 만성 치근단 치주염 생존 88.8% vs 93.3%, 보정 OR 2.36, 95% CI 0.70–7.97, 유의하지 않음; 흡연 >20개비/일 OR 7.66·짧은 임플란트 OR 14.06이 독립 실패인자)·Crippa 2022(레이저 소독 감염 발치와 90개, 실패 1건)·Kakar 2020(105/110, 95.45%, 초록만)·Pal 2018(PRGF 1회 vs 2회, 무작위 방법 미기재)·Narad 2016(초록만)·증례 5건 중 어느 것도 급성 화농을 문서화하지 않았다. 누공이 있는 증례(Rathi 2025: 만성 치근단 농양+협측 누공, 소파+항생제+이종골로 즉시식립, n=1)도 급성 근거가 아니다.
@@ -73,7 +73,7 @@ Absolute contraindications remain active purulence, fistula, cellulitis, and sin
 
 | Paper | Design | n | Key outcome |
 |---|---|---|---|
-| Pranckeviciene 2024 | SR+MA | 6 controlled studies (22 full texts reviewed); 271 pt | Survival equivalent; acute purulence = contraindication |
+| Pranckeviciene 2024 | SR+MA | 6 controlled studies (22 full texts reviewed); 271 pt | Survival equivalent (99.6% both); acute pathology in 4 of 6 studies, no separate acute/chronic result |
 | Saijeva 2020 | SR+MA | 9 studies, n=2,281 | RR=0.99; all secondary parameters NS (KGW MD 0.25, P=0.38, despite the paper's wording) |
 | AlMugeiren 2024 | MA | 10 RCTs, n=849 | Study-level survival 92–100%; pooled OR 2.08 uninterpretable (printed CI 1.56–1.79 excludes it) |
 | Lee 2018 | SR+MA | 5 CCTs | Risk diff NS; WKG reduced 0.51 mm more in infected sites (P=.02) |
@@ -151,7 +151,7 @@ Caveat on this table: the three groups differ in indication (abscess vs chronic 
 - Muñoz-Cámara 2020 (prospective): 100% survival in "acute periapical infection"
 - None of the held pages states whether purulence was present at the time of surgery, so these data show that immediate placement after debridement + antibiotics can work in sites called "acute", not that it works with active pus. Case reports/series (Rathi 2025: chronic abscess with a buccal draining sinus, Crippa 2020, Sotomayor Julio 2026, Jurado 2025) are chronic or undefined and add nothing for true acute purulence.
 
-Prati's MBL hierarchy (Early < Immediate < Delayed) is counterintuitive but consistent: abscess sites, once cleared, provide a biologically active socket that osseointegrates favorably. Early placement captures this window. Pranckeviciene 2024 also cites acute infection with purulent exudate as a contraindication to immediate placement.
+Prati's MBL hierarchy (Early < Immediate < Delayed) is counterintuitive but consistent: abscess sites, once cleared, provide a biologically active socket that osseointegrates favorably. Early placement captures this window. Pranckeviciene 2024 does not list acute infection as a contraindication: 4 of its 6 studies placed implants after extraction for acute periapical pathology with 99.6% survival overall, but it did not report acute and chronic sites separately or stratify by pus.
 
 **Practical path** [미검증]:
 1. Drain abscess / extract tooth (or RCT if salvageable)

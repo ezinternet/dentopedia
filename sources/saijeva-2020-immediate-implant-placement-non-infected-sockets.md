@@ -80,7 +80,7 @@ No RCTs found; all evidence from retrospective/prospective cohorts.
 
 ## 6. Related Work
 
-- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA with broader scope, confirmed same conclusion; includes acute purulent exudate as contraindication
+- [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — 2024 SR+MA with broader scope, confirmed same conclusion; 4 of its 6 studies used teeth with acute periapical pathology, and it names no acute-infection contraindication
 - [[immediate-implant/infected-socket/colak-2023-immediate-implant-periapical-pathology-retrospective]] — retrospective cohort supporting non-contraindication stance for chronic lesions
 
 ## 7. Glossary

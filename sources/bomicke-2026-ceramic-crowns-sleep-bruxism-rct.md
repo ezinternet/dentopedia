@@ -17,7 +17,7 @@ Existing zirconia/LiDi crown survival pages [[dental-materials/zirconia/leitao-2
 
 Prospective 2-arm RCT (Heidelberg University; n=109, 4 groups: LiDi-SB, LiDi-no SB, Zir-SB, Zir-no SB; EMG-confirmed sleep bruxism diagnosis using BruxOff device; occlusal guards intentionally withheld; 3-year follow-up) comparing monolithic lithium disilicate vs zirconia molar single crowns in bruxers vs non-bruxers.
 
-Zero technical complications (no ceramic fractures) in any group; 3-year survival rates were 96.3% (LiDi-SB) / 100% (LiDi-no SB) and 95.2% (Zir-SB) / 95.8% (Zir-no SB) — none statistically different (all p>0.999); biologic complications (recurrent periodontitis, irreversible pulpitis) and 2 root fractures occurred only in SB groups.
+Zero technical complications (no ceramic fractures) in any group; 3-year survival rates were 96.3% (LiDi-SB) / 100% (LiDi-no SB) and 95.2% (Zir-SB) / 95.8% (Zir-no SB) — none statistically different (all p>0.999); the 2 vertical root fractures occurred only in SB groups, whereas recurrent periodontitis and irreversible pulpitis also occurred in the LiDi-no SB group (1 each, 4.8%).
 
 Sleep bruxism had no detectable impact on ceramic fracture or survival of monolithic molar crowns at 3 years; small group sizes (~21–27) and 3-year horizon may be insufficient to detect fatigue-driven failures in longer-term follow-up.
 
@@ -25,7 +25,7 @@ Sleep bruxism had no detectable impact on ceramic fracture or survival of monoli
 
 전향적 2군 RCT (하이델베르크 대학; n=109, 4그룹: LiDi-SB·LiDi-비SB·Zir-SB·Zir-비SB; BruxOff EMG 장치로 수면 이갈이 확진; 교합안정장치 의도적 미사용; 3년 추적) — 모놀리식 리튬디실리케이트 vs 지르코니아 대구치 단관 크라운을 이갈이 유무 층화하여 비교.
 
-모든 군에서 기술적 합병증(세라믹 파절) 없음; 3년 생존율 LiDi-SB 96.3%/비SB 100%, Zir-SB 95.2%/비SB 95.8% — 군 간 유의차 없음(모두 p>0.999); 생물학적 합병증(재발성 치주염·비가역성 치수염) 및 치근 파절 2건은 SB군에서만 발생.
+모든 군에서 기술적 합병증(세라믹 파절) 없음; 3년 생존율 LiDi-SB 96.3%/비SB 100%, Zir-SB 95.2%/비SB 95.8% — 군 간 유의차 없음(모두 p>0.999); 수직 치근 파절 2건은 SB군에서만 발생했고, 재발성 치주염·비가역성 치수염은 LiDi-비SB군에서도 각 1건(4.8%) 발생.
 
 수면 이갈이는 3년 기준 모놀리식 대구치 크라운의 세라믹 파절·생존율에 유의한 영향 없음 — 단, 소표본(~21–27명)과 3년 추적은 피로 파절 등 장기 합병증 검출에 불충분할 수 있음.
 

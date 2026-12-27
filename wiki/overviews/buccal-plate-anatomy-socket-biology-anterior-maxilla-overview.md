@@ -30,7 +30,7 @@ sources:
 > - **발치 후 흡수의 2단계 기전 (Araújo & Lindhe 2005)**: Phase 1 — PDL 소실로 bundle bone 급속 흡수 (협측 치조정의 유일 구성요소이므로 협측이 훨씬 심하게 소실). Phase 2 — 파골세포 외표면 흡수(협측·설측 모두). **즉시식립 단독으로도 이 흡수를 막지 못한다.**
 > - **발치 후 소켓 치유 timeline (Cardaropoli 2003)**: D1–3 혈병 → D7 육아조직(provisional connective tissue, PCT) → D14 신생골 → D30 광화 정점 88% → D180 골수 85%. ARP·GBR·즉시식립 타이밍 결정의 생물학적 기준선.
 > - **인체 발치와 치유 조직학 (Trombelli 2008)**: 발치 2–4주: 육아조직 지배 → 4–6주: 잠정기질+직조골 → 6–8주: 조골세포 밀도 정점 → 전 시점에서 파골세포 지속 존재. 흡수와 형성이 동시에 진행됨을 인체 in-vivo로 확인.
-> - **협측벽 두께가 발치 후 골소실의 핵심 예측인자 (Chappuis 2013)**: 박벽형(≤1 mm) 발치 후 8주 수직골 소실 **중앙값 7.5 mm** vs 후벽형 1.1 mm (~3.5배). 협측 중앙부위가 가장 심각. **≤1 mm 박벽형이면 전치부 IIP를 재고하고 ARP+지연식립을 검토해야 한다.**
+> - **협측벽 두께가 발치 후 골소실의 핵심 예측인자 (Chappuis 2013)**: 박벽형(≤1 mm) 발치 후 8주 수직골 소실 **중앙값 7.5 mm** vs 후벽형 1.1 mm (약 7배). 협측 중앙부위가 가장 심각. **≤1 mm 박벽형이면 전치부 IIP를 재고하고 ARP+지연식립을 검토해야 한다.**
 > - **연조직이 골소실을 가린다 — 임상 함정 (Chappuis 2015)**: 발치 시 연조직 두께는 박벽/후벽형 동일 (0.7 vs 0.8 mm). 그러나 8주 후 박벽형에서만 연조직이 **약 7배 두꺼워져** 7.5 mm 골소실을 1.6 mm의 연조직 소실로 위장한다. 변화의 51% 이상이 **발치 후 2주 이내** 발생. 연조직 윤곽이 양호해 보여도 골부족을 배제할 수 없다.
 > - **구개측(palatal)은 다르다**: 협측과 달리 구개측 골은 치조정 <1 mm에서 시작해 9 mm 수준에서 중앙치 3.77 mm / 측절치 4.56 mm / 견치 5.43 mm로 두꺼워진다 (Todorovic 2023). 즉시식립 시 구개측 bone engagement가 1차 안정성의 실제 공급원.
 > - **임상 takeaway 3줄**: ① 발치 전 CBCT로 협측벽 두께를 반드시 계측 — ≤1 mm이면 즉시식립 심미 위험 최고등급. ② 발치 후 연조직 평가 단독으로 골상태 판단 금지 — 연조직 이상이 없어도 이미 7 mm 이상 골소실이 진행 중일 수 있다. ③ 구개측 골에 의존한 깊고 팔라탈한 식립 위치 선정이 안정성과 심미 모두의 기반.
@@ -39,7 +39,7 @@ sources:
 
 Synthesis of 12 papers spanning buccal plate morphometry (Januário 2011, Huynh-Ba 2010, Altarawneh 2018, Todorovic 2023), extraction socket healing biology (Araújo & Lindhe 2005, Cardaropoli 2003, Trombelli 2008, Omi & Mishina 2022), post-extraction esthetic outcomes (Chappuis 2013, 2015, 2017), and buccal-gap management (Greenstein 2013): the anterior maxillary buccal plate is almost always ≤1 mm thick and composed entirely of bundle bone — a tissue structurally condemned to resorb when the periodonal ligament is lost, with osteoclasts as the central effector of an alveolar bone whose biology is distinct from the rest of the skeleton.
 
-The downstream consequence is quantified by Chappuis 2013: thin-wall (≤1 mm) sites lose a median 7.5 mm of vertical bone by 8 weeks vs 1.1 mm for thick-wall sites (~3.5×), and this massive bone loss is masked by spontaneous soft-tissue thickening (~7-fold in thin-phenotype sites) that makes the ridge look clinically acceptable while concealing the deficit — more than 51% of the dimensional change occurs within 2 weeks (Chappuis 2015).
+The downstream consequence is quantified by Chappuis 2013: thin-wall (≤1 mm) sites lose a median 7.5 mm of vertical bone by 8 weeks vs 1.1 mm for thick-wall sites (~7×), and this massive bone loss is masked by spontaneous soft-tissue thickening (~7-fold in thin-phenotype sites) that makes the ridge look clinically acceptable while concealing the deficit — more than 51% of the dimensional change occurs within 2 weeks (Chappuis 2015).
 
 The palatal wall is the structural opposite and the actual source of primary stability: <1 mm at the crest but rising to 3.77–5.43 mm at 9 mm depth (Todorovic 2023), which is precisely why deep palatal implant placement is both anatomically safer and mechanically sounder than following the native tooth trajectory.
 
@@ -47,7 +47,7 @@ The palatal wall is the structural opposite and the actual source of primary sta
 
 12편 종합 — 협측판 형태계측(Januário 2011, Huynh-Ba 2010, Altarawneh 2018, Todorovic 2023)·발치와 치유 생물학(Araújo & Lindhe 2005, Cardaropoli 2003, Trombelli 2008, Omi & Mishina 2022)·발치 후 심미부 결과(Chappuis 2013, 2015, 2017)·협측 간격 관리(Greenstein 2013): 전치부 상악의 협측판(buccal plate)은 거의 항상 ≤1 mm이고 전체가 다발골(bundle bone)로만 구성 — 치주인대(PDL) 소실 시 파골세포(osteoclast) 매개로 생물학적으로 흡수가 예정된 조직이며, 치조골은 일반 골격골과 발생학적으로 구별됨.
 
-그 결과를 정량화한 것이 Chappuis 2013: 박벽형(≤1 mm) 부위는 발치 후 8주에 수직골 중앙값 7.5 mm 소실 vs 후벽형 1.1 mm (~3.5배)이고, 이 막대한 골소실은 박벽형에서만 나타나는 연조직 자발 두꺼워짐(약 7배)이 가려버려 임상적으로 능선이 양호해 보이게 위장하며, 변화의 51% 이상이 발치 후 2주 이내 발생(Chappuis 2015).
+그 결과를 정량화한 것이 Chappuis 2013: 박벽형(≤1 mm) 부위는 발치 후 8주에 수직골 중앙값 7.5 mm 소실 vs 후벽형 1.1 mm (약 7배)이고, 이 막대한 골소실은 박벽형에서만 나타나는 연조직 자발 두꺼워짐(약 7배)이 가려버려 임상적으로 능선이 양호해 보이게 위장하며, 변화의 51% 이상이 발치 후 2주 이내 발생(Chappuis 2015).
 
 구개측(palatal)은 구조적 반대 극 — 치조정 <1 mm에서 시작해 9 mm 깊이에서 3.77–5.43 mm로 두꺼워지는 이 골이 즉시식립의 실제 안정성 공급원이자, 깊고 구개측으로 치우친 식립 위치 선정이 해부학적·역학적으로 모두 정당한 이유다.
 
@@ -73,7 +73,7 @@ Cardaropoli 2003 and Trombelli 2008 complete the picture with the healing side. 
 
 ### Axis 3 — The clinical consequence: massive bone loss, masked by soft tissue
 
-Chappuis 2013 is the paper that converts the biology into a planning number. In a prospective CBCT study of 39 esthetic-zone extraction sites stratified by buccal bone phenotype, thin-wall sites (≤1 mm) lost a median 7.5 mm of vertical bone at the central buccal measurement point by 8 weeks, versus 1.1 mm for thick-wall sites — approximately a 3.5-fold difference. The central buccal site was the most severely affected location. This is not a marginal clinical effect; 7.5 mm of vertical bone loss in 8 weeks is the structural collapse of the esthetic zone.
+Chappuis 2013 is the paper that converts the biology into a planning number. In a prospective CBCT study of 39 esthetic-zone extraction sites stratified by buccal bone phenotype, thin-wall sites (≤1 mm) lost a median 7.5 mm of vertical bone at the central buccal measurement point by 8 weeks, versus 1.1 mm for thick-wall sites — approximately a 7-fold difference. The central buccal site was the most severely affected location. This is not a marginal clinical effect; 7.5 mm of vertical bone loss in 8 weeks is the structural collapse of the esthetic zone.
 
 Chappuis 2015 adds a finding that is, if anything, more clinically dangerous: the soft tissue does not tell the truth. In the same study design with sequential 3D digital surface model superimposition, both thin-wall and thick-wall phenotypes started with essentially identical soft tissue thickness (0.7 vs 0.8 mm). By 8 weeks, thin-wall sites had thickened spontaneously to roughly seven times their baseline — masking 7.5 mm of underlying bone resorption behind a measured vertical soft tissue loss of only 1.6 mm. The result was no significant difference in total tissue loss between phenotypes at any timepoint from 2 to 8 weeks, and no visible clinical signal that separates the high-risk from the low-risk case. More than 51% of this dimensional alteration occurred within the first 2 weeks. The implication is direct: a clinically unremarkable mucosal contour after extraction is not evidence of adequate bone, and cannot substitute for preoperative bone assessment.
 
@@ -90,7 +90,7 @@ Chappuis 2015 adds a finding that is, if anything, more clinically dangerous: th
 | [[bone-biology/omi-2022-roles-osteoclasts-alveolar-bone]] | Narrative review | — | Osteoclast = central remodeling effector; alveolar bone distinct from skeletal bone (embryonic origin, ossification, PDL); excessive resorption = jaw bone disease mechanism | narrative-review |
 | [[bone-regeneration/ridge-preservation/cardaropoli-2003-bone-tissue-formation-extraction]] | Animal histomorphometry (dog, 9 timepoints) | 9 dogs | Canonical healing timeline: D1–3 clot → D7 PCT → D14 woven bone → D30 88% mineralization → D180 85% marrow | animal |
 | [[bone-regeneration/ridge-preservation/trombelli-2008-modeling-remodeling-human-extraction-sockets]] | Prospective human biopsy | 27 sites | Granulation 2–4 wk → provisional matrix + woven bone 4–6 wk → osteoblast peak 6–8 wk; osteoclasts present at **all** timepoints | in-vivo |
-| [[immediate-implant/esthetic-soft-tissue/chappuis-2013-ridge-alterations-post-extraction-esthetic]] | Prospective CBCT (8 wk) | 39 | Thin-wall (≤1 mm): median **7.5 mm** vertical bone loss vs thick-wall **1.1 mm** (~3.5×); central buccal site worst | prospective |
+| [[immediate-implant/esthetic-soft-tissue/chappuis-2013-ridge-alterations-post-extraction-esthetic]] | Prospective CBCT (8 wk) | 39 | Thin-wall (≤1 mm): median **7.5 mm** vertical bone loss vs thick-wall **1.1 mm** (~7×); central buccal site worst | prospective |
 | [[immediate-implant/esthetic-soft-tissue/chappuis-2015-soft-tissue-alterations]] | Prospective 3D superimposition (8 wk) | n/r | Thin-phenotype ST thickened **~7×**, masking 7.5 mm bone loss behind 1.6 mm measured ST loss; **>51% change in first 2 wk**; **ST contour ≠ bone adequacy** | prospective |
 
 ---
@@ -113,7 +113,7 @@ Chappuis 2015 adds a finding that is, if anything, more clinically dangerous: th
 2. **Do not trust the soft tissue after extraction.** Thin-phenotype sites thicken spontaneously to mask their bone loss. Mucosal appearance at 6–8 weeks does not exclude 7+ mm of vertical bone deficit.
 3. **Act in the first 2 weeks or plan accordingly.** More than half of dimensional change occurs before week 2. If augmentation or socket preservation is planned, the biological window is very early.
 4. **Anchor in palatal bone.** The palatal wall has the volume; the buccal wall does not. Deep palatal placement engages the bone that exists. Gap grafting addresses the buccal void on a dimensional, not stability, axis.
-5. **Immediate implant placement does not rescue buccal bone.** Araújo & Lindhe 2005 established this; Chappuis 2013 confirmed it clinically. The buccal bundle bone resorbs on its own biological schedule regardless of what is placed in the socket.
+5. **Immediate implant placement does not rescue buccal bone.** Araújo & Lindhe 2005 established this in animals. Chappuis 2013 shows the same early buccal collapse in human sockets left to heal without implants, so it supports the biology but did not test immediate placement. The buccal bundle bone resorbs on its own biological schedule regardless of what is placed in the socket.
 
 ---
 

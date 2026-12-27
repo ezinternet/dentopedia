@@ -42,11 +42,11 @@ tags: [navigation, category-index, abutment-screw]
 | [[coelho-2025-screw-coating-ptfe-gapseal-cyclic-load|Screw Coating as a Solution to Solve Screw Loosening Complications: An In Vitro Study.]] |
 | [[fayaz-2014-effect-sterilization-number-use-accuracy|The effect of sterilization and number of use on the accuracy of friction-style mechanical torque limiting devices for dental implants]] |
 | [[gulgezen-aydin-2026-connection-fit-proximal-contact-screw-loosening|The effect of implant-abutment connection fit and proximal contact tightness on screw loosening]] |
-| [[hamed-2020-screw-vs-cement-implant-sr|Screw vs Cement-Retained Implant-Supported Reconstructions: A Systematic Review]] |
+| [[hamed-2020-screw-vs-cement-implant-sr|A Systematic Review of Screw versus Cement-Retained Fixed Implant Supported Reconstructions]] |
 | [[hara-2026-tightening-protocols-two-piece-zirconia-screw|Effect of tightening protocols on abutment screw loosening and morphological changes in two-piece zirconia implants: A comparative study using cyclic torsional loading]] |
 | [[hjerppe-2026-ti-base-custom-abutment-monolithic-zirconia-rct|3-Year RCT: Screw-Retained Monolithic ZrO₂ Crown on Ti-Base vs Customized Ti Abutment]] |
 | [[kazim-2025-design-use-customized-hand-instruments|Design and use of customized hand instruments for removing fractured implant abutment screws]] |
-| [[khurshid-2025-screw-vs-cement-crown-complications|Assessment of Prosthodontic Complications in Screw-Retained vs Cement-Retained Implant Crowns]] |
+| [[khurshid-2025-screw-vs-cement-crown-complications|Assessment of Prosthodontic Complications in Screw-Retained and Cement-Retained Crowns in Dental Implants: An Original Study]] |
 | [[kim-2019-astra-implant-dissection-solutions|아스트라 임플란트 대해부: 나사 풀림과 픽스쳐 찢어짐의 해결책]] |
 | [[kim-2020-axial-displacements-removal-torque-changes|Axial Displacements and Removal Torque Changes of Five Different Implant-Abutment Connections under Static Vertical Loading]] |
 | [[kim-2023-bsrp-vs-scrp-prospective-multicenter|A prospective multicenter clinical study on the efficiency of detachable ball- and spring-retained implant prosthesis]] |
