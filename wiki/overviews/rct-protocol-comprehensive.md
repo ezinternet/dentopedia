@@ -11,6 +11,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 근관치료 정립된 프로토콜 — 충전까지 5단계 종합 (RCT Protocol: Access to Obturation)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

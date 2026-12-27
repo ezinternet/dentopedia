@@ -13,6 +13,8 @@ source_collection: internal
 tags: [CBCT, diagnostic-performance, sensitivity, specificity, endodontics, implant, treatment-planning, FOV, voxel, dose, radiology, clinical-indication]
 ---
 
+# CBCT 진단 성능 및 임상 적용 지침 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -16,6 +16,8 @@ relations:
     target: dbbm-bone-substitute-overview
 ---
 
+# DBBM 핵심 특성·합성 첨가제 하이브리드·콜라겐 개질 종합 (DBBM Core Properties, Synthetic Hybrids & Collagen-Modified DBBM)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

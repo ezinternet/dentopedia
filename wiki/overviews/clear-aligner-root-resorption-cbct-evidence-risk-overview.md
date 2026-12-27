@@ -16,6 +16,8 @@ relations:
     target: clear-aligner-adverse-effects-overview
 ---
 
+# Clear Aligner Root Resorption — CBCT Evidence, Risk Quantification, and Clinical Monitoring
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

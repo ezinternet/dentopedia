@@ -16,6 +16,8 @@ source_wiki:
   - wiki/implants/seong-2016-external-internal-implant-connection-system.md
 ---
 
+# Implants (general) — Risk·Survival·Peri-implantitis Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

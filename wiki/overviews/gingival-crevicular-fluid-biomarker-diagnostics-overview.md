@@ -14,6 +14,8 @@ source_wiki:
   - wiki/periodontics/corana-2024-salivary-proteomics-novel-biomarkers-periodontitis-sr.md
 ---
 
+# Gingival Crevicular Fluid as a Diagnostic Biomarker Medium — Overview
+
 > [!summary] 한국어 핵심요약
 > - **핵심 논지**: 치은열구액(Gingival Crevicular Fluid, GCF)은 치은열구에서 수동적으로 스며 나오는 **부위특이·비침습 삼출액**으로, 그 안의 분자를 읽으면 국소 숙주반응을 실시간으로 감시할 수 있다. 이 종합은 GCF 5편 + 타액 대조축 2편, 총 7편을 묶어 GCF 바이오마커를 **① 기능 계층(무엇을 재나)** 과 **② 임상 목적(왜 재나)** 의 두 축으로 지도화하고, 여기에 **③ 어느 체액에서 재나(GCF·타액·혈청)** 의 매체 선택 축을 더한다.
 > - **축 A — 기능 계층 4층**: (1) **염증 사이토카인**(IL-1β, TNF-α, IL-6, IL-10, PGE2), (2) **효소·기질금속단백분해효소**(Matrix Metalloproteinase, MMP-1/2/3/**8**/**9**/13, ALP), (3) **골대사 조절축**(RANKL/OPG 비, 스클레로스틴(Sclerostin), 오스테오칼신(Osteocalcin, OC), N-telopeptide(NTx)), (4) **후성유전 층**(miRNA: miR-146a·200b·223·23a).

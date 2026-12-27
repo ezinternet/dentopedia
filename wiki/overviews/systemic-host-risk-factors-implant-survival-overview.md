@@ -33,6 +33,8 @@ relations:
     target: meza-mauricio-2019-diabetes-implant-failure-peri-implant
 ---
 
+# Systemic & Host Risk Factors → Dental Implant Survival — Cross-Cutting Risk-Stratification Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

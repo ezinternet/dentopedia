@@ -18,6 +18,8 @@ relations:
     target: lampl-2025-crown-failures-primary-teeth-sr-ma
 ---
 
+# 임시 크라운 재료 선택과 소아 유치 전장 크라운 유지율 비교
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 임시 크라운(Provisional Crown) 재료 선택(Bis-acryl vs PMMA)과 소아 유치관(Pediatric Primary Crown) 재료 선택은 각각 별개의 근거 축으로 관리한다. 두 축 모두 재료별 강·약점 프로파일이 단일 지표(경도·유지율)로 환원되지 않는다.
 > - **Axis 1 — 임시 크라운 경도(Surface Hardness)**: Bis-acryl 3종 모두 PMMA 자가중합(Pyrax SC-10 16.65 VHN)보다 유의하게 높음(p<0.01). 순위: Protemp 4 (20.54 VHN) > Integrity (19.80) > Vericom Care C&B (18.55) > PMMA. 장기·고응력 임시수복에는 Bis-acryl 우선.

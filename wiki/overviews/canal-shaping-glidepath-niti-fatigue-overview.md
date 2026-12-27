@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [overview, canal-shaping, glide-path, niti-file, cyclic-fatigue, canal-transportation, autoclave-sterilization, trunatomy, protaper-gold, double-curvature, canal-scouting, preflaring, claude-synthesis]
 ---
 
+# Canal Shaping — Glide Path Geometry, Biological Cost, NiTi Fatigue & Sterilization 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -47,6 +47,8 @@ relations:
     target: llamasmonteagudo-2017-clinical-parameters-of-implants-placed
 ---
 
+# 골막 박리와 치조골 혈행 — 점막골막판 거상의 혈관 손상·재혈관화·임상 전환 종합 (Periosteal Elevation & Alveolar Bone Blood Supply)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

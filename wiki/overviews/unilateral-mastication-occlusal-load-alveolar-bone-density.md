@@ -17,6 +17,8 @@ relations:
     target: panagiotopoulou-2023-dynamic-fea-macaque-mandible-mastication
 ---
 
+# Overview: Unilateral Mastication & Occlusal Load → Alveolar Bone Density
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

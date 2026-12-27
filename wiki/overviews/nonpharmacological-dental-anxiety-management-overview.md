@@ -10,6 +10,8 @@ source_wiki:
   - wiki/behavioral-dentistry/dental-anxiety/ghobadi-2024-effect-virtual-reality-reducing-patients.md
 ---
 
+# Non-Pharmacological Dental Anxiety Management: Hypnosis vs Virtual Reality
+
 > [!summary] 한국어 핵심요약
 > - 이 페이지는 치과불안(dental anxiety)·치과공포증(dental phobia)의 **비약물적(non-pharmacological)** 관리법 중 서로 다른 기전을 가진 두 축 — 최면(hypnosis)과 가상현실(virtual reality, VR) — 을 비교 종합한다.
 > - **최면 (Wolf 2022, SR+MA)**: 성인 19편(1979–2021) 종합, 근거는 "유망하지만 비일관적". 메타분석은 STAI 사용 5편만 가능했고 효과크기 범위가 −4.30~6.20으로 이질성이 매우 커 **신뢰할 만한 pooled effect 없음**. 오히려 인지행동치료(CBT)가 가장 일관된 효과를 보임.

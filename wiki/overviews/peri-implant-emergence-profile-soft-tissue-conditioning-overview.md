@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [emergence-profile, critical-contour, subcritical-contour, customized-healing-abutment, provisional, digital-workflow, peri-implant-soft-tissue, esthetic-zone, immediate-implant, overview]
 ---
 
+# 임플란트 Emergence Profile 설계·맞춤 연조직 컨디셔닝 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

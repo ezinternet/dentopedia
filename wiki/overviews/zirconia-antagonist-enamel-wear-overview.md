@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [overview, zirconia, monolithic-zirconia, antagonist-wear, enamel-wear, polishing, glazing, occlusal-adjustment, inlay, resin-bonded-fpd, endocrown, implant-crown]
 ---
 
+# Zirconia Restorations and Antagonist Enamel Wear — Evidence Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -27,6 +27,8 @@ relations:
     target: peri-implantitis-risk-assessment-overview
 ---
 
+# Alcohol → Tooth Extraction & Implant Surgery — Risk, Timing, and Where the Evidence Stops
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

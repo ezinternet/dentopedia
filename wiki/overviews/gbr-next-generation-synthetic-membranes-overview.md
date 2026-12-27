@@ -16,6 +16,8 @@ relations:
     target: gbr-barrier-membrane-overview
 ---
 
+# GBR 차폐막 — 차세대·신소재·합성 흡수성 막 종합 (Programmable Interface, Mineralized Collagen & Synthetic-Resorbable Alternatives to Titanium Mesh)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

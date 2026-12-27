@@ -13,6 +13,8 @@ relations:
     target: tmj-dislocation-reduction-recurrence-overview
 ---
 
+# TMJ 탈구 — 재발 예방 근거 종합 (Autologous Blood, Prolotherapy, Botulinum Toxin & Surgery)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

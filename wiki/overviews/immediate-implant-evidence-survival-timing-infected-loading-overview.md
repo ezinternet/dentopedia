@@ -72,6 +72,8 @@ relations:
     target: puisys-2022-immediate-implant-placement-vs-early
 ---
 
+# Immediate Implant Placement — Evidence Hub: Survival · Timing · Infected Sockets · Loading & Restoration
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -49,6 +49,8 @@ source_papers:
   - practice-management/erridge-2008-green-dentistry
 ---
 
+# Dental Practice Management — Category Synthesis Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

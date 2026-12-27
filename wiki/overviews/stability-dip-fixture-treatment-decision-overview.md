@@ -37,6 +37,8 @@ relations:
     note: "flags that plasma's evidence is early-stability acceleration, not demonstrated dip elimination"
 ---
 
+# Stability Dip 대응 픽스쳐 처리 — 골질·부위별 결정 매트릭스
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -32,6 +32,8 @@ source_papers:
 tags: [centric-relation, centric-occlusion, maximum-intercuspation, intercuspal-position, reference-position, occlusal-slide, condylar-position, TMD, full-mouth-rehabilitation, interocclusal-record, bite-registration, bimanual-manipulation, articulating-paper, occlusal-adjustment, intraoral-scanner, virtual-articulator, measurement-tolerance]
 ---
 
+# Overview: CR vs CO/MIP(ICP) — the Maxillomandibular Reference Position Debate
+
 > [!summary] 한국어 핵심요약
 > - **핵심 질문**: 교합을 재건할 때 기준이 되는 상하악 관계위(reference position)를 무엇으로 잡을 것인가 — 과두 기준의 중심위(Centric Relation, CR)/중심교합(Centric Occlusion, CO)인가, 치아 기준의 최대교두감합위(Maximum Intercuspation Position, MIP=교두감합위 Intercuspal Position, ICP)인가.
 > - **용어 정리**: CR=과두가 관절와에 안정적으로 앉은 하악위(치아 무관). CO=그 CR 상태에서의 교합접촉위. MIP/MICP/ICP=치아가 최대로 맞물리는 습관적 위치(과두 위치 무관). 셋 다 "centric"이라 혼용되지만 같지 않다.

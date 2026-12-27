@@ -18,6 +18,8 @@ relations:
     target: zheng-2025-dental-pulp-stem-cells-alleviate
 ---
 
+# 하치조신경·설신경 손상 — 역학·분류·시간기반 관리 프로토콜 종합 (IAN/LN Injury: Epidemiology, Classification & Time-Based Management)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

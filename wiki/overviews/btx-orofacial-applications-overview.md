@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [botulinum-toxin, btx, bonta, masseter, tmd, bruxism, gummy-smile, lip-repositioning, overview]
 ---
 
+# 보툴리눔독소(BTX) 구강안면 임상 적용 — 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -29,6 +29,8 @@ source_papers:
   - practice-management/korea-moel-2026-labor-standards-act-pregnant-worker-protection
 ---
 
+# Pregnancy and Dental Radiation — Fetal Thresholds, Staff and Patient Doses, and the Korean/EU Legal Limits
+
 > [!summary] 한국어 핵심요약
 > - **결론 (thesis)**: 치과 방사선과 임신은 "얼마나 위험한가"가 아니라 **"몇 자릿수 떨어져 있는가"**의 문제다. 태아 조직반응 (tissue reaction, 결정적 영향) 역치는 최저 50–100 mGy인데, 차폐 촬영실 직원의 연간 피폭은 0.13–0.18 mSv, 환자 구내촬영 1회 태아 선량은 약 6–7 µGy다 — 각각 수백 배, 약 1만 배 이상 차이.
 > - **태아 역치**: 임신 전 기간 50 mGy 미만에서는 관찰된 영향 없음. 50–100 mGy는 17주 이전 "잠재적 영향"뿐, 100 mGy 초과부터 27주 이전 임상적으로 검출. 기형 약 200 mGy, 중증 지적장애 60–310 mGy (8–15주). 확률적 소아암 위험은 10 mGy당 평생 약 0.4% (역치 없음 가정).

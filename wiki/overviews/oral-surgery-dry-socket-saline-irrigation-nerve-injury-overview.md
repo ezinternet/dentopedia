@@ -18,6 +18,8 @@ relations:
     target: yaniv-klein-2026-orthognathic-surgery-nerve-injuries-treatment
 ---
 
+# 구강외과 술후 합병증 예방·처치 — 건조치조 CHX, 구강암 수술 세척, 악교정 수술 신경손상
+
 > [!summary] 한국어 핵심요약
 > - 이 개요는 구강외과 술후 합병증 예방·처치를 3축으로 정리: ① 발치 후 건조치조와(Alveolar Osteitis, AO) 예방 — CHX·발치와 내 중재·위험층화, ② 구강암 수술 중 생리식염수 세정, ③ 악교정수술 후 삼차신경 손상 처치.
 > - 축1(CHX·AO): SR+MA (23 RCT, n=2,824). 클로르헥시딘(Chlorhexidine, CHX)은 AO 발생을 약 47% 감소 (RR=0.53, NNT=8). 겔이 가글보다 약간 우수 (RR 0.47 vs 0.58). 이질성 낮음 (I²=9.3%). 이상반응 없음.

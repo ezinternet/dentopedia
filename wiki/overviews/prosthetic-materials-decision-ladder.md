@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [prosthetic-materials, zirconia, lithium-disilicate, screw-vs-cement, overdenture, attachment, decision-ladder, overview]
 ---
 
+# Prosthetic Materials — Crown·Bridge·Implant Prosthesis Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

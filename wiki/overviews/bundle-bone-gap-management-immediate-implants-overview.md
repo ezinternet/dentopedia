@@ -21,6 +21,8 @@ related_overviews:
   - socket-preservation-arp-overview
 ---
 
+# Bundle Bone, Gap Management, and Immediate Implants — Periospot Article Overview (2026 Update)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

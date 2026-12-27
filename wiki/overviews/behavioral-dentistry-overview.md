@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [behavioral-dentistry, patient-communication, motivational-interviewing, patient-reported-outcomes, dental-anxiety, shared-decision-making, overview]
 ---
 
+# Behavioral Dentistry — Patient Communication, MI, PRO & Dental Anxiety (Master Overview)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

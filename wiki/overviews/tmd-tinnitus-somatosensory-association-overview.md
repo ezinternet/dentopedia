@@ -13,6 +13,8 @@ source_collection: internal
 tags: [tinnitus, temporomandibular-disorders, somatosensory-tinnitus, dorsal-cochlear-nucleus, tmj, odds-ratio, systematic-review, diagnostic-algorithm, manual-therapy, multidisciplinary, laterality, overview]
 ---
 
+# TMD–이명(Tinnitus) 연관성과 관리 — 체성감각 이명 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

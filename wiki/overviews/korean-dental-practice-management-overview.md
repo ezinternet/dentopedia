@@ -13,6 +13,8 @@ source_collection: internal
 tags: [practice-management, korean-dentistry, constitutional-court, dentist-workforce, regional-distribution, dental-policy, KDA]
 ---
 
+# 한국 치과 개원 환경 — 법적 판례·인력 분포 현황 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

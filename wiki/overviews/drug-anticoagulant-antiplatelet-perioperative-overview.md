@@ -70,6 +70,8 @@ source: synthesis
 agenda: agenda/2026-05-27_drug-overview-split.md
 ---
 
+# Anticoagulant·Antiplatelet Perioperative Management Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

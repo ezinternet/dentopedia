@@ -14,6 +14,8 @@ agenda: agenda/2026-11-30_zirconia-yttria-grades-explainer.md
 tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, yttria, cubic-phase, transformation-toughening, translucency, flexural-strength, lithium-disilicate, multilayer, strength-gradient, explainer, overview]
 ---
 
+# 3Y·4Y·5Y 지르코니아 — 미세구조에서 다층 디스크까지 (설명형 종합 + 카드뉴스 수치 대조)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

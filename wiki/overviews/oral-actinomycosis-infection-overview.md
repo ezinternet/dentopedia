@@ -40,6 +40,8 @@ relations:
     target: moghimi-2013-treatment-cervicofacial-actinomycosis-19-cases
 ---
 
+# 구강·악안면 방선균 감염증(Actinomycosis) 종합: 네 가지 임상형, 조직검사 중심 진단, 형태별 치료기간
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

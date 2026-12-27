@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [digital-workflow, intraoral-scanner, cad-cam, guided-surgery, ai, llm, decision-ladder, overview]
 ---
 
+# Digital Workflow — IOS·CAIS·AI·LLM Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -20,6 +20,8 @@ source_papers:
 tags: [patient-safety, safety-culture, teamwork, human-factors, leadership, practice-management, dental-education, theory-practice-gap, overview]
 ---
 
+# Overview: Patient Safety Culture in Dentistry
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 치과는 환자안전문화(Patient Safety Culture)에서 의료(medicine)에 뒤처지지만, 그 격차를 좁히는 측정 가능하고 개선 가능한 핵심 지렛대는 팀워크(Teamwork)다. 측정→팀워크 투자→인적요인 설계로 따라잡는다는 것이 이 종합의 결론. **2026-12-15 갱신**: "측정"은 문화 설문만이 아니다 — 위해 (Harm) 자체를 표준 용어로 기록하고(Kalenderian 2022), 사건보고 체계로 빈도를 보며(Zachar 2022), 드물지만 치명적인 응급상황 대응 준비도를 점검하는 것(Cangul 2026)까지가 측정 축이다. 논문 11편 종합. [확인]
 > - **격차의 크기 (Yansane 2020)**: 미국 4개 치과기관 단면조사(수정 MOSPSC, n=656, 응답률 40.6%)에서 의료기관이 안전문화 10개 영역 중 **9개**, 전반적 질 항목 6/6, 환자안전·질 이슈 8/9에서 치과를 앞섰다 — 즉 거의 전 영역에서 치과가 뒤처졌다.

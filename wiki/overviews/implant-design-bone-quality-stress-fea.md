@@ -18,6 +18,8 @@ source_papers:
   - implants/kim-2026-directional-prosthesis-implant-geometry-eccentric-load-fea
 ---
 
+# Overview: Implant Macro-Design × Bone Quality → Peri-Implant Stress (FEA Synthesis)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

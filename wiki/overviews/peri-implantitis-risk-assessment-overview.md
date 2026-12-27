@@ -18,6 +18,8 @@ relations:
 tags: [peri-implantitis, risk-assessment, risk-factors, pira, umbrella-review, periodontitis, smoking, diabetes, electronic-cigarettes, keratinized-mucosa, predictive-model, prevention, peri-implant-mucositis, patient-selection, informed-consent]
 ---
 
+# 임플란트주위염 위험도 평가·위험인자 — PiRA·엄브렐라 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

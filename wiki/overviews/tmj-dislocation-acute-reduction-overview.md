@@ -13,6 +13,8 @@ relations:
     target: tmj-dislocation-reduction-recurrence-overview
 ---
 
+# TMJ 탈구 — 급성 정복 근거 종합 (Acute Reduction: Comparative Success, Wrist Pivot, Patient-Guided Reduction & Delay)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

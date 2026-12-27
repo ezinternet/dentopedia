@@ -26,6 +26,8 @@ evidence_level: synthesis
 tags: [guided-biofilm-therapy, GBT, air-polishing, erythritol, glycine, mechanical-debridement, SRP, supportive-periodontal-care, peri-implant-mucositis, professional-biofilm-management]
 ---
 
+# Overview: Professional Dental Biofilm Management — Guided Biofilm Therapy, Air Polishing, and Mechanical Debridement
+
 > [!summary] 한국어 핵심요약
 >
 > - **핵심 메시지(bottom line)**: 전문가 치면세균막관리에서 가이드 바이오필름 치료(Guided Biofilm Therapy, GBT)·에어폴리싱(Air Polishing)은 **환자 중심 결과(편안함·시술시간·치질 보존)에서 이득**이 있으나, 치주낭깊이(Probing Pocket Depth, PPD)·임상부착수준(Clinical Attachment Level, CAL)·탐침시출혈(Bleeding on Probing, BoP) 같은 **단단한 임상지표에서는 전통적 스케일링·치근활택술(Scaling and Root Planing, SRP)보다 우월하지 않다**.

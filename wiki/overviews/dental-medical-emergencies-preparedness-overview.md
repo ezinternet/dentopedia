@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [medical-emergencies, BLS, CPR, AED, preparedness, dental-students, dentists, anaphylaxis, syncope, training, overview]
 ---
 
+# 치과 진료 중 응급 대응·준비도 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

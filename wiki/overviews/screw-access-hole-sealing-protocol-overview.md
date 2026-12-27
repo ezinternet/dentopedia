@@ -10,6 +10,8 @@ source_collection: synthesis
 tags: [screw-access-hole, SAH, PTFE, chlorhexidine, resin-composite, sealing-protocol, screw-retained, peri-implant-microleakage, fatigue, prosthetic-materials]
 ---
 
+# Screw Access Hole Sealing Protocol — Plug Material, Wall Treatment & Composite Thickness (스크류 접근홀 봉쇄 프로토콜 종합)
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 나사유지 (screw-retained) 보철을 택한 뒤 남는 실무 문제는 스크류 접근홀 (Screw Access Hole, SAH)을 **무엇으로 막고(plug) · 벽을 어떻게 처리하고 · 레진 콤포지트 (resin composite)를 얼마나 두껍게 채우느냐**의 3변수다. 이 페이지는 세 변수를 각각 따로 검증한 단일 연구 3편을 하나의 체어사이드 프로토콜로 조립한다.
 > - **⚠️ 회색지대 (gray zone)**: 세 변수를 **한꺼번에 묶어 검증한 연구는 없다.** 아래 프로토콜은 단일변수 연구 3편의 조합이지 통합 프로토콜의 직접 증명이 아니다.

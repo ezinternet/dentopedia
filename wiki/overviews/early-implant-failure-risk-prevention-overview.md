@@ -55,6 +55,8 @@ relations:
     target: grigoras-2024-early-implant-failure-a-meta
 ---
 
+# Overview: Early Implant Failure (before prosthetic loading) — Risk Factors & Prevention
+
 > [!summary] 한국어 핵심요약
 > - **조기 임플란트 실패 (Early Implant Failure, EIF)** = 보철 로딩 *전* 골유착 실패. 후기 실패(주위염·과부하)와 기전·위험인자가 다르다. 발생률: 임플란트 단위 약 1~4%, 환자 단위 약 3~7% (Yari 코호트 4.0%/7.0%; all-on-four 1년 0.4~1.1%, Uesugi).
 > - **숙주 가변 위험인자 — 흡연**: 가장 일관된 레버. 풀링 교차비 (Odds Ratio, OR) 2.59 (Fan SR+MA 59,246개), 용량 의존적(Naseri), 다변량 보정 후에도 유의(Yari OR 1.84·Uesugi OR 2.92·Zhang 2025 OR 2.148). 단 Wåhlberg 2025(스웨덴 다기관, 실패 63건)에서는 **조기 실패에 비유의** (OR 1.61, p=0.12) — 조기 합병증에서만 유의(OR 2.30). 흡연 효과를 "실패"만으로 단정 말고 합병증까지 포함해 상담.

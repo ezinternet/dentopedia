@@ -41,6 +41,8 @@ source_papers:
 tags: [vertical-ridge-augmentation, gbr, titanium-mesh, ptfe, peek-mesh, collagen-membrane, dehiscence, mesh-exposure, peri-implant-bone-loss, umbrella-review, overview]
 ---
 
+# Vertical Ridge Augmentation — 술식 선택·차폐재·메시 노출·열개 예방 Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

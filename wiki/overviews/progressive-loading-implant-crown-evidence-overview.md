@@ -29,6 +29,8 @@ relations:
     target: esposito-2013-loading-times-dental-implants-cochrane
 ---
 
+# 점진적 부하 (Progressive Loading) — 임플란트 크라운 인체 근거 종합: 방향은 일관되나 규모·설계가 약한 소규모 연구군
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

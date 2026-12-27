@@ -13,6 +13,8 @@ relations:
     target: parvini-2023-loading-grafting-immediate-implants-minipigs
 ---
 
+# Type 1A (Immediate Placement + Immediate Loading) Decision Algorithm — Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

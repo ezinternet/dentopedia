@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [recall-interval, spt, supportive-periodontal-therapy, periodontal-maintenance, risk-based-recall, peri-implant-maintenance, compliance, guided-biofilm-therapy, overview]
 ---
 
+# Dental Recall and Supportive Periodontal Therapy: Evidence-Based Interval Management
+
 > [!summary] 한국어 핵심요약
 > - **2개 환자 트랙이 완전히 다른 근거를 가진다** — 건강 성인(1차 의료) vs 치주염 치료 완료 환자(SPT 트랙)는 리콜 간격 권고의 근거 구조가 다르다.
 > - **건강 성인(고확실성)**: 위험 기반 리콜 (Risk-based Recall) = 6개월 = 24개월 — 우식, 치은출혈, 구강건강 관련 삶의 질 (OHRQoL) 모두 차이 없음(Cochrane 고확실성, n=1736). 6개월 의무 간격은 근거 없음.

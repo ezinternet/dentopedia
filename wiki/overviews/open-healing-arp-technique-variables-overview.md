@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [overview, alveolar-ridge-preservation, open-healing, flapless, suture-technique, collagen-membrane, compressive-force, keratinized-tissue, claude-synthesis]
 ---
 
+# Open-Healing 치조제 보존술(ARP) — 술기 변수(판막·봉합·막·압축력) vs 큰 그림 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

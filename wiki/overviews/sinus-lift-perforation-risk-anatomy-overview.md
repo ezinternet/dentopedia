@@ -13,6 +13,8 @@ relations:
     target: sinus-lift-lateral-2026-synthesis
 ---
 
+# Lateral-Window Sinus Lift — Perforation Risk: Anatomy, Mucosa, Ostium and Behavior (Sub-overview)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

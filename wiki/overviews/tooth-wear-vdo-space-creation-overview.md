@@ -31,6 +31,8 @@ relations:
     target: wang-2024-tmj-ovd-elevation-occlusal-loss-rats
 ---
 
+# 치아 마모 수복공간 확보 — Dahl · VDO 거상 · 치관연장: 네 개의 축과 근거 경사 (Tooth Wear: Creating Restorative Space)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -17,6 +17,8 @@ relations:
     target: el-haddad-2026-toothpick-use-interdental-papilla-loss-cross-sectional
 ---
 
+# Watanabe Toothpick Method (이쑤시개법) of Toothbrushing — Evidence Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

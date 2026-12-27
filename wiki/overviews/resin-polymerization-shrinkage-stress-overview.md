@@ -10,6 +10,8 @@ source_collection: synthesis
 tags: [resin, shrinkage-stress, low-shrinkage, bulk-fill]
 ---
 
+# Polymerization Shrinkage Stress in Direct Composites — Monomer Chemistry, Bulk-Fill Kinetics & Fiber Reinforcement (복합레진 중합수축응력 종합)
+
 > [!summary] 한국어 핵심요약
 >
 > - **핵심 메시지**: 직접 복합레진의 변연 실패(marginal failure)·법랑질 균열·이차우식의 뿌리는 **중합수축응력 (polymerization shrinkage stress)** 이다. 학계는 이를 세 갈래 — ①단량체 화학(monomer chemistry), ②충전·경화 전략(placement/cure), ③구조 보강(structural reinforcement) — 으로 공격한다.

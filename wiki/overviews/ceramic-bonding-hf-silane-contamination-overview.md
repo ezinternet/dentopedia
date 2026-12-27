@@ -16,6 +16,8 @@ relations:
     target: alammar-2022-zirconia-bonding-durability-clinical-outcomes-sr
 ---
 
+# 세라믹 접착 — HF 처리·실란 선택·오염 제거·대안 시멘트 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

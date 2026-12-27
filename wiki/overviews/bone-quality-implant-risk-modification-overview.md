@@ -51,6 +51,8 @@ relations:
     note: "applies this page's stackable modification levers to the stability-dip outcome specifically, with a bone-quality × site allocation matrix"
 ---
 
+# Bone Quality → Implant Risk & Modification Overview (골질·골밀도별 임플란트 위험·수정전략)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

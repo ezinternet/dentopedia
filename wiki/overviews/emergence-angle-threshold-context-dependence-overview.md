@@ -41,6 +41,8 @@ relations:
     target: wach-2026-emergence-angle-marginal-bone-loss
 ---
 
+# Emergence-Angle Thresholds Are Conditional — Depth, Reference Point, Implant Position, Abutment Height and Implant Design (출현각도 역치는 조건부 — 깊이·기준점·식립위치·지대주높이·임플란트 형태)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

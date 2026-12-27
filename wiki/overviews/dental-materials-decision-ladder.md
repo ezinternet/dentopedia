@@ -16,6 +16,8 @@ relations:
     target: melo-2023-bioactive-dental-resins-restorative-dentistry
 ---
 
+# Dental Materials — Selection & Bonding Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -29,6 +29,8 @@ relations:
     target: de-oliveira-neto-2019-immediate-dental-implants-placed-into
 ---
 
+# Immediate Implant Placement in Infected Sites — Clinical Decision Framework
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

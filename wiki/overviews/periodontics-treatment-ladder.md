@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [periodontics, classification, non-surgical, regeneration, spt, peri-implantitis, decision-ladder, overview, endo-perio, mucogingival, systemic-disease, ozone, acute-abscess]
 ---
 
+# Periodontics — Classification·Treatment·SPT Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

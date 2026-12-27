@@ -13,6 +13,8 @@ source_papers:
 tags: [teledentistry, telehealth, practice-management, access, overview]
 ---
 
+# Overview: Teledentistry — Accuracy, Cost, and Patient Acceptability
+
 > [!summary] 한국어 핵심요약
 > - **핵심 결론**: 원격치과(Teledentistry)는 스크리닝·의뢰·모니터링 단계에서는 진단정확도가 충분히 높지만, 근거의 질(質)이 일관되게 낮고 진짜 병목은 정확도가 아니라 **환자 수용성(patient uptake)**이다 — "정확함 ≠ 채택됨".
 > - **의뢰·진단치료계획 정확도**(Gurgel-Juarez 2022, 6개 SR, >7,000명): 민감도(sensitivity) 80–88% / 특이도(specificity) 73–95%로 대면검사에 필적 — 단, 원격·대면 평가자의 교육·경력이 비슷할 때만.

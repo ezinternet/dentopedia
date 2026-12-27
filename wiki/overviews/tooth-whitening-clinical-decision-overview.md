@@ -22,6 +22,8 @@ evidence_level: synthesis
 tags: [tooth-whitening, bleaching, hydrogen-peroxide, carbamide-peroxide, tooth-sensitivity, walking-bleach, OTC, enamel-safety, in-office, at-home]
 ---
 
+# Tooth Whitening / Bleaching — Clinical Decision Overview (치아미백 임상결정 종합)
+
 > [!summary] 한국어 핵심요약
 >
 > - **진료실 vs 자가미백 동등성**: 활력치(vital tooth) 미백에서 진료실과 자가미백은 색조 단위(Shade Guide Unit, ΔSGU) 결과가 동등하며, 자가미백이 기기적 색차(ΔE)는 약간 크고 민감도 강도는 유의하게 낮다 (de Geus 2025, 32편 SR+MA). 방식 선택은 효능이 아닌 편의·비용으로 결정한다.

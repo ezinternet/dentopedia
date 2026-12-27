@@ -16,6 +16,8 @@ relations:
     target: ayub-2025-implant-macro-geometry-primary-stability-low-density
 ---
 
+# 저골밀도·ARP 이식 부위 임플란트 1차 안정성 — 매크로형태와 식립 위치 효과
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [odontogenic-infection, cellulitis, abscess, incision-and-drainage, point-of-care-ultrasound, antibiotics, pathogenesis, overview]
 ---
 
+# 봉와직염(Cellulitis) vs 농양(Abscess) — 치성감염에서의 감별·처치 분기·병리 근거 종합
+
 > [!summary] 한국어 핵심요약
 > - **결론**: 봉와직염(Cellulitis)은 **연조직에 퍼진 확산성 염증**이라 뺄 농이 없고, 농양(Abscess)은 **고여서 구획된 농**이다. 처치 분기는 단순하다 — 봉와직염은 원인 제거와 항생제, 농양은 절개배농(Incision and Drainage, I&D). 어려운 것은 둘을 가르는 일이다.
 > - **용어 정리**: 구강내소염술(구강내 I&D)은 **시술**이고 봉와직염은 **진단명**이라 같은 층위가 아니다. 봉와직염이 농양으로 국소화됐을 때 구강내소염술이 적응증이 된다.

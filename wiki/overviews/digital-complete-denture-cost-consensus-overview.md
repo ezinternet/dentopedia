@@ -18,6 +18,8 @@ relations:
     target: jafarpour-2024-cadcam-versus-traditional-complete-dentures
 ---
 
+# 디지털 총의치 비용·워크플로우 합의 — 디지털 vs 전통 비용 동등성, 전문가 합의 프로토콜
+
 > [!summary] 한국어 핵심요약
 > - **핵심 결론**: 디지털 총의치(Digital Complete Denture, DCD)는 전통 총의치보다 우수하거나 열등하지 않다 — 결과가 동등하되, 임상시간이 단축되고 워크플로우가 표준화된다.
 > - **비용 동등성 (Muehlemann 2025 SR+MA, 5편, n=184)**: 기공비(MD −239.77 USD), 임상비(MD +74.39 USD), 총비용(MD −357.76 USD), 내원횟수(MD −1.47) — 4개 지표 모두 통계적으로 유의한 차이 없음(p>0.05).

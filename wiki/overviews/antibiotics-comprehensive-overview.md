@@ -34,6 +34,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Dental Antibiotics Comprehensive Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

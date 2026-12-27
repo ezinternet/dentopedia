@@ -15,6 +15,8 @@ source_papers:
 tags: [CPR, AED, BLS, preparedness, dental-emergency, overview]
 ---
 
+# Overview: Dental Emergency Preparedness — CPR, AED, and Clinical Readiness
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

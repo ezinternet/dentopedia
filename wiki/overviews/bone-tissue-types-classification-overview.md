@@ -15,6 +15,8 @@ source_papers:
 tags: [bone-biology, cortical-bone, trabecular-bone, woven-bone, lamellar-bone, osseointegration, bone-remodeling]
 ---
 
+# Overview: Bone Tissue Types — Cortical, Trabecular, Woven, Lamellar
+
 > [!summary] 한국어 핵심요약
 > - 뼈 조직은 **두 개의 독립적 축**으로 분류: ① 성숙도 축(섬유골 (Woven Bone) ↔ 층판골 (Lamellar Bone)), ② 위치/밀도 축(피질골 (Cortical Bone, Compact Bone) ↔ 해면골 (Trabecular Bone, Cancellous Bone))
 > - **피질골 (Cortical Bone)**: 뼈 외층, 공극률 (Porosity) 5–10%, 하버시안 시스템 (Haversian System, Osteon) 구조, 굽힘·비틀림 저항; 임플란트 1차 안정성 (Primary Stability) 기여

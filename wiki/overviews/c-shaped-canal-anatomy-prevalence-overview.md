@@ -22,6 +22,8 @@ source_wiki:
   - wiki/endodontics/gharechahi-2026-ahplus-jet-obturation-cshaped-canals.md
 ---
 
+# C-shaped Root Canal Anatomy: Prevalence, Geography & Clinical Management — 12-paper synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -32,6 +32,8 @@ relations:
     target: bressan-2024-iao-consensus-peri-implant-soft-tissues
 ---
 
+# Implant Abutment & Restoration Interface — Material (Zirconia vs Titanium) · Morphology/Emergence · Fit · Field Trends
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

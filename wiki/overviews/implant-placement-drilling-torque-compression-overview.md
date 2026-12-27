@@ -23,6 +23,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 임플란트 식립 품질관리: 골 압박 괴사·드릴링 프로토콜·토크 정밀도·단일치 치료계획 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

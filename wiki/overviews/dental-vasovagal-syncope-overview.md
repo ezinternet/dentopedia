@@ -21,6 +21,8 @@ relations:
     target: drug/systemic-disease/dellolio-2021-brugada-syndrome-perioperative-management-oral-surgery
 ---
 
+# Dental Vasovagal Syncope — Mechanism, Differential, Prevention and Chairside Management (Synthesis)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

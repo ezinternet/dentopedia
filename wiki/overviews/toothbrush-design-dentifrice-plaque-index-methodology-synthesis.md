@@ -25,6 +25,8 @@ relations:
     target: valkenburg-2019-plaque-control-dentifrices-evidence
 ---
 
+# Toothbrush Design, Dentifrice Actives & Plaque-Index Methodology: Evidence Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

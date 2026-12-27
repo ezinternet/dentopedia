@@ -22,6 +22,8 @@ relations:
     target: implants-isq-stability-ladder
 ---
 
+# RFA/ISQ Measurement Mechanism — Why Stiffness Becomes Frequency, and Why Frequency Is Not Wobble
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

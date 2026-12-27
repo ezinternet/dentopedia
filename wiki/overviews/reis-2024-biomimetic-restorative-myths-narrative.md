@@ -13,6 +13,8 @@ source_collection: external
 tags: [biomimetic-dentistry, brd, evidence-based, ids, deep-margin-elevation, chlorhexidine, mmp, critical-review]
 ---
 
+# Biomimetic Restorative Dentistry: an evidence-based discussion of common myths
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

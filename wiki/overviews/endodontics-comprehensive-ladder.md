@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [endodontics, vital-pulp-therapy, regenerative-endodontics, dpc, pulpotomy, revitalization, cracked-tooth, decision-ladder, overview]
 ---
 
+# Endodontics — VPT·Regenerative·근관치료 의사결정 Comprehensive Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -18,6 +18,8 @@ relations:
     target: bone-regeneration-protocol-ladder
 ---
 
+# Socket Healing Biology & ARP Critical Appraisal — when not to graft
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

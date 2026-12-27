@@ -23,6 +23,8 @@ source_papers:
 tags: [gic, rmgic, hvgic, cgic, remineralization, biocompatibility, longevity, fissure-sealant, overview]
 ---
 
+# Overview: Glass Ionomer Cement — 적응증·longevity·생체활성·생체적합성 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

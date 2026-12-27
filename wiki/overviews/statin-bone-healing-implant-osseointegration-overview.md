@@ -16,6 +16,8 @@ relations:
     target: degala-2018-evaluation-efficacy-simvastatin-bone-regeneration-third-molars
 ---
 
+# Statins, Hyperlipidemia & Dental Bone Healing: Implant Osseointegration and Socket Preservation Overview
+
 > [!summary] 한국어 핵심요약
 > - **결론 (thesis)**: 스타틴 (Statin)–치과 골치유 문헌은 두 축으로 갈린다 — ⓐ 고지혈증 (Hyperlipidemia)은 골유착 (Osseointegration, OI)을 저해하는 **숙주 위험인자**, ⓑ 국소 스타틴은 골치유를 높이는 **치료 보조제** 후보. 두 축 모두 생물학적 타당성은 강하지만 인체 근거는 약하거나 상충한다.
 > - **축 A 핵심 수치**: 2년 추적 연구 1편에서 고콜레스테롤혈증이 임플란트 주위염 (Peri-implantitis)·실패와 독립적으로 연관 (OR 5.1, P = 0.046, Sun 2023) — 그러나 다른 후향 코호트는 영향 없음. 즉 **임상 신호 자체가 상충**한다.

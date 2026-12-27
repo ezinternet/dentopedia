@@ -16,6 +16,8 @@ relations:
     target: clear-aligner-indications-limitations
 ---
 
+# 투명교정 설계·부착물·재료·브랜드 종합 (Clear Aligner: Design, Attachments, Materials & Brands)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

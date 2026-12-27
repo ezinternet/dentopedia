@@ -16,6 +16,8 @@ relations:
     target: scannapieco-2021-dysbiosis-oral-microbiome-periodontitis
 ---
 
+# 구강 미생물군·바이오필름 매트릭스·dysbiosis 종합 (Oral Microbiome / Biofilm Matrix / PSD)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

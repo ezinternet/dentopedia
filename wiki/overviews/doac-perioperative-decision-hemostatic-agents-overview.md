@@ -21,6 +21,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# DOAC·항혈전제 환자 치과 처치: 중단 결정·지혈제 비교 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

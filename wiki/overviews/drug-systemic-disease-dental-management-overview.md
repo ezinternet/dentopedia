@@ -46,6 +46,8 @@ relations:
 agenda: agenda/2026-05-27_drug-overview-split.md
 ---
 
+# Systemic Disease·Polypharmacy Dental Management Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

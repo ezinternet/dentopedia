@@ -18,6 +18,8 @@ relations:
     target: schenkel-2019-dental-cavity-liners-composite-restorations-sr
 ---
 
+# 치과 재료 특수 처치 근거 — PEEK 접착 전처리·나노세라믹 CAD-CAM 방식·복합레진 캐비티 라이너
+
 > [!summary] 한국어 핵심요약
 >
 > - **합성 주제**: 세 가지 독립적이지만 상보적인 치과재료 특수 처치 근거 업데이트 — PEEK 합착 전처리, 나노세라믹 CAD-CAM 제조 방식, 구치부 복합레진 하방 캐비티 라이너의 임상적 필요성.

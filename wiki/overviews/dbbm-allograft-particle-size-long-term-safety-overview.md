@@ -16,6 +16,8 @@ relations:
     target: dbbm-bone-substitute-overview
 ---
 
+# DBBM 동종골 대안·입자 크기·이종-동종 동등성·장기 안전성·세포 기전 종합 (Allograft Alternative, Particle Size, Xenograft-Allograft Equivalence, Long-Term Safety & Cellular Mechanism)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -10,6 +10,8 @@ tags: [overview, sinus-lift, pseudocyst, mucous-retention-cyst, MRC, decision-tr
 source: synthesis
 ---
 
+# 상악동거상술 — 점액낭종 (Pseudocyst) · 점액저류낭종 (MRC) 동반 임플란트 의사결정 종합 (2026)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

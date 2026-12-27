@@ -18,6 +18,8 @@ source_wiki:
   - wiki/prosthetic-materials/zhang-2026-zirconia-restorations-inflammatory-masticatory-function.md
 ---
 
+# Restorative Margin ↔ Periodontal Interface: Biologic Width, Margin Placement & FDP Health — 7-paper synthesis
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 수복 변연(restorative margin)이 치주에 끼치는 영향은 단일 변수가 아니라 4개 축의 곱이다 — (1) 생물학적 폭경(Biologic Width, BW) / 치조상부 조직부착(Supracrestal Tissue Attachment, SCTA) 존중, (2) 변연 위치(margin location), (3) 변연 적합·외형(marginal fit/contour), (4) finish line 디자인.
 > - **생물학적 폭경 수치**: 교과서 표준은 Gargiulo 2.04 mm(접합상피 + 결합조직부착)이지만, Hamasni (2017) 생체 bone-sounding 측정값은 평균 **1.13 mm**(p<0.05로 유의하게 작음)이고 치은열구깊이(sulcus depth)는 1.96 mm로 오히려 큼 → "마법의 숫자"가 아니라 **부위별(site-specific) 변연-치조정 거리** 계획이 옳다.

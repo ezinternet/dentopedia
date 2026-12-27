@@ -23,6 +23,8 @@ source_papers:
   - wiki/evidence-appraisal/choi-2015-statistical-validity-insadol-clinical-effectiveness.md
 ---
 
+# OTC Periodontal Adjunct Drugs (Insadol·Igatan): Ingredients, Evidence & Prognosis (잇몸약 인사돌·이가탄 성분·근거·예후 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

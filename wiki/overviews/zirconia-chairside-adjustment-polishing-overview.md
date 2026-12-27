@@ -16,6 +16,8 @@ relations:
     target: overviews/dental-handpiece-bur-selection-overview
 ---
 
+# Chairside Adjustment and Polishing of Monolithic Zirconia — Roughness, Strength, Phase, Color, and Protocol
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

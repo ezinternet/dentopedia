@@ -20,6 +20,8 @@ relations:
     target: ho-2025-overview-dentist-patient-communication-quality
 ---
 
+# Patient Consultation — Encounter-Flow Communication Protocol (Open → Gather → Explain → Decide → Align → Close)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

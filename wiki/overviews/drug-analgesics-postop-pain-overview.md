@@ -63,6 +63,8 @@ relations:
     target: carrasco-labra-2024-pharmacologic-management-acute-dental-pain-guideline
 ---
 
+# Postoperative Analgesics·Pain Management Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

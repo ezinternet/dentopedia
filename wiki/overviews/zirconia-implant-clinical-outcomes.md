@@ -23,6 +23,8 @@ relations:
     target: shetty-2026-titanium-vs-zirconia-implants-umbrella
 ---
 
+# Overview: Zirconia Dental Implants — Survival, Marginal Bone Loss, and Patient-Reported Outcomes
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

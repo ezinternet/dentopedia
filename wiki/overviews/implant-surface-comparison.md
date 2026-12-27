@@ -55,6 +55,8 @@ relations:
     note: "assigns this overview's surface axis (SLA/CA/SLActive/UV-PF) to bone-quality and site decision cells; carries forward the D3/D4 dip-removal thesis into an allocation matrix"
 ---
 
+# 임플란트 표면처리 비교 — SLA·CA·UV 광기능화·골밀도화 매트릭스
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

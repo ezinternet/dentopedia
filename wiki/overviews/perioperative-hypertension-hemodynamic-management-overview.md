@@ -26,6 +26,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Perioperative Hypertension & Hemodynamic Management in Dental / Oral Surgery — risk stratification, intraoperative monitoring, defer thresholds, implant/augmentation impact
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

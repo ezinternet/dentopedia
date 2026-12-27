@@ -20,6 +20,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 구강잠재악성질환 (OPMD) 악성전환 위험 층화 — 병소 유형별 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

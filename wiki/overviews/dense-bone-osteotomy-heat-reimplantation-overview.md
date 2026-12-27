@@ -18,6 +18,8 @@ source_papers:
 tags: [dense-bone, sclerotic-bone, D1-bone, thermal-osteonecrosis, heat-generation, osteotomy, drilling-protocol, posterior-mandible, reimplantation, explantation]
 ---
 
+# Overview: Dense/Sclerotic Bone (D1) Implant Osteotomy — Thermal Injury Risk & Repeated-Failure-Site Reimplantation
+
 > [!summary] 한국어 핵심요약
 > - **핵심 질문**: 골경화성(dense/sclerotic, Misch **D1**) 하악구치부에서 임플란트가 여러 번 실패한 자리에 재식립할 때 무엇을 주의해야 하는가.
 > - **기전 재구성**: D1 치밀골 실패는 통념(1차 안정성 부족)과 달리 실제로는 **드릴링 발열에 의한 열괴사(thermal osteonecrosis)**가 핵심 위험기전 — D1은 오히려 전체 생존율이 가장 높은 골질(97.6%, Khaohoen)이지만 발열 관리 실패 시에만 위험이 커지는 구조.

@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [intrasocket-reactive-tissue, reactive-soft-tissue, socket-seal, socket-debridement, alveolar-ridge-preservation, extraction-socket-healing, overview]
 ---
 
+# 발치와내 반응성 조직 — 보존 vs 제거 (Intrasocket Reactive Tissue: Preserve or Remove)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [overview, socket-shield, sst, immediate-implant, esthetic-zone, buccal-bone, pink-esthetic-score, complications, decision-framework]
 ---
 
+# Socket Shield Technique (SST) — Evidence Synthesis & Decision Framework
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

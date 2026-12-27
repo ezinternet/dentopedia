@@ -17,6 +17,8 @@ relations:
     note: "Kapetanaki 2021 (narrative review) judged MIA's fracture-resistance benefit over TEC as conflicting/insufficient at the time. This overview's pooled synthesis (Motiwala 2022 NMA: CEC SUCRA 51.4% (2nd) vs TEC (last), ~562N gap; Mrinalini 2024 MA: SMD 2.61, p<0.001) shows the benefit is real but conditional on marginal ridge integrity (Ballester 2021: benefit vanishes once ≥1 ridge is lost) -- refining Kapetanaki's 'conflicting/insufficient' verdict into a conditional-benefit finding, not contradicting it. Kapetanaki's core caution (no clinical/RCT data exists, don't broadly replace TEC) still holds per this overview's own Evidence Limits section -- not a supersession."
 ---
 
+# 보존적 접근와동의 생역학 — 이득은 조건부, 대가는 무조건부 (Conservative Access Cavity Biomechanics)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

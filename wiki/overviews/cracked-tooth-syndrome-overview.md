@@ -13,6 +13,8 @@ relations:
     target: rathke-2024-ex-vivo-minimally-invasive-endodontic
 ---
 
+# Cracked Tooth Syndrome — 분류·진단·치료 결정의 2026 종합 (Korean Clinical Application)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

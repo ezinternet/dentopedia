@@ -18,6 +18,8 @@ relations:
     target: endodontic-flare-up-management-overview
 ---
 
+# PDL·치근단 통증 기전 (Periapical PDL Pain Mechanism) — 근관치료 후 통증의 조직·신경 기반
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 근관소독·충전이 성공적이어도 술후 통증이 발생하는 이유는 통증의 무대가 **근관 내부가 아니라 치주인대(Periodontal Ligament, PDL)·치근단 주위 조직**이기 때문이다 — 근관치료는 *감염원*을 제거하지만 PDL 조직의 기존 염증 상태는 즉시 소거되지 않는다.
 > - **두 공간 분리**: 근관(무혈관, 밀봉 가능) vs PDL(혈관·신경·면역세포 풍부) — 근관을 완벽히 밀봉해도 PDL은 독립적으로 염증 상태를 유지하며 별도 해소 시간이 필요하다.

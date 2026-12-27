@@ -25,6 +25,8 @@ relations:
     target: implants/vertical-ridge-augmentation/saleh-2026-efficacy-engineered-scaffolds-horizontal-vertical
 ---
 
+# Bone Graft Material Selection Matrix — biological-property classes, defect-type algorithm, tooth-derived autografts, and adjuncts
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

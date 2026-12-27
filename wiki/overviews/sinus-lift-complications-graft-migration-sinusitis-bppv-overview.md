@@ -28,6 +28,8 @@ relations:
     target: rodriguez-2019-long-term-risks-complications-bovine
 ---
 
+# Sinus Lift Complications — Xenograft Migration · Foreign-Body Sinusitis · Ostium Obstruction · BPPV
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

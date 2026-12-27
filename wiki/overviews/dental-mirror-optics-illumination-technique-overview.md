@@ -17,6 +17,8 @@ source_papers:
   - wiki/dental-instruments/nagasawa-2025-vr-dental-mirror-technique-evaluation.md
 ---
 
+# Dental Mirror — Optics, Illumination, and Mirror Technique (치과 거울 — 반사면 구조·조명·거울 술기)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

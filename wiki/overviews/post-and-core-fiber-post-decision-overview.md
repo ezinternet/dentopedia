@@ -33,6 +33,8 @@ evidence_level: synthesis
 tags: [post-and-core, fiber-post, ferrule, endocrown, endodontically-treated-teeth, glass-fiber, failure-mode, parapost, umbrella-review, amstar2]
 ---
 
+# Post-and-Core / Fiber Post — Sequential Decision Overview for the Endodontically Treated Tooth (포스트앤코어·파이버포스트 결정 종합)
+
 > [!summary] 한국어 핵심요약
 >
 > - **핵심 메시지**: 근관치료치(endodontically treated tooth, ETT) 수복은 단일 재료 선택이 아니라 **순차적 의사결정**이다 — ①포스트 필요여부 → ②ferrule 보존 → ③포스트 재료, 그리고 결정의 무게중심은 재료보다 **잔존 치질·실패 양상(failure mode)**에 있다.

@@ -13,6 +13,8 @@ source_collection: internal
 tags: [veneer, laminate-veneer, feldspathic, lithium-disilicate, zirconia, occlusal-veneer, minimally-invasive, enamel-preservation, survival, complication, preparation-design, adhesive-protocol, overview]
 ---
 
+# Dental Veneers — Category Synthesis Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

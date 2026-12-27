@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [neurogenic-inflammation, dental-pulp, substance-p, cgrp, neuropeptide-y, endogenous-opioids, trpv1, glia, satellite-glial-cells, orthodontic-force, thermal-allodynia, rage-nfkb, silent-pulpitis, overview]
 ---
 
+# 치수 신경성 염증과 내인성 제동장치 — 브레이크는 조용히 고장난다 (Pulpal Neurogenic Inflammation and Its Counter-Systems)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

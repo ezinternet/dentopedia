@@ -15,6 +15,8 @@ relations:
     target: high-insertion-torque-primary-stability-crestal-bone-overview
 ---
 
+# Implant Failure Mechanism Radiographic Differential: Overheating, Overcompression, Peri-implantitis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

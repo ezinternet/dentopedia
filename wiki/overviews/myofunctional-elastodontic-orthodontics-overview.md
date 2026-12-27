@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [orthodontics, myofunctional, elastodontic, ef-line, amcop, eptamed, interceptive-orthodontics, mixed-dentition, class-ii, crossbite, open-bite, overview]
 ---
 
+# 근기능교정·탄성교정(Myofunctional / Elastodontic Orthodontics) 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

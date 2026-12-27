@@ -38,6 +38,8 @@ relations:
     target: vital-pulp-therapy-decision-ladder
 ---
 
+# Endodontic Umbrella-Review Evidence Roundup — Postop Pain · Periapical Diagnosis · Regeneration · Primary/VPT · Guided & Surgical
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

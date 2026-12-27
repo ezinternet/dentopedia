@@ -19,6 +19,8 @@ relations:
     target: shirani-2026-computer-assisted-vs-freehand-implant-placement-sr-ma
 ---
 
+# Overview: Guided & Robotic Accuracy in Immediate Implant Placement (CAIS)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

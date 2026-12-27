@@ -19,6 +19,8 @@ relations:
     target: kakudate-2024-evidence-practice-gap-japan-brazil
 ---
 
+# Evidence–Practice Gap in Dentistry Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -25,6 +25,8 @@ source_papers:
   - wiki/orthodontics/clear-aligner/marinelli-2025-temporary-anchorage-devices-clear-aligner-sr.md
 ---
 
+# 교정 미니스크류 (TAD) 안정성·실패율 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

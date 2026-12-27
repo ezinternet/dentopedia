@@ -10,6 +10,8 @@ source_collection: synthesis
 tags: [implants, prosthesis-misfit, passive-fit, abutment-connection, marginal-bone-loss, emergence-angle, cement-margin]
 ---
 
+# Implant-Prosthesis Misfit & Abutment-Connection → Marginal Bone Loss (임플란트 보철 부적합·연결부 → 변연골 종합)
+
 > [!summary] 한국어 핵심요약
 > - **결론(bottom line)**: 수동적합 (passive fit)은 오래된 도그마지만, 부적합 (misfit)이 임플란트주위 변연골소실 (marginal bone loss, MBL)을 직접 일으킨다는 근거는 생각보다 약하고 미묘하다 — 부적합의 1차 임상결과는 **골 소실이 아니라 나사 합병증(screw-related complication)**이다.
 > - **Katsoulis 2017 체계적 문헌고찰 (systematic review, SR)** (생체내 10편 = 인체 5 + 동물 5): 부적합 → 나사 풀림·파절 위험↑은 확인됐으나, **골 소실 연관성은 확인 불가**, 허용 가능 부적합 임계값 (tolerable misfit threshold)도 미정. 정의·측정법이 연구마다 제각각인 게 핵심 문제.

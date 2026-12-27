@@ -25,6 +25,8 @@ source_wiki:
   - wiki/resin-bonding/neves-2026-ab-type-proanthocyanidin-primers-nano-dma.md
 ---
 
+# 접착·결합 전략 — Universal·SE·E&R·오염 대처·간접수복 본딩 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -41,6 +41,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Abutment Screw Preload, Torque Loss & Screw-Joint Stability — preload mechanics, settling, retightening, connection design & fatigue
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

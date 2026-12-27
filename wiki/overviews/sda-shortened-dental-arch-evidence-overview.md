@@ -19,6 +19,8 @@ source_papers:
   - wiki/removable-partial-denture/gao-2025-effectiveness-restoration-strategies-posterior.md
 ---
 
+# Overview: Shortened Dental Arch (SDA) — Evidence Synthesis
+
 > [!summary] 한국어 핵심요약
 >
 > **결론/Thesis:** 단축치열궁 (Shortened Dental Arch, SDA) — 견치 및 소구치 양측 지지가 보존된 채 제1대구치까지만 유지되는 치열 — 은 15년 무작위 임상시험에서 완전 보철 수복과 보철 성공률이 동등하며, OHRQoL·치주 건강·비용 면에서 열등하지 않음이 반복적으로 확인된 근거 기반 치료 계획이다.

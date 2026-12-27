@@ -18,6 +18,8 @@ relations:
     target: implants/isq/diehl-2024-restoration-posterior-teeth-narrow-diameter
 ---
 
+# Diabetic Patient + Immediate Implant: An HbA1c- and Site-Gated Decision Synthesis
+
 > [!summary] 한국어 핵심요약
 > - **바텀라인**: 당뇨(Diabetes Mellitus, DM)는 즉시식립(Immediate Implant Placement, IIP)의 절대 금기가 **아니다**. 그러나 "그냥 해도 됨"도 아니며, 결정은 **당화혈색소(HbA1c) 수준 × 부위(상악 vs 하악)** 두 축으로 갈린다.
 > - **HbA1c 문턱값** (와그너 Wagner 2022, SR): **<8% = 정상군 수준으로 진행 / 8–9% = 강화 예방조치(enhanced precautions)로 진행 / ≥9% = 혈당 개선 후로 연기**. HbA1c는 필수 술전 선별검사.

@@ -16,6 +16,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Oral Mucosal vs Dermal Wound Healing — Scarless Healing Mechanism Synthesis (구강점막 vs 피부 창상치유 기전 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [pdrn, polydeoxyribonucleotide, a2a-receptor, bone-regeneration, soft-tissue-augmentation, gbr, sinus-lift, immediate-implant, keratinized-tissue, oral-surgery, overview, decision-ladder, formulation, cross-domain, systematic-review]
 ---
 
+# PDRN in Dentistry — Mechanism·Evidence Pyramid·Zone-Specific Effect Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

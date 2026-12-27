@@ -20,6 +20,8 @@ relations:
     target: bone-graft-material-selection-matrix-overview
 ---
 
+# GBR at Simultaneous Implant Placement — dehiscence resolution, contour augmentation, and the graft-volume survival chain
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

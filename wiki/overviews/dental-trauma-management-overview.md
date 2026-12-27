@@ -14,6 +14,8 @@ evidence_level: synthesis
 tags: [dental-trauma, avulsion, replantation, luxation, splinting, mouthguard, pulp-necrosis, IADT]
 ---
 
+# Dental Trauma Management — Prevention → Emergency → Stabilization → Pulpal Prognosis (외상치 관리 종합)
+
 > [!summary] 한국어 핵심요약
 >
 > - **핵심 메시지**: 외상치 관리는 단계마다 지배적 예후인자가 바뀌는 사슬(chain)이며, 전 과정을 관통하는 두 변수는 **근첨 성숙도(apex maturity)**와 **치주인대(PDL) 세포 생존**이다.

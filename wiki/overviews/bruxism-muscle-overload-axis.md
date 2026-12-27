@@ -28,6 +28,8 @@ relations:
     target: implants/survival/chrcanovic-2020-isfpd-2to6-unit-9yr-bruxism
 ---
 
+# 이갈이·저작근 과활성 축 — 교합·TMD·보철/임플란트 과부하의 공통 상류 인자 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

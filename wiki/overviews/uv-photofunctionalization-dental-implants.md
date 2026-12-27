@@ -20,6 +20,8 @@ relations:
     note: "assigns UV-PF to the D4/atrophic/aged-fixture cell of a bone-quality × site matrix alongside four other dip-directed treatments"
 ---
 
+# UV Photofunctionalization of Dental Implants — Evidence Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

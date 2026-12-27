@@ -16,6 +16,8 @@ relations:
     target: endodontics/shaping/kuzhanchinathan-2024-influence-apical-patency-endodontic-treatment
 ---
 
+# Apical Patency — Clinical Evidence & Decision Framework
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

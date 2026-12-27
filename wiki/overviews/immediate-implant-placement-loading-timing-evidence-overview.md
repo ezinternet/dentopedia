@@ -34,6 +34,8 @@ source_papers:
   - immediate-implant/romito-2026-placement-timing-edentulous-maxilla-pro
 ---
 
+# Immediate Implant Placement & Loading Protocols — Evidence Synthesis
+
 > [!summary] 한국어 핵심요약
 > - 즉시식립·즉시부하(Type 1A)는 **과학적·임상적으로 검증됨(SCV)** — 10,456개 임플란트 가중생존율 98.0% (Gallucci 2026 SR)
 > - 9가지 식립시기×부하 조합 모두 가중생존율 91.6–100% 범위; **조합(combination)으로 계획** — 식립시기와 부하시기를 독립적으로 결정하지 않는다 (Gallucci 2018/2026)

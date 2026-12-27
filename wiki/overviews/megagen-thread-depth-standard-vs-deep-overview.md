@@ -26,6 +26,8 @@ relations:
     target: kwon-2026-thread-depth-guided-immediate-implant-isq-rct
 ---
 
+# Standard Thread (ST) vs Deep Thread Fixture — Megagen-Adjacent Evidence on Thread Depth Trade-offs
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

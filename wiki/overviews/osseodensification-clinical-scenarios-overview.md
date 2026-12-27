@@ -15,6 +15,8 @@ relations:
     note: "OD is assigned as first-line dip-directed treatment in D3/D4 + simultaneous transcrestal sinus elevation, but its survival-equivalence limit (Mello-Machado 2021) is carried into that matrix"
 ---
 
+# 골밀도화 (Osseodensification, OD) — 4개 적용 시나리오 종합 (Sub-antral, Narrow Ridge, Low-Density Bone, Immediate Placement)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

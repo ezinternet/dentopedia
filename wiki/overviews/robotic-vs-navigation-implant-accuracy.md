@@ -15,6 +15,8 @@ source_papers:
 tags: [robotic-surgery, dynamic-navigation, CAIS, implant-accuracy, synthesis]
 ---
 
+# Overview: Robotic vs Dynamic Navigation vs Static Guide — Implant Placement Accuracy
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

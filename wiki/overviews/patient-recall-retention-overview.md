@@ -46,6 +46,8 @@ relations:
     target: behavioral-dentistry-decision-ladder
 ---
 
+# Patient Recall & Retention Overview (구환 리콜·재내원 운영 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

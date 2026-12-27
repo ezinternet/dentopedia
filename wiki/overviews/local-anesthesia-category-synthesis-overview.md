@@ -13,6 +13,8 @@ source_collection: internal
 tags: [local-anesthesia, ianb, articaine, lidocaine, mepivacaine, buffered-lidocaine, supplementary-injection, topical-anesthetic, premedication, cclad, neurological-complications, accessory-innervation, anesthesia-success, sip, overview]
 ---
 
+# Local Anesthesia in Dentistry — Category Synthesis Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

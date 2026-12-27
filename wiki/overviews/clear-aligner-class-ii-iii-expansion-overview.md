@@ -16,6 +16,8 @@ relations:
     target: clear-aligner-indications-limitations
 ---
 
+# 투명교정 골격 부정교합(Class II·III)·상악 확장 종합 (Clear Aligner: Skeletal Class II/III & Maxillary Expansion)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

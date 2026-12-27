@@ -66,6 +66,8 @@ source_papers:
 tags: [palatal-positioning, sagittal-root-position, emergence-angle, placement-timing, volumetric-analysis, gingival-biotype, socket-grafting]
 ---
 
+# Overview: Esthetic-Zone Soft Tissue & Immediate Provisionalization in Immediate Implants
+
 > [!summary] 한국어 핵심요약
 > - **결론(bottom line)**: 전치부 즉시식립(Immediate Implant Placement, IIP)의 생존율은 모든 식립시점에서 >95%로 거의 동등하지만, **승패는 생존이 아니라 정중협측 퇴축(midfacial recession)·심미**에서 갈린다. 무선별 IIP는 >1 mm 퇴축 위험이 20–30%다 (Buser 2017).
 > - **퇴축의 3대 동인**: ① 얇은 협측골벽(≤1 mm) ② 얇은 생체형(thin biotype) ③ 협측 임플란트 위치(buccal shoulder). 이 셋이 위험을 곱셈으로 키운다 (Chen 2009, Buser 2017).

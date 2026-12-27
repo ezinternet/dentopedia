@@ -36,6 +36,8 @@ source_wiki:
 tags: [dbbm, bone-substitute, bcp, prf, l-prf, a-prf, prp, prgf, growth-factor, bmp2, collagen-scaffold, allograft, xenograft-vs-allograft, particle-size, long-term-complications, residual-graft, sinus-augmentation, overview]
 ---
 
+# DBBM·골대체재 — 흡수특성·PRF 보조·성장인자·BCP 비교 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

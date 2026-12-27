@@ -22,6 +22,8 @@ tags: [history, prosthetic-materials, metal-ceramic, all-ceramic, zirconia, lith
 evidence_level: synthesis
 ---
 
+# History and Development of Dental Prosthetics: From Metal-Ceramic to Monolithic Zirconia
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

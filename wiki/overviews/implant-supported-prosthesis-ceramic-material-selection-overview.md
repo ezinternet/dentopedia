@@ -14,6 +14,8 @@ source_papers:
 tags: [zirconia, lithium-disilicate, implant-fdp, ceramic-selection, fatigue, fea, monolithic, veneered, chipping, synthesis]
 ---
 
+# Implant-Supported Prosthesis Ceramic Material Selection — Survival, Fatigue, and Decision Framework
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

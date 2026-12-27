@@ -11,6 +11,8 @@ relations:
     target: cr-co-micp-reference-position-debate
 ---
 
+# CR/CO-MIP 위치 논쟁 — 측정 사슬과 치료 제약 종합 (Measurement Chain, Verification & Treatment Constraint)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

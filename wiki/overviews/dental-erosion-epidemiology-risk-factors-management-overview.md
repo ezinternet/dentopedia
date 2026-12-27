@@ -21,6 +21,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 치아침식증 역학·위험인자·예방관리 종합: GERD·섭식장애·산성음료
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

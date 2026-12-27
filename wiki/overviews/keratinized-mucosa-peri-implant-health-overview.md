@@ -21,6 +21,8 @@ relations:
     target: roccuzzo-2025-keratinized-mucosa-peri-implant-20year-mandible
 ---
 
+# 각화점막(KM)과 임플란트주위 건강 — 위험인자·증대술 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

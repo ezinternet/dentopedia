@@ -34,6 +34,8 @@ relations:
     target: duarte-2025-vitamin-d-periimplant-periodontal
 ---
 
+# Vitamin D & Osseointegration / Implant Failure Overview (비타민 D·골유착·임플란트 실패 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

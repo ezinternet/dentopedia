@@ -27,6 +27,8 @@ relations:
     target: tmj-inflammatory-arthritis-overview
 ---
 
+# TMJ Pharmacological & Intraarticular Treatment — Evidence Synthesis by Subtype
+
 > [!summary] 한국어 핵심요약
 > - **이 오버뷰가 다루는 것**: 악관절증 (Temporomandibular Disorder, TMD) 전 아형에 걸쳐 약물·주사 치료를 근거 계층으로 정리 — 기존 비약물 물리치료 오버뷰 ([[overviews/conservative-physical-therapy-myofascial-tmd-ladder]])와 염증성 관절염 오버뷰 ([[overviews/tmj-inflammatory-arthritis-overview]])의 "약물 공백"을 메운다.
 > - **가장 중요한 전제**: TMD는 단일 질환이 아니다 — **근육형 (Myogenous/Myofascial) vs 관절내형 (Intra-articular)** 두 축이 아예 다른 약물 논리를 요구한다. 같은 "TMD"에 스테로이드·히알루론산을 쓸지, 보툴리눔독소·시클로벤자프린을 쓸지는 이 분류에 달려 있다.

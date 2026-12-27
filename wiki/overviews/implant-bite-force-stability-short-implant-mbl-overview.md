@@ -14,6 +14,8 @@ relations:
     target: lee-2009-marginal-bone-single-short-implant
 ---
 
+# 임플란트 교합 하중·짧은 임플란트 변연골 — 저작력·ISQ 양적 관계 및 단임플란트 C:I 비율 효과
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

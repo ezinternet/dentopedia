@@ -10,6 +10,8 @@ tags: [overview, ai-dentistry, machine-learning, deep-learning, llm, chatgpt, mu
 source: synthesis
 ---
 
+# AI in Dentistry and Healthcare — Cluster Synthesis (2024–2026)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -32,6 +32,8 @@ relations:
     target: squier-1981-keratinization-sulcular-epithelium
 ---
 
+# Oral Mucosal Epithelial Turnover — Site-Specific Rates & Clinical Implications (구강점막 상피세포 턴오버 — 부위별 속도와 임상 의미 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

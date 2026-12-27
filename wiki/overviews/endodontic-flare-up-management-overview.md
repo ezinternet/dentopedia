@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [endodontics, flare-up, postoperative-pain, antibiotics, corticosteroids, risk-factors, overview]
 ---
 
+# 근관치료 후 급성 악화(Endodontic Flare-Up) — 위험인자·예방·처치 근거 종합
+
 > [!summary] 한국어 핵심요약
 > - **결론**: 근관치료 후 급성 악화(Endodontic Flare-Up)의 관리는 "고위험군 사전 분류 → 선제(preemptive) 약물 계획 → 사후 대증처치"의 순서로 접근하며, 사후 처치보다 **선제 계획이 효과적**이다.
 > - 심한 급성 악화 발생률은 전체 **2.83%** (24,320증례) — 사전동의(informed consent) 설명에 쓸 수 있는 실측 수치.

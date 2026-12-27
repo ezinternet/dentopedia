@@ -25,6 +25,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Buffered & Modified Local Anesthetics in Dentistry — Efficacy, Onset, and Special-Population Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

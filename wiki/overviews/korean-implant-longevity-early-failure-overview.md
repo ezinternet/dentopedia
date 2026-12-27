@@ -48,6 +48,8 @@ relations:
     target: early-implant-failure-surveillance-update-2022-2026-overview
 ---
 
+# Dental Implant Longevity and Early (Pre-Prosthetic) Failure in Korea — Korean Institution Cohorts and NHIS Data (2011–2026)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

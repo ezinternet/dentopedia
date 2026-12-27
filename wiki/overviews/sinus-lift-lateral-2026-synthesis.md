@@ -13,6 +13,8 @@ relations:
     target: akbari-2022-maxillary-sinus-mucosal-thickening-ridge-height
 ---
 
+# Lateral-Window Maxillary Sinus Floor Elevation — Schneiderian Membrane Perforation Risk and Repair: 2026 Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

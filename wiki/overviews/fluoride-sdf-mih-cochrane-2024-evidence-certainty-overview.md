@@ -16,6 +16,8 @@ relations:
     target: wong-2024-topical-fluoride-cause-dental-fluorosis
 ---
 
+# Fluoride, SDF & MIH — Cochrane 2024 Evidence-Certainty Synthesis (Benefit–Harm Gaps)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

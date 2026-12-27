@@ -18,6 +18,8 @@ relations:
     target: ohyama-2022-novel-management-severe-odontogenic-maxillary
 ---
 
+# 상악동 해부학 변이(AMO·PMO·세격막)와 천공 처치·중증 치성 상악동염 보완 근거
+
 > [!summary] 한국어 핵심요약
 > - **부이관(Accessory Maxillary Ostium, AMO) ≠ 병리**: CBCT 단면연구(n=244)에서 AMO 존재는 상악동염과 무관(p=0.104); 진짜 문제는 원발 상악동공(Primary Maxillary Ostium, PMO) 폐쇄(p<0.001). 역설적 비갑개·분기형 비갑개는 오히려 정상군에 더 흔함 → 부이관 목록 작성보다 골비강복합체(Osteomeatal Complex, OMC) 개통 여부 평가가 핵심.
 > - **AMO 성별 차이**: AMO 빈도는 성별에 의존(p=0.013) — 정상군에서는 여성에 많고, 상악동염군에서는 남성에 많음. 임상적 의의는 불명확.

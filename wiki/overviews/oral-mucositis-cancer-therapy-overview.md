@@ -24,6 +24,8 @@ relations:
     target: hassanein-2025-arginine-glutamine-radiation-oral-mucositis-rct
 ---
 
+# Cancer-Therapy-Induced Oral Mucositis — Prevention & Management Overview
+
 > [!summary] 한국어 핵심요약
 > - **주제 분리:** 항암치료 유발 구강점막염 (Oral Mucositis, OM)은 위키의 다른 구강내과 병소(재발성 아프타 구내염 RAS, 구강편평태선 OLP, 작열감증후군 BMS)와 **기전·관리 체계가 다른 별개 토픽** — 항암제·방사선의 직접 점막 독성이며 MASCC/ISOO 지지요법 틀로 관리. 그래서 [[oral-medicine-decision-ladder]]에서 분리해 별도 overview로 둠.
 > - **부담(burden):** 소아 항암 OM 발생률 최대 **91.5%**, 전체 항암 OM 40–100%; 두경부암(Head & Neck Cancer, HNC) 방사선치료에서는 **용량제한 독성(dose-limiting)** — 총 방사선량과 중증도가 양의 상관(p=0.012).

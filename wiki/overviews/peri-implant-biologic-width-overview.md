@@ -19,6 +19,8 @@ relations:
     target: implants/mbl/dhir-2012-significance-clinical-relevance-biologic-width
 ---
 
+# Peri-implant Biologic Width — Tooth Baseline, Implant Dimension, and Restorative Guardrails (임플란트 주위 생물학적 폭경 — 치아 기준·임플란트 실측·수복 가드레일)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

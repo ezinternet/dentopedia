@@ -24,6 +24,8 @@ relations:
     target: sinus-lift/lateral/schiavo-di-flaviano-2024-schneiderian-perforation-implant-survival-sr-ma
 ---
 
+# Schneiderian Membrane Perforation — Occurrence, Predictors, and Outcome After Repair (슈나이더막 천공 — 발생·예측·수복 후 결과 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

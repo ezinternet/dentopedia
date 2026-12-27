@@ -26,6 +26,8 @@ source_wiki:
   - wiki/overviews/high-insertion-torque-primary-stability-crestal-bone-overview.md
 ---
 
+# Implants Without (or With Low) Primary Stability — How They Succeed: A Clinical Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

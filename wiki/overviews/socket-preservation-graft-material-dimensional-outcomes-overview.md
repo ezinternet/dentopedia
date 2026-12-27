@@ -16,6 +16,8 @@ relations:
     target: socket-preservation-arp-overview
 ---
 
+# 발치와 보존술(ARP) — 이식재 선택과 치수 결과 종합 (Graft Material Selection & Dimensional Outcomes)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

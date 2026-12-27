@@ -29,6 +29,8 @@ relations:
     target: drug-analgesics-postop-pain-overview
 ---
 
+# NSAID와 임플란트 골유착 — 근거층위(in vitro→동물→RCT→코호트)·COX-2 딜레마·술후 진통제 결정 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

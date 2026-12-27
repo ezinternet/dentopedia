@@ -16,6 +16,8 @@ source_papers:
 tags: [dental-handpiece, air-turbine, high-speed, low-speed, dental-bur, diamond-bur, tungsten-carbide, erbium-laser, aerosol, instrument-selection, zirconia, cutting-efficiency, electric-handpiece, torque, temperature]
 ---
 
+# Overview: Dental Handpieces & Burs — Type Selection, Indications & Cutting-Instrument Alternatives
+
 > [!summary] 한국어 핵심요약
 > - **치과 회전절삭 시스템 (rotary cutting system)** 선택은 세 축의 문제 — ①핸드피스 종류(에어터빈/전동 하이스피드/로우스피드), ②bur 종류(다이아몬드=연삭, 텅스텐카바이드=절삭), ③대안 절삭기구(어븀 레이저). 본 오버뷰는 위키가 보유한 4편으로 이 결정 틀을 정리하되, **핵심 적응증 근거(절삭효율·발열) 공백을 명시**한다.
 > - **에어로졸 위험 서열**(가장 강한 보유 근거): 에어터빈 (air turbine) > 하이스피드 (전동) ≈ 로우스피드 > 초음파 스케일러 > 어븀 레이저. 에어터빈이 <1 μm 미세 에어로졸을 압도적으로 생성 (Lahdentausta 실제 환자 84명·253건; Matys 마네킹).

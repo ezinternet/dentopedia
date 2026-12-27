@@ -36,6 +36,8 @@ relations:
     target: immediate-implant-esthetic-soft-tissue-overview
 ---
 
+# Primary vs Secondary (Open) Healing in Implant Surgery — Is Forcing Tension-Free Primary Closure Worth the Cost?
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

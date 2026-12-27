@@ -20,6 +20,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Antibiotics for Dental Pain, Pulpal/Periapical Conditions, and Odontogenic Infections
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

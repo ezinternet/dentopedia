@@ -11,6 +11,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 즉시식립 (Immediate Implant Placement, Type-1) — 가능 조건·실패 위험인자·심미 결과 매트릭스
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

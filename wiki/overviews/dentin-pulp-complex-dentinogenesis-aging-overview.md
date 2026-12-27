@@ -28,6 +28,8 @@ source_papers:
   - endodontics/vpt/nassri-2025-full-pulpotomy-human-histology-three-calcium-silicate-cements-rct
 ---
 
+# 상아질-치수 복합체 생물학 — 2차·3차 상아질 형성, 치수 방어, 상아모세포 노화 (Dentin-Pulp Complex: Secondary/Tertiary Dentinogenesis, Pulp Defence and Odontoblast Aging)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

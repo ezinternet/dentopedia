@@ -28,6 +28,8 @@ relations:
     target: barbosa-2021-narrow-implants-one-two-piece-fea
 ---
 
+# Overview: Narrow-Diameter Implants — Clinical Outcomes Across Indications
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -16,6 +16,8 @@ relations:
     target: overviews/psaa-hemorrhage-management-lateral-sinus-lift-overview
 ---
 
+# Lateral Window Design — Size and Position Planning for Sinus Floor Elevation
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

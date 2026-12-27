@@ -23,6 +23,8 @@ relations:
     target: implant-loading-protocol-prosthesis-type-overview
 ---
 
+# 하악 구치부 스플린팅 조기부하 및 단축임플란트 즉시부하 — 특수 임상 시나리오 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

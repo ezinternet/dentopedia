@@ -23,6 +23,8 @@ relations:
     target: alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct
 ---
 
+# Dentin Hypersensitivity (시린이) — 진단·치료·예방의 통합 framework (한국 임상 적용 2026)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

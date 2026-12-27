@@ -36,6 +36,8 @@ relations:
     target: trigeminal-neuralgia-neuropathy-overview
 ---
 
+# 치과 유래 삼차신경 손상 → 만성 신경병증통증 캐스케이드 종합 (Iatrogenic Trigeminal Injury → Chronic Neuropathic Pain: the Peripheral–Central Cascade)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -68,6 +68,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Transcrestal Maxillary Sinus Augmentation Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

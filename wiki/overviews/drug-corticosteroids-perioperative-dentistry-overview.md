@@ -25,6 +25,8 @@ source_papers:
   - drug/analgesics/rodrigues-2024-preemptive-dexamethasone-diclofenac-endodontic-rct
 ---
 
+# Perioperative Corticosteroids in Dentistry — Evidence Synthesis
+
 > [!summary] 한국어 핵심요약
 > - 코르티코스테로이드 (Corticosteroid, CS)의 치과 주위수술기 투여 효과는 **결과 지표별로 비대칭**이다: 부종(Edema)·개구제한(Trismus)은 강력한 근거로 감소, 통증(Pain)은 근거 일관성 낮음
 > - 사랑니(Third Molar, M3) SR+MA 3편(Markiewicz 2008, Almeida 2019, Dan 2010) 이 측정한 부종·개구제한은 유의하게 감소. 통증은 갈린다 — Markiewicz 2008은 비유의, Almeida 2019·Dan 2010은 유의

@@ -23,6 +23,8 @@ source_papers:
   - dental-materials/meneke-2026-plaque-disclosing-agents-color-stability
 ---
 
+# 치태착색제(PDA) 종합 — 교육 효능·적용 집단·에리트로신 안전성
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

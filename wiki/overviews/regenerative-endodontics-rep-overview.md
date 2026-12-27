@@ -13,6 +13,8 @@ source_collection: internal
 tags: [REP, regenerative-endodontics, revitalization, apexification, MTA-apical-plug, immature-permanent-tooth, open-apex, necrotic-pulp, blood-clot, LPRF, disinfection, root-development]
 ---
 
+# 재생근관치료(REP) — 미성숙 치수괴사치 관리 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -18,6 +18,8 @@ relations:
     target: mousa-2022-black-stain-caries-children-sr-ma
 ---
 
+# 치아 흑색착색(Black Stain)과 우식 보호 연관성 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

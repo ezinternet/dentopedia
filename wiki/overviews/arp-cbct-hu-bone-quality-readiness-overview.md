@@ -14,6 +14,8 @@ relations:
     target: raghavan-2025-bone-density-implant-dentistry-review
 ---
 
+# ARP 후 CBCT 골밀도(HU) 판독 기준 — 이식재 종류별 신뢰도와 임플란트 준비 지표
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

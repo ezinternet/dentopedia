@@ -17,6 +17,8 @@ source_papers:
 tags: [workforce, skill-mix, delegation, dental-hygienist, dental-therapist, scope-of-practice, teamwork, team-communication, sbar, practice-management, overview]
 ---
 
+# Overview: Dental Workforce Delegation, Skill-Mix & Team Communication
+
 > [!summary] 한국어 핵심요약
 > - **핵심 주장**: 치과 보조인력(dental hygienist, DH / dental therapist, DT)에게 업무를 위임(delegation)·기능배분(skill-mix)하면 특히 의료취약지(provider-shortage area)에서 접근성(access)이 늘지만, 자율성 수준은 "용량"처럼 작용해 트레이드오프(trade-off)를 동반한다 — 적정량은 예방을 늘리고 과량은 치료 이용을 줄인다.
 > - **비단조성(non-monotonic) 핵심 근거**: Chen 2024(MEPS 2001–2014, 이중차분 difference-in-differences)는 *중간(moderate)* 수준의 DH 자율성은 예방치료(preventive care) 증가로 전체 방문을 늘리지만, *최고(highest)* 수준 자율성은 치료(treatment) 이용을 줄인다고 보고. 단순한 "자율성↑ = 진료↑" 프레임으로는 놓치는 패턴.

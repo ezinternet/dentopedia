@@ -48,6 +48,8 @@ relations:
     target: immediate-implant-soft-tissue-gap-grafting-material-choice
 ---
 
+# Immediate Implant Placement — Case-Selection Protocol (Pre-extraction Gate, 3D Position, Primary Stability, Gap & Soft-Tissue Plan)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

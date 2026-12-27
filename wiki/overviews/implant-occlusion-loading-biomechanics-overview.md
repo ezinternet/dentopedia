@@ -20,6 +20,8 @@ relations:
     target: mojaver-2025-occlusal-overload-peri-implant-health-sr
 ---
 
+# 임플란트 교합 — 교합양식·접촉변화·과부하 생역학 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -28,6 +28,8 @@ source_papers:
 tags: [healing-abutment, reuse, single-use, decontamination, sterilization, sodium-hypochlorite, biofilm, residual-protein, infection-control, overview]
 ---
 
+# 힐링 어버트먼트 재사용 vs 단일사용 논쟁 종합 (Healing Abutment Reuse vs Single-Use Controversy)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

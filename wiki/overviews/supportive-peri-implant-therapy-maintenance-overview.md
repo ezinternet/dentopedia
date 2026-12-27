@@ -27,6 +27,8 @@ relations:
     target: lanzetti-2024-full-arch-prostheses-supportive-peri-implant-care
 ---
 
+# Supportive Peri-Implant Therapy & Maintenance Overview (지지 임플란트주위 치료·유지관리 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

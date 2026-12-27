@@ -17,6 +17,8 @@ evidence_level: synthesis
 tags: [macrogeometry, tapered, cylindrical, neck-design, primary-stability, ISQ, MBL, immediate-implant, wide-thread]
 ---
 
+# Overview: Implant Macrogeometry Clinical Outcomes — Tapered vs Cylindrical, Neck Design
+
 > [!summary] 한국어 핵심요약
 > - **거대형태(Macrogeometry)의 역할 재정립**: 테이퍼드(tapered) vs 실린더형(cylindrical) 임플란트 형태는 1차 안정성(Primary Stability)에 영향을 미치지만, 6주 초기 치유기 연구(Mourão 2025)에서 수술 술식(surgical technique)이 임플란트 형태보다 더 강력한 결정 인자임이 확인됨.
 > - **삽입 토크(Maximum Insertion Torque, MIT) vs ISQ 괴리**: 테이퍼드는 더 높은 MIT를 보였지만, 6주째 공명주파수분석(Resonance Frequency Analysis, RFA) ISQ는 실린더형이 더 높았음 — 기계적 안정성과 생물학적 안정성(Secondary Stability)이 반드시 일치하지 않음.

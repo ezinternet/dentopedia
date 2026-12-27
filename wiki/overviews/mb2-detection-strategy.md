@@ -10,6 +10,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 상악 대구치 MB2 탐지 전략 지도 — 인구집단별 유병률 × 탐지 기법 매트릭스
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

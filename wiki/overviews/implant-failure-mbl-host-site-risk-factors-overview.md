@@ -10,6 +10,8 @@ relations:
     target: implant-failure-mbl-risk-factors-overview
 ---
 
+# 후기 임플란트 실패·MBL — 숙주·부위 위험인자 종합 (Host and Site Risk Factors: Smoking, Radiotherapy, Systemic Factors, Arch)
+
 > [!summary] 한국어 핵심요약
 > - 범위: 모체 Thesis의 숙주·부위 위험인자 단락(흡연, 방사선, 전신 인자, 악궁)을 분리한 하위 종합. [확인]
 > - 수렴: 흡연은 세 경로로 확인된다(Giok 2026의 등급화 umbrella, Ting 2017의 SR 5편 중 4편 MBL 일치, Kate 2016의 오래된 2차 인용 수치). 치주염과 남성은 Ting에서 일관되고, 이갈이는 이제 SR+MA 수준이다(Barboza 2026, OR 4.68). [확인]

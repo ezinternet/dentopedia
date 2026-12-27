@@ -64,6 +64,8 @@ source: synthesis
 agenda: agenda/2026-05-25_osseodensification-whole-picture.md
 ---
 
+# 골밀도화 (Osseodensification, OD) 임상 적용 — Fontes Pereira 2023 spine + 4 시나리오 walk-through
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

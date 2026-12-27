@@ -12,6 +12,8 @@ source_papers:
 tags: [thermal-osteonecrosis, 47-degree-threshold, eriksson, cortical-bone-thickness, species-translation-gap, bone-necrosis-threshold, thermo-explantation, in-vivo-temperature]
 ---
 
+# Overview: The 47°C Bone Necrosis Threshold — Origin, Evidence Base, Species Gap, and Clinical Application
+
 > [!summary] 한국어 핵심요약
 > - **핵심 질문**: 임플란트 문헌에서 무수히 인용되는 "47°C/1분" 골괴사 임계값은 어디서 왔고, 어떤 근거가 있으며, 인간 하악 임플란트 술식에 그대로 적용할 수 있는가?
 > - **기원**: Eriksson & Albrektsson 1983 (토끼 경골 in vivo, n=15) — 가열 챔버로 직접 열을 가한 연구. 임플란트 드릴링 연구가 아님.

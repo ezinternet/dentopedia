@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [veneer, laminate-veneer, preparation-design, minimally-invasive, mock-up, apt, do-the-math, digital-smile-design, enamel-preservation, no-prep, overview]
 ---
 
+# 라미네이트 비니어 삭제 디자인 — 목업/APT 가이드 최소침습 프렙 패러다임 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

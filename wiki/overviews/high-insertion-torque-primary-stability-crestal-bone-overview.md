@@ -84,6 +84,8 @@ relations:
     target: implant-primary-stability-arp-macrogeometry-low-density-overview
 ---
 
+# High Insertion Torque → Primary Stability, Crestal Bone Remodeling, and Marginal Bone Loss — A Conflict Synthesis
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 삽입 토크 (Insertion Torque, IT)는 술자가 투여하는 *용량*이 아니라 **그것에 저항한 골을 읽은 값**이다. 같은 숫자가 부위에 따라 정반대의 예후 부호를 가진다 — 이것이 5편이 서로 어긋나 보이는 이유다. 5편을 평균내면 안 된다.
 > - **결정적 설계 사실**: 사람 1차 연구 4편(Marconcini·Aldahlawi·Faot·Khayat) **전부 토크를 사후(post-hoc) 분류**했다 — 아무도 토크를 무작위 배정하지 않았다. 따라서 임상에서의 "고토크 해악"은 "치밀 피질골 부위"와 분리 불가능하다. **이 명제는 유효하다.**

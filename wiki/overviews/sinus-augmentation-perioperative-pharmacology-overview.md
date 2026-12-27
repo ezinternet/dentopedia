@@ -47,6 +47,8 @@ relations:
     target: scaini-2025-lateral-sinus-floor-elevation-ridge-augmentation
 ---
 
+# Sinus Augmentation Perioperative Pharmacology — Analgesia, Antibiotic Prophylaxis, Corticosteroids, Nasal Care & Graft-Infection Management
+
 > [!summary] 한국어 핵심요약
 > - 상악동거상술 (Sinus Floor Elevation, SFE) 주위수술기 약물요법을 6축으로 종합. **위키는 SFE 전용 약물 RCT가 거의 없어**, 대부분 임플란트·구강외과 근거를 SFE 맥락에 적용한 것이다 — 유일한 SFE 특화 pooled 근거는 Díaz 2025 우산리뷰(항생제 축).
 > - **진통**: 술후 통증은 염증성이므로 비스테로이드소염제 (NSAID)가 backbone. 1차 = 이부프로펜 (Ibuprofen) 400 mg + 아세트아미노펜 (Acetaminophen / Paracetamol, APAP) 병용, 치료필요수 (Number Needed to Treat, NNT) ≈ 1.5 (Miroshnychenko 2023 Network MA). 오피오이드는 비오피오이드 대비 우월성 없음 (Feldman 2024 RCT n = 1,815). 2024 미국치과협회 (ADA) 임상진료지침 (CPG)과 일치.

@@ -23,6 +23,8 @@ source_papers:
 tags: [hypertension, antihypertensive, dental-implant, implant-failure, osseointegration, RAAS-inhibitor, beta-blocker, bone-metabolism, perioperative, fractal-analysis, fracture-risk, RANKL, angiotensin-II]
 ---
 
+# Overview: Hypertension, Antihypertensive Medications, and Dental Implant Outcomes
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

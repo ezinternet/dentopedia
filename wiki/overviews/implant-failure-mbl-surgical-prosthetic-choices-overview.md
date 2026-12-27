@@ -10,6 +10,8 @@ relations:
     target: implant-failure-mbl-risk-factors-overview
 ---
 
+# 후기 임플란트 실패·MBL — 외과·보철 선택 종합 (Tilted and Short Implants, Flapless Surgery, Loading Timing, Zygomatic Implants)
+
 > [!summary] 한국어 핵심요약
 > - 범위: 모체 Thesis의 외과·보철 선택 단락(경사 식립, 플랩리스, 단축 임플란트, 부하 시점, 관골 임플란트)을 분리한 하위 종합. [확인]
 > - 경사 임플란트의 MBL 불이익은 시간 의존적이다. 단기에는 없다가 3년에 +0.08 mm, 장기에 +0.18 mm로 커진다(Malak 2024). 실패 위험은 경사와 축 방향이 같다(RR 1.02). 해부 구조를 피하려는 경사 식립은 금기가 아니고, 더 긴 치조골 모니터링이 필요하다. [확인]

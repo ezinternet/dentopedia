@@ -16,6 +16,8 @@ relations:
     target: gbr-barrier-membrane-overview
 ---
 
+# GBR — 임상 적용·막의 부가 가치·기반 근거 종합 (PASS Principles, Membrane Alone vs Graft, Defect Classification, Long-Term Survival & Fixation)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -18,6 +18,8 @@ relations:
     target: garola-2021-clinical-management-alveolar-osteitis-systematic
 ---
 
+# Oral Surgery — Third Molar·IAN·PRF·Dry Socket·Hemostasis Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

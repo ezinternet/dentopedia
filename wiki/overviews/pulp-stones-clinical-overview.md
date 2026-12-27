@@ -20,6 +20,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 치수결석 (Pulp Stones) 임상 종합 — 정의·분포·병인·검출·전신질환 연관·근관치료 함의
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

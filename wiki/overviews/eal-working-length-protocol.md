@@ -11,6 +11,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# EAL 근관장 측정 프로토콜: 근거 기반 총정리
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

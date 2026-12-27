@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [zirconia, y-tzp, monolithic-zirconia, ltd, low-temperature-degradation, cad-cam, crown-survival, ceramic-repair, rbfpd, inlay-retained-fdp, overview]
 ---
 
+# 치과용 지르코니아 — 재료과학·세대분류·생존율·LTD·파절수리 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

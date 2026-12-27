@@ -39,6 +39,8 @@ source_papers:
 tags: [tmj, anatomy, functional-anatomy, articular-disc, bilaminar-zone, retrodiscal-tissue, lateral-pterygoid, condyle, articular-eminence, capsule, internal-derangement, disc-displacement, osteoarthritis, overview]
 ---
 
+# Overview: TMJ Functional Anatomy — What Each Structure Does, What Normal Looks Like, and How It Fails
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

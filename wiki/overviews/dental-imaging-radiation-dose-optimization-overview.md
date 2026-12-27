@@ -38,6 +38,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Dental Imaging Radiation Dose Optimization — Modality Hierarchy, Optimization Levers, and the Shielding/MRI Paradigm Shift
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

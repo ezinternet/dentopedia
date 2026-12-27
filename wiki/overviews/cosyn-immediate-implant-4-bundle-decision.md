@@ -17,6 +17,8 @@ source_papers:
   - implants/loading-protocol/rismanchian-2025-immediate-nonimmediate-loading-umbrella-review
 ---
 
+# Immediate Implant 4-Variable Bundle (Flap × Provisionalization × CTG × Socket Grafting) — Cosyn Series Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

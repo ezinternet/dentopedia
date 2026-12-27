@@ -19,6 +19,8 @@ source_papers:
 tags: [immediate-implant, cbct, incisive-canal, inferior-alveolar-canal, lingual-plate-perforation, buccal-gap, primary-stability, overview]
 ---
 
+# Immediate Implant Placement — Site-Specific Anatomic Safety & CBCT Margins Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

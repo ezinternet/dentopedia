@@ -53,6 +53,8 @@ relations:
     target: overviews/psaa-hemorrhage-management-lateral-sinus-lift-overview
 ---
 
+# Antithrombotic Drugs & Surgical Bleeding — Seminar Claims Checked Against Wiki Evidence
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -29,6 +29,8 @@ source_wiki:
   - wiki/overviews/digital-workflow-decision-ladder.md
 ---
 
+# 임상원칙 100 — 182개 Overview 최상위 증류 (100 Clinical Principles You Actually Use — Master Distillation of All Overviews)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -44,6 +44,8 @@ relations:
     target: systemic-host-risk-factors-implant-survival-overview
 ---
 
+# Early (Pre-Prosthetic) Implant Failure — 2022–2026 Surveillance Update: Definition Drift, Implant- vs Patient-Level Effects, Drug & Sinus Signals
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

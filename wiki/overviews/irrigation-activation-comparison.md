@@ -47,6 +47,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 근관세정 (Root Canal Irrigation) 활성화법·세정액·임상결과 종합 — 36편 매트릭스
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

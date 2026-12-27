@@ -14,6 +14,8 @@ source_papers:
 tags: [occlusal-indicator, articulating-paper, shim-stock, t-scan, occlusense, intraoral-scanner, occlusal-adjustment, accuracy]
 ---
 
+# Overview: Occlusal Contact Detection — Articulating Paper Accuracy & Indicator Selection
+
 > [!summary] 한국어 핵심요약
 > - **결론(bottom line)**: 교합지(Articulating Paper, AP)는 여전히 가장 많이 쓰이는 교합 지시재지만 정확도는 "중간" 수준 — 접촉의 ~81%만 검출하고 ~15%는 위양성(False Positive, FP)이며, 교합력·접촉 순서는 전혀 측정 못 한다. 정확도는 *재료가 아니라 술식*으로 끌어올린다.
 > - **실사용 1위 압도(usage)**: 치과의사 228명 설문에서 교합지 52.4% ≫ 교합박(foil) 26.2% > 실크(silk) 16.8% ≫ 심스탁(shim stock) 2.45% · T-Scan 1.4% · OccluSense 0.7%. 디지털 도입 의향은 58.7%로 사용률(~2%)과 큰 격차.

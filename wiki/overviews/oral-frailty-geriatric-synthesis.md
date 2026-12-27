@@ -16,6 +16,8 @@ relations:
     target: dibello-2022-oral-frailty-indicators-adverse-health-outcomes
 ---
 
+# 구강노쇠(Oral Frailty) 종합 — 측정 가능한·가역적 노년 증후군
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -16,6 +16,8 @@ relations:
     target: abdar-esfahani-2013-mandibular-anterior-nutrient-canals
 ---
 
+# 하악관 변이·영양관 방사선 해부 — 이분/삼분하악관·영양관·전신질환 연관 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

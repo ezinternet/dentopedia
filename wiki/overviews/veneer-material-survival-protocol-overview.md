@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [veneer, laminate-veneer, feldspathic, lithium-disilicate, zirconia, survival, complication, hf-etching, minimally-invasive, overview]
 ---
 
+# 라미네이트 비니어 — 재료 선택·생존율·적응증·접착 프로토콜 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

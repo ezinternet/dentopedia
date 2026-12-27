@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [gbr, barrier-membrane, collagen, edc-crosslink, ptfe, titanium-mesh, programmable-membrane, plga, electrospun-membrane, fish-collagen, resorbable-scaffold, overview]
 ---
 
+# GBR 차폐막 — 분류·가교화·공간 유지·세대 발전 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

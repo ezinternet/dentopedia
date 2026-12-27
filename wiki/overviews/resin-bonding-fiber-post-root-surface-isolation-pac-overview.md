@@ -20,6 +20,8 @@ relations:
     target: dhawan-2026-bonding-total-self-etch-fiberpost
 ---
 
+# 도전적 접착 환경 보완 근거 — 섬유 포스트 전처리·4-META 충진재·NCCL 격리법·PAC 프라이머
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 기존 접착 개요(CHX·10-MDP·수분·가수분해)가 다루지 않는 4가지 **도전적 임상 환경**에 대한 결합 근거 — 섬유 포스트(fiber post, FP) 표면 전처리, 고령 환자 근면 우식(root caries) 수복, 치경부 비우식성 병소(Noncarious Cervical Lesion, NCCL) 격리법, 프로안토시아니딘(proanthocyanidin, PAC) 프라이머의 층별 내구성 기전.
 > - **FP 전처리 — 레이저 = H2O2**: Nd:YVO4 레이저(1064 nm)로 GFP(Glass Fiber Post) 표면처리 시 Ra 1.32 µm로 24% 과산화수소(1.28 µm)와 통계적 동등; 두 처리 모두 무처리(0.43 µm) 대비 결합강도 유의 우위. 화학제 없는 대안으로 임상 활용 가능 (El-Azzouni 2026, in-vitro).

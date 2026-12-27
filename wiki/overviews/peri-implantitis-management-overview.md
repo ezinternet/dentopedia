@@ -16,6 +16,8 @@ relations:
     target: liu-2026-efficacy-of-adjunctive-antibiotics-compared
 ---
 
+# 임플란트주위염(Peri-implantitis) — 역학·예방·치료 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

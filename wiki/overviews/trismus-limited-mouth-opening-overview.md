@@ -24,6 +24,8 @@ source_wiki:
 tags: [trismus, limited-mouth-opening, interincisal-distance, oromandibular-dystonia, tetanus, radiation-fibrosis, inferior-alveolar-nerve-block, medial-pterygoid, botulinum-toxin, coronoidectomy, dexamethasone, third-molar, preemptive, overview]
 ---
 
+# 개구장애(Trismus) — 4분면 병인 분류·red-flag 우선 진단·술전 예방 (Trismus / Limited Mouth Opening)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
