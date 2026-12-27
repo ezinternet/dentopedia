@@ -78,7 +78,7 @@ PRISMA systematic review, PROSPERO CRD42018094624; MEDLINE, Cochrane CENTRAL, EM
 
 - [[implants/isq/marconcini-2018-high-insertion-torque-bone-resorption-rct]] — RCT cited in the Discussion: IT >= 50 Ncm gave more bone remodeling and buccal recession; same direction as the IT-MBL association here.
 - [[implants/isq/lemos-2020-high-insertion-torque-dental-implants-sr-ma]] — dichotomous >= 50 vs < 50 Ncm SR+MA with no MBL difference (6 studies); conflicts with this continuous-IT meta-regression; both are low-powered/heterogeneous.
-- [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] — later 48-study SR+MA: ISQ is not an independent MBL/survival predictor, consistent with ISQ P = .970 / .511 here.
+- [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] — later 48-study SR+MA: ISQ is not established as an independent MBL/survival predictor, consistent with ISQ P = .970 / .511 here.
 - [[implants/isq/bayarchimeg-2013-evaluation-correlation-insertion-torque-primary]] — block-bone study cited for IT rising with misfit and modulus; supports the biomechanical argument.
 - [[overviews/high-insertion-torque-primary-stability-crestal-bone-overview]] — synthesis on high IT and crestal bone.
 - [[overviews/high-insertion-torque-sign-flip-crestal-harm-overview]] — synthesis of the harm/benefit sign flip.

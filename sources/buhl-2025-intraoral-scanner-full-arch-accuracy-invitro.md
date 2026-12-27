@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro comparative study (Buhl, Ender, Mehl; Journal of Dentistry 2025) evaluating full-arch impression accuracy of 4–6 current intraoral scanning (IOS) systems against an industrial CT reference.
+In vitro study of full-arch impression accuracy: seven intraoral scanners (IOS; Aoralscan 3, Emerald Green, iTero 5D, Medit i900, Primescan, Primescan 2, Trios 5) and a conventional impression, 20 each, against an ATOS III reference scanner.
 
-Significant differences in accuracy existed between IOS systems; trueness ranged approximately 50–200 µm, and all devices showed increased error propagation toward posterior extension in full-arch scans.
+The conventional impression was the most accurate (trueness 24.5 ± 3.2 µm). Among scanners trueness ranged from 30.5 ± 5.3 µm (Primescan) to 95.0 ± 18.8 µm (Emerald Green), all below 100 µm.
 
-Results are in vitro only (no saliva, patient movement, or soft-tissue interference), but they provide device-specific full-arch scanning strategies and quantify posterior cumulative error for clinical protocol guidance.
+The authors consider scanners clinically acceptable for full-arch impressions while conventional impressions still give the highest trueness and precision. Short-span cases and regional (posterior) error were not measured.
 
 ## 세줄요약
 
-현재 시판 중인 4–6종 구강 내 스캐너(Intraoral Scanner, IOS)의 전악 인상 정확도를 산업용 CT 기준값 대비 평가한 인 비트로 연구(Journal of Dentistry 2025).
+전악 인상 정확도에 대한 체외 연구: 구강 스캐너(Intraoral Scanner, IOS) 7종(Aoralscan 3, Emerald Green, iTero 5D, Medit i900, Primescan, Primescan 2, Trios 5)과 통상 인상을 각 20회, ATOS III 기준 스캐너와 비교.
 
-기기 간 정확도에 유의한 차이가 있었으며, 진실도(trueness)는 약 50–200 µm 범위였고 모든 기기에서 후방 연장 시 오차 전파(error propagation)가 증가하였다.
+통상 인상이 가장 정확(진도 24.5 ± 3.2 µm). 스캐너의 진도는 30.5 ± 5.3 µm(Primescan)에서 95.0 ± 18.8 µm(Emerald Green)까지로 모두 100 µm 미만.
 
-인 비트로 조건(타액·움직임·연조직 없음)이라는 한계가 있으나, 기기별 전악 스캔 권장 전략 도출과 구치부 누적 오차 정량화에 임상적 근거를 제공.
+저자들은 스캐너의 전악 인상이 임상적으로 허용 가능한 정확도라고 보면서도 진도와 정밀도는 통상 인상이 여전히 가장 높다고 했다. 짧은 구간이나 구치부 부위별 오차는 측정하지 않았다.
 
 ## 1. Document Information
 - **Title**: Accuracy of current intraoral scanning systems for full-arch impressions: An in vitro study
@@ -34,19 +34,29 @@ Results are in vitro only (no saliva, patient movement, or soft-tissue interfere
 - **Study Type**: in-vitro
 - **Category**: digital-workflow
 
-## 2. Key Contributions
-- 최신 IOS 4–6종을 동일 기준(산업용 CT reference) 대비 평가
-- 구치부 연장 시 누적 오차(error propagation) 정량화
-- 기기별 전악 스캔 권장 전략(scan path) 도출
-
 ## 3. Methodology and Architecture
-In vitro; 표준 모형; 산업용 CT를 기준값으로 사용.
+
+In vitro. One reference model digitized with an ATOS III Triple Scan MV60; seven scanners and a conventional impression (digitized with a laboratory scanner), n = 20 each, using manufacturer-recommended scan strategies. Accuracy as (90–10)/2 percentile.
 
 ## 4. Key Results and Benchmarks
-기기 간 정확도 유의한 차이; 전악 스캔 시 모든 기기에서 오차 증가. Trueness: 50–200μm 범위.
+
+| Method | Trueness (µm) |
+|---|---|
+| Conventional impression | 24.5 ± 3.2 |
+| Primescan | 30.5 ± 5.3 |
+| Primescan 2 | 43.1 ± 6.4 |
+| Aoralscan 3 | 58.0 ± 19.4 |
+| Trios 5 | 58.1 ± 14.1 |
+| Medit i900 | 59.9 ± 9.6 |
+| iTero 5D | 71.6 ± 24.3 |
+| Emerald Green | 95.0 ± 18.8 |
+
+- Precision ranged from 13.3 ± 2.6 µm (conventional) to 59.6 ± 22.4 µm (Emerald Green); Primescan 18.7 ± 5.6 µm.
 
 ## 5. Limitations and Future Work
-In vitro(구강 내 타액·움직임 반영 안 됨).
+
+- In vitro; no saliva, movement or soft tissue.
+- Only full-arch scans, reported as global values without regional analysis.
 
 ## 6. Related Work
 - [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] — related

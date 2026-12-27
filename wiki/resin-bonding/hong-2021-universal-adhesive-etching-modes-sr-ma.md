@@ -18,28 +18,23 @@ relations:
 
 ## Three-line Summary
 
-PRISMA SR+MA (PubMed/Cochrane/Embase, Jan 2000–Mar 2020; 2,516 initial records; 13 RCTs included; RevMan 5.3.5) comparing etch-and-rinse (E&R) vs self-etch (SE) application modes of universal adhesives in clinical restorations across retention, marginal adaptation, marginal staining, secondary caries, and postoperative sensitivity.
+Systematic review and meta-analysis (13 RCTs pooled, 11 of them in non-carious cervical lesions; follow-up 6–36 months) of etch-and-rinse (E&R) vs self-etch (SE) use of universal adhesives.
 
-E&R mode was significantly superior for retention (OR 0.35; 95% CI 0.18–0.71; p=0.003), marginal adaptation (OR 0.49; 95% CI 0.36–0.67; p<0.001), and marginal staining (OR 0.49; 95% CI 0.36–0.66; p<0.001); no significant difference for secondary caries or postoperative sensitivity.
+E&R had better retention (OR 0.35, 95% CI 0.18–0.71, p=0.003), marginal adaptation (OR 0.49, 95% CI 0.36–0.67) and less marginal staining (OR 0.49, 95% CI 0.36–0.66), without notable heterogeneity. Secondary caries and postoperative sensitivity did not differ.
 
-When optimal retention and marginal quality are priorities in general restorations, E&R mode of universal adhesives is preferred — contrasting with NCCL-specific meta-analyses that show no E&R advantage for cervical lesions.
+The result applies mainly to non-carious cervical lesions; there was no separate analysis of other cavities and no data beyond 36 months.
 
 ## 세줄요약
 
-PRISMA 체계적 문헌고찰+메타분석(PubMed·Cochrane·Embase, 2000년 1월~2020년 3월; 초기 2,516건; 13개 RCT 포함; RevMan 5.3.5): 임상 수복에서 유니버설 접착제의 산부식-세척(Etch-and-Rinse, E&R)과 자가산부식(Self-Etch, SE) 방식 비교.
+체계적 문헌고찰·메타분석(합성 RCT 13편 중 11편이 비우식성 치경부 병소, 추적 6–36개월): 유니버설 접착제의 산부식-세척(Etch-and-Rinse, E&R)과 자가부식(Self-Etch, SE) 방식 비교.
 
-E&R이 유지율(OR 0.35; 95% CI 0.18–0.71; p=0.003), 변연적합도(OR 0.49; p<0.001), 변연착색(OR 0.49; p<0.001) 모두에서 SE보다 유의하게 우수; 이차 우식·술후 과민증에서는 유의차 없음.
+E&R이 유지율(OR 0.35, 95% CI 0.18–0.71, p=0.003), 변연 적합(OR 0.49, 95% CI 0.36–0.67), 변연 착색(OR 0.49, 95% CI 0.36–0.66)에서 우수하고 뚜렷한 이질성은 없음. 이차우식과 술후 민감도는 차이 없음.
 
-일반 수복에서 최적 유지율·변연 질이 목표일 때 유니버설 접착제의 E&R 방식이 권장됨 — 비우식성 치경부 병소(Noncarious Cervical Lesion, NCCL)에서 차이 없음을 보인 메타분석들과 대비되는 결과.
+결과는 주로 비우식성 치경부 병소(Non-Carious Cervical Lesion, NCCL)에 해당한다. 다른 와동을 따로 분석하지 않았고 36개월을 넘는 자료는 없다.
 
 ## Summary
-This systematic review and meta-analysis analyzed 13 randomized clinical trials to compare etch-and-rinse (E&R) vs self-etch (SE) application modes of universal adhesives. E&R mode demonstrated significantly better retention (OR 0.35, p=0.003), marginal adaptation (OR 0.49, p<0.001), and marginal staining (OR 0.49, p<0.001). No significant differences existed in secondary caries or postoperative sensitivity between modes. Literature searched from January 2000 to March 2020 across PubMed, Cochrane Library, and Embase.
 
-## Key Contributions
-- Confirms clinical superiority of E&R mode for retention, marginal adaptation, and marginal staining
-- No significant difference in secondary caries or postoperative sensitivity between E&R and SE
-- Synthesizes in vitro literature with clinical evidence, bridging lab findings to patient outcomes
-- Provides clinician guidance: E&R mode is preferred when optimal retention and marginal quality are priorities
+Systematic review and meta-analysis (13 RCTs pooled, 11 of them in non-carious cervical lesions; follow-up 6–36 months) of etch-and-rinse (E&R) vs self-etch (SE) use of universal adhesives. E&R had better retention (OR 0.35, 95% CI 0.18–0.71, p=0.003), marginal adaptation (OR 0.49, 95% CI 0.36–0.67) and less marginal staining (OR 0.49, 95% CI 0.36–0.66), without notable heterogeneity. Secondary caries and postoperative sensitivity did not differ.
 
 ## Methodology
 - **Design**: SR + meta-analysis (PRISMA)
@@ -50,15 +45,21 @@ This systematic review and meta-analysis analyzed 13 randomized clinical trials 
 - **Statistics**: Odds ratio (OR) with 95% CI
 
 ## Results
-| Outcome | Favors | OR | 95% CI | p |
-|---|---|---|---|---|
-| Retention | E&R | 0.35 | 0.18–0.71 | 0.003 |
-| Marginal adaptation | E&R | 0.49 | 0.36–0.67 | <0.001 |
-| Marginal staining | E&R | 0.49 | 0.36–0.66 | <0.001 |
-| Secondary caries | — | NS | — | — |
-| Postoperative sensitivity | — | NS | — | — |
 
-Both groups showed very low incidence of secondary caries and postoperative sensitivity.
+| Outcome | OR (E&R vs SE) | 95% CI | p | I² |
+|---|---|---|---|---|
+| Loss of retention | 0.35 | 0.18–0.71 | 0.003 | 22% |
+| Marginal adaptation | 0.49 | 0.36–0.67 | <0.001 | 0% |
+| Marginal staining | 0.49 | 0.36–0.66 | <0.001 | 0% |
+| Secondary caries | No significant difference | — | — | — |
+| Postoperative sensitivity | No significant difference | — | — | — |
+
+- Unfavorable retention events: 18/763 (2.4%) with E&R vs 58/759 (7.6%) with SE.
+
+## Limitations
+
+- 11 of the 13 pooled trials treated non-carious cervical lesions; only two treated Class I or II cavities.
+- Last assessment ranged from 6 to 36 months.
 
 ## Related Papers
 - [[resin-bonding/doshi-2023-universal-adhesive-nccl-strategy-sr-ma]] — NCCL-specific meta-analysis finding no significant difference between total-etch and self-etch strategies

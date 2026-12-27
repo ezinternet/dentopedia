@@ -55,7 +55,7 @@ The BDJ summary presents the Cochrane meta-analysis results for post-third-molar
 ## Related Papers
 
 - [[drug/analgesics/bailey-2013-ibuprofen-paracetamol-wisdom-teeth-cochrane]] — primary Cochrane systematic review (CD004624) that this BDJ article summarizes; superseding source
-- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — broader NSAID review noting ibuprofen 400–600 mg as first-line for post-extraction pain
+- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — broader NSAID review recommending an NSAID combined with paracetamol first after extraction
 - [[drug/analgesics/costa-2015-preemptive-nsaids-third-molar-pain-meta]] — meta-analysis on preemptive NSAIDs for third molar surgery pain
 - [[drug/analgesics/feldman-2024-nonopioid-opioid-third-molar-rct]] — RCT comparing nonopioid vs opioid analgesics for third molar pain
 - [[drug/analgesics/miroshnychenko-2023-dental-extraction-pain-network-meta]] — network meta-analysis of analgesics for dental extraction pain

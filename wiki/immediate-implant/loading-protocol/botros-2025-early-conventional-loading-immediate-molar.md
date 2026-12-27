@@ -41,6 +41,7 @@ Non-invasive quantitative ISQ (RFA, DCA) at multiple time points. 6-week (G1, n=
 
 ## Results
 - Survival: 100% both groups (p=1).
+- Marginal bone loss at 12 months: 0.17 mm (SD 0.07) with early vs 0.18 mm (SD 0.08) with conventional loading (p = 0.639).
 - ISQ at prosthetic phase: G1 RFA 74.4 (5.54), DCA 79.07 (5.75); G2 RFA 73.67 (5.7), DCA 78.93 (4.48) — no significant difference.
 - No significant ISQ difference between loading time points.
 

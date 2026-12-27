@@ -100,19 +100,19 @@ source: synthesis
 > - 모든 술식의 임플란트 생존율은 97–99%로 동등하다 — 신규(Shah 2022 SR+MA, 17편/1,259개): 직접법(측방창) 96.9% vs 간접법(치조정 등) 97.0%, 최초의 formal head-to-head 검증(유의차 없음). [확인]
 > - **신규(Derbishi 2026 SR+MA)**: 상악동거상술 후 임플란트 장기 생존 >97% 재확인; 경치조골 실패율이 측방창보다 낮은 경향은 **환자선택 편향으로 명시 귀속** — RBH 낮은 케이스가 측방창으로 분류되기 때문이며 기법 우위 근거 아님; 근거 확실성 낮음. [확인]
 > - 경치조골 내부 술기: OD가 오스테오톰 (osteotome) 대비 식립·지대주 연결 시 ISQ 유의하게 높고 (66.17 vs 54.83), 수술시간·합병증·진통제 모두 감소 — 단 SR+MA GRADE는 낮음 (Starch-Jensen 2025). **[2026-10-02 신규] Kafadar-Gürbüz 2026 RCT(n=28 pts, 42 impl., Ege Univ. Turkey)** OD vs Summers' osteotome 단독 RCT에서 동일 방향 재확인: ISQ 75.09 vs 67.50 (p=.013), 삽입토크 (IT) 32.95 vs 26.25 Ncm (p=.008), 진통제·OHIP 개선; MBL 동등, 양군 100% 생존. [확인]
-> - 천공의 결정 원리: 천공 자체가 결과를 좌우하지 않고 봉합 가능 여부가 결정 — 적절히 봉합된 천공 생존율 97.68% vs 무손상 98.88% (유의차 없음, Diaz-Olivares 2021). [확인]
+> - 천공의 결정 원리: 봉합 가능 여부가 중요 — 천공군 생존율 97.68% vs 무손상 98.88% (유의차 없음, Diaz-Olivares 2021). 다만 같은 논문에서 천공이 클수록 실패율이 올라가고(>10 mm 최대 25.14%) 이식 실패·감염과도 연관됐다. [확인]
 > - 천공 위험 신호: 격벽 (septa) 존재 (OR >2), 측벽 두께 >2mm, 그리고 협구개 상악동 폭 (sinus width) >12mm (넓은 동, 천공 16.1% vs 좁은 동 1.1%, 조기실패까지 독립 예측, Stacchi 2022).
 > - **신규(Ye 2025 SR+MA)**: 잔존치조골 높이 (Residual Ridge Height, RRH) <4mm가 측방창 슈나이더막 천공 독립 위험인자로 SR+MA 수준 확인 — 10편/1,601명/1,809술, 통합 천공률 19.2%; RRH <4mm OR 4.68 (이상값 제거 후, p<0.05); 이질성 높음(I²=88–90%) — 술전 CBCT에서 RRH <4mm 시 피에조 전환·봉합재 준비 권장. [확인]
 > - 대천공 (≥10mm) 후 즉시 재시도는 동물실험상 신생골 50% 감소 → 2단계로 전환 권장. [미검증]
-> - 이식재 (graft) 종류는 생존율·최종 ISQ에 영향 없음 (DBBM·자가골·합성 HA/β-TCP 동등); 결정화도 (crystallinity) 가 높으면 ISQ 회복이 빠르고, 선택은 흡수 프로파일·비용 기준 (Del Fabbro 2025). [확인]
+> - 이식재 (graft) 종류는 생존율·최종 ISQ에 뚜렷한 영향이 확인되지 않음 (DBBM·자가골·합성 HA/β-TCP)(기술통계 비교이며 동등성 검정은 아님). 6개월 부피 감소는 자가골 단독이 가장 크고 이종골이 가장 작으므로, 재료는 부피 유지·비용·환자 선호로 고른다 (Del Fabbro 2025). [확인]
 > - 비이식 (graft-free) TSFE: 잔존골이 임플란트 길이의 약 50% 이상 확보되면 이식재 불요 — 혈병/PRF만으로 생존율 97.9%, 수직 골증대 (VBG) 3.8mm (Duan 2017 SR+MA). [확인]
 > - **단, 저 잔존골(RBH ≤5mm)에서는 반대 신호**: Shahood 2024(전향, 126 임플란트)는 이종골+농축성장인자(Concentrated Growth Factor, CGF) 이식이 무이식보다 골증대·통증에서 우위, 이식량이 생존 예측인자 — Sansupakorn 2024 RCT(무이식 동등)와 RBH·이식재·설계가 달라 무용론은 "RBH 충분 + 일차 안정성 확보" TSFE에 한정. [확인]
 > - 비이식 경치조골 거상의 천공 안전성은 **술식 의존적** — 통합 슈나이더막 천공률 1% (95% CI 0–6%)로 낮으나(Huang 2026 SR+MA, 14편/2,119부위), 천공 이질성의 66.9%를 잔존골 높이가 아닌 술식이 설명: 전통 오스테오톰 (OSFE) 0% vs 모터구동 골밀도화 (motor-driven Osseodensification, OD) 34% — graftless 자체보다 *어떤* 경치조골 술식인지가 천공을 좌우 (GRADE 매우 낮음). [근거중간]
 > - 차폐막 (barrier membrane) 루틴 사용은 근거 부족 — 생존·골형성·합병증 모두 유의차 없어 천공 봉합·연조직 차단 시에만 선택적 사용 (Starch-Jensen 2019). [확인]
 > - **근거 반전 사례**: 2003년 메타회귀(Wallace)는 "막 피개 시 생존율↑"였으나, 2019년 RCT-only SR+MA(Starch-Jensen)가 같은 변수만 떼어 재검증하자 유의차 소멸 — 오래된 이질적 메타회귀가 이후 엄밀한 RCT-only 분석에서 미재현된 사례로 읽는다. [확인]
 > - 신규(Schiavon 2022 SR+MA): 측창 폐쇄에 **골개(Bone Lid)**라는 세 번째 옵션 — 절제한 골창을 되돌려 덮는 술식. 동물실험은 신생골형성 유의 우수(2·8주)하나 임상(122 임플란트)은 막·자가골이식과 무차이; 소규모(2편)라 routine 권고는 이름. [확인]
-> - 술전 콘빔CT (CBCT) 체크리스트 6항목: RBH·격벽·측벽 두께·협구개 폭·막 상태(부종/낭종)·상악동 저형성 (Hypoplasia, MSH); 합병증은 TSFE가 수술 당일만 불리하고 이후 2주는 LSA가 불리 (Farina 2018) — 환자 설명 시 분리 안내.
-> - 단임플란트 대안: RBH 5–7mm에서 짧은 (≤6mm) 임플란트가 표준+거상과 동등하고 MBL이 더 적어 거상 회피 옵션이 된다 (Toledano 2022). **[2026-09-14 신규] Aleman 2025(SR+MA, 7 RCT, ≥5년 추적)**: 단기(Toledano) 데이터를 ≥5년으로 연장해도 단임플란트 vs 거상 생존율 차이 없음(RR 2.37, 95% CI 0.83–6.78, NS) — 그러나 포함 RCT 5/7편이 높은 비뚤림위험; 5년 이상 장기 선택지로 활용은 신중.
+> - 술전 콘빔CT (CBCT) 체크리스트 6항목: RBH·격벽·측벽 두께·협구개 폭·막 상태(부종/낭종)·상악동 저형성 (Hypoplasia, MSH); 수술 당일 통증은 TSFE가 더 크고, 이후 부종·멍은 LSA가 더 많음 (Farina 2018, 덱사메타손은 LSA군만) — 환자 설명 시 분리 안내.
+> - 단임플란트 대안: RBH 5–7mm에서 짧은 (≤6mm) 임플란트가 표준+거상과 생존율 유의차가 없고 MBL이 0.11–0.23 mm 적어 거상 회피 옵션이 된다 (Toledano 2022). **[2026-09-14 신규] Aleman 2025(SR+MA, 7 RCT, ≥5년 추적)**: 단기(Toledano) 데이터를 ≥5년으로 연장해도 단임플란트 vs 거상 생존율 차이 없음(RR 2.37, 95% CI 0.83–6.78, NS) — 그러나 포함 RCT 5/7편이 높은 비뚤림위험; 5년 이상 장기 선택지로 활용은 신중.
 > - **[2026-09-14 신규] CBCT RBH 과소산정 ~1.86 mm**: Ragher 2026(전향 n=50): CBCT 측정 RBH 평균 4.66 mm vs 수술 중 실측 6.50 mm (p<0.001) — CBCT가 체계적으로 ~1.86 mm 과소산정. CBCT상 "경계선(4–5mm)"인 케이스가 실제로는 TSFE 적용 가능 영역(5–7mm)일 수 있음; CBCT 단독으로 TSFE 제외 결정 금지.
 > - **[2026-09-14 신규] 무이식 TSFE = 무이식 측방창, ISQ 동등 (RBH 4–6 mm)**: Fettouh 2026(RCT n=26, 지연식립, 12개월): 무이식 측방창 vs 무이식 경치조골 — 12개월 ISQ 동등(80.92 vs 80.19); 측방창은 동굴 내 수직골 더 많으나(+1.4 mm, p<0.001) 합병증·불편감 증가. RBH 4–6 mm 구간에서 경치조골이 동등 안정성에 낮은 이환율을 달성.
 > - **[2026-09-14 신규] 격벽 위치(위치)가 존재 이상으로 중요 — 7등급 CBCT 분류**: Turker 2026(CBCT 후향 n=300): 격벽(Septa) 존재 자체보다 위치가 슈나이더막 (Schneiderian Membrane) 천공의 유의한 예측인자(p<0.001); 7등급 방사선학적 위험 분류 제안. 여성 = 중등도 위험 유의 높음. 기존 "격벽 OR >2" 위험 신호에 위치 세분화 추가 필요.
@@ -129,7 +129,7 @@ source: synthesis
 
 Synthesis of 77 sinus-lift papers (18 SR+MA, 5 SR, 13 RCTs, 13 prospective, 9 retrospective, 9 case reports, 5 narrative reviews, 3 cross-sectional, 1 in vitro, 1 animal; including 16 new 2025–2026 papers integrated 2026-09-14) building a residual bone height (RBH) algorithm and risk-factor matrix across 4 decision axes: RBH-based technique choice, within-transcrestal technique selection, perforation risk/management, and graft/barrier-membrane necessity.
 
-Implant survival is equivalent across all techniques (97–99%; formally confirmed head-to-head by Shah 2022 SR+MA: direct 96.9% vs indirect 97.0%, NS); the critical RBH threshold is 5 mm (≥5 mm → transcrestal/TSFE, <5 mm → lateral window, extendable to 4 mm with osseodensification); within-transcrestal, osseodensification outperforms osteotome on ISQ (66.17 vs 54.83) and reduces complications (Starch-Jensen 2025 SR+MA, Low GRADE); a competently repaired perforation does not affect survival (97.68% vs 98.88% intact, Diaz-Olivares 2021); graft material is survivorship-neutral; routine barrier membranes are not evidenced.
+Implant survival does not differ clearly across techniques (97–99%; formally confirmed head-to-head by Shah 2022 SR+MA: direct 96.9% vs indirect 97.0%, NS); the critical RBH threshold is 5 mm (≥5 mm → transcrestal/TSFE, <5 mm → lateral window, extendable to 4 mm with osseodensification); within-transcrestal, osseodensification outperforms osteotome on ISQ (66.17 vs 54.83) and reduces complications (Starch-Jensen 2025 SR+MA, Low GRADE); perforated and intact sinuses did not differ significantly in survival (97.68% vs 98.88%, Diaz-Olivares 2021), although failure rose with perforation size; no clear survival difference between graft materials; routine barrier membranes are not evidenced.
 
 Key risk predictors: septa (OR >2), lateral-wall thickness >2 mm, and sinus width >12 mm (perforation 16.1% vs 1.1%; Stacchi 2022); graft-free transcrestal is viable when residual bone covers ~50% of implant length (survival 97.9%, VBG 3.8 mm; Duan 2017 SR+MA); short implants (≤6 mm) are a valid sinus-avoidance alternative when RBH is 5–7 mm.
 
@@ -176,12 +176,12 @@ CBCT RBH 측정
 
 | Confidence | 출처 | RBH 권고 | n |
 |---|---|---|---|
-| **narrative-review (foundational)** | [[sinus-lift/lateral/starch-jensen-2017-sinus-floor-augmentation-treatment-modalities]] | LSA <5mm, VSA/osteotome 5–8mm | — |
+| **narrative-review (foundational)** | [[sinus-lift/lateral/starch-jensen-2017-sinus-floor-augmentation-treatment-modalities]] | 이식 병용 측방 접근 RBH ≤5 mm, 오스테오톰 >5 mm | — |
 | **sr (n=36 studies)** | [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] | 최소침습 VSA·LSA 모두 충분한 거상(술식별 결과 없음); 5mm는 서론의 유병률 자료로 선택 기준 아님 | 2,732 MSFA |
 | **sr (25-year scoping)** | [[sinus-lift/transcrestal/decker-2024-clinical-radiographic-transcrestal-sinus-augmentation]] | TSFE 4 modalities, 5년 추적 | 37 papers |
 | **prospective(n=16)** | [[sinus-lift/transcrestal/shalash-2023-crestal-sinus-elevation-densah-oblique]] | RBH 4–7mm에서 OD-TSFE 가능; 거상 4.42mm | 1년 100% |
 | **case-report** | [[sinus-lift/transcrestal/liu-2018-endoscopically-controlled-flapless-transcrestal-sinus]] | RBH 3.5mm에서도 내시경 보조 TSFE 가능 (특수기법) | ISQ 8주 72.6·12주 76.6 (식립 당일 미보고) |
-| **sr+ma (n=14 RCTs)** | [[sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus]] | 단임플란트(≤6mm) = 표준+거상 동등; MBL 더 적음 | 901 implants |
+| **sr+ma (n=14 RCTs)** | [[sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus]] | 단임플란트(≤6mm) vs 표준+거상 생존율 유의차 없음(RR 1.02, p=0.09); MBL 0.11–0.23 mm 적음 | 901 implants |
 | **sr+ma (17편, n=1,259 implants)** | [[sinus-lift/lateral/shah-2022-survival-rate-dental-implant-placed]] | 직접법(측방창) vs 간접법(치조정/골절단기·풍선·피에조) **formal head-to-head 생존율 비교** — 96.9%(337개) vs 97.0%(922개), 통계적 유의차 없음 | 6+13 studies, I²=0% |
 | **retrospective (n=11)** | [[sinus-lift/transcrestal/cho-2024-crestal-sinus-augmentation-limited-bone]] | **RBH <3mm에서도 전용 경치조골 키트로 TSFE 가능** — 골높이 2.1→8.8mm(+6.7mm, p<0.001), 천공 건수 미보고, 2단계(CBCT 평균 202일, 치유 평균 225.5일); 기존 "<3mm=측방창 표준" 문턱을 도전하나 소규모·대조군·임플란트 생존데이터 부재 | 서울성모병원 |
 | **sr+ma (7 RCTs, ≥5yr)** | [[sinus-lift/lateral/aleman-2025-short-vs-long-implants-sinus-lift-5yr-sr-ma]] | **단임플란트 ≤6mm vs 거상+표준 임플란트 ≥5년 추적 SR+MA**: RR 2.37 (95% CI 0.83–6.78), NS — toledano-2022 단기 데이터를 장기로 연장해도 생존율 무차이 유지. 단, 포함 7편 중 5편 높은 비뚤림위험 (Rob2); 장기 선택지로 활용 신중 | 5yr min follow-up |
@@ -190,7 +190,7 @@ CBCT RBH 측정
 
 **[2026-09-14 신규] CBCT RBH 측정 과소산정 주의** [확인]: Ragher 2026(전향 관찰연구, n=50)이 CBCT 계획 RBH(평균 4.66 mm)와 수술 중 CAS kit 실측(평균 6.50 mm) 간 체계적 차이 1.86 mm를 정량화했다. CBCT상 "4–5 mm 경계선" 케이스는 실제 수술 중 측정이 6–7 mm에 해당할 수 있어 **CBCT 단독으로 TSFE 제외 결정은 지나치게 보수적**이다 — 경계선 케이스에서 CBCT 계획 + 수술 중 확인의 이중 검증을 권장.
 
-**[2026-09-14 신규] 무이식 TSFE vs 무이식 측방창 — RBH 4–6 mm 두 술식 ISQ 동등** [확인]: Fettouh 2026(RCT, n=26, 지연식립, RBH 4–6 mm, 12개월): 무이식 측방창(Graftless LSA) vs 무이식 경치조골거상(Graftless TSFE) 비교 — 12개월 임플란트 안정성 지수(Implant Stability Quotient, ISQ) 동등(측방 80.92 vs 경치조골 80.19); 동굴 내 수직골증대는 측방창이 유의하게 큼(3.82 vs 2.42 mm, p<0.001); 합병증·불편감은 측방창이 더 많음. **RBH 4–6 mm 구간에서 경치조골거상이 동등한 임플란트 안정성에 낮은 이환율을 달성**하며, 추가 수직골의 임상적 필요성은 불명확. 이 결과는 Allurkar 2025(in vitro)의 RBH 6–9 mm에서 테이퍼드 매크로 디자인이 ISQ 우위를 보인다는 결과와 함께 읽을 때: 실제 임상에서는 무이식 상태에서도 TSFE가 안전하게 동등 안정성 달성 가능함을 시사([[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]], in vitro).
+**[2026-09-14 신규] 무이식 TSFE vs 무이식 측방창 — RBH 4–6 mm 두 술식 ISQ 동등** [확인]: Fettouh 2026(RCT, n=26, 지연식립, RBH 4–6 mm, 12개월): 무이식 측방창(Graftless LSA) vs 무이식 경치조골거상(Graftless TSFE) 비교 — 12개월 임플란트 안정성 지수(Implant Stability Quotient, ISQ) 동등(측방 80.92 vs 경치조골 80.19); 동굴 내 수직골증대는 측방창이 유의하게 큼(3.82 vs 2.42 mm, p<0.001); 합병증·불편감은 측방창이 더 많음. **RBH 4–6 mm 구간에서 경치조골거상이 동등한 임플란트 안정성에 낮은 이환율을 달성**하며, 추가 수직골의 임상적 필요성은 불명확. 이 결과는 Allurkar 2025(in vitro)의 RBH 6·9 mm에서 디자인 간 ISQ 차이가 유의했고 평균은 Tapered Effect가 가장 높았다는 결과(쌍별 비교 없음)와 함께 읽을 때: 실제 임상에서는 무이식 상태에서도 TSFE가 안전하게 동등 안정성 달성 가능함을 시사([[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]], in vitro).
 
 ---
 
@@ -275,9 +275,9 @@ CBCT에서 반드시 확인할 항목 (기존 6항목 → 8항목으로 확장, 
 
 | Confidence | 출처 | 결론 |
 |---|---|---|
-| **sr (49 RCTs)** | [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] | DBBM·자가골·합성 HA/β-TCP 단기 생존 동등 (84.6–100%); 장기 안정성 데이터 부족 |
+| **sr (49 RCTs)** | [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] | DBBM·자가골·합성 HA/β-TCP 단기 생존 뚜렷한 차이 없음 (84.6–100%, 메타분석 없음); 장기 안정성 데이터 부족 |
 | **prospective(n=170)** | [[sinus-lift/lateral/jelusic-2014-assessment-implant-stability-sinus-lift]] | β-TCP vs HA+β-TCP — 4mo ISQ 동등 (p=0.789); 자연골과도 동등 |
-| **prospective(n=60, split-mouth)** | [[sinus-lift/lateral/ramirez-fernandez-2017-implant-stability-biological-hydroxyapatites-sinus]] | BBM(우골) vs PBM(돈골) — 6mo ISQ 동등 (74.65 vs 72.9); 결정화도↑ → 3mo ISQ 더 빠름 |
+| **RCT(10명·60개, split-mouth)** | [[sinus-lift/lateral/ramirez-fernandez-2017-implant-stability-biological-hydroxyapatites-sinus]] | BBM(우골) vs PBM(돈골) — 3개월 ISQ 73.5 vs 67.0, 6개월 74.65 vs 72.9로 둘 다 BBM이 유의하게 높다고 보고(6개월 차이 <2) |
 
 [확인] **이식재 종류는 생존율·최종 ISQ에 영향 없음.** 결정화도 (Crystallinity) 가 높으면 ISQ 회복이 빨라짐. 임상 선택은 흡수 프로파일과 비용 기준.
 
@@ -357,15 +357,15 @@ Molnar 2022는 골개(bone lid) 계열을 콜라겐 막과 무작위로 직접 �
 |---|---|---|---|
 | RBH 기준 술식 선택 | 5mm는 관용적 기준(Sirinirund 2025는 이 기준을 검증하지 않음); **직접 vs 간접 head-to-head 생존율 무차이 96.9% vs 97.0%** (Shah 2022 SR+MA, 17편/1,259개); **장기 생존 >97% 재확인** (Derbishi 2026 SR+MA; 경치조골 실패 적음은 환자선택 편향) | OD로 4mm까지 TSFE 가능 (Shalash 2023) | 3–4mm 회색지대 RCT |
 | TSFE 술기 선택 | **OD > 오스테오톰** (Starch-Jensen 2025 SR+MA) | 풍선·수압·내시경 = 모두 유효 (Sirinirund 2025) | OD vs 풍선 직접 비교 |
-| 이식재 종류 | **모두 동등** (Del Fabbro 2025 SR; Jelusic 2014) | 결정화도↑ → ISQ 회복 빠름 | 장기(>5년) 데이터 |
+| 이식재 종류 | **뚜렷한 차이 없음** (Del Fabbro 2025 SR; Jelusic 2014) | 우골 유래골이 돈골 유래골보다 3개월 ISQ 높음 (Ramirez-Fernandez 2017) | 장기(>5년) 데이터 |
 | 차폐막 사용 | **루틴 사용 근거 없음** (Starch-Jensen 2019 SR+MA, RCT-only); 4.3년 CBCT 코호트도 무차이 (Park 2024) | ~~Wallace 2003 메타회귀는 반대(막 피개→생존율↑)였으나 RCT-only 재검증에서 미재현~~ — 근거 반전 사례 | — |
 | 측창 폐쇄 방식 | 막 vs 무피개 무차이 (Starch-Jensen 2019); **골벽 재위치 = 콜라겐 막 조직학** (Molnar 2022 RCT) | 동종골에서 막 피개 시 신생골 면적↑ (Jabbari 2024 RCT, 구성 이동); **골개(Bone Lid) 3rd option** — 동물 신생골형성 우위, 임상은 막·자가골과 무차이 (Schiavon 2022 SR+MA) | 골개 인체 RCT 데이터 |
-| 천공 관리 | **봉합 가능 시 결과 동등** (Diaz-Olivares 2021 SR+MA); **RRH <4mm 독립 위험인자** (Ye 2025 SR+MA, OR 4.68) | 격벽·측벽 두께·RRH 사전 평가 (Yang 2024, Ye 2025 SR+MA) | 대천공 재시도 timing |
-| 비이식 TSFE | **잔존골 충분 시 99% 생존** (Guo 2020 SR+MA) | PRF 단독 + 동시 식립 가능 (Liu 2018 case) | RBH 컷오프 정량화 |
+| 천공 관리 | **봉합 시 생존율 유의차 없음, 단 천공이 클수록 실패율 상승** (Diaz-Olivares 2021 SR+MA); **RRH <4mm 독립 위험인자** (Ye 2025 SR+MA, OR 4.68) | 격벽·RRH 사전 평가 (Yang 2024, Ye 2025 SR+MA); 측벽 두께는 연구마다 엇갈림 (Yang 2024) | 대천공 재시도 timing |
+| 비이식 TSFE | **1년 생존 97%, RBH <4 mm에서도 97%** (Guo 2020 SR+MA; 99%는 혈소판 농축물 병용군) | PRF 단독 + 동시 식립 가능 (Liu 2018 case) | RBH 컷오프 정량화 |
 | 골창 기구·가이드 | 가이드 피에조·정적 가이드 = 시간·시야만 개선, PROM 무차이 (Ozyalcin 2025, Narongchai 2025 RCT) | 가이드 2일째 부종↑ | 피에조 천공 감소 RCT |
 | 무이식 측방창 수평 변화 | — | 폭 −2.08 mm, LWT <1 mm 시 더 큼 (Wu 2026 후향) | 수평 소실의 보철적 의미 |
 | 동반 합병증 | tSFE 당일↑, 이후 2주 ↓ (Farina 2018 RCT) | 환자 설명 시 분리해 안내 | — |
-| 단임플란트 대안 | 단(≤6mm) = 표준+거상 동등 (Toledano 2022 SR+MA) | MBL 더 적음 | 5년 이상 격차 |
+| 단임플란트 대안 | 단(≤6mm) vs 표준+거상 생존율 유의차 없음 (Toledano 2022 SR+MA) | MBL 더 적음 | 5년 이상 격차 |
 
 ---
 
@@ -471,7 +471,7 @@ Papers that cite this overview but were not yet covered above.
 - [[sinus-lift/lateral/alkandari-2025-bcp-dbbm-sinus-elevation-sr-ma]] — SR+MA (10 RCT, 328명): BCP vs DBBM — BCP 신생골 +3.48%(p=0.01), 잔류이식재 −8.41%(p<0.001); 생존 데이터 없음; I²=86% 고이질성. (sr+ma, 2025)
 - [[sinus-lift/lateral/motimath-2026-xenograft-prf-sinus-histomorphometric]] — Split-mouth RCT (30명, 60동): A-PRF+DBBM = 9mo 신생골 42.8% vs 31.2%(p=0.001); 양군 생존 100%. (rct, 2026)
 - [[sinus-lift/lateral/estrin-2025-extended-prf-lateral-window-sinus]] — 전향 케이스 시리즈 (22례/31 임플란트): e-PRF 단독 측창 차폐막 — 전원 생존, 골증대 8.0mm, 천공 1건 처리. (prospective, 2025)
-- [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]] — In vitro (160 소 늑골): RBH 6–9mm에서 테이퍼드 매크로 디자인(TE) ISQ 유의 우위. (in-vitro, 2025)
+- [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]] — In vitro (160 소 늑골): RBH 6·9 mm에서 디자인 간 ISQ 차이 유의(p<0.01), 평균은 TE가 최고(쌍별 비교 없음). (in-vitro, 2025)
 - [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]] — RCT (n=26, RBH 4–6mm, 지연식립, 12mo): 무이식 측방창 vs 무이식 경치조골 — 12mo ISQ 동등(80.92 vs 80.19); 측방창 수직골 더 많으나 합병증 더 많음. (rct, 2025)
 - [[sinus-lift/transcrestal/ragher-2026-infrasinus-residual-ridge-height-cbct-indirect-sinus]] — 전향 관찰 (n=50): CBCT RBH 4.66 mm vs 수술 중 6.50 mm — 체계적 과소산정 1.86mm(p<0.001). (prospective, 2026)
 - [[sinus-lift/transcrestal/jia-2025-accuracy-robotic-cais-tsfe-posterior-maxilla]] — 후향 (n=40): 로봇 CAIS+오스테오톰 TSFE — 각도 편차 1.25°, 천공 2.5%. (retrospective, 2025)
@@ -523,7 +523,7 @@ Ozbay 2024 (RCT, 24 patients, 40 implants, CBCT-based; EMD+TSFE vs TSFE alone) t
 
 **Q2.** 측방창 수술 중 슈나이더막(Schneiderian membrane) 천공이 발생했고 즉시 봉합(Collagen membrane)했습니다. 임플란트 생존율에 어떤 영향을 예상하십니까? 이 오버뷰의 근거로 답하세요. *(근거: 천공 결정 원리 — Diaz-Olivares 2021)*
 
-> **모범답안**: 이 오버뷰는 "천공 자체가 아닌 봉합 가능 여부가 결과를 결정한다"고 명시한다. Diaz-Olivares 2021에서 **적절히 봉합된 천공 생존율 97.68% vs 무손상 98.88%** — 유의차 없음. 따라서 적절히 봉합했다면 생존율 저하를 예상할 필요가 없다. 단, 대천공(≥10mm) 후 즉시 재시도는 신생골 ~50% 감소 우려로 2단계 수술 전환을 권장한다.
+> **모범답안**: 이 오버뷰는 "봉합 가능 여부가 중요하다"고 명시한다. Diaz-Olivares 2021에서 **적절히 봉합된 천공 생존율 97.68% vs 무손상 98.88%** — 유의차 없음. 다만 천공이 클수록 실패율이 올라가므로(>10 mm 최대 25.14%) 크기를 함께 본다. 또한 대천공(≥10mm) 후 즉시 재시도는 신생골 ~50% 감소 우려로 2단계 수술 전환을 권장한다.
 
 **Q3.** 경치조골 거상술을 계획 중입니다. 오스테오톰(osteotome)과 골밀도화(Osseodensification, OD) 중 이 오버뷰가 권장하는 선택과 근거를 설명하세요. *(근거: TSFE 내부 선택 — Starch-Jensen 2025)*
 

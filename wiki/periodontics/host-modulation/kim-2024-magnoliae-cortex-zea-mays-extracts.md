@@ -16,28 +16,23 @@ tags: [periodontitis, host-modulation, magnoliae-cortex, honokiol, magnolol, zea
 
 ## Three-line Summary
 
-Randomized animal experiment (10 beagle dogs, MZ n=5 vs placebo n=5; 8-week ligature-induced periodontitis model): oral Magnoliae Cortex 40 mg + Zea mays L. 20 mg daily vs vehicle capsule.
+Randomized placebo-controlled experiment in 10 beagles (5 per arm) with 8-week ligature-induced periodontitis: oral Magnoliae Cortex 40 mg + Zea mays L. 20 mg (MZ) daily for 2 months vs empty capsule.
 
-MZ significantly improved GI (p<0.05 at 4 & 8 wk), PPD and CAL (p<0.05 at 8 wk), and BoP (p<0.05 at 4 wk) vs placebo; tissue TNF-α expression significantly reduced; CBC and serum chemistry remained normal throughout.
+MZ improved gingival index (4 and 8 weeks), probing depth and clinical attachment loss (8 weeks) and bleeding on probing (4 weeks) vs placebo (all p<0.05), and reduced tissue TNF-α. Blood tests stayed within reference ranges. Of the T-cell changes only lower CD8+ at 8 weeks was significant.
 
-Provides in vivo confirmation of the Kim 2018 in vitro mechanism, but the n=5/group artificial model, and the fact that the combination does not match current Insadol formulation, limits direct extrapolation to human clinical use.
+With 5 dogs per arm and partial funding from the manufacturer (Dongkook Pharmaceutical), the study does not establish an effect in people.
 
 ## 세줄요약
 
-무작위 동물 실험(비글견 10마리, MZ n=5 vs 위약 n=5; 8주 결찰 유도 치주염 모델): Magnoliae Cortex 40 mg + Zea mays L. 20 mg 경구 투여 대 위약 캡슐.
+비글 10마리(군당 5마리), 8주 결찰 유도 치주염 모델의 무작위 위약 대조 실험: 후박(Magnoliae Cortex) 40 mg + 옥수수(Zea mays L.) 20 mg(MZ)을 2개월간 매일 경구 투여, 대조는 빈 캡슐.
 
-MZ군에서 GI(4·8주 p<0.05), PPD·CAL(8주 p<0.05), BoP(4주 p<0.05) 유의 개선; 조직 TNF-α 발현 유의 감소; CBC·혈청 화학 검사 정상 유지.
+MZ는 위약보다 치은 지수(4·8주), 치주낭 깊이와 임상부착소실(8주), 탐침 시 출혈(4주)을 개선했고(모두 p<0.05) 조직 TNF-α를 줄였다. 혈액검사는 참고 범위 안. T세포 변화 중에는 8주의 CD8+ 감소만 유의했다.
 
-Kim 2018 in vitro 기전의 in vivo 확인 근거이나, 군당 n=5·인공 결찰 모델이라는 한계와 현재 인사돌 처방 조성과 다른 점(Magnoliae Cortex 비포함)으로 인체 임상 효능으로의 직접 외삽은 제한적이다.
+군당 5마리이고 제조사(동국제약)가 일부 지원한 연구로, 사람에서의 효과를 입증하지는 않는다.
 
 ## Summary
-This Inje University–led veterinary RCT in 10 beagle dogs with ligature-induced periodontitis tested oral combined Magnoliae cortex extract (40 mg/day) + Zea mays L. extract (20 mg/day) over 2 months. The MZ group showed significantly better gingival index, pocket depth (PPD), clinical attachment loss (CAL), and bleeding on probing (BoP) than vehicle controls at 4 and/or 8 weeks post-medication. Tissue TNF-α expression was significantly reduced in MZ animals; IL-1β, IL-6, IL-17, and IL-8 trended lower. CD4+ T cell percentage was higher and CD8+ percentage lower in the MZ group. CBC and serum chemistry remained within reference ranges throughout, supporting short-term safety. This is the in vivo confirmation of the [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate|in vitro mechanism]] established earlier by the SNU periodontology group.
 
-## Key Contributions
-- Demonstrates **clinical periodontal benefit** of Magnoliae cortex + Zea mays L. combination in a canine model — superior to vehicle on GI, PPD, CAL, and BoP.
-- Provides **molecular correlate**: significant tissue TNF-α reduction in treated animals.
-- Establishes **systemic safety** of 8-week oral dosing at the body-weight-proportional dose (40 + 20 mg/day): CBC and serum chemistry within normal ranges.
-- Builds the in vitro → in vivo translational chain for the active components of Korean periodontal supplement Insadol (옥수수 불검화 추출물 = Zea mays L. unsaponifiable fraction) when combined with Magnoliae cortex.
+Randomized placebo-controlled experiment in 10 beagles (5 per arm) with 8-week ligature-induced periodontitis: oral Magnoliae Cortex 40 mg + Zea mays L. 20 mg (MZ) daily for 2 months vs empty capsule. MZ improved gingival index (4 and 8 weeks), probing depth and clinical attachment loss (8 weeks) and bleeding on probing (4 weeks) vs placebo (all p<0.05), and reduced tissue TNF-α. Blood tests stayed within reference ranges. Of the T-cell changes only lower CD8+ at 8 weeks was significant.
 
 ## Methodology
 - **Design**: Controlled experimental study in beagle dogs with ligature-induced periodontitis (5 per arm, randomized)
@@ -59,19 +54,22 @@ This Inje University–led veterinary RCT in 10 beagle dogs with ligature-induce
 | BoP | 0.81 | 0.63 | 0.63 | 0.81 | 0.78 | 0.69 | **p<0.05 at 4 wk** |
 
 - **Safety**: CBC and serum chemistry all within reference ranges; one transient pre-induction ↓K⁺ in one dog only (not drug-related).
-- **Immune profile**: CD4+ higher and CD8+ lower in MZ group throughout dosing, statistically significant at 8 wk PM.
+- **Immune profile**: CD4+ higher and CD8+ lower in the MZ group; only the CD8+ difference at 8 weeks was significant.
 - **Tissue cytokines**: TNF-α expression significantly lower in MZ vs control; IL-1β, IL-6, IL-17, IL-8 also lower (trend).
 
 ## Clinical Implications
-1. **Mechanism aligns with the in vitro work**: the in vitro NF-κB/MAPK/iNOS suppression and TNF-α/PGE₂/IL-1β reduction reported by [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate|Kim 2018]] translates into tissue-level cytokine suppression in living animals.
-2. **Effect size on hard endpoints (PPD, CAL) appears larger in dogs than in human Insadol trials**, but n = 5 per arm and an artificial ligature model make extrapolation to humans premature.
-3. **Insadol active ingredient context**: Zea mays L. unsaponifiable fraction is the active in Insadol; Magnoliae cortex is not in the current Insadol formulation. Therefore this study is **not** direct evidence for Insadol monotherapy — it is evidence for a combination product, which is closer to traditional Korean herbal medicine concepts than to current registered drug formulations.
-4. **In humans, the methodological rigor of the Insadol RCT base remains weak** (see [[evidence-appraisal/choi-2015-statistical-validity-insadol-clinical-effectiveness|Choi 2015]]). Animal evidence does not substitute for properly designed human RCTs.
-5. **Translational gap**: a dog model improvement does not predict an effect in human periodontitis patients receiving conventional SRP. Caution in patient counseling — frame as "preclinical evidence of anti-inflammatory activity" rather than "proven for periodontitis."
-6. **Safety signal favorable** at short term — no hematologic or hepato-renal toxicity over 8 weeks in dogs at this dose.
+
+Preclinical evidence only. The paper gives the dose of the commercial MZ complex used as an adjuvant in human periodontitis as 105 to 210 mg three times a day; it does not test efficacy in people.
+
+## Limitations
+
+- Five dogs per arm, ligature-induced model, 8 weeks.
+- Partly supported by Dongkook Pharmaceutical, which also manufactured and provided the capsules.
+- The abstract implies that both CD4+ and CD8+ differences were significant at 8 weeks; Results and Discussion state that only CD8+ was.
+- An earlier canine study of the same combination is cited, so this is not the first in vivo report.
 
 ## Related Papers
-- [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate]] — Direct in vitro mechanistic prequel from SNU group; same drug combination on P. gingivalis-stimulated RAW 264.7 macrophages
+- [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate]] — Direct in vitro mechanistic prequel from SNU group; same drug combination on Pam3CSK4-stimulated human gingival fibroblasts and THP-1 cells
 - [[evidence-appraisal/choi-2015-statistical-validity-insadol-clinical-effectiveness]] — Critical appraisal of Insadol (Zea mays L. unsaponifiable fraction) human clinical trials; flags methodological concerns
 - [[periodontics/host-modulation/hong-2019-randomized-double-blind-placebo-controlled-multicenter]] — Different host-modulating periodontal adjunct combination (CELC = vitamin C/E + lysozyme + carbazochrome) tested in proper human RCT
 - [[drug/analgesics/etikala-2019-nsaids-periodontal-implant-therapy-review]] — host-modulation periodontal therapy context (NSAID category)

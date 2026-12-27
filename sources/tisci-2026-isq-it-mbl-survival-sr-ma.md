@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (48 studies): ISQ correlates moderately with insertion torque (pooled
+Systematic review and meta-analysis (48 studies, 20 of them pooled for ISQ–insertion torque) of how implant stability quotient relates to insertion torque, marginal bone loss, survival and success.
 
-r=0.44, p<0.001) but shows high heterogeneity; current evidence does not
+Pooled ISQ–insertion torque correlation was moderate (r = 0.44, 95% CI 0.32–0.55, p<0.001; I² >90%). In three studies surviving implants had a non-significantly higher baseline ISQ than failed ones (MD 10.22). Marginal bone loss and success could not be pooled.
 
-support ISQ as an independent predictor of MBL or implant survival.
+Certainty of evidence was rated very low for both pooled outcomes; current evidence does not support ISQ as an independent predictor of marginal bone loss or survival.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) (48 studies): ISQ correlates moderately with insertion torque (pooled
+체계적 문헌고찰·메타분석(48편, 이 중 20편으로 ISQ–삽입토크 합성): 임플란트 안정성 지수(Implant Stability Quotient, ISQ)와 삽입 토크(Insertion Torque, IT)·변연골 소실(Marginal Bone Loss, MBL)·생존·성공의 관계.
 
-r=0.44, p<0.001) but shows high heterogeneity; current evidence does not
+ISQ–IT 통합 상관은 중등도(r = 0.44, 95% CI 0.32–0.55, p<0.001, I² >90%). 3편에서 생존 임플란트의 기저 ISQ가 실패 임플란트보다 높았으나 비유의(MD 10.22). MBL과 성공률은 합성 불가.
 
-support ISQ as an independent predictor of MBL or implant survival.
+두 합성 결과 모두 근거 확실성이 매우 낮음(GRADE)으로 평가되었고, ISQ를 MBL이나 생존의 독립 예측인자로 볼 근거는 현재 없다.
 
 ## 1. Document Information
 - Journal: Clinical Implant Dentistry and Related Research 2026;28:e70156
@@ -34,28 +34,24 @@ support ISQ as an independent predictor of MBL or implant survival.
 - 48 studies included; 20 eligible for ISQ-IT quantitative analysis
 - Risk of bias: design-specific methodological tools
 
-## 2. Key Contributions
-- ISQ-IT pooled correlation: r=0.44 (moderate, significant) — supports ISQ as complementary primary stability indicator
-- Surviving implants showed higher baseline ISQ (mean diff=10.22) but pooled estimate NOT statistically significant
-- Quantitative synthesis for MBL and success not feasible due to reporting inconsistency
-- High I²>90% across ISQ-IT network — limits clinical interpretability
-- Conclusion: ISQ is useful but cannot be used alone to predict MBL or implant survival
-
 ## 3. Methodology
-PRISMA-compliant SR+MA. Searched MEDLINE, Scopus, Web of Science. 48 studies included; 20 for ISQ-IT meta-analysis; survival/MBL analyses descriptive only. Pooled Pearson r calculated. Heterogeneity: I².
+
+PRISMA; MEDLINE, Scopus and Web of Science. 48 studies included. Random-effects meta-analyses: Pearson r for ISQ–insertion torque (20 studies) and baseline ISQ of surviving vs failed implants (3 studies). Marginal bone loss and success were described only. GRADE applied.
 
 ## 4. Key Results
-| Outcome | Statistic | Value | 95% CI | p | I² |
+
+| Outcome | Statistic | Value | 95% CI | p | Certainty |
 |---|---|---|---|---|---|
-| ISQ–IT correlation | Pooled r | 0.44 | 0.32–0.55 | <0.001 | >90% |
-| ISQ baseline (survivors vs failures) | MD | 10.22 | — | NS | High |
-| ISQ–MBL association | — | Not quantifiable | — | — | — |
-| ISQ–implant success | — | Not quantifiable | — | — | — |
+| ISQ–insertion torque (20 studies) | Pearson r | 0.44 (I² >90%) | 0.32–0.55 | <0.001 | Very low |
+| Baseline ISQ, survivors vs failures (3 studies) | MD | 10.22 | — | NS | Very low |
+| ISQ–marginal bone loss | — | Not pooled | — | — | — |
+| ISQ–implant success | — | Not pooled | — | — | — |
 
 ## 5. Limitations
-- High heterogeneity (I²>90%) — pooled r clinically uncertain
-- ISQ-MBL and ISQ-success: insufficient standardized reporting across studies
-- Mostly cross-sectional ISQ snapshots; longitudinal ISQ trajectory not well represented
+
+- Very low certainty for both pooled outcomes; I² above 90% for the correlation.
+- Only three studies compared surviving and failed implants.
+- Marginal bone loss and success were reported too variably to pool.
 
 ## 6. Related Work
 - Lages 2018 (earlier SR: ISQ-IT not significantly correlated, r=0.366, p=0.079)

@@ -64,7 +64,7 @@ Synthesis of the wiki's intrabony and furcation regeneration evidence centred on
 
 At 12 months, regeneration reliably beats OFD (EMD alone +1.14 mm CAL), but adding a bone graft to EMD adds little or no clinical attachment (CAL +0.05 mm, ns, Hasuike 2024; +0.33 mm, very-low certainty with suspected publication bias, Miron 2026) beyond radiographic fill, and at ≥5 years the GTR-over-OFD margin (CAL 1.52 mm) is no longer statistically secure.
 
-Clinically, the default is EMD (or an equivalent biologic) alone with optimized flap design and site preparation. The "combination beats monotherapy" message of earlier syntheses holds at best for GTR + graft and for xenograft add-ons, not as a general rule.
+Clinically, the default is EMD (or an equivalent biologic) alone with optimized flap design and site preparation. A "combination beats monotherapy" rule is not supported: Stavropoulos 2021 found no significant difference between combination and single approaches, and no newer head-to-head evidence is held for GTR + graft.
 
 ## 세줄요약
 
@@ -72,7 +72,7 @@ Clinically, the default is EMD (or an equivalent biologic) alone with optimized 
 
 12개월 시점에서 재생술은 개방 판막 소파술 (Open Flap Debridement, OFD)보다 확실히 낫다(EMD 단독 임상부착수준 (Clinical Attachment Level, CAL) +1.14 mm). 그러나 EMD에 골이식을 더해도 CAL 이득은 없고(+0.05 mm, 비유의) 방사선 충만만 늘며, 5년 이상에서는 GTR의 OFD 대비 우위(CAL 1.52 mm)가 통계적으로 확정되지 않는다.
 
-임상 기본값은 EMD(또는 동등한 생물학제제) 단독에 판막 설계·부위 준비를 최적화하는 것이다. 기존 종합의 "병용 > 단독"은 GTR+이식재와 이종골 병용에서만 제한적으로 성립하며, 일반 원칙으로 쓸 수 없다.
+임상 기본값은 EMD(또는 동등한 생물학제제) 단독에 판막 설계·부위 준비를 최적화하는 것이다. "병용 > 단독"은 입증되지 않았다. Stavropoulos 2021에서 병용과 단독은 유의차가 없었고, GTR+이식재를 GTR 단독과 직접 비교한 새 근거도 없다.
 
 ## Summary
 

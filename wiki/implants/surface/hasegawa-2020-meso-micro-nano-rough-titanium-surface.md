@@ -15,34 +15,41 @@ tags: [surface-topography, meso-micro-nano, acid-etching, hierarchical, osseoint
 
 ## Three-line Summary
 
-In vitro and in vivo study (Int J Mol Sci 2020) fabricating a hierarchical meso+micro+nano-scale rough titanium surface via sulfuric-acid etching at 140°C, with Ra 6–12× higher than micro-only surfaces.
+In vitro and rat femur study of titanium acid-etched at different temperatures to add meso- and nano-scale features to micro-roughness.
 
-The 140°C surface significantly enhanced osteoblast differentiation (ALP, mineralization) and in vivo bone-implant integration strength without compromising cell attachment; meso-spike size and density were the primary predictors of osteoconductivity.
+Compared with 120 °C etching, average roughness (Ra) was 6 times higher at 140 °C and 12 times higher at 150 °C. Osteoblast attachment did not differ, differentiation (alkaline phosphatase, calcium deposition) increased with temperature, and implant push-in strength at 2 weeks peaked at 140 °C, 2.3 times the 120 °C value.
 
-Hierarchical multi-scale topography overcomes the proliferation–differentiation tradeoff of conventional microrough surfaces; 140°C is the optimal etching temperature balancing meso-spike formation and surface integrity.
+Osteoconductivity correlated with the size and density of meso-scale spikes. Bone-to-implant contact was not measured, and human trials are needed.
 
 ## 세줄요약
 
-인비트로+인비보(Int J Mol Sci 2020): H2SO4 140°C 산부식으로 메조+마이크로+나노 계층형 거칠기 티타늄 표면 제작(Ra 마이크로 단독 대비 6–12배).
+산부식 온도를 달리해 티타늄의 마이크로 거칠기에 메조·나노 구조를 더한 체외 및 쥐 대퇴골 연구.
 
-140°C 표면 — 골아세포 (Osteoblast) 분화(ALP·무기화) 유의 향상, 세포 부착 손상 없음, 인비보 골임플란트 통합 강도 최대 향상; 메조 돌기 크기·밀도가 골전도성 (Osteoconductivity) 1차 예측인자.
+120 °C 산부식에 비해 평균 거칠기(Ra)는 140 °C에서 6배, 150 °C에서 12배. 골모세포 부착은 차이가 없고, 분화(알칼리성 인산분해효소, 칼슘 침착)는 온도에 따라 증가했으며, 2주 밀어넣기 강도(push-in)는 140 °C에서 가장 높아 120 °C의 2.3배.
 
-다중 계층 위상 구조는 기존 마이크로 거칠기 표면의 증식–분화 상충 극복; 140°C가 메조 돌기 형성과 표면 완전성 간 최적 균형점.
+골전도성은 메조 돌기의 크기·밀도와 상관이 있었다. 골-임플란트 접촉률(Bone-to-Implant Contact, BIC)은 측정하지 않았고 인체 연구가 필요하다.
 
 ## Summary
-In vitro and in vivo study creating a novel hierarchical titanium surface via sulfuric acid etching at 140-150°C. This temperature exclusively produces meso-scale spikes (20-50 µm), micro-scale compartments, and nano-scale polymorphic structures simultaneously — Ra 6-12× higher than micro-only. Despite dramatically increased roughness, osteoblast attachment is not compromised. Differentiation (ALP, mineralization) and in vivo bone-implant integration strength are significantly enhanced. Optimal temperature: 140°C.
 
-## Key Contributions
-- Hierarchical (meso+micro+nano) topography overcomes the proliferation-differentiation tradeoff of conventional microrough surfaces
-- Meso-scale spike size and density = primary predictors of osteoconductivity (regression analysis)
-- 140°C = optimal: sufficient meso-spike formation without surface integrity compromise
+In vitro and rat femur study of titanium acid-etched at different temperatures to add meso- and nano-scale features to micro-roughness. Compared with 120 °C etching, average roughness (Ra) was 6 times higher at 140 °C and 12 times higher at 150 °C. Osteoblast attachment did not differ, differentiation (alkaline phosphatase, calcium deposition) increased with temperature, and implant push-in strength at 2 weeks peaked at 140 °C, 2.3 times the 120 °C value.
 
-## Methodology & Results
-| Temperature | Surface features | Osteoblast differentiation | In vivo BIC |
-|-------------|-----------------|--------------------------|-------------|
-| 120-130°C | Micro only | Baseline | Baseline |
-| 140°C | Meso+micro+nano | Significantly ↑ | Significantly ↑ |
-| 150°C | Meso+micro+nano | ↑ | ↑ (slightly less than 140°C) |
+## Results
+
+| Etching temperature | Surface | Osteoblast differentiation | Push-in strength (rat femur, 2 weeks) |
+|---|---|---|---|
+| 120 °C | Micro-scale | Lowest | Reference |
+| 130 °C | Meso and nano features present per Results and Figure 1 (the abstract says only 140 and 150 °C) | Rising with temperature | — |
+| 140 °C | Meso, micro and nano; Ra 6 times 120 °C | Rising with temperature | Highest, 2.3 times 120 °C |
+| 150 °C | Meso, micro and nano; Ra 12 times 120 °C | Rising with temperature | Slightly below 140 °C |
+
+- Osteoblast attachment at 24 hours did not differ significantly between surfaces.
+- Proliferation is discussed as unaffected, but no proliferation data are shown.
+- Bone-to-implant contact and histomorphometry were not performed.
+
+## Limitations
+
+- Rat femur, one time point of 2 weeks, mechanical push-in test only.
+- The authors state that human clinical trials are warranted.
 
 ## Related Papers
 - [[implants/surface/ogawa-2025-3d-theory-osseointegration-material-topography]] — D2 topography as next frontier

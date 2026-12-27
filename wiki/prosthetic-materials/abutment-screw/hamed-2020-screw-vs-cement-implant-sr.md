@@ -67,4 +67,4 @@ Systematic review of 12 studies comparing screw-retained (SR) vs cement-retained
 
 ## Related Papers
 - [[prosthetic-materials/abutment-screw/khurshid-2025-screw-vs-cement-crown-complications]] — prospective 12mo; 18% screw loosening; confirms complication pattern
-- [[prosthetic-materials/abutment-screw/tomar-2025-cement-vs-screw-zirconia-crown-sr-ma]] — SR+MA: SR lower MBL at 6mo; 46% lower complication risk
+- [[prosthetic-materials/abutment-screw/tomar-2025-cement-vs-screw-zirconia-crown-sr-ma]] — SR+MA: SR lower MBL at 6mo, NS at 1–5 yr; complication result internally contradictory

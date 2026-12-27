@@ -507,7 +507,7 @@ const RESULTS = {
     summary: '협측 골벽 두께 부족, Elian Type III, 또는 술자 경험 미비 등 구조적 한계로 SST 적용이 어렵습니다. 일반 즉시식립은 충분한 근거를 갖춘 안전한 선택지입니다.',
     evid: [
       ['Garcia-Sanchez 2022 · SR+MA', '일반 즉시식립 생존율 95–99%, 지연식립과 동등'],
-      ['Fan 2024 · SR+MA',            '즉시식립+GBR: 협측골 보존 대조군 대비 유의 개선'],
+      ['Fan 2024 · SR+MA',            '즉시식립은 치조제 보존술 후 식립보다 변연골 소실(−0.30 mm)과 합병증이 더 많음; 실패율은 유의차 없음'],
       ['Durrani 2025 (대조군)',        '일반 IIP: 36개월 MBL 1.70 mm, PES 9.36, 생존율 100%'],
     ],
     note: '협측 갭 이식재 충전 및 임시보철로 치은 윤곽 유지를 권장합니다. Type III는 동시 GBR을 함께 계획하십시오.'
@@ -561,7 +561,7 @@ function render() {
       <div class="q-sub">${q.sub}</div>
       <div class="opts">
         ${q.opts.map(o => `
-          <button class="opt" onclick="choose('${q.id}', '${o.v}', ${o.score || 0}, ${o.block ? '"'+o.block+'"' : 'null'})">
+          <button class="opt" onclick="choose('${q.id}', '${o.v}', ${o.score || 0}, ${o.block ? '&quot;'+o.block+'&quot;' : 'null'})">
             <div class="opt-label">${o.label}</div>
             <div class="opt-desc">${o.desc}</div>
           </button>

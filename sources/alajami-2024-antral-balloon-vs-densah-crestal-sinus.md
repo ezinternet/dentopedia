@@ -15,38 +15,42 @@ source_collection: external
 
 ## Three-line Summary
 
-RCT comparing antral membrane balloon vs Densah bur (osseodensification, OD) for crestal transcrestal sinus lift with simultaneous implant placement; 12-month clinical and radiographic follow-up.
+RCT (22 patients, 32 implants, residual bone height 4–7 mm, 0.5 cc allograft in both groups) comparing an antral membrane balloon with Densah osseodensification burs for crestal sinus lift with simultaneous implants.
 
-All implants succeeded at 12 months; Densah/OD provided significantly higher primary stability (p=0.004) and bone density; antral balloon produced greater immediate vertical bone height gain (p<0.0001) but showed significant resorption by 6 months (p<0.0001).
+Densah gave higher primary stability (p=0.004; no difference at 6 months, p=0.07) and higher bone density. Vertical bone gain was larger with the balloon immediately (8.31 vs 6.75 mm) but not at 6 months (6.02 vs 5.63 mm, p=0.25), because the balloon group lost more height (2.28 vs 1.13 mm, p<0.0001).
 
-Both techniques are viable; Densah/OD is preferred when primary stability and bone density are critical; the antral balloon's initial vertical gain advantage is partially transient, limiting its role as a purely volume-based approach.
+All implants succeeded at 12 months, and the authors conclude that both techniques can be used at 4–7 mm of residual bone height.
 
 ## 세줄요약
 
-RCT — 경치조골 상악동거상술(transcrestal sinus lift) + 동시 임플란트 식립에서 풍선 상악동거상(antral membrane balloon) vs Densah 버(골밀도화, OD) 비교; 12개월 추적.
+RCT(22명, 임플란트 32개, 잔존골 높이 4–7 mm, 양 군 모두 동종골 0.5 cc): 치조정 상악동거상 + 동시 식립에서 상악동막 풍선과 Densah 골밀도화(Osseodensification, OD) 버 비교.
 
-모든 임플란트 12개월 성공; Densah/OD에서 일차 안정성(p=0.004)·골밀도 유의하게 높음; 풍선에서 즉시 수직 골높이 이득 유의하게 크나(p<0.0001), 6개월까지 유의하게 흡수(p<0.0001).
+Densah가 1차 안정성(p=0.004, 6개월에는 차이 없음 p=0.07)과 골밀도에서 높음. 수직 골증가는 직후 풍선이 컸으나(8.31 대 6.75 mm) 6개월에는 차이 없음(6.02 대 5.63 mm, p=0.25). 풍선 군에서 높이 감소가 더 컸기 때문이다(2.28 대 1.13 mm, p<0.0001).
 
-두 술식 모두 임상적으로 유용하나, 일차 안정성·골밀도가 중요한 경우 Densah/OD 선호; 풍선의 즉시 수직 이득은 부분적으로 소실되어 단순 부피 확보 용도로만 사용하기 어려움.
+12개월에 모든 임플란트가 성공했고, 저자들은 잔존골 4–7 mm에서 두 술식 모두 쓸 수 있다고 결론지었다.
 
 ## 1. Document Information
 - BMC Oral Health 2024;24:916. doi 10.1186/s12903-024-04609-8. Randomized clinical trial.
 
-## 2. Key Contributions
-- Head-to-head of antral membrane balloon vs Densah bur for crestal sinus lift with simultaneous placement, with 12-month clinical/radiographic outcomes.
-
 ## 3. Methodology and Architecture
-- RCT, posterior maxilla, crestal (transcrestal) sinus lift + simultaneous implant. Groups: antral membrane balloon vs Densah (OD) bur. Outcomes: implant success, primary/secondary stability, vertical bone height, bone density over 12 months.
+
+RCT; 22 patients, 32 implants (16 per group), residual bone height 4–7 mm, 0.5 cc allograft in both groups, simultaneous implants. CBCT before, immediately after and 6 months after surgery; ISQ at placement and 6 months; clinical success at 12 months.
 
 ## 4. Key Results and Benchmarks
+
+| Outcome | Balloon | Densah | p |
+|---|---|---|---|
+| Vertical bone gain, immediate | 8.31 mm | 6.75 mm | <0.0001 |
+| Vertical bone gain, 6 months | 6.02 mm | 5.63 mm | 0.25 |
+| Height lost by 6 months | 2.28 ± 0.57 mm | 1.13 ± 0.40 mm | <0.0001 |
+
+- Primary stability higher with Densah (p = 0.004); no difference at 6 months (p = 0.07).
+- Bone density higher with Densah (p ≤ 0.05).
 - All implants successful at 12 months.
-- Primary stability: significantly favored Densah (p = 0.004); no difference at 6 months (p = 0.07).
-- Vertical bone height: balloon higher immediately post-op (p < 0.0001) but significant reduction by 6 months (p < 0.0001).
-- Bone density: Densah significantly higher (p ≤ 0.05).
-- Conclusion: both viable; balloon = better immediate vertical gain (partly resorbing); Densah = higher primary stability and density.
 
 ## 5. Limitations and Future Work
-- Single-trial; n and graft details to verify in full text; 12-month follow-up (no long-term survival); balloon vertical gain partially transient.
+
+- Small sample and relatively short follow-up (stated by the authors).
 
 ## 6. Related Work
 - OD vs osteotome: el-ghobashy; OD vs osteotome crestal: cobo-vazquez-2025; perforation with OD: mazor-2024.

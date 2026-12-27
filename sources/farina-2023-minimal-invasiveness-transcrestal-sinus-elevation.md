@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review (Periodontology 2000, 2023, vol 91(1):145–166, 19 articles / 15 controlled clinical trials): transcrestal sinus floor elevation (tSFE) 최소 침습성 결정 요인 — powered osteotomes (stop devices), screwable osteotomes, standardized drill sequences (trephine core harvest), immediate implant at molar ≥4mm interradicular septum.
+Systematic review (19 articles, 15 studies) of what makes transcrestal sinus floor elevation (tSFE) less invasive: examinations, patient perception, complications, morbidity and chair time; no meta-analysis was possible.
 
-Powered instruments > manual osteotomes on morbidity without clinical efficacy loss; standardized drill + trephine sequence 술시간↓ + 환자 수용성↑ + 조직형태학 출력; molar RBH ≥4mm 시 일단계 immediate tSFE+implant 타당.
+Replacing hand mallet and osteotomes with powered instruments (piezoelectric inserts, drills, electrical mallet) may further reduce morbidity while keeping the reconstructive result. The method of fracturing the sinus floor seemed more relevant than the site preparation method, and the benefit of adding a graft remains debated.
 
-19개 논문, 15개 독립 연구; 이질성 높음 (protocol/graft/implant geometry) → formal MA pooling 제한; 장기 MBL/생존 데이터 희박; 환자 보고 계측 불일치.
+Immediate tSFE with implant placement can be considered at molar extraction sites with an interradicular septum at least 4 mm high, a statement based on one RCT.
 
 ## 세줄요약
 
-tSFE 최소 침습성 SR (19 articles, 15 studies): powered + stop devices, screwable osteotomes, drill+trephine sequence, molar ≥4mm immediate tSFE.
+치조정 상악동거상술(transcrestal Sinus Floor Elevation, tSFE)의 침습성을 줄이는 요인에 대한 체계적 문헌고찰(19편, 15개 연구): 검사, 환자 인식, 합병증, 술후 불편, 시술 시간. 메타분석은 불가능했음.
 
-Powered > manual (이환 감소, 효과 동등); drill+trephine 술시간↓, 수용성↑, 조직형태학; molar ≥4mm immediate 타당.
+손 망치와 오스테오톰을 동력 기구(피에조 인서트, 드릴, 전동 망치)로 바꾸면 재건 효과를 유지하면서 불편을 더 줄일 수 있음. 식립 부위 형성 방법보다 상악동저를 파절시키는 방법이 더 관련 있어 보였고, 이식재 추가의 이득은 논쟁 중.
 
-Protocol 이질성 높음, 장기 MBL/생존 희박, 환자 보고 불일치.
+대구치 발치 부위에서 치근 사이 중격 높이가 4 mm 이상이면 즉시 tSFE와 식립을 고려할 수 있으며, 이 내용은 RCT 1편에 근거한다.
 
 ## 1. Document Information
 - **Journal**: Periodontology 2000, vol. 91, issue 1, pp. 145–166
@@ -31,30 +31,22 @@ Protocol 이질성 높음, 장기 MBL/생존 희박, 환자 보고 불일치.
 - **Study type**: Systematic review of controlled clinical trials
 - **Affiliation**: Research Centre for the Study of Periodontal Diseases, University of Ferrara, Italy
 
-## 2. Key Contributions
-- First systematic literature review that explicitly frames the **invasiveness construct** of transcrestal sinus floor elevation (tSFE), encompassing morbidity, chair time, autologous tissue harvest, reconstructive devices, and cost.
-- Shows that powered instruments outperform manual osteotomes + hand mallet on intraoperative and patient-reported morbidity, without sacrificing clinical effectiveness.
-- Endorses **standardized drill sequences** (including a trephine bur to harvest a bone core) for chair-time efficiency and histomorphometric output.
-- Defines a **clinical decision rule** at molar sockets: if interradicular septum ≥ 4 mm in height, immediate tSFE + implant placement is a valid one-step option.
-
 ## 3. Methodology and Architecture
-- Literature search of controlled clinical trials evaluating tSFE invasiveness or its determinants.
-- Nineteen articles representing 15 unique studies included.
-- Invasiveness operationalized as: (a) intra-/post-surgery morbidity, (b) treatment time, (c) need for autologous harvest and reconstructive devices, (d) costs, (e) elimination of preoperative invasive diagnostics.
-- Subdomain analyses: instrumentation (manual osteotomes vs powered drills vs ultrasonic), pressure-control devices (screwable osteotomes, stop devices), grafting strategy (graft vs no graft), and immediate vs staged implant placement.
+
+Systematic review of controlled trials comparing two tSFE procedures. 19 articles on 15 studies. Outcomes: preoperative examinations, patient perception, intraoperative complications, postoperative morbidity, number of sessions and chair time. Narrative synthesis.
 
 ## 4. Key Results and Benchmarks
-- **Postoperative pain after tSFE**: < 12 / 100 on VAS — comparable to implant placement in native bone.
-- **Network meta-analysis cited (Al-Moraissi et al)**: tSFE superior to lateral SFE at residual bone height (RBH) **4–8 mm**.
-- **Farina trial (RBH 3–6 mm)**: tSFE outperformed lateral SFE on chair time, intra- and postoperative complications, patient-reported outcomes, rescue analgesic dose, OHRQoL, and cost.
-- **Standardized drill + trephine sequence**: reduced chair time, high patient tolerability, allows bone-core histomorphometry.
-- **Immediate placement** at molar extraction sites: feasible when interradicular septum ≥ 4 mm.
+
+- Powered instruments instead of hand mallet and osteotomes "may result in a further reduction" of morbidity without loss of reconstructive performance; drills may cause less discomfort and were preferred by patients.
+- Procedure for fracturing the sinus floor seemed more relevant for morbidity than implant site preparation. Drill type had limited relevance.
+- Trephine use is encouraged when a bone core is wanted; swelling, pain and healing did not differ from conventional drills.
+- Grafting remains debated: more days with pain, eating difficulty and sleep disturbance were reported with graft, while PRF or saline alone gave markedly lower vertical gain.
+- Immediate tSFE with implants at molar sites: interradicular septum height ≥4 mm (one RCT, 33 vs 35 patients, some concerns of bias). This is septum height, not residual bone height.
+- Background cited in the introduction, not results of this review: VAS pain <12/100 after tSFE, and tSFE vs lateral elevation comparisons.
 
 ## 5. Limitations and Future Work
-- Heterogeneity in tSFE protocols (instrumentation, graft, implant geometry) limits formal meta-analysis pooling.
-- Most studies are short- to medium-term; long-term marginal bone level and implant survival data are sparse for newer powered protocols.
-- Patient-reported outcome instruments are inconsistent across studies.
-- Cost analyses are jurisdiction-specific.
+
+- Differences in design, outcome measures and observation times prevented meta-analysis.
 
 ## 6. Related Work
 - Farina 2018 — tSFE vs lateral SFE morbidity RCT.

@@ -54,5 +54,5 @@ This PROSPERO-registered SR+MA included 20 RCTs comparing etch-and-rinse (E&R) a
 | Postoperative sensitivity | Self-etch | — |
 
 ## Related Papers
-- [[resin-bonding/hong-2021-universal-adhesive-etching-modes-sr-ma]] — SR+MA showing E&R advantage for retention, marginal adaptation, and staining in general restorations
+- [[resin-bonding/hong-2021-universal-adhesive-etching-modes-sr-ma]] — SR+MA showing E&R advantage for retention, marginal adaptation, and staining (11 of 13 trials on NCCL)
 - [[resin-bonding/doshi-2023-universal-adhesive-nccl-strategy-sr-ma]] — NCCL SR+MA finding no significant difference between TE and SE strategies (contrasting finding)

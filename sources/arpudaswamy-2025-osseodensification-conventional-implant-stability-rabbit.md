@@ -47,7 +47,7 @@ OD는 D4 골에서 2차 안정성 향상(식립 시 ISQ 차이 없이); 소표�
 - Conclusion: OD gave superior secondary-stability progression; primary stability advantage was on torque, not placement ISQ.
 
 ## 5. Limitations and Future Work
-- Animal model (rabbit femur ≠ human jaw); very small n; short follow-up (3 mo); no histology of osseointegration reported in abstract.
+- Side was fixed, not randomized (left conventional, right OD). Animal model (rabbit femur ≠ human jaw); very small n; short follow-up (3 mo); no histology of osseointegration reported in abstract.
 
 ## 6. Related Work
 - OD ISQ SR: althobaiti-2023; OD osteotomy SR+MA: inchingolo-2021; null clinical split-mouth: al-ahmari-2022.

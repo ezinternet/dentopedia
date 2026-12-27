@@ -15,40 +15,49 @@ tags: [short-implant, sinus-floor-elevation, posterior-maxilla, network-meta-ana
 
 ## Three-line Summary
 
-PRISMA-NMA (17 studies, 1,076 patients, 1,751 implants, PROSPERO CRD42023495027, January 2014–November 2024) comparing three posterior-maxilla strategies: short implants 4–8 mm (no sinus elevation), long implants ≥8 mm + immediate SFE, and long implants ≥8 mm + delayed SFE.
+PRISMA network meta-analysis (17 studies, 1,076 patients, 1,751 implants) of four posterior-maxilla strategies: short implants 4–8 mm without sinus floor elevation (SFE), short implants with SFE, long implants ≥8 mm placed with immediate SFE, and long implants placed after SFE in a delayed procedure.
 
-Implant failure was statistically indistinguishable (long vs short OR 1.26, 95% CI 0.53–3.00, NS); short implants showed significantly less marginal bone loss than both long+immediate and long+delayed SFE groups; complication trends also favored short but did not reach significance.
+Failure did not differ: short 25/380 vs immediate long 21/457, OR 1.26 (0.53–3.00); delayed long vs short, OR 0.76, NS. Marginal bone loss was lower with short implants than with immediate long (MD −0.17 mm, 95% CI −0.29 to −0.05) and delayed long implants (MD 0.35 mm, 95% CI 0.05–0.64), with high heterogeneity (I² 74% and 76%).
 
-For the atrophic posterior maxilla, short implants (4–8 mm) are a defensible alternative to sinus floor elevation — survival is comparable and MBL is lower, though the overall evidence level relies largely on heterogeneous prospective/RCT data.
+Short implants are a reasonable alternative to long implants with SFE on failure and bone loss, but the delayed comparison for bone loss rests on only two studies, and complication differences were not significant in either direction.
 
 ## 세줄요약
 
-PRISMA-NMA(17건, 환자 1,076명, 임플란트 1,751개, PROSPERO 등록, 2014년 1월–2024년 11월): 후방 상악 세 가지 전략 비교 — 단축형 임플란트(4–8 mm, 상악동거상 없음), 장축형(≥8 mm) + 즉시 SFE, 장축형 + 지연 SFE.
+PRISMA 네트워크 메타분석(17편, 1,076명, 임플란트 1,751개): 상악 구치부 네 가지 전략 비교. 상악동거상술(Sinus Floor Elevation, SFE) 없는 단축형(4–8 mm), SFE를 병행한 단축형, 즉시식립 장형(≥8 mm)+SFE, 지연식립 장형+SFE.
 
-임플란트 실패율은 통계적으로 차이 없었고(장형 vs 단형 OR 1.26, NS), 단축형은 즉시·지연 SFE 장형 대비 모두 MBL이 유의하게 적었으며, 합병증도 단축형 경향이나 유의하지 않았다.
+실패율은 차이 없음: 단축형 25/380 대 즉시식립 장형 21/457, OR 1.26(0.53–3.00), 지연식립 장형 대 단축형 OR 0.76(비유의). 변연골 소실(Marginal Bone Loss, MBL)은 단축형이 즉시식립 장형(MD −0.17 mm, 95% CI −0.29~−0.05)과 지연식립 장형(MD 0.35 mm, 95% CI 0.05–0.64)보다 적었으나 이질성이 큼(I² 74%, 76%).
 
-위축된 후방 상악에서 단축형 임플란트(4–8 mm)는 SFE의 합당한 대안이며 생존율 동등, MBL 유리 — 그러나 전체 근거 수준은 이질적 전향·RCT 데이터에 의존한다.
+단축형은 실패와 골소실 면에서 SFE 병행 장형의 합리적 대안이지만, 지연식립과의 골소실 비교는 2편뿐이고 합병증 차이는 어느 방향으로도 유의하지 않았다.
 
 ## Summary
-This 2024 BMC Oral Health network meta-analysis compares three posterior-maxilla rehabilitation strategies in one model: short implants (4–8 mm) without sinus elevation, long implants (≥8 mm) with delayed sinus floor elevation (SFE), and long implants with immediate SFE. Seventeen studies (1,076 patients; 1,751 implants) published January 2014 through November 2024 were synthesized following PRISMA-NMA. The headline result is clinically pragmatic: implant survival is statistically indistinguishable between approaches, but short implants are associated with significantly less marginal bone loss, while complication rates trend (non-significantly) in favor of short implants.
 
-## Key Contributions
-- A single network model joining the short-vs-long debate with the immediate-vs-delayed debate.
-- Provides a current evidence map (through November 2024) prospectively registered with PROSPERO (CRD42023495027).
-- Quantifies the MBL advantage of short implants — the strongest signal in the dataset.
+PRISMA network meta-analysis (17 studies, 1,076 patients, 1,751 implants) of four posterior-maxilla strategies: short implants 4–8 mm without sinus floor elevation (SFE), short implants with SFE, long implants ≥8 mm placed with immediate SFE, and long implants placed after SFE in a delayed procedure. Failure did not differ: short 25/380 vs immediate long 21/457, OR 1.26 (0.53–3.00); delayed long vs short, OR 0.76, NS. Marginal bone loss was lower with short implants than with immediate long (MD −0.17 mm, 95% CI −0.29 to −0.05) and delayed long implants (MD 0.35 mm, 95% CI 0.05–0.64), with high heterogeneity (I² 74% and 76%).
 
 ## Methodology
-PRISMA-NMA-compliant search of Cochrane Library, PubMed, Embase, Scopus, and Web of Science. RCTs and prospective comparative studies were included. Pairwise and network meta-analyses were performed for: (1) implant failure (primary), (2) marginal bone loss, (3) biological complications, (4) mechanical complications. Risk of bias was assessed; heterogeneity was reported by I² and consistency tested through node-splitting.
+
+PRISMA network meta-analysis; Cochrane Library, PubMed, Embase, Scopus and Web of Science. The text reports 14 RCTs and 3 retrospective studies (Table 1 lists one of them as prospective observational). Four arms: SIs (4–8 mm, no SFE), SIs-SFE, LIs-SFE (≥8 mm, immediate placement; comparator) and LIs-SFE + DIP (delayed placement). Outcomes: implant failure, marginal bone loss, biological and mechanical complications.
 
 ## Results
-- Implant failure long vs short: OR 1.26 (95% CI 0.53–3.00), NS — trend favors long but underpowered.
-- Biological complications short vs long: OR 0.47 (95% CI 0.19–1.18), NS.
-- Mechanical complications short vs long: OR 0.94 (95% CI 0.45–1.94), NS.
-- Marginal bone loss: short implants showed significantly less MBL than long implants whether the long implants were placed immediately or after delayed SFE (MD ≈ −0.17 mm vs immediate long; (precise CI not in first 15 pages; see PDF) vs delayed long).
-- No significant differences in network ranking between immediate and delayed long-implant SFE strategies.
 
-## Clinical Bottom Line
-For the posterior maxilla with reduced residual ridge height, short implants (4–8 mm) are a defensible alternative to long implants with sinus elevation. Survival is comparable; MBL favors short implants; complication trends also favor short implants but did not reach significance.
+| Outcome | Short (no SFE) vs immediate long + SFE | Delayed long + SFE vs short (no SFE) |
+|---|---|---|
+| Implant failure | OR 1.26 (0.53–3.00), NS; 25/380 vs 21/457 | OR 0.76, NS |
+| Biological complications | OR 0.47 (0.19–1.18), NS | OR 2.22 (0.09–53.97), NS |
+| Mechanical complications | OR 0.94 (0.45–1.94), NS | OR 0.96 (0.13–7.25), NS |
+| Marginal bone loss | MD −0.17 mm (−0.29 to −0.05), P = 0.0003, I² 74% | MD 0.35 mm (0.05–0.64), P = 0.002, I² 76%, 2 studies |
+
+- The abstract calls these intervals 95% CIs; the forest-plot headings label them 99% CIs.
+- Crude failure rates: short 7.1%, short + SFE 4.7%, immediate long 3.6%, delayed long 8.2%. The cumulative ranking nevertheless placed delayed long implants best for avoiding failure.
+
+## Limitations
+
+- High heterogeneity for marginal bone loss, and only two studies in the delayed comparison.
+- Wide intervals for complications.
+- The authors call for further randomized trials with standardized long-term follow-up.
+
+## Clinical Relevance
+
+For the posterior maxilla with reduced ridge height, short implants (4–8 mm) without SFE did not differ from long implants with SFE in failure or complications and lost less marginal bone. The evidence does not show equivalence.
 
 ## Related Papers
 - ~~(미ingest) esposito-2014-short-vs-long-implants~~ — earlier Cochrane comparison

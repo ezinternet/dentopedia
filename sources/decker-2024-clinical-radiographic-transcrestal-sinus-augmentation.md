@@ -13,19 +13,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Scoping review (PRISMA-ScR, 37 articles from 633 records, ≥12-month healing required) of 25 years of transcrestal sinus floor elevation (TSFE) literature identifying 4 treatment modalities — traditional osteotome and 3 alternatives — across RCTs, prospective cohorts, and non-randomized controlled designs.
+PRISMA-ScR scoping review (37 studies: 9 RCTs, 19 prospective cohorts, 9 case series; at least 1 year of follow-up) of transcrestal sinus floor elevation (TSFE) over 25 years.
 
-Primary outcomes were radiographic bone levels and implant failure >5 years; secondary outcomes included ISQ at placement and complication rates; full numerical modality-specific values are in the source tables.
+Four techniques were identified: osteotome, piezoelectric surgery, osseodensification and hydraulic (including balloon) techniques. Overall implant failure was 2.55%; mean membrane perforation was 3.6% with osteotomes, 3.9% with piezoelectric surgery, 3.13% with osseodensification and 9% with hydraulic techniques (range 0–45%).
 
-Heterogeneous outcome reporting across primary studies and absence of statistical pooling limit comparative conclusions; standardized reporting is needed for future TSFE meta-analyses.
+All techniques showed high implant survival and no superior approach could be identified; results were not pooled.
 
 ## 세줄요약
 
-PRISMA-ScR 스코핑 리뷰 (633건 → 37편 포함, 추적 최소 12개월) — 25년간의 경치조골 상악동 거상술 (Transcrestal Sinus Floor Elevation, TSFE) 문헌을 4가지 시술법(전통적 골삭제 바 + 3가지 대안)으로 분류했다.
+PRISMA-ScR 주제범위 고찰(37편: RCT 9, 전향 코호트 19, 증례군 9; 최소 1년 추적): 25년간의 치조정 상악동거상술(Transcrestal Sinus Floor Elevation, TSFE).
 
-주요 결과는 방사선학적 골 수준과 5년 이상 임플란트 실패율이며, 2차 결과로 식립 시 ISQ와 합병증률을 보고한다.
+네 가지 술식을 확인: 오스테오톰, 피에조 수술, 골밀도화(Osseodensification, OD), 유압식(풍선 포함). 전체 임플란트 실패율 2.55%, 평균 막 천공률은 오스테오톰 3.6%, 피에조 3.9%, OD 3.13%, 유압식 9%(범위 0–45%).
 
-1차 연구들의 결과 보고 이질성이 높고 통계적 통합이 없어 시술법 간 직접 비교는 제한적이며, 향후 TSFE 메타분석을 위한 표준화된 보고 기준이 필요하다.
+모든 술식에서 생존율이 높았고 더 우수한 술식은 확인되지 않았으며, 결과를 통계적으로 합성하지는 않았다.
 
 ## Why Ingested
 
@@ -34,13 +34,6 @@ PRISMA-ScR 스코핑 리뷰 (633건 → 37편 포함, 추적 최소 12개월) �
 ## 1. Document Information
 University of Michigan group (Decker, Stuhr, Testori, Wang). Decker and Stuhr share first authorship. Published in CID, open-access.
 
-## 2. Key Contributions
-- 25-year systematic landscape of TSFE evolution
-- Four treatment modalities identified — osteotome as control, plus 3 alternatives
-- Primary outcomes: radiographic bone levels + implant failure >5 years
-- Secondary outcomes: ISQ at placement + complications
-- Minimum 12-month healing in included studies
-
 ## 3. Methodology
 - PRISMA-ScR scoping review
 - 633 records → 574 screened → 37 included
@@ -48,14 +41,26 @@ University of Michigan group (Decker, Stuhr, Testori, Wang). Decker and Stuhr sh
 - Comparison: 4 modalities vs control (traditional osteotome technique)
 
 ## 4. Key Results
-- 4 modalities identified for TSFE
-- Synthesizes evidence on bone-level changes, implant failure, ISQ, complications
-- (Full numerical extraction in original tables; see PDF for modality-specific values)
+
+| Technique | Mean membrane perforation |
+|---|---|
+| Osteotome | 3.6% |
+| Piezoelectric | 3.9% |
+| Osseodensification | 3.13% (0–6.25%) |
+| Hydraulic (including balloon) | 9% (0–45%, skewed by one study) |
+
+- Overall implant failure 2.55% across all follow-up periods. The abstract names failure beyond 5 years as an outcome, but no such result is reported and most studies ran 1–2 years.
+- Radiographic outcomes were residual bone height, immediate height increase and mean bone height; marginal bone loss was not reported.
+- ISQ is given only as an average of 68.9 for piezoelectric studies.
 
 ## 5. Limitations
-- Scoping review (not full SR+MA with statistical pooling)
-- Heterogeneous designs included
-- Outcome reporting inconsistency across primary studies
+
+- Scoping review without statistical pooling.
+- Mixed designs, including nine case series, and inconsistent outcome reporting.
+
+## Clinical Relevance
+
+Choice among the four techniques cannot be based on demonstrated superiority. For modality-specific pooling see [[sinus-lift/transcrestal/starch-jensen-2025-transcrestal-sinus-osseodensification-meta-analysis]] and for long-term stability [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]].
 
 ## 6. Related Work
 - Stuhr 2025 — same group's narrative on long-term TSFE stability

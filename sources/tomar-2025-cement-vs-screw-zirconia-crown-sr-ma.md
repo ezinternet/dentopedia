@@ -1,6 +1,6 @@
 ---
 title: "Cement-Retained vs Screw-Retained Zirconia Implant Crowns: A Systematic Review and Meta-Analysis"
-authors: Tomar N, Srivastava A, Rana R, Singh K, Sharma A
+authors: Tomar S, Saxena D, Rawat P, Madaan S, Kumar A
 year: 2025
 doi: 10.7759/cureus.83370
 journal: Cureus
@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (7 studies, 334 zirconia implant crowns, 3–10 yr): screw-retained significantly lower MBL at 6 months (SMD -0.63)
+Systematic review and meta-analysis (7 RCTs; 168 cement-retained and 166 screw-retained single implant crowns involving zirconia, 3–10 years) of retention type.
 
-long-term MBL comparable
+Marginal bone loss was lower with screw retention at 6 months (SMD −0.63, p=0.002) and not significantly different at 1, 3 and 5 years; bleeding on probing did not differ. The results section reports fewer complications with screw retention (RR 0.54, p=0.02), but the printed confidence interval (−0.32 to 0.90) is not possible for a risk ratio.
 
-SR crowns had 46% lower complication risk overall.
+The paper contradicts itself: the abstract favors screw retention for early bone loss and complications, while the discussion says the trials show no significant difference, with more technical problems for screw-retained and more biological problems for cement-retained crowns.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) (7 studies, 334 zirconia implant crowns, 3–10 yr): screw-retained significantly lower MBL at 6 months (SMD -0.63)
+체계적 문헌고찰·메타분석(RCT 7편, 지르코니아를 쓴 단일 임플란트 크라운: 시멘트 유지형(Cement-Retained, CR) 168개, 나사 유지형(Screw-Retained, SR) 166개, 3–10년).
 
-long-term MBL comparable
+6개월 변연골 소실(Marginal Bone Loss, MBL)은 SR이 적었고(SMD −0.63, p=0.002) 1·3·5년과 탐침 시 출혈은 유의차 없음. 결과 절은 SR의 합병증이 적다고 보고하지만(RR 0.54, p=0.02) 함께 적힌 신뢰구간(−0.32~0.90)은 위험비로 성립하지 않는 값이다.
 
-SR crowns had 46% lower complication risk overall.
+논문 안에서 결론이 엇갈린다. 초록은 초기 골소실과 합병증에서 SR이 유리하다고 하고, 고찰은 유의한 차이가 없으며 SR은 기술적, CR은 생물학적 합병증이 더 많다고 적었다.
 
 ## 1. Document Information
 - **Type**: Systematic review + meta-analysis
@@ -33,38 +33,33 @@ SR crowns had 46% lower complication risk overall.
 - **Studies**: 7 (168 cement-retained + 166 screw-retained zirconia crowns)
 - **Follow-up**: 3–10 years
 
-## 2. Key Contributions
-- First SR+MA specifically for zirconia (monolithic/layered) implant crowns
-- Identifies early MBL advantage for screw-retained at 6 months
-- Demonstrates complication profile divergence (46% risk reduction with screw-retained)
-
 ## 3. Methodology and Architecture
-- **Design**: SR+MA (PRISMA)
-- **Inclusion**: RCTs and prospective studies comparing CR vs SR zirconia implant crowns
-- **Primary outcome**: Marginal bone loss (MBL)
-- **Secondary outcomes**: Bleeding on probing (BOP), complications
-- **Statistical**: Standardized mean difference (SMD) for continuous; relative risk (RR) for dichotomous outcomes
+
+Systematic review and meta-analysis of human randomized or controlled trials; seven RCTs were included. Crowns were veneered zirconia or other zirconia-based crowns; in several trials the cemented arm was lithium disilicate on a zirconia abutment.
 
 ## 4. Key Results and Benchmarks
 
-| Outcome | Time | SR vs CR | Effect size | p-value |
-|---|---|---|---|---|
-| MBL | 6 months | SR lower | SMD -0.63 | 0.002 |
-| MBL | 1 year | NS | — | NS |
-| MBL | 3 years | NS | — | NS |
-| MBL | 5 years | NS | — | NS |
-| BOP | Any | Similar | — | NS |
-| Complications | Any | SR lower | RR 0.54 | 0.02 |
+| Outcome | Time | Screw- vs cement-retained | p |
+|---|---|---|---|
+| Marginal bone loss | 6 months | Lower with screw, SMD −0.63 | 0.002 |
+| Marginal bone loss | 1 year | No significant difference | NS |
+| Marginal bone loss | 3 years | SMD −0.47 (−1.11 to 0.17) | 0.15 |
+| Marginal bone loss | 5 years | SMD 0.01 (−0.74 to 0.77) | 0.98 |
+| Bleeding on probing | Any | No significant difference | NS |
+| Complications | ≥3 years | RR 0.54, printed CI −0.32 to 0.90 | 0.02 |
 
-- **Early peri-implant bone preservation**: Screw-retained crowns show less MBL at 6 months — clinically relevant for implants placed with GBR or limited bone volume
-- **Long-term**: Both retention types converge; no significant MBL difference at 1–5 years
-- **Complications**: SR reduces overall complication risk by 46% (RR 0.54)
+- The discussion states that the selected RCTs "do not support the hypothesis that there is a significant difference in the success rate and clinical complications".
+- By type, technical problems (veneer chipping, screw loosening) were more frequent with screw retention and biological ones with cement retention.
 
 ## 5. Limitations and Future Work
-- Only 7 studies — moderate evidence base
-- Heterogeneity in zirconia types (monolithic vs veneered)
-- Cement types not standardized across CR groups
-- Longer RCTs needed (>10 years)
+
+- Internal contradiction on complications and an invalid confidence interval; the RR should not be quoted on its own.
+- The reference lists for the pooled 6-month and complication analyses include papers that are not among the seven included RCTs.
+- The authors name English-only publication bias and differences in procedures, populations and designs.
+
+## Clinical Relevance
+
+The authors suggest that screw retention may be preferred when retrievability and long-term maintenance matter, taking individual patient factors into account. No site or risk-group analysis was done.
 
 ## 6. Related Work
 - Hamed 2020 (SR): consistent — screw biological advantage

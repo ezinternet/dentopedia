@@ -13,28 +13,22 @@ source_collection: external
 
 ## Three-line Summary
 
-Italian multicenter RCT (JCPE 2018, NCT02415946, n=29 tSFE vs 28 lSFE, RBH 3–6 mm, xenograft + simultaneous implant, enrolled ≥1 edentulous posterior maxilla): 환자 보고 이환(patient-reported morbidity) — VAS 통증·부종·타박·비배액·기능장애 비교.
+RCT (29 transcrestal [tSFE] vs 28 lateral [lSFE] sinus floor elevations; residual bone height 3–6 mm; xenograft and simultaneous implant) comparing postoperative morbidity over 14 days.
 
-Day 0: lSFE < VAS pain (tSFE 높음); Day 1–14: VAS 유사; **tSFE << 부종/타박/비배액/비출혈 (14일 추적)**; tSFE 저작·일상활동·연하 제한 더 적음.
+Pain on the day of surgery was lower after lSFE (p = 0.041) and similar afterwards; pain was low in both groups (VAS <15). tSFE had less swelling (days 1–11), bruising (days 0–11) and nasal discharge or bleeding (days 5, 7 and 8), and less severe functional limitation on specific days.
 
-소표본 (n=29+28), RBH 3–6 mm만, 동일 이종이식 + 막 프로토콜 차이 격리, 14일 단기 이환 평가.
+Only the lSFE group received an intramuscular dexamethasone injection, the questionnaire was not validated, and willingness to repeat the surgery did not differ.
 
 ## 세줄요약
 
-이탈리아 다기관 RCT (JCPE 2018, n=57): tSFE vs lSFE, RBH 3–6 mm, 동일 xenograft + immediate implant — 환자 보고 이환.
+RCT(치조정 접근 tSFE 29 대 측방 접근 lSFE 28, 잔존골 높이 3–6 mm, 이종골 이식과 동시 식립): 14일간 술후 불편 비교.
 
-Day 0: lSFE 통증 낮음; Day 1–14: 유사; **tSFE 부종/타박/비배액 << 발생**, 일상 제한 적음.
+수술 당일 통증은 lSFE가 낮았고(p = 0.041) 이후는 비슷했으며 두 군 모두 통증이 낮음(VAS <15). tSFE는 부종(1–11일), 멍(0–11일), 비강 분비물·출혈(5·7·8일)이 적었고 기능 제한도 특정 날짜에 더 가벼웠다.
 
-소표본, 제한된 RBH 범위, 14일 단기, 동일 재료로 접근법만 격리.
+lSFE군만 덱사메타손 근육주사를 받았고, 설문지는 타당도가 검증되지 않았으며, 같은 수술을 다시 받을 의향은 차이가 없었다.
 
 ## 1. Document Information
 RCT registered on ClinicalTrials.gov (NCT02415946). Multi-center Italian study, JCPE. Direct head-to-head comparison of two sinus augmentation approaches with patient-reported morbidity outcomes.
-
-## 2. Key Contributions
-- First RCT directly comparing **patient morbidity** between tSFE and lSFE
-- Both techniques used **same xenograft** and **simultaneous implant placement** to isolate the approach variable
-- VAS pain trajectory (day 0 → 14)
-- Functional impact metrics (swallowing, eating, speaking, work/school)
 
 ## 3. Methodology
 - Enrollment: ≥1 edentulous maxillary posterior site with RBH 3-6 mm
@@ -44,16 +38,28 @@ RCT registered on ClinicalTrials.gov (NCT02415946). Multi-center Italian study, 
 - VAS_pain on 100 mm visual analogue scale
 
 ## 4. Key Results
-- Day 0 (surgery day): VAS pain significantly **higher for tSFE** vs lSFE
-- Day 1-14: VAS pain **similar** between groups
-- **tSFE significantly lower** incidence of swelling, bruising, nasal discharge/bleeding
-- **tSFE significantly less severe** limitation in swallowing, daily activities, eating, speaking, mouth opening, work/school (at specific intervals)
+
+| Outcome | Finding |
+|---|---|
+| Pain, day 0 | Lower with lSFE (p = 0.041) |
+| Pain, days 1–14 | Similar; mean VAS <15 in both groups |
+| Swelling | Less with tSFE, days 1–11 |
+| Bruising | Less with tSFE, days 0–11 |
+| Nasal discharge or bleeding | Less with tSFE, days 5, 7 and 8 |
+| Functional limitation | Less severe with tSFE only on specific days (for example speaking on day 4, eating on days 3 and 7) |
+| Willingness to repeat surgery | No significant difference |
+
+- The authors note that tSFE may require higher analgesic doses and explain the pain difference at least in part by the tSFE technique used.
 
 ## 5. Limitations
-- Single moderate sample size (29 + 28)
-- RBH 3-6 mm range may not generalize to <3 mm or >6 mm
-- Same xenograft used — graft variable not tested
-- Short follow-up for morbidity (14 days)
+
+- Dexamethasone 8 mg was injected only in the lSFE group; graft amount (1,975 vs 420 mg), releasing incisions and duration also differed.
+- The questionnaire had no prior validation or reliability assessment.
+- 57 patients, residual bone height 3–6 mm, 14-day morbidity outcome.
+
+## Clinical Relevance
+
+At 3–6 mm of residual bone height, tSFE caused fewer visible postoperative signs, with slightly more pain on the day of surgery. The trial reports morbidity only and does not recommend one technique for all cases.
 
 ## 6. Related Work
 - Stuhr 2025 — TSFE long-term stability + checklist

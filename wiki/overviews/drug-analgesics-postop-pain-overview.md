@@ -84,7 +84,7 @@ relations:
 > - **대체 NSAID**: 에토리콕시브 (Etoricoxib) 120mg은 제3대구치 발치 후 ibuprofen 400mg 대비 구제 진통제 필요 환자 수를 유의 감소(p=0.00001), 이상반응 차이 없음(Franco-de la Torre 2021 SR+MA) — 단 선택적 COX-2 억제제라 임플란트 환자 회피 원칙은 동일; tenoxicam은 1일 1회 옵션(Altuhafy 2026).
 > - **소아(≤12세)**: ibuprofen ≈ APAP(차이 사소), **ibuprofen 5mg/kg + APAP 15mg/kg 병용**이 APAP 단독보다 통증 강도 중요 감소(MD −0.75, 중등도 확실성), APAP+코데인 이득은 사소, 이상반응은 전 비교에서 매우 낮은 확실성(Miroshnychenko 2023 소아 SR+MA, 6 RCT). 12–17세 오피오이드는 극도 주의(ADA 2024).
 > - **음주 환자**: NSAID 복용 + 음주 시 궤양·위장관 출혈 위험과 신독성 증가(Dominiczak 2025 서술 고찰, 효과크기 없음; 기존 "2.7배"는 원문에 없어 2026-12-27 삭제) → 복용 기간 금주 상담; APAP로 바꾸더라도 만성 알코올 사용자의 1일 상한은 4g이 아니라 **2g**(Becker 2010).
-> - **임신**: 3기 NSAID는 태아 동맥관 조기 폐쇄 때문에 회피 → APAP(Kotowska-Rodziewicz 2023; Aliabadi 2022도 APAP 1차), 즉시 필요한 치과 처치는 임신 중 언제든 가능(ACOG 2013)하므로 원인 치료가 우선. APAP–자녀 신경발달장애 연관 SR(Prada 2025: 46편 중 27편 양성, 최대 코호트의 형제 대조 분석에선 null로 약화)은 인과 미확립 — 저자 최종 권고대로 **최소 유효용량·최단 기간**.
+> - **임신**: NSAID는 20주 이후 회피(태아 신기능 저하로 인한 양수과소증), 30주 이후에는 태아 동맥관 조기 폐쇄 위험이 더해짐([FDA 2020](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic)) → APAP(Kotowska-Rodziewicz 2023; Aliabadi 2022도 APAP 1차), 즉시 필요한 치과 처치는 임신 중 언제든 가능(ACOG 2013)하므로 원인 치료가 우선. APAP–자녀 신경발달장애 연관 SR(Prada 2025: 46편 중 27편 양성, 최대 코호트의 형제 대조 분석에선 null로 약화)은 인과 미확립 — 저자 최종 권고대로 **최소 유효용량·최단 기간**.
 > - **환자 소통**: ADA RESPITE 환자용 유인물(발치·치통)은 술자 지침과 약물·용량이 같고 0–10 통증척도·회복일 타임라인·진통 지속시간 막대·'확정치료 전까지' 배너를 더함 — 한국 적용 시 비오피오이드 사다리와 소통 설계만 옮기고 미국형 오피오이드 단계는 제외.
 > - 처치별 매트릭스: 단순발치·매복치는 Opioid X + Ibuprofen/APAP alternate, 임플란트·치주는 술전 preemptive 추가, 근관치료(술전 통증)는 Ibuprofen 600 기반 + Diclofenac K 대안.
 > - 한국 임상은 미국 대비 opioid 처방 낮으나(Tramadol 정도) Tramadol도 Network MA에서 위약 동등이라 처방 정당화 어려움 — ADA opioid-sparing 원칙 동일 적용.
@@ -120,7 +120,7 @@ Single-dose NSAID adverse-event ranking is read by its authors as reflecting a n
 7. **단회 NSAID의 AE 순위는 저자 해석상 nocebo 영향** — 효능 우위가 압도하므로 1차 유지(Magesty 2026).
 8. **NSAID 처방 시 신기능·심혈관·골유착 고려**.
 9. **진통 목적 코르티코스테로이드는 임상적으로 사소** — pooled 통증 감소가 무의미 임계치 미만(Miroshnychenko 2023 SR, ADA Rec 1.5 근거); 예외적으로 dexamethasone 8mg 점막하는 1·2일 통증 유의(Canellas 2022). 부종·개구제한 목적은 [[overviews/drug-corticosteroids-perioperative-dentistry-overview]].
-10. **특수 인구** — 소아 ≤12세는 ibuprofen+APAP 병용(Miroshnychenko 2023 소아 SR+MA), 음주 환자는 NSAID 위장관 출혈·신독성↑·APAP 2g/일 상한(Dominiczak 2025, Becker 2010), 임신 3기 NSAID 회피·APAP 최소용량 최단기간(Kotowska-Rodziewicz 2023, Prada 2025).
+10. **특수 인구** — 소아 ≤12세는 ibuprofen+APAP 병용(Miroshnychenko 2023 소아 SR+MA), 음주 환자는 NSAID 위장관 출혈·신독성↑·APAP 2g/일 상한(Dominiczak 2025, Becker 2010), 임신 20주 이후 NSAID 회피(FDA 2020)·APAP 최소용량 최단기간(Kotowska-Rodziewicz 2023, Prada 2025).
 11. **대체 NSAID** — etoricoxib 120mg(구제 진통 필요↓, Franco-de la Torre 2021), tenoxicam 1일 1회(Altuhafy 2026).
 
 ---
@@ -179,7 +179,7 @@ The NSAID safety checks before prescribing are summarized here; the full evidenc
 - **6-3. GI**: risk is very low for courses of 7 days or less; use a PPI or acetaminophen for ulcer history, warfarin, or corticosteroids.
 - **6-4. Implants and osseointegration**: avoid selective COX-2 inhibitors; after placement prefer acetaminophen, or a short low-dose NSAID course. The "≤48 hours" figure used here is a conservative operating value, not a tested threshold: the longest short exposure tested in humans is ibuprofen 600 mg for 7 days (two RCTs, no marginal-bone difference, underpowered), and the risk signal comes from chronic/common NSAID use with unreported duration (Chatzopoulos 2025), not reproduced in a second national EMR study (Basson 2023). Full synthesis: [[overviews/nsaid-osseointegration-impairment-overview]].
 - **6-5. Alcohol**: ask about intake; the acetaminophen maximum falls to 2 g/day in chronic alcoholism.
-- **6-6. Pregnancy**: avoid NSAIDs in the third trimester and use acetaminophen at the lowest effective dose.
+- **6-6. Pregnancy**: avoid NSAIDs from 20 weeks onward (from 30 weeks also because of premature closure of the fetal ductus arteriosus; [FDA 2020](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic)) and use acetaminophen at the lowest effective dose.
 - **6-7. Drug interactions**: aspirin, ACE inhibitors, lithium, methotrexate, warfarin, and clopidogrel.
 
 ## 7. 처치별 처방 매트릭스
@@ -240,7 +240,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 | Etoricoxib 120mg이 ibuprofen 400mg 대비 구제 진통 필요↓ | 중간 (SR+MA, 6 pooled) | Franco-de la Torre 2021 |
 | 소아 ≤12세 ibuprofen+APAP 병용 > APAP 단독 (MD −0.75) | 중간 (SR+MA 6 RCT, moderate certainty) | Miroshnychenko 2023 (pediatric) |
 | 음주 + NSAID 위장관 출혈·신독성 증가 | 낮음 (narrative review, 효과크기 없음) | Dominiczak 2025 |
-| 임신 3기 NSAID 회피, APAP 대안 | 낮음 (narrative review) | Kotowska-Rodziewicz 2023, Aliabadi 2022 |
+| 임신 20주 이후(특히 3기) NSAID 회피, APAP 대안 | FDA 안전성 서한 + narrative review(낮음) | [FDA 2020](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic), Kotowska-Rodziewicz 2023, Aliabadi 2022 |
 | 산전 APAP–신경발달장애 연관 (인과 미확립, 최소용량·최단기간 권고) | 낮음 (관찰연구 정성 SR) | Prada 2025 |
 | 진통 천장 ibuprofen 400mg·APAP 1,000mg | 낮음 (narrative CE review) | Becker 2010 |
 

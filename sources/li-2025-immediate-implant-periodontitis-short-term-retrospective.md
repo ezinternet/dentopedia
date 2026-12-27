@@ -40,6 +40,7 @@ Retrospective n=95 patients / 234 implants, Jinan Univ Stomatological Hospital 2
 - Stage IV, Grade C: 유의하게 낮은 생존
 - Postop: mSBI, mPLI 유의 차이 between Stages (p=0.002, 0.007), Grade NS
 - PPD: 그룹 간 NS
+- MBL: Stage II 0.63, III 0.79, IV 0.97 mm (p=0.001), Grade 간 NS
 
 ## 5. Limitations
 - Retrospective

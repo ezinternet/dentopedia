@@ -55,7 +55,7 @@ PRISMA 2020 systematic review of MEDLINE/PubMed, SCOPUS, and Cochrane CENTRAL up
 - Pooled effect sizes with 95% CI and I² heterogeneity statistics are present in the full PDF but were not extractable from the available text excerpt.
 
 ## Related Papers
-- [[sinus-lift/transcrestal/huwais-2018-transcrestal-sinus-augmentation-compaction-grafting-multicenter]] — Huwais 2018 multicentre 5-year OD data (one of the included OD studies)
+- [[sinus-lift/transcrestal/huwais-2018-transcrestal-sinus-augmentation-compaction-grafting-multicenter]] — Huwais 2018 multicentre 6–64-month OD data (one of the included OD studies)
 - [[sinus-lift/transcrestal/starch-jensen-2025-transcrestal-sinus-osseodensification-meta-analysis]] — companion SR+MA of transcrestal OD
 - [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] — broader review on minimally invasive sinus augmentation
 - [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]] — long-term outcome data

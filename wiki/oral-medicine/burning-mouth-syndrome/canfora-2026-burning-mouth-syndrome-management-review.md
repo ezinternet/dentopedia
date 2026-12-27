@@ -15,33 +15,38 @@ tags: []
 
 ## Three-line Summary
 
-Narrative review of BMS management strategies synthesizing RCT and clinical evidence for pharmacological, psychological, and multimodal approaches.
+Narrative review (2026) of burning mouth syndrome (BMS) management: clonazepam, antidepressants, gabapentinoids, other drugs, psychological and physical therapies.
 
-Topical clonazepam rinse-and-spit has the strongest RCT evidence for pain reduction; CBT reduces psychological distress; low-dose TCAs (amitriptyline) and gabapentinoids address the neuropathic component.
+Clonazepam is described as a cornerstone treatment; in the placebo-controlled trial a 1 mg tablet was held at the painful site for three minutes and then spat out. Among antidepressants, tricyclics should be prescribed cautiously, SSRIs and SNRIs are increasingly used, and vortioxetine is called a leading treatment.
 
-No single cure exists for BMS; a combination multimodal approach is most effective, and treatment should be tailored to the individual patient's dominant subtype.
+The authors state that evidence for preferring one therapy over another is inadequate and recommend individualized, multidisciplinary care.
 
 ## 세줄요약
 
-BMS 관리 전략 내러티브 리뷰 — 약물·심리·다학제 병합 접근에 대한 RCT 및 임상 근거 종합.
+구강작열감증후군(Burning Mouth Syndrome, BMS) 치료에 대한 내러티브 리뷰(2026): 클로나제팜, 항우울제, 가바펜티노이드, 기타 약물, 심리·물리 치료.
 
-국소 클로나제팜(rinse-and-spit)이 통증 감소에 가장 강한 RCT 근거; CBT는 심리적 고통 감소; 저용량 TCA(아미트립틸린)·가바펜티노이드가 신경병성 요소를 다룸.
+클로나제팜을 핵심 치료로 소개하며, 위약 대조 시험에서는 1 mg 정제를 통증 부위에 3분간 머금은 뒤 뱉게 했다. 항우울제 중 삼환계는 신중히 처방하고, SSRI·SNRI 사용이 늘고 있으며, 보티옥세틴을 주요 치료로 평가.
 
-BMS의 단일 치료법은 없으며 다학제 병합이 가장 효과적; 환자의 주요 아형에 맞춘 개별화 치료가 필요.
+저자들은 어느 치료가 더 낫다고 할 근거는 부족하다고 밝히고, 개별화된 다학제 진료를 권고한다.
 
 ## Summary
-Comprehensive management review for BMS covering pharmacological (topical clonazepam, TCAs, gabapentinoids), psychological (CBT), and multimodal approaches.
 
-## Key Contributions
-- Topical clonazepam rinse-and-spit: strongest RCT evidence for pain reduction
-- CBT reduces psychological distress and catastrophizing in BMS
-- Low-dose TCA (amitriptyline) and gabapentinoids for neuropathic component
+Narrative review (2026) of burning mouth syndrome (BMS) management: clonazepam, antidepressants, gabapentinoids, other drugs, psychological and physical therapies. Clonazepam is described as a cornerstone treatment; in the placebo-controlled trial a 1 mg tablet was held at the painful site for three minutes and then spat out. Among antidepressants, tricyclics should be prescribed cautiously, SSRIs and SNRIs are increasingly used, and vortioxetine is called a leading treatment.
 
 ## Methodology
-PubMed systematic review base with narrative synthesis.
+
+Narrative review with targeted searches of PubMed, Scopus and Web of Science; the authors state that it does not follow systematic review protocols.
 
 ## Results
-No single cure for BMS. Combination approach most effective. Topical clonazepam highest evidence (multiple RCTs).
+
+- Clonazepam: cornerstone treatment; placebo-controlled trial of a 1 mg tablet held at the painful site for 3 minutes and expectorated; an oral rinse was studied only in an open pilot (18 patients).
+- Antidepressants: tricyclics to be prescribed cautiously; SSRIs and SNRIs increasingly used because of milder adverse events; vortioxetine described as a leading treatment (96.6% functional recovery at 6 months in the cited study); paroxetine 70.4% pain remission in the cited study.
+- Multidisciplinary care is considered more likely to give the best outcome, though hard to implement in routine practice.
+
+## Limitations
+
+- Narrative review; evidence for preferring one therapy over another is described as inadequate.
+- Few long-term randomized trials.
 
 ## Related Papers
 - [[oral-medicine/burning-mouth-syndrome/canfora-2025-burning-mouth-syndrome-pathogenesis-review]] — related

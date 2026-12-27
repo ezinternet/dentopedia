@@ -14,33 +14,44 @@ tags: [sinus-lift, transcrestal, osseodensification, antral-balloon, rct]
 ---
 
 ## Three-line Summary
-RCT (12 months, posterior maxilla) comparing antral membrane balloon technique vs Densah osseodensification (OD) bur for crestal sinus lift with simultaneous implant placement.
 
-OD bur yielded significantly higher primary stability (p=0.004) and bone density; the antral membrane balloon achieved greater immediate vertical bone height gain, but that gain significantly resorbed by 6 months (p<0.0001); both techniques reached 100% implant success at 12 months.
+RCT (22 patients, 32 implants, residual bone height 4–7 mm, 0.5 cc allograft in both groups) comparing an antral membrane balloon with Densah osseodensification burs for crestal sinus lift with simultaneous implants.
 
-For clinicians choosing between crestal sinus lift techniques, OD delivers more reliable primary stability and bone density, while the balloon's vertical bone gain advantage does not persist — both are viable for simultaneous implant placement.
+Densah gave higher primary stability (p=0.004; no difference at 6 months, p=0.07) and higher bone density. Vertical bone gain was larger with the balloon immediately (8.31 vs 6.75 mm) but not at 6 months (6.02 vs 5.63 mm, p=0.25), because the balloon group lost more height (2.28 vs 1.13 mm, p<0.0001).
+
+All implants succeeded at 12 months, and the authors conclude that both techniques can be used at 4–7 mm of residual bone height.
 
 ## 세줄요약
-후방 상악 경치조골 상악동거상 + 동시 임플란트 식립을 위한 antral membrane balloon vs Densah 골밀도화(Osseodensification, OD) 버 비교 RCT(12개월).
 
-OD 버가 1차 안정성(p=0.004)·골밀도에서 유의하게 우월; antral balloon은 즉시 수직 골높이 이득이 크지만 6개월에 유의하게 흡수됨(p<0.0001); 두 술식 모두 12개월 임플란트 성공률 100%.
+RCT(22명, 임플란트 32개, 잔존골 높이 4–7 mm, 양 군 모두 동종골 0.5 cc): 치조정 상악동거상 + 동시 식립에서 상악동막 풍선과 Densah 골밀도화(Osseodensification, OD) 버 비교.
 
-경치조골 거상 술식 선택 시 OD가 안정성·골밀도에서 우월하며, balloon의 즉시 골높이 이득은 유지되지 않으므로 일반적으로 OD를 우선 고려할 수 있다.
+Densah가 1차 안정성(p=0.004, 6개월에는 차이 없음 p=0.07)과 골밀도에서 높음. 수직 골증가는 직후 풍선이 컸으나(8.31 대 6.75 mm) 6개월에는 차이 없음(6.02 대 5.63 mm, p=0.25). 풍선 군에서 높이 감소가 더 컸기 때문이다(2.28 대 1.13 mm, p<0.0001).
+
+12개월에 모든 임플란트가 성공했고, 저자들은 잔존골 4–7 mm에서 두 술식 모두 쓸 수 있다고 결론지었다.
 
 ## Summary
-Randomized clinical trial comparing antral membrane balloon vs Densah (OD) bur for crestal sinus lift with simultaneous implant placement, 12-month clinical and radiographic outcomes.
 
-## Key Contributions
-Adds the balloon-vs-OD axis to transcrestal technique selection. Key clinical nuance: the balloon's superior immediate vertical bone gain partially resorbs by 6 months, whereas OD delivers higher primary stability and bone density.
+RCT (22 patients, 32 implants, residual bone height 4–7 mm, 0.5 cc allograft in both groups) comparing an antral membrane balloon with Densah osseodensification burs for crestal sinus lift with simultaneous implants. Densah gave higher primary stability (p=0.004; no difference at 6 months, p=0.07) and higher bone density. Vertical bone gain was larger with the balloon immediately (8.31 vs 6.75 mm) but not at 6 months (6.02 vs 5.63 mm, p=0.25), because the balloon group lost more height (2.28 vs 1.13 mm, p<0.0001).
 
 ## Methodology
-RCT, posterior maxilla, crestal sinus lift + simultaneous implant. Groups: antral membrane balloon vs Densah bur. Outcomes over 12 months: implant success, primary/secondary stability, vertical bone height, bone density.
+
+RCT; 22 patients, 32 implants (16 per group), residual bone height 4–7 mm, 0.5 cc allograft in both groups, simultaneous implants. CBCT before, immediately after and 6 months after surgery; ISQ at placement and 6 months; clinical success at 12 months.
 
 ## Results
+
+| Outcome | Balloon | Densah | p |
+|---|---|---|---|
+| Vertical bone gain, immediate | 8.31 mm | 6.75 mm | <0.0001 |
+| Vertical bone gain, 6 months | 6.02 mm | 5.63 mm | 0.25 |
+| Height lost by 6 months | 2.28 ± 0.57 mm | 1.13 ± 0.40 mm | <0.0001 |
+
+- Primary stability higher with Densah (p = 0.004); no difference at 6 months (p = 0.07).
+- Bone density higher with Densah (p ≤ 0.05).
 - All implants successful at 12 months.
-- Primary stability: significantly favored Densah (p = 0.004); no difference at 6 months (p = 0.07).
-- Vertical bone height: balloon higher immediately (p < 0.0001), significant reduction by 6 months (p < 0.0001).
-- Bone density: Densah significantly higher (p ≤ 0.05).
+
+## Limitations
+
+- Small sample and relatively short follow-up (stated by the authors).
 
 ## Related Papers
 - [[sinus-lift/transcrestal/el-ghobashy-osseodensification-vs-osteotome-transcrestal-sinus]] — OD vs osteotome RCT

@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Triple-blinded RCT (n=26 women, Brazil; single vs repeated 75 U abobotulinumtoxinA injections into masseter for masseter hypertrophy) measuring temporalis muscle thickness by ultrasound and EMG activity at baseline, 1, 3, and 6 months.
+Triple-blinded, placebo-controlled RCT (26 women with masseter hypertrophy; 75 U abobotulinumtoxinA per masseter, then a second identical dose or saline at 3 months; 6-month follow-up, 22 completers) of temporalis changes after masseter botulinum toxin type A (BoNT-A).
 
-Masseter BoNT-A caused compensatory increases in temporalis thickness and EMG activity in both groups; the multiple-injection group showed significantly greater temporalis changes than the single-injection group at 6 months (inter-group p<0.02), and 7 of 12 multiple-injection patients reported temporalis pain at 6 months.
+Temporalis thickness rose at 3 months in both groups and stayed raised at 6 months only after two injections. Electromyographic (EMG) activity rose only on the right side after two injections; between-group differences at 6 months (thickness p<0.02, EMG p<0.01) were also right-sided only. At 6 months 7 of 12 patients in the two-injection group reported pain only in the temporalis; pain intensity did not change.
 
-Repeated masseter BoNT-A for aesthetic indications warrants caution: the masseter–temporalis functional coupling means each additional injection produces progressively greater compensatory temporalis overload, with emerging pain as a clinically significant adverse effect.
+The second injection did not improve the subjective esthetic result at 6 months, and the authors advise close control of patients having repeated injections. Only one versus two injections were compared.
 
 ## 세줄요약
 
-3중맹검 무작위 대조시험(n=26명 여성, 브라질): 교근 비대증(Masseter Hypertrophy, MH) 환자에서 교근에 아보보툴리눔독소 A형 75 U 단회(S-BoNT-A) vs 반복(M-BoNT-A) 주사 후 측두근(Temporalis) 두께(초음파) 및 근전도(EMG)를 기저·1·3·6개월에 측정.
+삼중맹검 위약대조 RCT(교근비대 여성 26명, 양측 교근당 abobotulinumtoxinA 75 U, 3개월에 같은 용량 또는 생리식염수, 6개월 추적, 완료 22명): 교근 보툴리눔 독소 A형(BoNT-A) 주사 후 측두근 변화.
 
-교근 BoNT-A 주사는 양군 모두 측두근 두께·EMG 활성 증가를 유발; 반복 주사군이 단회 주사군보다 6개월째 측두근 변화가 유의하게 더 컸으며(군간 p<0.02), 반복 주사군 12명 중 7명에서 6개월째 측두근 통증 발생.
+측두근 두께는 3개월에 두 군 모두 증가했고 6개월까지 유지된 것은 2회 주사군뿐. 근전도(EMG)는 2회 주사군의 오른쪽에서만 증가했으며, 6개월의 군간 차이(두께 p<0.02, EMG p<0.01)도 오른쪽에서만 나타남. 6개월에 2회 주사군 12명 중 7명이 측두근에만 통증을 호소했으나 통증 강도 변화는 없음.
 
-심미 목적 교근 반복 BoNT-A 주사는 교근-측두근 기능적 결합(Functional Coupling) 때문에 주사를 반복할수록 측두근 보상성 과부하와 통증이 누적되므로 신중한 접근이 필요.
+두 번째 주사는 6개월의 주관적 심미 결과를 더 개선하지 못했고, 저자들은 반복 주사 환자를 면밀히 관찰하라고 권한다. 비교한 것은 1회와 2회 주사뿐이다.
 
 ## 1. Document Information
 - Study type: Randomized, triple-blinded, placebo-controlled clinical trial (secondary analysis of a larger MH trial)
@@ -34,13 +34,6 @@ Repeated masseter BoNT-A for aesthetic indications warrants caution: the massete
 - Reporting: CONSORT-compliant; Helsinki Declaration
 - Level of Evidence: I (per journal designation)
 - Primary outcome: Temporalis muscle thickness on ultrasound
-
-## 2. Key Contributions
-1. First clinical trial to comprehensively report **temporalis muscle thickness, EMG activity, and pain** changes after BoNT-A injection of the masseter for MH.
-2. Demonstrates that the masseter and temporalis act as a coupled functional unit — masseter paralysis triggers measurable compensatory hyperactivity in the temporalis.
-3. Quantifies the **dose-effect of repeated BoNT-A**: multiple injections (M-BoNT-A) produced significantly greater temporalis changes than a single injection (S-BoNT-A) at 6 months.
-4. Identifies a clinically relevant adverse effect: **emergence of temporalis pain in the multiple-injection group** at 6 months (subjective pain location shift from masseter at baseline to temporalis at follow-up).
-5. Provides level-I evidence supporting cautious use of repeated masseter BoNT-A for purely aesthetic indications.
 
 ## 3. Methodology and Architecture
 - Population: 26 Brazilian women, 25–50 years (mean 32.5 ± 8.04), Merz photonumeric masseter prominence scale levels II–V.
@@ -61,36 +54,34 @@ Repeated masseter BoNT-A for aesthetic indications warrants caution: the massete
 - Completers: 22 (S-BoNT-A n=10, M-BoNT-A n=12); 4 dropouts.
 
 ## 4. Key Results and Benchmarks
-### Right Temporalis Thickness (MVC)
-- Intra-group: significant increase from baseline to 3 mo in both S- and M-BoNT-A (p < 0.02); increase persisted to 6 mo only in M-BoNT-A (p < 0.01).
-- Inter-group: M-BoNT-A > S-BoNT-A at 6 mo (p < 0.02).
 
-### Left Temporalis Thickness (MVC)
-- Intra-group: significant increase from baseline to 3 mo in both groups (p < 0.01); to 6 mo only in M-BoNT-A (p < 0.001).
-- Inter-group: no significant differences at any timepoint.
+**Temporalis thickness (ultrasound, maximum clenching)**
+- Right: both groups higher at 3 months (p<0.02); at 6 months only after two injections (p<0.01). Between groups at 6 months p<0.02.
+- Left: both groups higher at 3 months (p<0.01); at 6 months only after two injections (p<0.001). No between-group difference.
 
-### Right Temporalis EMG (RMS μV at MVC)
-- Intra-group: significant rise at 6 mo only in M-BoNT-A vs baseline (p < 0.03); no change in S-BoNT-A.
-- Inter-group: M-BoNT-A > S-BoNT-A at 6 mo (p < 0.01).
+**Temporalis EMG**
+- Right: higher at 6 months only after two injections (p<0.03). Between groups p<0.01.
+- Left: no significant change or difference.
 
-### Left Temporalis EMG
-- No significant intra- or inter-group differences.
+**Masseter prominence (Merz)**
+- One injection: better at rest at 3 and 6 months (p<0.03). Two injections: better at rest and contraction at all visits.
+- The two-injection group was better only at 1 month, before the second injection was given; no difference at 6 months.
 
-### Masseter Prominence (subjective Merz scale)
-- Intra-group: S-BoNT-A improved in rest position only at 3 and 6 mo (p < 0.03); M-BoNT-A improved in both rest (p < 0.02) and contracted (p < 0.0001) positions at all follow-ups.
-- Inter-group: M-BoNT-A superior only at 1 mo (rest p < 0.02; contracted p < 0.03).
-
-### Pain
-- Baseline VAS: 3.4 ± 3.1 (S-BoNT-A), 2.6 ± 2.2 (M-BoNT-A); no significant inter- or intra-group VAS changes.
-- Pain region shift: M-BoNT-A had **7 patients with pain isolated to temporalis at 6 months** vs masseter-pain pattern at baseline; inter-group prevalence of painful regions higher in M-BoNT-A at 6 mo (p < 0.02).
+**Pain**
+- Intensity did not change significantly in either group.
+- Painful regions were more prevalent in the two-injection group at 6 months (p<0.02); 7 of 12 reported pain only in the temporalis. At baseline that group had masseter pain in two patients and temporalis pain in three.
 
 ## 5. Limitations and Future Work
-- Female-only sample (cultural aesthetic indication); generalizability to males unknown.
-- Single brand of toxin (abobotulinumtoxinA); not generalizable to onabotulinumtoxin / incobotulinumtoxin without dose-equivalence study.
-- 6-month follow-up only — does temporalis hypertrophy and pain persist, normalize, or worsen with continued injections?
-- Subjective pain measured by VAS + drawing; no quantitative algometry / pressure pain threshold.
-- Asymmetry of findings (right > left for both thickness and EMG) is unexplained; possibly handedness-related.
-- Surface EMG limited to anterior temporalis; deeper masticatory muscles not assessed.
+
+- 26 women, 22 completers, 6 months; the text gives 10 completers in the single-injection group, whereas Table 1 percentages use 12.
+- Between-group differences were found on the right side only.
+- One dose (75 U per masseter) and no more than two injections were studied.
+
+## Clinical Relevance
+
+- Tell patients that temporalis thickening and temporalis pain can follow repeated masseter injections.
+- A booster at 3 months added no subjective esthetic benefit at 6 months.
+- The authors recommend close follow-up; dose adjustment was not tested.
 
 ## 6. Related Work
 - Same trial cohort, different outcomes (masseter-focused): de Souza Nobre et al. *Scientific Reports* 2024;14:14522 (DOI 10.1038/s41598-024-65395-5) — paired companion paper.

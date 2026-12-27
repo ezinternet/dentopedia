@@ -23,7 +23,7 @@ source_wiki:
 > - 핵심 명제: 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 부하 결정의 견고한 임계값은 **<70 위험·≥70 안전** (Andersson 2019, n=745, 5년 누적생존율 (CSR) 97.3%). ISQ 언급 27편 횡단 합성.
 > - ISQ는 단독 결정 지표가 아니다: 골질·삽입토크 (Insertion Torque, IT)·표면처리·시점 5요소와 함께 해석. ISQ–IT 상관은 r=0.44, I²>90%로 중등도이며 비교 불가 (Tisci 2026 SR+MA) — 두 지표 모두 측정 권장.
 > - 단순화된 임계값 (Oh 2008): ISQ <60 지연부하, 60–70 조기부하+모니터링, >70 즉시/조기부하. 핵심은 단일 70 컷오프가 아니라 **60–70 회색지대의 존재**.
-> - 즉시부하 결정: ISQ ≥70 (Andersson 2019) + IT ≥35 Ncm (Bavetta 2019) 양조건 — 두 연구를 묶은 이 위키의 운영 기준이며 조합 자체를 검증한 연구는 없다. IT >40 Ncm 단독으로도 6–8주 조기부하 가능 (Andreatta 2020).
+> - 즉시부하 결정: ISQ ≥70 (Andersson 2019) + IT ≥35 Ncm (Bavetta 2019) 양조건 — 두 연구를 묶은 이 위키의 운영 기준이며 조합 자체를 검증한 연구는 없다. Andreatta 2020(후향, 25명·48개)은 IT >30 Ncm + ISQ >60일 때 48시간 내 비기능적 즉시부하, 6–8주에 최종 보철을 했다.
 > - 골질별 보정 (Lekholm-Zarb): Type I–III는 표준 임계값 (≥70), **Type IV (상악 구치부)는 ISQ 58–65이 정상 분포**이므로 70 미달이라고 자동 지연 결정 아님. 실패 위험은 Type I 대비 1.92배 (Rosa 2024).
 > - Type IV 보정 수단: 친수성/생체활성 표면이 안정성 딥 (stability dip) 제거 (Canullo 2024), 골밀도화 (Osseodensification, OD)가 Type IV에서 ISQ 상승 최대 (Fontes-Pereira 2023).
 > - 표면처리의 역할: "임계값 자체가 내려간다"가 아니라 "임계값 도달 속도가 빨라진다"가 정확. OD의 ISQ 우위는 일반식립에서 일시적 (3개월에 소멸)이나, 상악동거상 동시식립에서는 확실 (Starch-Jensen 2025 SR+MA).
@@ -38,7 +38,7 @@ source_wiki:
 
 ## Three-line Summary
 
-Cross-category synthesis of 27 ISQ-citing wiki pages: the robust loading threshold is ISQ <70 risky / ≥70 safe (Andersson 2019, n=745, 5y CSR 97.3%); immediate loading additionally requires insertion torque (IT) ≥35 Ncm (Bavetta 2019, fresh sockets) alongside ISQ ≥70 as this wiki's working rule, a combination no held study tests directly; early loading at 6–8 weeks is supported when IT >40 Ncm alone (Andreatta 2020); the 60–70 gray zone requires per-case monitoring rather than automatic delay.
+Cross-category synthesis of 27 ISQ-citing wiki pages: the robust loading threshold is ISQ <70 risky / ≥70 safe (Andersson 2019, n=745, 5y CSR 97.3%); immediate loading additionally requires insertion torque (IT) ≥35 Ncm (Bavetta 2019, fresh sockets) alongside ISQ ≥70 as this wiki's working rule, a combination no held study tests directly; Andreatta 2020 (retrospective, 25 patients/48 implants) used IT >30 Ncm plus ISQ >60 for non-functional loading within 48 h, with final prostheses at 6–8 weeks; the 60–70 gray zone requires per-case monitoring rather than automatic delay.
 
 ISQ is never a standalone metric — ISQ–IT correlation is only r=0.44 with I²>90% (Tisci 2026 SR+MA), meaning both measures should be taken; Type IV bone normally falls at ISQ 58–65 (1.92× higher failure risk than Type I, Rosa 2024) — do not auto-delay below 70 in posterior maxilla; fresh extraction sockets give artificially low ISQ (~57 vs healed bone ~72; Bavetta 2019), so IT is the primary criterion there.
 
@@ -46,7 +46,7 @@ Surface treatment and OD accelerate threshold-reaching speed (stability dip remo
 
 ## 세줄요약
 
-ISQ 인용 27편 횡단 합성: 부하 결정 임계값은 <70 위험·≥70 안전(Andersson 2019, n=745, 5년 CSR 97.3%); 즉시부하는 ISQ ≥70 + IT ≥35 Ncm(Bavetta 2019) 양조건을 이 위키의 운영 기준으로 사용(조합 자체를 검증한 연구는 없음); 6–8주 조기부하는 IT >40 Ncm 단독으로 가능(Andreatta 2020); 60–70 회색지대는 자동 지연이 아닌 개별 모니터링.
+ISQ 인용 27편 횡단 합성: 부하 결정 임계값은 <70 위험·≥70 안전(Andersson 2019, n=745, 5년 CSR 97.3%); 즉시부하는 ISQ ≥70 + IT ≥35 Ncm(Bavetta 2019) 양조건을 이 위키의 운영 기준으로 사용(조합 자체를 검증한 연구는 없음); Andreatta 2020(후향, 48개)은 IT >30 Ncm + ISQ >60에서 48시간 내 비기능적 즉시부하 후 6–8주 최종 보철; 60–70 회색지대는 자동 지연이 아닌 개별 모니터링.
 
 ISQ는 단독 결정 지표 불가 — ISQ–IT 상관 r=0.44, I²>90%(Tisci 2026 SR+MA), 두 지표 모두 측정 권장; Type IV 골은 ISQ 58–65가 정상분포(실패위험 Type I 대비 1.92배, Rosa 2024) — 상악 구치부서 70 미달에 자동 지연 금지; 신선 발치와는 ISQ 인위적 저하(~57 vs 치유골 ~72) — IT 우선 기준.
 
@@ -114,7 +114,7 @@ Oh & Chang (2008, in-vivo, 한국 임상 가이드) 는 부하 시기를 다음�
 | **sr+ma** | [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] | ISQ–IT 중등도 상관 but 비교 불가; **두 지표 모두 측정 권장** | r=0.44, I²>90% |
 | **sr** | [[implants/isq/lages-2018-isq-insertion-torque-correlation-sr]] | ISQ–IT 유의 상관 없음 (저근거); 한 방법만 선택 | Spearman rs=0.366, p=0.079 |
 | **sr** | [[immediate-implant/loading-protocol/wittneben-2023-immediate-implant-loaded-single-crown-sr]] | 상악 심미부 단일치 Type 1A 생존율; **ISQ·IT 기준값은 제시하지 않음** | 5yr 95.8% |
-| **prospective(n=48)** | [[implants/isq/andreatta-2020-simplified-loading-protocol-neoss-1year]] | **IT >40 Ncm → 6–8주 부하 가능 (ISQ trajectory 무관)** | 96% 달성, 0 실패 |
+| **retrospective(n=48)** | [[implants/isq/andreatta-2020-simplified-loading-protocol-neoss-1year]] | **IT >30 Ncm + ISQ >60 → 48시간 내 비기능적 즉시부하, 6–8주 최종 보철** | IT >40은 46/48개(96%)에서 관찰된 결과이며 기준 아님, 0 실패 |
 | **rct(n=100)** | [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]] | 모든 군 baseline ISQ>80, IT>30 Ncm; 300rpm 중속 드릴링이 3개월 ISQ 최고 | T4 ISQ p<0.05 |
 | **rct(n=85, BLX vs BL)** | [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] | 테이퍼(BLX) IT 우세(42.4 vs 30.6 Ncm)지만 **6주 ISQ는 원통형(BL)이 더 높음**(75.2 vs 72.2, p=0.02) — IT↑이 ISQ↑를 보장하지 않음 | 6주 dense RFA |
 | **rct(n=54, thread depth)** | [[implants/isq/kwon-2026-thread-depth-guided-immediate-implant-isq-rct]] | 깊은 thread depth → IT 수치상 높으나 비유의(p=0.062; ≥40 Ncm 14/18 대 12/18 대 8/18), **종단 ISQ·12개월 골높이 유의차 없음**, 오히려 각도편차↑(p=0.029, 하악 대구치 최악) | 즉시식립 가이드 |
@@ -183,7 +183,7 @@ ISQ
 | 즉시부하, 상악·연질골 | 모든 시점에서 ISQ가 더 낮음 (여성은 수술 당일만 유의하게 낮음) | Balshi 2005 prospective |
 | 기존 중등도 거친 표면, D3/D4 골 | 명확한 하락 (30일·45일 유의 감소) | Canullo 2024 prospective |
 | 생체활성 나노표면, D3/D4 골 | **Dip 거의 없음** (T0=74.57 → T45=74.97) | Canullo 2024 prospective |
-| Neoss ProActive 테이퍼, IT>40Ncm | Dip 없음 | Andreatta 2020 prospective |
+| Neoss ProActive 테이퍼 (IT >40 Ncm이 96%) | Dip 없음 | Andreatta 2020 retrospective |
 | 친수성 테이퍼, 상악 구치부 | Dip 미보고, 6주 부하 가능 | Kim 2016 RCT |
 | UV-PF 위축골 | Dip 없음, 6주에 +21.9 상승 | Hirota 2020 prospective |
 
@@ -305,7 +305,7 @@ T0(식립) 63.8 → T2(3mo) 73.5 → T3(6mo) 74.65 [BBM 이식]
 
 1. **ISQ ≥70 at placement** = 표준 부하 안전선 (Andersson 2019 retrospective n=745)
 2. **즉시부하**: ISQ ≥70 + IT ≥35 Ncm 양조건 충족 — 위키 운영 기준 (Andersson 2019 + Bavetta 2019)
-3. **6–8주 조기부하**: IT >40 Ncm 단독으로도 가능 (Andreatta 2020 prospective)
+3. **6–8주 조기부하**: Andreatta 2020(후향, 48개)은 IT >30 Ncm + ISQ >60에서 48시간 내 비기능적 즉시부하 후 6–8주에 최종 보철. IT 단독 기준의 근거는 아님
 4. **D4 골**: ISQ 58–65이 정상 분포 — 70 미달이라고 자동 지연 결정 아님; 표면처리·OD로 보정 (Rosa 2024 SR+MA + Canullo 2024 prospective)
 5. **신선 발치와**: ISQ 신뢰 불가, ITV ≥35 Ncm 우선 (Bavetta 2019 retrospective)
 6. **상악동 동시식립**: OD 사용 시 식립시 ISQ ~10 상승 (Starch-Jensen 2025 SR+MA)
@@ -377,7 +377,7 @@ Papers that cite this overview but were not yet covered above.
 
 **Q2.** 즉시식립 후 즉시부하(72시간 이내 임시보철 장착)를 계획합니다. 이 오버뷰가 제시하는 즉시부하 결정 기준 2가지를 설명하세요. *(근거: Andersson 2019 + Bavetta 2019 + Andreatta 2020)*
 
-> **모범답안**: 이 오버뷰는 즉시부하에 **ISQ ≥70 + IT ≥35 Ncm 양조건 충족**을 요구한다(Andersson 2019의 ISQ 기준과 Bavetta 2019의 IT 기준을 묶은 위키 운영 기준). 하나만 충족해서는 부족하다 — ISQ–IT 상관이 r=0.44에 불과해(Tisci 2026 SR+MA) 두 지표는 호환 대리변수가 아니다. 6–8주 조기부하의 경우 IT >40 Ncm 단독으로 근거가 있다(Andreatta 2020). 신선 발치와에서는 ISQ가 인위적으로 낮게 측정되므로(치유골 ~72 대비 ~57, Bavetta 2019) IT를 1차 기준으로 삼는다.
+> **모범답안**: 이 오버뷰는 즉시부하에 **ISQ ≥70 + IT ≥35 Ncm 양조건 충족**을 요구한다(Andersson 2019의 ISQ 기준과 Bavetta 2019의 IT 기준을 묶은 위키 운영 기준). 하나만 충족해서는 부족하다 — ISQ–IT 상관이 r=0.44에 불과해(Tisci 2026 SR+MA) 두 지표는 호환 대리변수가 아니다. Andreatta 2020(후향, 48개)도 IT >30 Ncm과 ISQ >60을 함께 충족할 때 48시간 내 비기능적 즉시부하를 했고, IT 단독 기준을 시험하지 않았다. 신선 발치와에서는 ISQ가 인위적으로 낮게 측정되므로(치유골 ~72 대비 ~57, Bavetta 2019) IT를 1차 기준으로 삼는다.
 
 **Q3.** 신선 발치와에 즉시식립 직후 ISQ를 측정했더니 56입니다. 즉시부하를 포기해야 합니까? 이 오버뷰의 해석 원칙을 설명하세요. *(근거: 신선 발치와 ISQ 특성 + ITV 우선 원칙)*
 

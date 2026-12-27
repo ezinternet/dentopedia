@@ -59,6 +59,6 @@ This in-vitro study tested whether a fully digital workflow (TRIOS 5 intraoral s
 
 ## Related Papers
 
-- [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] — upstream in-vitro evidence of IOS full-arch trueness limitations (50–200 µm range across devices) that this study's scanning-error findings corroborate and extend into downstream framework passivity.
+- [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] — upstream in-vitro evidence of IOS full-arch trueness limitations (30.5–95.0 µm across seven devices) that this study's scanning-error findings corroborate and extend into downstream framework passivity.
 - [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] — SR+network MA ranking IOS complete-arch scanning accuracy; provides broader device-comparison context for the single-scanner (TRIOS 5) findings here.
 - [[implants/full-arch/del-fabbro-2022-full-arch-tilted-axial-implants-sr-ma]] — clinical full-arch implant prosthesis outcomes literature; this paper's misfit findings offer a mechanistic bench-side explanation for prosthetic complications (screw loosening, framework chipping) reported in such clinical full-arch series.

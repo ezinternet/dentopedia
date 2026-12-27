@@ -108,7 +108,7 @@ drug 카테고리 75편을 5개 임상 결정축별 sub-overview로 분할한 �
 ### Theme A — NSAID-Aspirin 상호작용
 환자가 심혈관 1차/2차 예방 Aspirin 복용 중 발치·임플란트 → 술후 진통제 선택.
 - Acetaminophen 우선 (Aspirin 효과 무영향)
-- Ibuprofen 필요 시 복용 타이밍 조절 (Aspirin 8h 전 또는 30min 후)
+- Ibuprofen 필요 시 복용 타이밍 조절 (속방형 aspirin 복용 8h 전 또는 30min 후; ibuprofen 400 mg 1회 기준, [FDA 2006](https://www.fda.gov/media/76636/download)). 장용정(enteric-coated) aspirin은 FDA가 간격을 권고하지 못했으므로 acetaminophen을 쓴다
 - Celecoxib 비교적 안전
 → [[drug-anticoagulant-antiplatelet-perioperative-overview]] 4절 + [[drug-analgesics-postop-pain-overview]] 6-2절
 
@@ -126,7 +126,7 @@ drug 카테고리 75편을 5개 임상 결정축별 sub-overview로 분할한 �
 
 ### Theme D — 임신·수유
 - Vasoconstrictor: Felypressin 금기, Epinephrine 1:100,000–200,000 안전
-- 진통제: Acetaminophen 1차, Ibuprofen 임신 후기 (≥30주) 금기
+- 진통제: Acetaminophen 1차, Ibuprofen은 임신 20주 이후 회피, 30주 이후 금기(태아 동맥관 조기 폐쇄; [FDA 2020](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic))
 - 항생제: Penicillin·Amoxicillin·Cephalosporin·Clindamycin 안전 (Tetracycline·Fluoroquinolone 금기)
 → [[drug-systemic-disease-dental-management-overview]] 5-2절
 

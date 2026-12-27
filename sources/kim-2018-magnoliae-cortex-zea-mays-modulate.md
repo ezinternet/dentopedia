@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro study (SNU Periodontology, funded by DongKook Pharmaceutical, maker of Insadol) showing that Magnoliae Cortex 60 µg/mL (M) and titrated unsaponifiable Zea mays L. fraction 300 µg/mL (Z)
+In vitro study of Magnoliae Cortex (M) and maize (Z) extracts, alone and combined (MZ), in human gingival fibroblasts and THP-1 monocytes. The stimulus used in the experiments was Pam3CSK4, a TLR2 agonist, although the title and abstract refer to P. gingivalis.
 
-alone or combined (MZ)
+M and MZ suppressed NF-κB (p65) activation and only MZ suppressed ERK1/2. All extracts suppressed iNOS. M and MZ were more effective for NO and IL-1β, Z and MZ for IL-6; COX-2 did not change.
 
-suppress NF-κB activation, p44/42 MAPK and iNOS expression, NO/PGE₂/IL-1β/IL-6 production in P. gingivalis-stimulated RAW 264.7 murine macrophages, with synergistic effect when combined.
+The combination was the same as or better than either extract alone, with greater efficacy claimed only for NF-κB and ERK1/2. The findings are in vitro.
 
 ## 세줄요약
 
-In vitro study (SNU Periodontology, funded by DongKook Pharmaceutical, maker of Insadol) showing that Magnoliae Cortex 60 µg/mL (M) and titrated unsaponifiable Zea mays L. fraction 300 µg/mL (Z)
+후박(Magnoliae Cortex, M)과 옥수수(Z) 추출물의 단독·복합(MZ) 효과를 사람 치은섬유아세포와 THP-1 단핵구에서 본 체외 연구. 제목과 초록은 P. gingivalis를 말하지만 실험 자극은 TLR2 작용제 Pam3CSK4.
 
-alone or combined (MZ)
+M과 MZ는 NF-κB(p65) 활성을, MZ만 ERK1/2를 억제. iNOS는 모든 추출물이 억제. NO와 IL-1β에는 M과 MZ가, IL-6에는 Z와 MZ가 더 효과적이었고 COX-2는 변화 없음.
 
-suppress NF-κB activation, p44/42 MAPK and iNOS expression, NO/PGE₂/IL-1β/IL-6 production in P. gingivalis-stimulated RAW 264.7 murine macrophages, with synergistic effect when combined.
+복합물은 단독과 같거나 더 나았으며, 더 큰 효과를 주장한 항목은 NF-κB와 ERK1/2뿐. 체외 결과다.
 
 ## 1. Document Information
 - Authors: Kim J-Y, Kim K-H, Kwag E-H, Seol YJ, Lee YM, Ku Y, Rhyu I-C (corresponding, icrhyu@snu.ac.kr)
@@ -36,13 +36,6 @@ suppress NF-κB activation, p44/42 MAPK and iNOS expression, NO/PGE₂/IL-1β/IL
 - Funding: DongKook Pharmaceutical Co., Ltd., Seoul (manufacturer of Insadol)
 - Conflict of interest: declared none
 - Sample source: Magnoliae Cortex extract from Dongbang FTL; titrated unsaponifiable maize extract from DongKook Pharm
-
-## 2. Key Contributions
-- Mechanistic in vitro demonstration that the active ingredients of the Korean periodontal supplement Insadol (Zea mays L. unsaponifiable fraction) — when combined with Magnoliae Cortex extract — suppress P. gingivalis-induced inflammatory signaling in macrophages.
-- Identifies the molecular targets: NF-κB nuclear translocation, p44/42 (ERK1/2) MAPK phosphorylation, iNOS protein expression.
-- Shows downstream effect: reduced nitrite, PGE₂, IL-1β, IL-6 in cell culture supernatants.
-- Demonstrates **synergy** of the M+Z combination vs single-extract treatment.
-- Provides mechanistic rationale for the canine in vivo work that followed (Kim 2024).
 
 ## 3. Methodology and Architecture
 - **Cell model**: RAW 264.7 murine macrophage cell line (KCLB, Seoul); cultured in DMEM + 10% FBS + 1% pen-strep, 5% CO₂, 37 °C
@@ -61,24 +54,22 @@ suppress NF-κB activation, p44/42 MAPK and iNOS expression, NO/PGE₂/IL-1β/IL
   - Signaling: Western blot for NF-κB (nuclear translocation), p44/42 MAPK, iNOS
 
 ## 4. Key Results and Benchmarks
-- Cell viability preserved at the working concentrations (no significant cytotoxicity at M ≤ 60 µg/mL, Z ≤ 300 µg/mL).
-- M, Z, and MZ all reduced nitrite production in stimulated RAW 264.7 cells; **MZ combination produced the largest reduction**.
-- Western blots demonstrate that MZ suppresses:
-  - Nuclear translocation of NF-κB (p65 subunit)
-  - Phosphorylation of p44/42 (ERK1/2) MAPK
-  - iNOS protein expression
-- ELISA: MZ suppresses PGE₂, IL-1β, IL-6 secretion in stimulated cultures.
-- Effect is **more pronounced for the combined treatment** than either extract alone, supporting a synergistic anti-inflammatory mechanism.
-- Magnitude vs ibuprofen (10 mM) positive control — comparable for many endpoints.
+
+| Marker | M | Z | MZ |
+|---|---|---|---|
+| NF-κB (p65) | Suppressed | Not suppressed | Suppressed |
+| ERK1/2 | Not suppressed | Not suppressed | Suppressed |
+| iNOS | Suppressed | Suppressed | Suppressed |
+| NO | More effective | Less effective | More effective, similar to ibuprofen |
+| IL-1β | More effective | Less effective | More effective |
+| IL-6 | Less effective | More effective | More effective; ibuprofen raised IL-6 |
+| PGE2 | Suppressed | Suppressed | — |
+| COX-2 | No change | No change | No change |
 
 ## 5. Limitations and Future Work
-- Pure in vitro macrophage assay — cannot predict clinical periodontal outcomes
-- Single cell line (RAW 264.7 murine); human gingival fibroblasts, dendritic cells, neutrophils not tested
-- Concentrations used (60 µg/mL M; 300 µg/mL Z) may not reflect achievable tissue concentrations after oral dosing in humans
-- Pam3CSK4 was used as the practical TLR stimulus for some assays — extrapolation to P. gingivalis whole-cell challenge has limits
-- Funded by Insadol manufacturer (DongKook Pharmaceutical) — independent replication needed
-- No direct anti-microbial assay against P. gingivalis in this paper
-- The unsaponifiable maize fraction is the active in marketed Insadol, but the combination with Magnoliae cortex is not the registered drug formulation
+
+- In vitro; stimulus was the synthetic TLR2 agonist Pam3CSK4, not live P. gingivalis.
+- Supported by the manufacturer (Dongkook Pharmaceutical).
 
 ## 6. Related Work
 - Honokiol & magnolol literature: TNF-α, IL-6, NF-κB, MAPK, PKC-α inhibition (Lee et al., Park et al.)

@@ -16,35 +16,47 @@ tags: [schneiderian-membrane, perforation, sinus-lift, implant-survival, lateral
 
 ## Three-line Summary
 
-SR+MA of 7 studies (3,604 implants) evaluating Schneiderian membrane perforation management during lateral-window sinus floor augmentation.
+Systematic review and meta-analysis (7 retrospective cohorts, 3,604 implants; 5 studies pooled) of implant survival under repaired Schneiderian membrane perforations in lateral sinus floor elevation.
 
-Perforation rate was 30.6%; implant survival under repaired perforations was 97.68% vs 98.88% for non-perforated sites — no statistically significant difference.
+Perforation rate was 30.6%. Implant survival was 97.68% with repaired perforations and 98.88% with intact membranes (RR 0.977, 95% CI 0.941–1.015, p=0.229; I² 84.8%), but the percentage of implant failures rose with perforation size, up to 25.14% above 10 mm in one study.
 
-An adequately repaired perforation is not a clinically meaningful risk factor for implant failure; size-based repair protocols (collagen for <5 mm, additional support for 5–10 mm, consider aborting >10 mm) guide management.
+The authors conclude that perforation is not a risk factor for implant survival, while noting its link to graft failure and infection and the lack of a validated repair protocol.
 
 ## 세줄요약
 
-측방창 상악동거상술 중 슈나이더막 (Schneiderian Membrane) 천공 관리를 다룬 SR+MA (7연구, 임플란트 3,604개).
+측방 상악동거상술에서 상악동막 천공(Schneiderian Membrane Perforation)을 수복한 부위의 임플란트 생존에 대한 체계적 문헌고찰·메타분석(후향 코호트 7편, 임플란트 3,604개, 합성 5편).
 
-천공률 30.6%; 수복 후 임플란트 생존율 97.68% vs 비천공군 98.88% — 유의한 차이 없음.
+천공률 30.6%. 임플란트 생존율은 수복한 천공부 97.68%, 온전한 막 98.88%(RR 0.977, 95% CI 0.941–1.015, p=0.229, I² 84.8%). 다만 천공이 클수록 실패율이 높아져 한 연구에서는 10 mm 초과에서 25.14%였다.
 
-적절히 봉합하면 천공이 임플란트 실패의 유의한 위험인자가 아니며, 크기별 프로토콜(<5 mm 콜라겐막 단독, 5-10 mm 이식재 지지, >10 mm 수술 중단 고려)로 관리.
+저자들은 천공이 임플란트 생존의 위험인자는 아니라고 결론지었으나, 이식 실패·감염과의 연관과 검증된 수복 프로토콜의 부재를 함께 지적했다.
 
 ## Summary
-SR+MA (7연구, 3604 임플란트). 천공 수복 막 하 임플란트 생존율 **97.68%** vs 비천공 98.88% — 유의차 없음. **천공 발생률 30.6%**. 적절한 수복 시 천공은 임플란트 실패 위험인자 아님.
 
-## Perforation Repair Protocol
-
-| 천공 크기 | 수복법 |
-|---|---|
-| <5mm | 콜라겐막 단독 피개 |
-| 5-10mm | 콜라겐막 + 이식재 지지 |
-| >10mm | 막 회전 피개 또는 수술 중단 |
+Systematic review and meta-analysis (7 retrospective cohorts, 3,604 implants; 5 studies pooled) of implant survival under repaired Schneiderian membrane perforations in lateral sinus floor elevation. Perforation rate was 30.6%. Implant survival was 97.68% with repaired perforations and 98.88% with intact membranes (RR 0.977, 95% CI 0.941–1.015, p=0.229; I² 84.8%), but the percentage of implant failures rose with perforation size, up to 25.14% above 10 mm in one study.
 
 ## Clinical Relevance
-- 천공 시 당황하지 말고 프로토콜대로 수복 → 결과 동등
-- 수술 전 CBCT로 중격·막 두께 확인 → 위험 예측
-- 흡연·이전 부비동 수술·경험 부족 → 위험인자
+
+- Avoid enlarging the perforation, and choose the repair by its size.
+- Perforation is associated with higher risk of graft failure and infection, so a similar pooled implant survival does not mean the event is harmless.
+- Assess membrane and wall thickness and septa before surgery.
+
+## Results
+
+- Survival: 97.68% with repaired perforation vs 98.88% with intact membrane; RR 0.977 (95% CI 0.941–1.015), p = 0.229, I² 84.8%, 5 studies, unadjusted.
+- Perforation rate 30.6%.
+- Implant failure by perforation size (<5 / 5–10 / >10 mm): Ferreira 2.3 / 2.7 / 4.7%; Hernández-Alfaro 2.86 / 8.11 / 25.14%.
+- Anatomical factors named: thin membrane, reduced elasticity, strong adhesion to bone and septa.
+
+| Perforation size | Management described in the discussion |
+|---|---|
+| <5 mm | Folding the membrane or resorbable suture |
+| 5–10 mm | Slowly resorbing collagen membrane, with hemostatic agent, suture or PRF as adjuncts |
+| >10 mm | Laminar bone plus slowly resorbing collagen membrane; implants placed at a later stage |
+
+## Limitations
+
+- All studies retrospective, high heterogeneity, no adjusted analysis.
+- The authors say further research is needed to establish a validated protocol.
 
 ## Related Papers
 - [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — 천공 예측인자 (중격, 측벽 두께)

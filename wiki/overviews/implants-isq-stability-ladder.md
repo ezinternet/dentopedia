@@ -44,7 +44,7 @@ relations:
 > - **방법의 기원**: RFA는 Meredith 1996이 임플란트-조직 계면 안정성 정량화 기법으로 최초 도입했고(ISQ 척도의 개념적 뿌리), Nedir 2004가 식립 시 ISQ(≥49 지연/≥54 즉시부하)로 골유착 유지를 예측 가능함을 보였다 — 현 임계값 ladder의 역사적 토대.
 > - **임계값**: 식립 시 ISQ ≥ 70 또는 4–6주 healing 후 ISQ ≥ 65가 조기/즉시 부하(early/immediate loading)의 임계 (Andersson 2019 + Bavetta 2024). [확인]
 > - **측정 도구**: Osstell과 Periotest는 상관성이 우수해 임상 호환 가능하나, 수치가 직관적인 **Osstell(1–100)을 1차 추천**. SmartPeg는 마운트로 약 4–6 Ncm에 맞춰 조인다: 손조임이 6 Ncm보다 평균 2점 낮았다는 보고(Naughton 2023)와 2–11 Ncm에서 차이가 없었다는 보고(Kästel 2019)가 있다. 기존 "≥10 Ncm"는 원문 근거가 없어 2026-12-27 삭제.
-> - **영향 변수**: 피질골(cortical bone) 두께와 macro-design(tapered·platform)이 ISQ의 주 결정인자이고, 임플란트 길이·직경의 영향은 상대적으로 약하다 (Stoilov 2023, Chatvaratthana 2017). 단, **직경**은 T2(2차 안정성) ISQ에서 시스템 독립적 일반 예측인자 (β=+3.4~+4.2, Huang 2017 n=557 다변량 회귀).
+> - **영향 변수**: 피질골(cortical bone) 두께와 macro-design(tapered·platform)이 ISQ의 주 결정인자이고, 임플란트 길이·직경의 영향은 상대적으로 약하다 (Chatvaratthana 2017; 다만 인공골 연구 Stoilov 2023에서는 골밀도·직경·길이가 삽입토크를 크게 좌우했고 테이퍼형의 이점은 작았음). 단, **직경**은 T2(2차 안정성) ISQ에서 시스템 독립적 일반 예측인자 (β=+3.4~+4.2, Huang 2017 n=557 다변량 회귀).
 > - **치조정 피질골의 지배**: 치조정에서 3mm 이내 피질골 두께만 ISQ와 강한 상관 (r=0.885); 6·9mm 깊이와 해면골은 무관 (Chatvaratthana 2017 전향적, n=19). CBCT 식립 전 평가로 ISQ 예측 가능.
 > - **기기 대안**: Anycheck(IST/감쇠용량분석 Damping Capacity Analysis, DCA)가 Osstell(ISQ/RFA)과 동등한 골밀도·길이 반응을 보이며 측정자 독립적 — SmartPeg 수기조임 변동이 없어 비전문가도 일관된 값 획득 (Lee 2024 체외, n=60).
 > - **[2026-11-22 통합] 기기 대안의 임상 연장**: 즉시 플랩리스 단일 구치 52개에서 Osstell ISQ vs AnyCheck IST — 두 값 모두 유의 상승, 범주 일치도(역치 ≥75) 69.2%(식립)→92.3%(인상), 블랜드-알트만 (Bland–Altman) 편향 비유의, 그러나 인상 시에도 일치한계 ≈±10 → **임상적으로 비교 가능하나 상호교환 불가; 개별 임플란트 종단 추적은 동일 기기 사용** (Cha 2026 후향적). 체외(Lee 2024) 비교를 임상·2시점으로 확장. [확인]
@@ -82,7 +82,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 핵심 명제 4개:
 1. **ISQ ≥70 (식립 시) 또는 ≥65 (4-6주 healing 후) — early/immediate loading 임계** — Andersson 2019 + Bavetta 2024 (본 sub-cat의 spine). [확인]
 2. **Osstell vs Periotest 상관성 우수, 임상에서 호환 가능. Osstell 1차 추천 (수치 직관적)** — Al-Jetaily 2010, Zix 2008. Anycheck(IST/DCA)도 Osstell과 같은 상승 궤적을 그리며 즉시 구치에서 골유착 후 일치도 92.3%에 도달하나, 일치한계 ≈±10 때문에 **상호교환 불가·동일 기기 종단 추적** — Lee 2024(체외) → Cha 2026(임상, 즉시 구치 2시점). [확인]
-3. **Cortical bone 두께·macro-design (tapered·platform)이 ISQ의 주 결정인자. 길이·직경은 상대적으로 약함** — Chatvaratthana 2017, Stoilov 2023, Nandini 2022, Shiffler 2016. [확인]
+3. **Cortical bone 두께·macro-design (tapered·platform)이 ISQ의 주 결정인자. 길이·직경은 상대적으로 약함** — Chatvaratthana 2017, Nandini 2022, Shiffler 2016. 반대 신호: Stoilov 2023(인공골)은 직경·길이가 삽입토크를 크게 높였고 디자인 효과는 작았다. [확인]
 4. **SmartPeg 조임 토크의 영향은 엇갈린다 — 2–11 Ncm에서 차이 없음(Kästel 2019), 손조임이 6 Ncm보다 평균 2.05점 낮음(Naughton 2023).** 마운트 사용으로 일정하게 조이면 충분하다. [확인]
 
 ## Results
@@ -140,7 +140,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 | [[implants/isq/huang-2017-multivariate-regression-isq-prediction]] | retrospective (n=557, 2 brands, 2 surgeons) | T1 일반 예측인자: 골이식 β=−4~−5; T2 일반 예측인자: 직경 β=+3.4~+4.2; 길이·성별·나이·골질은 T2 NS — 시스템 독립 ISQ 예측인자 정량 |
 | [[implants/isq/turkyilmaz-2008-bone-density-implant-stability-success]] | retrospective | CT 골밀도(HU) ↔ 삽입토크 r=0.77·ISQ r=0.88; 실패군 저HU/토크/ISQ — 골밀도가 ISQ 상류 결정인자 |
 | [[implants/isq/kim-2009-implant-stability-various-implant-systems-clinical]] | prospective | ISQ 변화는 임플란트 시스템 아닌 골질이 결정; 0–6주 급상승(연질골 최대) 후 plateau |
-| [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] | clinical | Macrodesign·bone quality가 ISQ 주 결정. 길이·직경 영향 약함 |
+| [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] | in-vitro | 골밀도·직경·길이가 삽입토크를 높임(각 p<0.001); 테이퍼형 이점은 작음. ISQ는 기술통계만 |
 | [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]] | clinical | Tapered > Cylindrical (특히 저밀도골) |
 | [[implants/isq/shiffler-2016-implant-length-diameter-location-isq]] | clinical | 길이·직경·위치 영향 평가 — cortical/위치가 더 영향 |
 | [[implants/isq/kim-2013-implant-stability-retrospective-rfa-isq]] | retrospective | 직경 ø5mm > ø4mm 약 +5 ISQ; 하악 > 상악 약 +5 ISQ (p<0.05); 길이(10–13mm) 유의 영향 없음 — 직경·악궁 위치가 길이보다 ISQ에 크게 작용 |

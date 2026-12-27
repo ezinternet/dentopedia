@@ -81,7 +81,7 @@ Two cautions keep this from collapsing into "always place short": (1) the pooled
 
 | Paper | Design | n | Survival (short vs grafted/long) | MBL | Other | Confidence |
 |---|---|---|---|---|---|---|
-| Toledano 2022 | SR+MA | 14 RCT / 901 impl | RR 1.02, p=0.09 (NS) | short −0.11 mm ≤1y; −0.23 mm >1y (sig.) | sinus-lift complication rate up to 38% | sr+ma |
+| Toledano 2022 | SR+MA | 14 RCT / 901 impl | RR 1.02, p=0.09 (NS) | short −0.11 mm ≤1y; −0.23 mm >1y (sig.) | no pooled complication rate; less postoperative discomfort with short implants, but the authors cite more technical complications | sr+ma |
 | Zhang 2024 | Network MA | 17 / 1076 pt / 1751 impl | OR 1.26 (0.53–3.00) NS | short significantly less MBL (≈−0.17 mm) | biological OR 0.47, mechanical OR 0.94 (both NS) | sr+ma |
 | Chaware 2021 | SR+MA (RCT) | 22 RCT / 667 pt / 1595 impl | RR 1.01 pt / 1.09 impl (I²=0%) | MD 0.16, high I² (~75%) | biol. compl. ↑ long; prosth. compl. ↑ short (both NS) | sr+ma |
 | Mester 2023 | SR+MA, ≥5y RCT | 5 RCT | RR 0.97 (0.94–1.00), p=0.07 | WMD −0.29 (favors short, p=0.005) | biol. compl. RR 0.46 fewer with short (p=0.03) | sr+ma |
@@ -150,7 +150,7 @@ Papers that cite this overview but were not yet covered above.
 - [[implants/short-narrow/ravida-2019-meta-analysis-randomized-clinical-trials]] — 신규 2026-10-28: earlier RCT meta-analysis, cautious equivalence in selected cases.
 - [[implants/short-narrow/pohl-2017-short-dental-implants-long-dental]] — 신규 2026-10-28: multicentre RCT, RBH 5–7 mm, 3-yr survival 100% both, MBL equal.
 - [[implants/short-narrow/thoma-2015-short-implants-sinus-floor-elevation]] — 신규 2026-10-28: 1-yr PROM report of the cohort later followed to 10 years (Thoma 2024).
-- [[sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus]] — short ≤6 mm vs standard+SFE; survival equal, MBL favors short.
+- [[sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus]] — short ≤6 mm vs standard+SFE; no significant survival difference (RR 1.02, p=0.09); MBL 0.11–0.23 mm less with short, possibly of slight clinical significance.
 - [[implants/short-narrow/zhang-2024-short-vs-long-implants-sinus]] — network MA across short / immediate-SFE / delayed-SFE.
 - [[sinus-lift/lateral/chaware-2021-short-vs-long-implant-sinus-graft-sr-ma]] — 22-RCT pool, survival equivalent (I²=0%).
 - [[sinus-lift/lateral/mester-2023-short-vs-standard-implants-sinus-floor-elevation-sr-ma]] — ≥5 y subset, short favored on MBL & biological complications.

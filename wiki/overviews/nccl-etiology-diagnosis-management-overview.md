@@ -168,7 +168,7 @@ NCCL 임상 질문은 세 갈래다 — (1) 무엇이 원인이고 어떻게 진
 | [[resin-bonding/assis-2023-acid-etching-universal-adhesive-nccl-sr-ma]] | SR+MA | RCT 20편 | E&R이 12–36개월 유지·변연적합·변연착색·이차우식 우위; SE는 술후 과민증 낮음 | sr+ma |
 | [[resin-bonding/doshi-2023-universal-adhesive-nccl-strategy-sr-ma]] | SR+MA | RCT 13편(MA) | TE vs SE 5개 지표 전부 무차이(p>0.05, I²=0%); Assis와 정면 불일치 | sr+ma |
 | [[resin-bonding/chaple-gil-2026-adhesive-strategies-etching-nccl-sr-nma]] | SR + NMA (PROSPERO, CINeMA) | RCT 74편 (유지 61편·7338명, 변연 57편·6798명) | 전략 = 산부식×접착제×수복재, 기준 RMGI: SEE/E&R + 1U universal + 나노복합레진 유지 소실↓, SEE + universal + 나노 변연적합 실패↓; SE + 컴포머·일부 비유니버설 조합 불리. 대부분 CI 1 포함, E&R vs SE 직접 대비 없음, 수복물 단위(클러스터 미보정), RMGI 노드 희소 → Assis–Doshi 충돌 미해결 | sr+ma |
-| [[resin-bonding/hong-2021-universal-adhesive-etching-modes-sr-ma]] | SR+MA (일반 수복) | RCT 13편 | E&R 유지(OR 0.35)·변연적합·변연착색 우위 — NCCL 특이 아님 | sr+ma |
+| [[resin-bonding/hong-2021-universal-adhesive-etching-modes-sr-ma]] | SR+MA (대부분 NCCL) | RCT 13편 | E&R 유지(OR 0.35)·변연적합·변연착색 우위 — 13편 중 11편이 NCCL | sr+ma |
 | [[resin-bonding/peumans-2023-universal-adhesive-nccl-3year-rct]] | RCT | 251 | universal adhesive E&R vs SEE 모드 3년 무차이(성공 ~83%, 유지 ~87%) | rct |
 | [[resin-bonding/oza-2022-universal-adhesive-nccl-rct-2year]] | RCT (환자 내, 5개 군, 2 y) | 234 NCCLs | 시험한 제품(CUQ)의 SE 단독 모드 생존율 87% → 임상 부적합 판정(다른 유니버설 접착제로 일반화 불가); SLE·E&R 모드 허용 | rct |
 | [[resin-bonding/omoto-2025-nccl-adhesion-strategies-4year-rct]] | RCT (split-mouth, 4 y) | 200 | SEE가 유지력 손실 감소; 생존곡선 무차이(p=0.315). ⚠ 5년 보고로 superseded | rct |
@@ -224,7 +224,7 @@ Note: APA 전처리 음성 RCT(Forville 2026)는 §B 표에 있다 — 같은 "�
 3. **수복 재료·접착 — 유지력이 관건.**
    - 1차 재료: composite resin; 접착 단계를 생략하는 self-adhesive flowable은 6개월에 유지 붕괴(Celik 2015) → 사용 지양.
    - **산부식 모드 — 근거 층위별 읽기**:
-     - SR+MA: NCCL 특이 2편이 충돌(Assis 2023 E&R 우위 vs Doshi 2023 무차이, I²=0%); 일반 수복 SR+MA(Hong 2021)는 Assis 방향.
+     - SR+MA: NCCL SR+MA 간 결론이 충돌(Assis 2023 E&R 우위 vs Doshi 2023 무차이, I²=0%); Hong 2021(13편 중 11편 NCCL)은 Assis 방향.
      - NMA(Chaple-Gil 2026, 74편): RMGI 기준 대비 SEE/E&R + universal + 나노복합레진이 유지·변연에서 유의 우위 — 방향은 Assis와 양립하지만, 대부분 대비의 CI가 1을 포함하고(Doshi와 수렴) E&R vs SE 직접 대비가 없어 충돌을 **해소하지 못한다**. 수복물 단위 분석(클러스터 미보정)이라 정밀도 과대 가능, RMGI 노드는 시험 수가 적다 — Omoto 5년 RCT의 RMGIC ≈ universal adhesive 생존과도 긴장 관계이므로 "RMGI 열등"으로 읽지 말 것.
      - 단기 RCT: Oza 2022(2년)는 SE 단독 모드 임상 부적합; Omoto 4년은 SEE의 유지 손실 감소.
      - **장기 RCT(최신)**: Peumans 2023(3년) E&R = SEE; Omoto 5년 4전략 생존 무차이, SEE 유지 이점 소실; Naupari-Villasante 2025(7.5년) SE·SEE·E&R dry·E&R wet 72.7–79.4% 무차이; Peumans 2023(14년, HEMA-free 1단계 SE vs 3단계 E&R) 성공 58.9% vs 57.9% 무차이 — 단 비유니버설 접착제 1쌍·구형 기준·환자 recall 63%.

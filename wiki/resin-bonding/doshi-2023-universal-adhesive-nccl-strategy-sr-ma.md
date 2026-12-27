@@ -54,5 +54,5 @@ This updated SR+MA included 17 RCTs (13 in meta-analysis) comparing total-etch a
 - Universal adhesives perform well regardless of etching strategy in the NCCL context
 
 ## Related Papers
-- [[resin-bonding/hong-2021-universal-adhesive-etching-modes-sr-ma]] — broader SR+MA showing E&R advantage for general restorations
+- [[resin-bonding/hong-2021-universal-adhesive-etching-modes-sr-ma]] — SR+MA (11 of 13 trials on NCCL) showing E&R advantage
 - [[resin-bonding/assis-2023-acid-etching-universal-adhesive-nccl-sr-ma]] — similar NCCL focus finding E&R advantage for medium-term retention

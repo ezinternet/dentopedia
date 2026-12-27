@@ -70,6 +70,6 @@ Four databases (MEDLINE, Cochrane, Scopus, Embase) to 25 Nov 2024; RCTs of later
 
 ## Related Papers
 - [[sinus-lift/lateral/alkandari-2025-bcp-dbbm-sinus-elevation-sr-ma]] — pairwise BCP vs DBBM SR+MA (+3.48% for BCP); same direction as the NMA's BCP vs xenograft result (-4.14% for Xeno). Many of the same RCTs, so agreement is not fully independent.
-- [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] — 49-RCT SR finding equivalent implant survival across materials; this NMA adds the histomorphometric ranking that survival could not discriminate.
+- [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] — 49-RCT SR finding no clear difference in implant survival across materials; this NMA adds the histomorphometric ranking that survival could not discriminate.
 - [[sinus-lift/lateral/thomas-2026-alloplastic-biologic-grafts-sinus-sr]] — SR with the same autograft-above-alloplast-above-xenograft new-bone table (largely overlapping RCTs); the NMA supplies pooled effect sizes and CIs.
 - [[sinus-lift/lateral/lateral]] — category landing index.

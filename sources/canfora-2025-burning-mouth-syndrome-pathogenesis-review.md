@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review (Journal of Oral and Facial Pain and Headache 2025) synthesizing current evidence on burning mouth syndrome (BMS) pathogenesis — integrating peripheral/central neuropathy, small fiber neuropathy, hormonal (estrogen decline), and psychological factors — and proposing an updated diagnostic algorithm.
+Narrative review (2025) of the pathogenesis, classification and diagnosis of burning mouth syndrome (BMS), covering peripheral and central neuropathic changes, hormonal factors and psychological factors.
 
-Primary BMS is a multifactorial neuropathic disorder with no identifiable cause, while secondary BMS requires identification and correction of an underlying cause (anemia, candidiasis, GERD); ICD-11 criteria are incorporated into the proposed algorithm.
+Dysfunction of peripheral trigeminal fibers is reported in about 20–30% of patients, and reduced intraepithelial fibers suggest small-fiber neuropathy. The evidence on estrogen is described as mixed and inconclusive, and the causal link with reflux still needs to be shown.
 
-The lack of a single causal explanation and treatment means BMS diagnosis requires systematic exclusion of secondary causes before labeling a case as primary, with management necessarily multidisciplinary.
+Primary BMS is diagnosed after excluding local, systemic and drug-related causes. The review compares the ICHD-3, ICOP 2020 and ICD-11 classifications and finds no consensus on a single one.
 
 ## 세줄요약
 
-서술적 고찰(J Oral Facial Pain Headache 2025): 구강작열감증후군(BMS, Burning Mouth Syndrome)의 말초·중추 신경병증, 소섬유신경병증(Small Fiber Neuropathy), 에스트로겐 감소, 심리적 고통의 통합 병인론과 ICD-11 기반 진단 알고리즘 제안.
+구강작열감증후군(Burning Mouth Syndrome, BMS)의 병인·분류·진단에 대한 내러티브 리뷰(2025): 말초·중추 신경병성 변화, 호르몬, 심리 요인을 다룸.
 
-원발성(Primary) BMS는 원인 없이 진단하는 다요인 신경병증 질환; 속발성(Secondary) BMS는 빈혈·칸디다증·위식도역류(GERD) 등 기저 원인 교정이 선행되어야 한다.
+말초 삼차신경 섬유의 기능 이상은 환자의 약 20–30%에서 보고되며, 상피 내 신경섬유 감소는 소섬유 신경병증을 시사. 에스트로겐 관련 근거는 엇갈리고 결론이 없으며, 위식도역류와의 인과관계도 아직 입증이 필요하다고 기술.
 
-단일 원인론·치료법이 없어 BMS 진단은 이차성 원인의 체계적 배제 후 원발성으로 분류하며, 치료는 필연적으로 다학제적 접근이 필요하다.
+일차성 BMS는 국소·전신·약물 원인을 배제한 뒤 진단한다. ICHD-3, ICOP 2020, ICD-11 분류를 비교하며 하나로 합의된 분류는 없다고 정리.
 
 ## 1. Document Information
 - **Title**: Burning mouth syndrome: updates on pathogenesis and diagnostic algorithms
@@ -34,19 +34,22 @@ The lack of a single causal explanation and treatment means BMS diagnosis requir
 - **Study Type**: narrative-review
 - **Category**: oral-medicine
 
-## 2. Key Contributions
-- 말초·중추 신경병증 이론, 소섬유신경병증(small fiber neuropathy) 기전 정리
-- ICD-11 기반 새 진단 기준 반영
-- 원발성(primary) vs 속발성(secondary) BMS 감별 알고리즘
-
 ## 3. Methodology and Architecture
-PubMed 서술적 고찰 + 진단 알고리즘 제안.
+
+Narrative review; no database, search strategy or selection method is reported.
 
 ## 4. Key Results and Benchmarks
-BMS는 신경병증·호르몬(에스트로겐 감소)·심리적 고통의 복합 원인. 원발성 BMS는 원인 없이 진단; 속발성은 기저 원인(빈혈, 칸디다, GERD 등) 교정이 선행.
+
+- Peripheral: trigeminal fiber dysfunction in about 20–30% of patients; reduced intraepithelial nerve fibers; changes in TRPV1 and cannabinoid receptors.
+- Central: altered pain processing.
+- Hormonal: evidence on estrogen is mixed; hormone replacement has shown inconsistent results.
+- Secondary causes to exclude include anemia, candidiasis and medication; for reflux, a causal relationship "still require[s] clear demonstration".
+- Classifications in use: ICHD-3, ICOP 2020 and ICD-11 (IASP), without consensus.
 
 ## 5. Limitations and Future Work
-원인론적 표준화 부족; 단일 치료법 효과 제한.
+
+- Narrative review without a stated search.
+- It does not analyze treatment efficacy.
 
 ## 6. Related Work
 - [[oral-medicine/burning-mouth-syndrome/canfora-2026-burning-mouth-syndrome-management-review]] — related

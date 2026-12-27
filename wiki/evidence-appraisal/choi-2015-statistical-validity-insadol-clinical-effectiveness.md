@@ -94,7 +94,7 @@ The four available clinical trials have **not demonstrated compelling evidence o
 
 ## Related Papers
 - [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate]] — In vitro mechanism for Zea mays L. unsaponifiable fraction (Insadol active) combined with Magnoliae cortex; explains *how* it could work biochemically
-- [[periodontics/host-modulation/kim-2024-magnoliae-cortex-zea-mays-extracts]] — Canine in vivo evidence for the same combination; methodologically stronger than the 1980s–1990s Insadol trials but uses a different formulation than the marketed Insadol
+- [[periodontics/host-modulation/kim-2024-magnoliae-cortex-zea-mays-extracts]] — Canine in vivo evidence for the same combination (ligature-induced periodontitis in dogs, n=5 per group, partly manufacturer-funded)
 - [[periodontics/host-modulation/hong-2019-randomized-double-blind-placebo-controlled-multicenter]] — Properly designed RCT of a sibling Korean periodontal adjunct (CELC); illustrates what a rigorous Insadol trial *should* look like, and that even with rigorous methodology the effect of these adjuncts on hard endpoints is modest
 - [[evidence-appraisal/darrigo-2024-common-mistakes-biostatistics]] — Reference for the specific biostatistical mistakes (wrong t-test type, ANOVA on small n, missing multiple-comparison correction) catalogued in this Insadol audit
 - [[evidence-appraisal/nam-2012-statistical-methods-medical-studies]] — Korean-context tutorial on appropriate statistical methods

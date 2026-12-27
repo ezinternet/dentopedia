@@ -16,35 +16,41 @@ tags: [sinus-lift, lsa, vsa, short-implant, residual-bone-height, treatment-sele
 
 ## Three-line Summary
 
-Narrative review comparing three maxillary sinus floor augmentation strategies — lateral sinus augmentation (LSA), vertical/osteotome sinus augmentation (VSA), and short implants — in terms of implant survival, new bone formation, and indications.
+Narrative review of three maxillary sinus floor augmentation techniques: lateral window with graft material, lateral membrane elevation without graft, and osteotome-mediated (transcrestal) elevation with or without graft.
 
-All three strategies report high implant survival rates and new bone formation; LSA is the gold standard for residual bone height (RBH) <5 mm, VSA or short implants for 5–8 mm, and short implants are preferred at ≥8 mm.
+All three are described with high implant survival and new bone formation. The authors' decision figure uses the lateral window with graft at residual bone height ≤5 mm and the osteotome technique at >5 mm.
 
-A residual bone height-based selection algorithm is proposed; sinus membrane perforation is the common risk in all lateral approaches; patients who wish to avoid augmentation should consider short implants when RBH ≥5 mm.
+Membrane perforation was the most common complication across the techniques (mean 3.8% with osteotomes) without affecting the final outcome; short implants (≤6 mm) with osteotome elevation lowered survival; and better long-term evidence is needed before one technique can be called superior.
 
 ## 세줄요약
 
-세 가지 상악동거상 전략 비교 내러티브 리뷰: 측방 상악동거상술 (Lateral Sinus Augmentation, LSA), 수직/osteotome 상악동거상술 (Vertical Sinus Augmentation, VSA), 단임플란트 — 임플란트 생존율·신생골 형성·적응증 비교.
+상악동저 거상술 세 가지를 다룬 내러티브 리뷰: 이식재를 쓰는 측방 접근, 이식재 없는 측방 상악동막 거상, 오스테오톰(치조정) 거상(이식재 유무 모두).
 
-세 술식 모두 높은 생존율과 신생골 형성 보고; 잔존 골높이 (Residual Bone Height, RBH) <5 mm는 LSA, 5–8 mm는 VSA 또는 단임플란트, ≥8 mm는 단임플란트 우선.
+세 술식 모두 높은 임플란트 생존율과 신생골 형성을 보고. 저자들의 결정 도식은 잔존골 높이(Residual Bone Height, RBH) ≤5 mm에서 이식재를 쓰는 측방 접근, >5 mm에서 오스테오톰 술식을 제시.
 
-RBH 기반 술식 선택 알고리즘 제시; 슈나이더 막 천공 (Schneiderian Membrane Perforation)은 모든 측방 접근법의 공통 위험; 이식 회피 시 RBH ≥5 mm이면 단임플란트 우선 고려.
+상악동막 천공은 세 술식에서 가장 흔한 합병증(오스테오톰 평균 3.8%)이지만 최종 결과에는 영향이 없었다. 오스테오톰 거상에 짧은 임플란트(≤6 mm)를 쓰면 생존율이 낮아졌고, 우열을 가리려면 장기 근거가 더 필요하다.
 
 ## Summary
-상악동 거상술 3가지 전략(LSA·VSA·짧은 임플란트) 비교 리뷰. 모두 높은 생존율 및 신생골 형성 보고. **잔존 골높이에 따른 술식 선택 알고리즘** 제시.
 
-## 술식 선택 기준
+Narrative review of three maxillary sinus floor augmentation techniques: lateral window with graft material, lateral membrane elevation without graft, and osteotome-mediated (transcrestal) elevation with or without graft. All three are described with high implant survival and new bone formation. The authors' decision figure uses the lateral window with graft at residual bone height ≤5 mm and the osteotome technique at >5 mm.
 
-| 잔존 골높이 | 권장 술식 |
+## Results
+
+| Technique | Indication given by the authors |
 |---|---|
-| <5mm | LSA (측창법) |
-| 5-8mm | VSA 또는 짧은 임플란트 |
-| ≥8mm | 짧은 임플란트 우선 |
+| Lateral window with graft | Residual bone height ≤5 mm (Figure 4 and conclusion; the body text also mentions <6 mm) |
+| Lateral membrane elevation without graft | Only for a single implant when limited bone regeneration is needed; long-term studies are scarce |
+| Osteotome-mediated elevation | Residual bone height >5 mm (the body text also mentions >6 mm) |
 
-## Clinical Relevance
-- 이식 회피 원할 시 → 짧은 임플란트 우선 검토 (≥5mm)
-- 막 천공: 모든 측창 술식의 공통 위험 → 예방·수복 프로토콜 숙지
-- 잔존 골 <5mm: 측창법 원칙 — 짧은 임플란트로 대체 불가
+- High implant survival and new bone formation are reported for all three.
+- Schneiderian membrane perforation was the most common complication; osteotome mean 3.8% (range 0–21.4). It did not influence the final outcome.
+- Implants ≤6 mm with osteotome elevation significantly lowered survival.
+
+## Limitations
+
+- Narrative review.
+- The authors state that further high-quality long-term studies are needed before one technique can be considered superior.
+- Short implants are mentioned only as an alternative to consider for the individual patient; no height criterion is given.
 
 ## Related Papers
 - [[sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus]] — 짧은 임플란트 vs MSFA 메타분석 (생존율 동등)

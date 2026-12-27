@@ -30,8 +30,8 @@ source_papers:
 > [!summary] 한국어 핵심요약
 > - **결론(bottom line)**: 인사돌(Insadol)·이가탄(Igatan)으로 대표되는 OTC 잇몸약은 **기전상 항염 신호 억제는 일관되게 보이나, 사람에서 hard endpoint(치주낭깊이 Probing Depth, PD / 임상부착수준 Clinical Attachment Level, CAL)를 스케일링·치근활택술(Scaling and Root Planing, SRP) 이상으로 개선한다는 근거는 약하다.** 효과는 잇몸 염증 지표(치은지수 Gingival Index, GI / 탐침시출혈 Bleeding on Probing, BoP) 수준에 국한된다.
 > - **두 계열로 나뉜다**: ① 인사돌 계열 = **옥수수 불검화물 (Zea mays Unsaponifiable)** ± **후박 (Magnoliae Cortex)** — 항염 host-modulation. ② 이가탄 계열 = **CELC** = 비타민C 150mg + 비타민E 10mg + **리소짐 (Lysozyme) 30mg** + **카르바조크롬 (Carbazochrome) 2mg** — 항산화·지혈·효소.
-> - **인사돌 기전 근거는 탄탄**: in vitro에서 옥수수 불검화물+후박이 NF-κB·ERK1/2 MAPK·iNOS를 억제하고 NO·PGE₂·IL-1β·IL-6를 낮춤, 병용 시 시너지 (Kim 2018, 제조사 동국제약 funding).
-> - **인사돌 동물 근거**: 비글견 결찰 치주염 RCT에서 옥수수+후박 경구 8주가 GI·PPD·CAL·BoP를 위약 대비 유의 개선, tissue TNF-α 감소 (Kim 2024) — 단 n=5/군, 인공 결찰 모델.
+> - **인사돌 기전 근거는 체외 연구 수준**: Pam3CSK4로 자극한 사람 치은섬유아세포·THP-1에서 옥수수 불검화물+후박이 NF-κB·ERK1/2 MAPK·iNOS를 억제하고 NO·PGE₂·IL-1β·IL-6를 낮춤. 추출물마다 억제하는 표지자가 다르고, 병용이 더 컸다는 서술은 NF-κB·ERK에 한정 (Kim 2018, 제조사 동국제약 funding).
+> - **인사돌 동물 근거**: 비글견 결찰 치주염 RCT에서 옥수수+후박 경구 8주가 GI·PPD·CAL·BoP를 위약 대비 유의 개선, tissue TNF-α 감소 (Kim 2024) — 단 n=5/군, 인공 결찰 모델, 제조사 일부 지원.
 > - **인사돌 사람 근거는 빈약**: 제조사가 인용한 4개 임상시험(1982·1988·1991·1994)은 무작위배정 실패·표본수 근거 부재·부적절 통계검정으로 **설득력 있는 효능 근거 없음**, 1994 이후 신규 시험 0건 — 그런데 2011년 한국 치주약 시장 **66.8% 점유** (Choi 2015, 고려대·Mayo Clinic).
 > - **국제판 자매물 ASU**: 아보카도/대두 불검화물 (Avocado/Soybean Unsaponifiables, ASU; 브랜드 Piascledine)이 쥐 치주염+관절염 모델에서 골소실 감소·치유 개선 (de Oliveira 2024) — 불검화물 host-modulation 계열을 보강하나 역시 동물 근거.
 > - **인사돌을 기준약으로 쓴 연구**: 참나물(Pimpinella) 추출물 쥐 연구가 **ISD(=인사돌플러스 처방, 옥수수+후박 250mg/kg)를 양성대조약**으로 사용 — 새 herbal이 인사돌과 효과 동등 (Park 2026). 인사돌이 "활성 기준약"으로 통용됨을 보여주나 사람 효능을 증명하진 않음.
@@ -87,7 +87,7 @@ A recurring theme — visible across Igatan's lysozyme, vitamin C, and the CoQ10
 
 | Tier | Insadol family | Igatan / component | Verdict |
 |---|---|---|---|
-| **In vitro mechanism** | Zea mays + Magnoliae suppress NF-κB·ERK1/2·iNOS, ↓NO/PGE₂/IL-1β/IL-6, synergy ([[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate|Kim 2018]]) | — | Plausible anti-inflammatory mechanism |
+| **In vitro mechanism** | Zea mays + Magnoliae suppress NF-κB·ERK1/2·iNOS, ↓NO/PGE₂/IL-1β/IL-6 in Pam3CSK4-stimulated cells; combination effect larger only for NF-κB·ERK ([[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate|Kim 2018]]) | — | Plausible anti-inflammatory mechanism |
 | **Animal** | Beagle RCT: ↓GI/PPD/CAL/BoP, ↓tissue TNF-α, n=5/arm ([[periodontics/host-modulation/kim-2024-magnoliae-cortex-zea-mays-extracts|Kim 2024]]); ASU ↓bone loss in rat perio+arthritis ([[periodontics/host-modulation/oliveira-2024-periodontal-host-modulation-avocado-soybean|de Oliveira 2024]]); ISD used as **reference drug** ([[periodontics/host-modulation/park-2026-pimpinella-brachycarpa-anti-inflammatory-bone-protective|Park 2026]]) | — | Consistent preclinical benefit; ligature models |
 | **Human RCT** | (none of acceptable quality for the registered formulation) | CELC: ↓GI only (Δ−0.18, OR 2.46), **PD/CAL/PI NS**, n=100 ([[periodontics/host-modulation/hong-2019-randomized-double-blind-placebo-controlled-multicenter|Hong 2019]]) | Surrogate (gingivitis) benefit only |
 | **Component / route** | — | Local vit C + I-PRF: **no added benefit** over SRP, pain ↓ only ([[periodontics/non-surgical-instrumentation/sherif-2025-iprf-vitamin-c-nonsurgical-periodontitis|Sherif 2025]]); lysozyme **toothpaste**: GI −0.53, plaque −0.96 ([[periodontics/oral-hygiene-instruction/hu-2025-enzyme-protein-toothpaste-gingival-condition|Hu 2025]]) | Topical works > systemic tablet |

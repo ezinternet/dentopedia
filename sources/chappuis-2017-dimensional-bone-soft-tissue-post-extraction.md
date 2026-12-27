@@ -10,32 +10,37 @@ source_collection: external
 ---
 
 ## Three-line Summary
-Narrative review (Periodontol 2000 2017;73:73–83) synthesizing animal and human evidence on post-extraction dimensional bone and soft tissue alterations in esthetic sites.
 
-Bundle bone resorbs entirely after extraction; facial bone wall <1 mm in 90% of anterior maxilla cases; human data show up to 50% ridge width loss in the first year; socket grafting partially counteracts resorption; immediate implants do NOT prevent socket remodeling.
+Narrative review (Periodontology 2000, 2017) of bone and soft tissue changes after extraction in esthetic sites and what they mean for implant timing.
 
-A 2 mm facial bone wall threshold is required to maintain ridge dimensions after immediate implant placement; thin-wall phenotype and immediate placement without augmentation are the primary risk factors for dimensional collapse in the esthetic zone.
+The facial bone wall is under 1 mm in 90% and under 0.5 mm in almost 50% of cases. In 39 patients with flapless extraction, median vertical facial bone loss at 8 weeks was 7.5 mm (62%) with walls ≤1 mm and 1.1 mm (9%) with thicker walls; thin-wall sites showed sevenfold spontaneous soft tissue thickening that can hide the bone defect.
+
+Immediate placement is recommended only with a thick wall (>1 mm) and thick gingival biotype. Early placement (4–16 weeks) is the treatment of choice for thin walls, and socket preservation is for cases where immediate or early placement is not feasible.
 
 ## 세줄요약
-발치 후 심미부 골·연조직 변화를 동물·인간 근거로 종합한 narrative review (Periodontol 2000 2017;73:73–83).
 
-Bundle bone은 발치 후 완전 흡수; 상악 전치부 90%에서 순측골 <1 mm; 인간 데이터 1년 내 치조제 폭경 최대 50% 감소; 즉시 임플란트는 소켓 개조를 막지 못함.
+심미 부위 발치 후 골·연조직 변화와 임플란트 식립 시기에 대한 내러티브 리뷰(Periodontology 2000, 2017).
 
-즉시 임플란트 후 치조제 치수 유지를 위해서는 순측골 2 mm 이상 필요; 박벽 표현형과 골증대 미시행 즉시식립이 심미부 치수 붕괴의 주요 위험인자임.
+순측 골벽은 90%에서 1 mm 미만, 약 50%에서 0.5 mm 미만. 무피판 발치 39명에서 8주 수직 골소실 중앙값은 골벽 ≤1 mm에서 7.5 mm(62%), 더 두꺼우면 1.1 mm(9%). 얇은 골벽 부위는 연조직이 저절로 7배 두꺼워져 골결손을 가릴 수 있다.
 
-## 1. Key Results
-- Bundle bone (tooth-dependent): 0.2-0.4mm thick; completely resorbs after extraction
-- Facial bone wall <1mm in 90% of anterior maxilla cases; <0.5mm in 66%
-- Post-extraction facial vertical bone loss: ~2.2mm (beagle dog, premolar sites)
-- Immediate implant does NOT prevent socket remodeling; BIC apical margin 2.6mm on buccal
-- Socket grafting partially counteracts marginal ridge contraction
-- 2mm facial bone wall threshold required to maintain dimensions after immediate implant
-- Human data: ridge width loss up to 50% in first year; 2/3 within first 3 months
-- Systematic review: 2.6-4.5mm width loss; 0.4-3.9mm height loss in healed sockets
+즉시식립은 두꺼운 골벽(>1 mm)과 두꺼운 치은 형태에서만 권고. 얇은 골벽에서는 조기 식립(4–16주)이 우선이고, 발치와 보존술은 즉시·조기 식립이 어려울 때 적용한다.
 
-## 2. Modulating Factors
-- Facial bone wall thickness (primary predictor)
-- Tooth angulation
-- Flap elevation (increases resorption)
-- Socket grafting (partially protective)
-- Immediate implant (does NOT substitute for PDL-derived bone)
+## Results
+
+- Facial wall <1 mm in 90% and <0.5 mm in almost 50% of cases; thin walls consist mainly of bundle bone, which resorbs after extraction.
+- Human CBCT data at 8 weeks (39 patients, flapless): median vertical loss 7.5 mm (62%) with walls ≤1 mm vs 1.1 mm (9%) with walls >1 mm. Human changes are 2–3.5 times larger than in experimental studies.
+- Healed sites: ridge width loss up to 50% in the first year, about two-thirds of it in the first 3 months.
+- Soft tissue: sevenfold spontaneous thickening at thin-wall sites, no change at thick-wall sites.
+- Flapless extraction reduces bone loss at 4–8 weeks, but no difference remains at 6 months.
+- Immediate implants do not prevent socket remodeling. Full maintenance with a 2 mm wall was seen in a dog study; it is not presented as a clinical cut-off.
+- Mid-facial recession over 1 mm occurs in 9–41% of immediate implant sites after 1–3 years.
+
+## Limitations
+
+- Narrative review combining animal and human evidence.
+
+## Clinical Relevance
+
+- Thick wall (>1 mm) and thick biotype: immediate placement can be considered.
+- Thin wall: early placement after 4–16 weeks is the treatment of choice.
+- Socket preservation when neither immediate nor early placement is feasible.

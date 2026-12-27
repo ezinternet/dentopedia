@@ -1,6 +1,6 @@
 ---
 title: "The Influence of Implant Macro-Design, Length, Diameter, and Bone Quality on Primary Implant Stability"
-authors: Stoilov M, Pramatarova V, Yankov S
+authors: Stoilov M, Shafaghi R, Stark H, Marder M, Kraus D, Enkling N
 year: 2023
 date: 2023-09-01
 doi: 10.3390/jfb14090469
@@ -17,48 +17,51 @@ superseded_scope: partial
 ---
 
 > [!note] Partially superseded → [[implants/osteotomy-thermal/stoilov-2025-influence-drilling-protocol-primary-implant]]
-> 이 페이지의 **드릴링 프로토콜 권고(Clinical Takeaway #3)** 와 **테이퍼형 일관 우위(#2)** 가 2025년 후속 연구에서 뒤집혔다. 같은 저자·같은 벤치 모델(PU 폼)의 후속 논문으로, 본 논문이 "향후 연구 과제"로만 남겨둔 under-/over-preparation를 실제로 시험했다: **D1(35 PCF, 가장 치밀한 골)에서는 과대직경 준비(overpreparation)가 압박괴사를 막는 올바른 방향**이며(저자들은 D1에 과대직경 프로토콜만 적용), 반대로 본 논문 Discussion이 인용해 권고했던 "경골에서는 언더사이즈"는 D1에서 시험조차 되지 않았다. 또한 매크로지오메트리는 D4에서 "minor role"이고 평행형이 테이퍼형에 뒤지지 않았다.
-> **이 페이지가 여전히 유효한 부분**: **직경 > 길이** 결론은 2025년 논문에서 그대로 확인되었다("primarily influenced by bone density and implant diameter, with implant length playing a minor role"). 2023 논문은 ISQ/공진주파수(RFA)를 함께 측정해 이 축의 유일한 근거이며, 2025 논문은 삽입토크(IT)만 썼다 — 즉 **ISQ 축의 근거는 여전히 이 페이지다**. (set 2026-10-03)
+> 이 논문은 표준 드릴링 프로토콜 하나만 썼다. 같은 연구진의 2025년 후속 연구가 PU 폼에서 과소형성·과대형성 프로토콜을 직접 시험했으므로 드릴링 조정은 그 논문을 따른다. 2023 Discussion도 단단한 골에서는 탭이나 한 단계 큰 드릴을, 무른 골에서는 과소형성을 언급해 방향은 후속 연구와 어긋나지 않는다. 테이퍼형의 우위도 2025년에는 D4에서 "minor role"로 보고되었다.
+> **이 페이지가 여전히 유효한 부분**: 무른 골에서 직경이 길이보다 믿을 만한 인자라는 해석은 2025년 논문에서도 이어진다("primarily influenced by bone density and implant diameter, with implant length playing a minor role"). ISQ는 2023 논문만 측정했으나 기술통계로만 제시했다. (2026-12-27 원문 대조로 정정)
 
 ## Three-line Summary
 
-In vitro study (polyurethane foam blocks at 4 densities D1–D4, 3 implant systems across multiple lengths and diameters) evaluating drivers of primary implant stability.
+In vitro study (polyurethane foam blocks of 10, 15, 25 and 35 PCF; two parallel-walled and one tapered SIC implant type; lengths 7.5–14.5 mm, diameters 3.4–5.2 mm; one standard drilling protocol) of insertion torque (IT) and ISQ.
 
-Diameter is the strongest ISQ predictor (p<0.01), outweighing length (p<0.05); tapered (TE) macro-design consistently outperformed parallel-walled implants at all bone densities; drilling protocol adaptation to bone quality is mandatory.
+Density, diameter and length each raised IT (all p<0.001; the regression was run on IT, not ISQ). The tapered implant reached the target IT of 25–50 Ncm in 13/40 groups vs 8/40 and 9/40 for the parallel-walled types, an effect considerably smaller than that of length or diameter; at 10 PCF no group exceeded 25 Ncm or ISQ 60.
 
-In soft bone (D3/D4), macro-design and diameter differences attenuate, making drilling protocol even more critical; prioritize wider tapered implants over longer narrow ones in low-density sites.
+With one standard protocol, adequate stability was reached in only about one third of cases. Torque was often excessive in hard bone, where the authors cite tapping or a next-larger drill, and insufficient in very soft bone, where they mention under-preparation and advise against immediate loading.
 
 ## 세줄요약
 
-In vitro 연구 (폴리우레탄 폼 블록, 4밀도 D1–D4, 3개 임플란트 시스템, 다양한 길이·직경): 1차 안정성 결정 인자 평가.
+체외 연구(폴리우레탄 폼 10·15·25·35 PCF, SIC 평행형 2종과 테이퍼형 1종, 길이 7.5–14.5 mm, 직경 3.4–5.2 mm, 표준 드릴링 프로토콜 1종): 삽입 토크(Insertion Torque, IT)와 임플란트 안정성 지수(Implant Stability Quotient, ISQ) 측정.
 
-직경이 ISQ의 가장 강한 예측인자 (p<0.01), 길이보다 우세(p<0.05); 테이퍼형(TE) 거시설계가 모든 골밀도 조건에서 평행형보다 일관되게 우세; 골밀도에 따른 드릴링 프로토콜 적응 필수.
+골밀도·직경·길이가 모두 IT를 높임(모두 p<0.001; 회귀분석은 ISQ가 아니라 IT에 대한 것). 목표 IT 25–50 Ncm 도달은 테이퍼형 13/40군, 평행형 8/40·9/40군이며 이 차이는 길이·직경의 효과보다 훨씬 작음. 10 PCF에서는 25 Ncm나 ISQ 60을 넘은 군이 없음.
 
-저밀도골(D3/D4)에서는 거시설계·직경 차이가 감소하여 드릴링 프로토콜 중요성이 더 커짐; 저밀도 부위에서는 길고 좁은 임플란트보다 넓은 테이퍼형을 우선해야 한다.
+표준 프로토콜 하나로는 약 3분의 1에서만 적정 안정성에 도달했다. 단단한 골에서는 토크가 과도한 경우가 많아 탭이나 한 단계 큰 드릴을, 매우 무른 골에서는 과소형성을 언급하며 즉시부하는 권하지 않았다.
 
 ## Summary
-In vitro study using PU foam blocks at 4 densities (D1–D4 analog: 35/25/15/10 PCF) comparing 3 implant systems across multiple lengths and diameters. Key finding: **diameter > length** for primary stability; **tapered (TE) macro-design consistently outperforms parallel-walled** in all bone density conditions.
+
+In vitro study (polyurethane foam blocks of 10, 15, 25 and 35 PCF; two parallel-walled and one tapered SIC implant type; lengths 7.5–14.5 mm, diameters 3.4–5.2 mm; one standard drilling protocol) of insertion torque (IT) and ISQ. Density, diameter and length each raised IT (all p<0.001; the regression was run on IT, not ISQ). The tapered implant reached the target IT of 25–50 Ncm in 13/40 groups vs 8/40 and 9/40 for the parallel-walled types, an effect considerably smaller than that of length or diameter; at 10 PCF no group exceeded 25 Ncm or ISQ 60.
 
 ## Results
 
-| Variable | Effect on ISQ/IT | Significance |
-|---|---|---|
-| Diameter increase | Strongest ISQ driver | p<0.01 |
-| Length increase | Smaller marginal effect | p<0.05 |
-| Tapered (TE) vs parallel | TE superior in all conditions | p<0.01 |
-| Bone density (PCF) | High density → high ISQ | p<0.01 |
-
-- Dense foam (D1/D2): macro-design differences are largest
-- Soft foam (D3/D4): differences attenuate — drilling protocol even more critical
-- Tapered optimal IT: 13 Ncm (D1 35PCF) to 40 Ncm (D2 25PCF)
+- Insertion torque model: diameter F(1, 597) = 1069, length F(1, 597) = 794, density F(3, 596) = 1817 (all p<0.001). ISQ was reported descriptively only.
+- Groups within 25–50 Ncm: SICace 8/40, SICmax 9/40, SICtapered 13/40.
+- Groups with ISQ >60: SICmax 25/40, SICtapered 24/40, SICace 23/40.
+- In 10/15 PCF the tapered type had 18.4% higher torque than SICace (p = 0.001) and 5.3% higher than SICmax (p = 0.041).
+- The effect of length fell in soft blocks; the effect of diameter was not systematically affected by density, so diameter may be the more reliable factor in low-density bone.
+- 10 PCF: no group above 25 Ncm or ISQ 60. Hard blocks: most groups above 50 Ncm, and some implants were not fully seated at 80 Ncm.
 
 ## Clinical Takeaway
-1. **Prioritize diameter over length** when choosing implant dimensions for soft bone — *유효함: 2025 후속 연구에서 그대로 확인됨*
-2. ~~**Tapered design** provides significantly better primary ISQ in all bone types~~ — *부분 폐기: 2025 후속 연구에서 매크로지오메트리는 D4에서 "minor role", 평행형이 뒤지지 않음. 단 본 논문의 ISQ 측정 축 자체는 여전히 유효*
-3. ~~**Adapt drilling protocol to bone quality** — under-preparation in hard bone, no over-preparation in soft bone~~ — **방향이 뒤집힘**: D1(가장 치밀한 골)에서는 **과대직경 준비(overpreparation)** 가 압박괴사 방지 목적상 옳고, D2에서는 소직경에 언더사이즈가 유일한 방법, D4에서는 어떤 조정도 실패. 본 논문은 이 축을 시험하지 않았고, 논문 자체가 Discussion에서 "향후 연구 과제"로 남겨둔 바 있다 — [[implants/osteotomy-thermal/stoilov-2025-influence-drilling-protocol-primary-implant]] 참조
+
+1. Diameter may be more dependable than length for stability in low-density bone.
+2. The tapered design gave higher torque than the parallel-walled types in 10/15 PCF, but its advantage was small and it was not ahead of SICmax on ISQ.
+3. Drilling adaptation was discussed, not tested: a tap or the next-larger drill in hard bone, under-preparation in soft bone. The follow-up study tested protocols directly: [[implants/osteotomy-thermal/stoilov-2025-influence-drilling-protocol-primary-implant]].
+
+## Limitations
+
+- Polyurethane foam, no healing phase, one manufacturer.
+- Only one standard drilling protocol was used; adapting the protocol was not tested.
 
 ## Related Papers
 - [[implants/osteotomy-thermal/stoilov-2025-influence-drilling-protocol-primary-implant]] — **후속 연구(supersedes, partial)**: 같은 저자·같은 PU 폼 모델, 본 논문이 남겨둔 드릴링 프로토콜 과제를 실제 시험 — 위 Takeaway #2·#3 반전 근거
 - [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]] — in vivo confirmation: tapered > cylindrical ISQ
-- [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]] — sinus-specific: tapered macro-design advantage at RBH 6-9mm
+- [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]] — bovine rib, RBH 6 and 9 mm: highest mean ISQ with the Tapered Effect implant; no pairwise tests
 - [[implants/isq/huang-2020-isq-clinical-significance-literature-review]] — literature framework: diameter and macro-design as top-ranked ISQ factors

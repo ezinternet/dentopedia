@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA: 상악동 중격 존재 및 측벽 두께 증가가
+Systematic review and meta-analysis of sinus septa and lateral wall thickness as risk factors for Schneiderian membrane perforation in maxillary sinus lift surgery.
 
-슈나이더막 천공 위험을 유의하게 높임; 중격 존재 시
+Septa were associated with a higher risk of perforation (OR 4.03, 95% CI 1.77–9.19), with high heterogeneity (I² = 87%) and very low certainty of evidence. Data on lateral wall thickness were too heterogeneous to pool, and the individual studies disagreed.
 
-OR 2배 이상, 측벽 두께>2mm 시 천공 위험 증가.
+Checking for septa on preoperative CBCT is reasonable; a relationship between wall thickness and perforation is not established.
 
 ## 세줄요약
 
-SR+MA: 상악동 중격 존재 및 측벽 두께 증가가
+상악동거상술 중 상악동막 천공(Schneiderian Membrane Perforation)의 위험인자로 상악동 격벽(Sinus Septa)과 측벽 두께(Lateral Wall Thickness)를 본 체계적 문헌고찰·메타분석.
 
-슈나이더막 천공 위험을 유의하게 높임; 중격 존재 시
+격벽이 있으면 천공 위험이 높았으나(OR 4.03, 95% CI 1.77–9.19) 이질성이 크고(I² = 87%) 근거 확실성은 매우 낮음. 측벽 두께는 자료가 이질적이라 합성하지 못했고 개별 연구 결과도 엇갈렸다.
 
-OR 2배 이상, 측벽 두께>2mm 시 천공 위험 증가.
+수술 전 CBCT에서 격벽을 확인하는 것은 타당하지만, 측벽 두께와 천공의 관계는 확립되지 않았다.
 
 ## 1. Document Information
 - **Journal**: PLOS ONE 2024;19(8):e0308166
@@ -32,26 +32,20 @@ OR 2배 이상, 측벽 두께>2mm 시 천공 위험 증가.
 - **Type**: 체계적 고찰 + 메타분석
 - **Published**: 2024년 8월 8일
 
-## 2. Key Contributions
-- 상악동 해부학적 변이(중격, 측벽 두께)와 천공 위험 간 정량적 관계 제시
-- 상악동 중격(sinus septa) 존재 → 천공 위험 유의하게 증가
-- 측벽 두께 증가 → 오히려 천공 위험 증가 (두꺼운 피질골에서 조작 어려움)
-- 수술 전 CBCT 평가의 중요성 근거 강화
-
 ## 3. Key Results
 
-### 중격(Septa) 존재와 천공 위험
-- 중격 존재 시 천공 위험 OR **>2배** 증가 (유의)
-- 중격 위치·크기에 따라 위험도 다름
-
-### 측벽 두께와 천공 위험
-- 두꺼운 측벽(>2mm): 천공 위험 증가 — 두꺼운 피질골에서 osteotomy 어려움
-- 얇은 측벽: 상대적으로 천공 위험 낮음
+- Septa: OR 4.03 (95% CI 1.77–9.19), I² = 87%, certainty very low.
+- Lateral wall thickness: not pooled. Three studies found more perforations with thicker walls (for example Basma: ≥2 mm 54.6% vs ≤1 mm 12.1%) and two found no association.
+- No subgroup analysis by septum location or size was possible.
 
 ## 4. Clinical Implications
-- 수술 전 CBCT: 중격 위치·형태 및 측벽 두께 반드시 확인
-- 중격 부위: 측창 위치 조정 또는 압전 절골도(piezo) 사용 고려
-- 두꺼운 측벽: 천천히 신중하게 osteotomy 진행
+
+Examine preoperative CBCT for septa and plan accordingly. The review does not test window repositioning, double windows or piezoelectric surgery.
+
+## Limitations
+
+- Mostly retrospective studies with uncontrolled confounders and different thickness cut-offs, instruments and protocols.
+- The authors state that the results cannot reliably confirm a strong association between wall thickness and perforation.
 
 ## 5. Related Work
 - Díaz-Olivares 2021 (this wiki): 천공 발생 후 임플란트 생존율 영향 없음

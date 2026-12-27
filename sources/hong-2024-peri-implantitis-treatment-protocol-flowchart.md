@@ -27,9 +27,9 @@ protocol — failed vs failing classification → non외과적 (Surgical) (debri
 
 ## 1. Key Results
 - Peri-implantitis treatment follows phased periodontitis protocol framework
-- Classify implant: **failed** (extract) vs **failing** (treat)
+- Classify implant: **failed** (mobile, malpositioned, fractured, <3 mm osseointegrated, or ISQ <45: remove) vs **failing** (treat)
 - **Nonsurgical treatment**: initial for failing implants; antibiotics adjunct increases success
-- **Surgical options**: resective / access / reconstructive — selected by bone defect morphology
+- **Surgical options**: resective (supracrestal, 1- or 2-wall), reconstructive (circumferential, 2- or 3-wall), access (decontamination without pocket reduction)
 - Surface decontamination: mechanical + chemical + pharmacological combinations
 - **Success criteria**: PD ≤5mm + no BOP + no suppuration + no progressive bone loss
 - **SPT**: mandatory after active treatment; interval set by individual risk

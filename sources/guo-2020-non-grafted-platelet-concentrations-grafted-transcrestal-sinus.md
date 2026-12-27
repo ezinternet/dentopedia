@@ -13,28 +13,22 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (18 studies; 13 non-grafted TSFE + 5 platelet-grafted TSFE): 1-year implant
+Systematic review and meta-analysis (18 studies: 13 of non-grafted and 5 of platelet-concentrate-grafted transcrestal sinus floor elevation, TSFE).
 
-survival rate (ISR) statistically equivalent — non-grafted 97% vs PC-grafted 99%. Suggests
+One-year implant survival was 97% (95% CI 0.96–0.99) without graft and 99% (0.97–1.00) with platelet concentrates, and endosinus bone gain 2.87 vs 3.51 mm, without significant differences. In non-grafted TSFE survival was similar at residual bone height <4 mm (97%), 4–6 mm (98%) and >6 mm (97%).
 
-**graft material may be optional** for transcrestal sinus elevation with sufficient RBH.
+The authors conclude that TSFE is reliable even with limited residual bone height and that platelet concentrates did not significantly enhance bone. Bone substitutes were not analyzed, and the two groups come from separate studies.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) (18 studies; 13 non-grafted TSFE + 5 platelet-grafted TSFE): 1-year 임플란트 (Implant)
+체계적 문헌고찰·메타분석(18편: 이식재 없는 치조정 상악동거상(Transcrestal Sinus Floor Elevation, TSFE) 13편, 혈소판 농축물 사용 5편).
 
-생존율 (Survival rate) (ISR) statistically equivalent — non-grafted 97% 대 (vs) PC-grafted 99%. Suggests
+1년 임플란트 생존율은 이식재 없음 97%(95% CI 0.96–0.99), 혈소판 농축물 99%(0.97–1.00), 상악동 내 골증가는 2.87 대 3.51 mm로 유의차 없음. 이식재 없는 TSFE의 생존율은 잔존골 높이 <4 mm 97%, 4–6 mm 98%, >6 mm 97%로 비슷.
 
-**graft material may be optional** for transcrestal sinus elevation with sufficient RBH.
+저자들은 잔존골이 적어도 TSFE가 믿을 만하며 혈소판 농축물이 골형성을 유의하게 높이지 않았다고 결론지었다. 골이식재는 분석하지 않았고 두 군은 서로 다른 연구에서 나온 자료다.
 
 ## 1. Document Information
 Scientific Reports open-access SR+MA. Search through April 2019. 18 studies meeting inclusion: 3 controlled, 15 non-randomized (prospective and retrospective cohort).
-
-## 2. Key Contributions
-- 1-year ISR for **non-grafted TSFE = 97%** (95% CI 0.96–0.99)
-- 1-year ISR for **PC-TSFE = 99%** (95% CI 0.97–1.00)
-- **No statistically significant difference** between groups
-- Sub-analysis by RBH within non-grafted group: 1-year ISR not significantly different across RBH strata
 
 ## 3. Methodology
 - PRISMA-compliant SR+MA
@@ -45,16 +39,24 @@ Scientific Reports open-access SR+MA. Search through April 2019. 18 studies meet
 - Quality: 15 non-randomized studies all rated low risk of bias; controlled studies mixed
 
 ## 4. Key Results
-| Group | n studies | 1-yr ISR | 95% CI |
-|---|---|---|---|
-| Non-grafted TSFE | 13 | 97% | 0.96–0.99 |
-| PC-grafted TSFE | 5 | 99% | 0.97–1.00 |
+
+| Outcome (1 year) | Non-grafted | Platelet concentrate |
+|---|---|---|
+| Implant survival | 97% (0.96–0.99) | 99% (0.97–1.00) |
+| Endosinus bone gain | 2.87 mm (2.18–3.55) | 3.51 mm (2.31–4.71) |
+| Marginal bone loss | No significant difference | — |
+
+- Non-grafted survival by residual bone height: <4 mm 97% (0.92–1.00), 4–6 mm 98% (0.94–1.00), >6 mm 97% (0.95–0.99).
 
 ## 5. Limitations
-- Heterogeneous study designs (mostly non-randomized)
-- Search ends 2019
-- Various platelet concentrate types pooled (PRP / PRF / CGF / PRGF)
-- Only 1-year data; long-term unclear
+
+- The two groups were pooled from separate studies, not compared head to head; survival was compared descriptively.
+- Few platelet-concentrate studies, different concentrate types, mostly 1-year data.
+- Bone substitutes were not analyzed.
+
+## Clinical Relevance
+
+Leaving out graft in TSFE did not lower 1-year survival in these data, including at residual bone height under 4 mm. The analysis does not compare non-grafted TSFE with bone substitutes, and longer-term bone stability is uncertain.
 
 ## 6. Related Work
 - Liu 2018 — case report using PRF as sole graft

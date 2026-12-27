@@ -55,7 +55,7 @@ Ex vivo bovine mandible segments (12 × 6 cm), drilled with thermoresistors 0.5 
 | 10°C saline irrigation | <body temp | <body temp | 36.3°C |
 
 ## Related Papers
-- [[implants/osteotomy-thermal/aquilanti-2023-heat-generation-initial-osteotomy]] — 14 years later, independently reconfirms that 10°C saline significantly lowers peak osteotomy temperature vs warmer saline (p<0.001); direct reinforcement of Sener's irrigation-temperature finding.
+- [[implants/osteotomy-thermal/aquilanti-2023-heat-generation-initial-osteotomy]] — 14 years later, independently reconfirms that cold saline lowers osteotomy temperature vs warmer saline; direct reinforcement of Sener's irrigation-temperature finding.
 - [[implants/osteotomy-thermal/woods-2022-does-irrigating-while-drilling-decrease]] — in vivo canine model confirms saline irrigation reduces both temperature rise and histologic osteonecrosis, generalizing Sener's in vitro irrigation-benefit result to a higher evidence level.
 - [[implants/osteotomy-thermal/bernabeu-mira-2020-bone-heating-drilling-implant]] — reports initial/shallow drilling generates more heat than deeper progressive stages, paralleling Sener's superficial > deep depth gradient.
 - [[implants/osteotomy-thermal/chauhan-2018-biomechanical-factors-heat-generation-osteotomy]] — narrative SR situating irrigation temperature as one of several multifactorial determinants of osteotomy heat.

@@ -15,34 +15,45 @@ tags: []
 
 ## Three-line Summary
 
-Multicenter controlled clinical trial (56 patients, 150 implants) comparing Osseodensification (OD) vs conventional Subtractive Drilling (SD) across diameter, length, arch, and region subgroups.
+Multicenter controlled clinical trial (56 patients, 150 implants; not randomized) comparing osseodensification (OD) with subtractive drilling (SD) by implant diameter, length, arch and region.
 
-OD significantly increased insertion torque (IT) and ISQ at all timepoints; ISQ dipped at 3 weeks and recovered at 6 weeks, but OD maintained ISQ ≥68 throughout — below which early loading is typically contraindicated.
+OD gave higher insertion torque in all comparisons except short implants, and higher pooled ISQ (OD 73, 70 and 74 vs SD 62, 59 and 66 at placement, 3 and 6 weeks). Short implants with OD had ISQ 61, 64 and 63, below 68 at every visit, and narrow implants with OD 67, 67 and 68.
 
-Short implants showed no OD–SD difference, indicating a macrogeometry-dependent ceiling; only 6-week follow-up means loaded implant survival data are absent.
+The paper's statement that all OD groups stayed above ISQ 68 does not match its own subgroup data; follow-up was 6 weeks, and a co-author invented the burs used.
 
 ## 세줄요약
 
-다기관 대조 임상시험 (56명, 150 임플란트): 골밀도화 (Osseodensification, OD) vs 일반 절삭 드릴 (Subtractive Drilling, SD)을 직경·길이·악골·부위별로 비교.
+다기관 대조 임상시험(56명, 임플란트 150개, 무작위 배정 아님): 골밀도화(Osseodensification, OD)와 절삭 드릴링(Subtractive Drilling, SD)을 직경·길이·악궁·부위별로 비교.
 
-OD가 전 비교 시점에서 식립토크 (Insertion Torque, IT) 및 임플란트 안정성 지수 (Implant Stability Quotient, ISQ)를 유의하게 높였으며, 3주 ISQ 저하 후 6주 회복 구간에서도 OD는 ISQ ≥68 유지.
+OD는 짧은 임플란트를 제외한 모든 비교에서 삽입 토크(Insertion Torque, IT)가 높았고 통합 임플란트 안정성 지수(Implant Stability Quotient, ISQ)도 높음(식립·3주·6주: OD 73·70·74, SD 62·59·66). 다만 짧은 임플란트의 OD는 61·64·63으로 모든 시점에서 68 미만, 좁은 직경의 OD는 67·67·68.
 
-Short 임플란트는 예외(OD–SD 차이 없음)이며 추적기간 6주로 로딩 후 생존 데이터는 없음.
+모든 OD 군이 ISQ 68을 넘었다는 논문의 서술은 하위군 수치와 맞지 않는다. 추적은 6주이며 공저자가 사용된 버의 발명자다.
 
 ## Summary
-Multicenter controlled clinical trial comparing osseodensification (OD) to conventional subtractive drilling (SD) for insertion torque and longitudinal ISQ across implant designs and jaw regions.
 
-## Key Contributions
-Provides the first multicenter clinical-trial-level evidence that OD elevates and maintains ISQ above the 68 loading threshold throughout the early healing dip — supporting earlier loading protocols. Short implants do not benefit, indicating macrogeometry-dependent ceiling effects.
+Multicenter controlled clinical trial (56 patients, 150 implants; not randomized) comparing osseodensification (OD) with subtractive drilling (SD) by implant diameter, length, arch and region. OD gave higher insertion torque in all comparisons except short implants, and higher pooled ISQ (OD 73, 70 and 74 vs SD 62, 59 and 66 at placement, 3 and 6 weeks). Short implants with OD had ISQ 61, 64 and 63, below 68 at every visit, and narrow implants with OD 67, 67 and 68.
 
 ## Methodology
 56 patients each receiving ≥2 implants (n = 150). Stratified by implant diameter (narrow/regular/wide), length (short/regular/long), arch (maxilla/mandible), region (anterior/posterior). ITs recorded with torque indicator; ISQs by RFA at placement, 3 weeks, 6 weeks.
 
 ## Results
-OD outperformed SD on IT across all pairwise comparisons except short implants. ISQ values significantly higher for OD at all timepoints; ISQ dipped at 3 weeks and returned to baseline at 6 weeks, but for OD the values remained ≥ 68 throughout. Short implants showed no OD–SD difference.
+
+| ISQ | Placement | 3 weeks | 6 weeks |
+|---|---|---|---|
+| OD, pooled | 73 | 70 | 74 |
+| SD, pooled | 62 | 59 | 66 |
+| OD, short implants | 61 | 64 | 63 |
+| OD, narrow implants | 67 | 67 | 68 |
+
+- Insertion torque was higher with OD in all pairwise comparisons except short implants.
+- For short implants, OD ISQ started relatively higher and stayed constant over 6 weeks, while SD started low and rose gradually; no healing dip was reported with OD.
+- The text states that all OD parameters stayed above 68, which the subgroup values above contradict.
 
 ## Limitations
-Not randomized despite "controlled" labeling. Only 6 weeks follow-up — no loaded-implant survival data. Healing dip in ISQ for short implants suggests OD may not overcome biomechanical limits when bone engagement is length-limited.
+
+- Not randomized; sides were alternated in a prescribed order.
+- 6-week follow-up, no loaded-implant survival.
+- Conflict of interest: a co-author developed the osseodensification technique and the patented burs.
 
 ## Related Papers
 - [[implants/osseodensification/huwais-2017-novel-osseous-densification-osteotomy-primary-stability]]

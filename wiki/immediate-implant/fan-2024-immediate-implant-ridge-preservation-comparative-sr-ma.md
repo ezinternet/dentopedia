@@ -15,40 +15,49 @@ tags: ['IIP vs ARP', 'MBL', 'PES', 'implant failure', 'meta-analysis']
 
 ## Three-line Summary
 
-SR+MA of 11 RCTs (n=701; IIP 353 vs ARP 348; PROSPERO CRD42024503989) comparing immediate implant placement (IIP) versus alveolar ridge preservation followed by delayed implant placement (ARP) across both molar and non-molar sites.
+Systematic review and meta-analysis (11 RCT reports from 9 cohorts; 353 immediate implant placement (IIP) and 348 alveolar ridge preservation with delayed implants (ARP)).
 
-IIP showed significantly greater marginal bone loss reduction than ARP (non-molar MD −0.36 mm, molar MD −0.41 mm) and more postoperative complications; Pink Esthetic Score, implant failure rate, hard/soft tissue changes, and patient satisfaction were equivalent between strategies.
+Marginal bone loss was greater with IIP (overall MD −0.30 mm, 95% CI −0.48 to −0.13, I² 97%; non-molar −0.36 mm, molar −0.41 mm), and postoperative complications were more frequent. Implant failure was 4.24% with IIP vs 2.01% with ARP (OR 2.09, 95% CI 0.98–4.44, not significant).
 
-The IIP vs ARP decision involves a trade-off between fewer treatment steps and equivalent esthetics/survival against greater MBL and higher complication risk; long-term RCTs are needed to resolve whether the MBL difference is clinically significant over years.
+Pink esthetic score, tissue dimensions and satisfaction did not differ significantly overall, although the molar estimate for esthetics (MD −0.68, 95% CI −1.13 to −0.23) favors ARP despite the text calling it non-significant. Most studies followed patients for only 12 months.
 
 ## 세줄요약
 
-SR+MA (11 RCT, n=701: IIP 353 vs ARP 348; PROSPERO CRD42024503989): 즉시식립(IIP) vs 치조제 보존 후 지연식립(ARP) — 비구치 및 구치 부위 모두 포함.
+체계적 문헌고찰·메타분석(9개 코호트의 RCT 보고 11편): 즉시식립(Immediate Implant Placement, IIP) 353 대 치조제 보존 후 지연식립(Alveolar Ridge Preservation, ARP) 348.
 
-IIP가 MBL 유의하게 더 크게 감소 (비구치 MD −0.36 mm, 구치 MD −0.41 mm); 술후 합병증도 IIP에서 유의하게 높음; PES·임플란트 실패율·경조직·연조직·환자 만족도는 두 전략 간 차이 없음.
+변연골 소실은 IIP가 더 큼(전체 MD −0.30 mm, 95% CI −0.48~−0.13, I² 97%; 비구치 −0.36 mm, 구치 −0.41 mm)이며 술후 합병증도 더 많음. 임플란트 실패율은 IIP 4.24%, ARP 2.01%(OR 2.09, 95% CI 0.98–4.44, 비유의).
 
-IIP는 치료 단계를 줄이고 심미·생존율이 동등하나 MBL 감소와 합병증 증가라는 상충이 있어, 환자별 시간·비용·위험 선호도를 고려한 개별화 결정이 필요하며 장기 RCT가 요구됨.
+핑크 심미 점수(Pink Esthetic Score, PES), 조직 크기, 만족도는 전체적으로 유의차 없음. 다만 구치부 PES 추정치(MD −0.68, 95% CI −1.13~−0.23)는 본문이 비유의라고 했음에도 ARP에 유리하다. 대부분 12개월 추적이다.
 
 ## Summary
-SR+MA per PRISMA. PubMed/Embase/Cochrane/WoS/Scopus search of RCTs comparing IIP vs ARP. Primary: MBL, PES, implant failure. Secondary: postoperative complications, HW change, FGM change, patient satisfaction. Cochrane RoB2 used.
 
-## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+Systematic review and meta-analysis (11 RCT reports from 9 cohorts; 353 immediate implant placement (IIP) and 348 alveolar ridge preservation with delayed implants (ARP)). Marginal bone loss was greater with IIP (overall MD −0.30 mm, 95% CI −0.48 to −0.13, I² 97%; non-molar −0.36 mm, molar −0.41 mm), and postoperative complications were more frequent. Implant failure was 4.24% with IIP vs 2.01% with ARP (OR 2.09, 95% CI 0.98–4.44, not significant).
 
 ## Methodology
 PROSPERO CRD42024503989. RoB2 for risk-of-bias. Mean differences (MD), odds ratios (OR) with 95% CI. Subgrouping by molar vs non-molar site.
 
 ## Results
-- 11 RCTs included; 353 IIP vs 348 ARP patients.
-- MBL: IIP significantly greater reduction — non-molar MD −0.36 mm (95% CI −0.64 to −0.07, P=.01; the abstract prints the upper bound as 0.07, a sign error against the results text), molar MD −0.41 mm (95% CI −0.49 to −0.32).
-- PES: no difference (MD −0.05, 95% CI −0.52 to 0.43).
-- Implant failure: no difference (OR 2.09, 95% CI 0.98–4.44).
-- HW change, FGM change, patient satisfaction: no difference.
-- Postoperative complications: significantly higher in IIP (p<0.05).
+
+| Outcome | IIP vs ARP |
+|---|---|
+| Marginal bone level, overall | MD −0.30 mm (−0.48 to −0.13), P = .0007, I² 97%: more loss with IIP |
+| Non-molar | MD −0.36 mm (−0.64 to −0.07), P = .01, I² 98% |
+| Molar | MD −0.41 mm (−0.49 to −0.32) |
+| Pink esthetic score, overall | MD −0.05 (−0.52 to 0.43), NS |
+| Pink esthetic score, molar | MD −0.68 (−1.13 to −0.23), P = .003; the text nevertheless says not significant |
+| Implant failure | 15 (4.24%) vs 7 (2.01%); OR 2.09 (0.98–4.44), P = .06 |
+| Postoperative complications | More with IIP (p<0.05) |
+| Hard tissue width, facial mucosa, satisfaction | No significant difference |
 
 ## Clinical Relevance
-IIP는 ARP 대비 심미 결과와 implant success 동등하나 MBL 감소 더 크고 합병증 비율 높음. 결정은 case-specific (시간·비용·환자 선호 vs MBL/합병증 trade-off). 추가 장기 RCT 필요.
+
+Immediate placement saves treatment steps but showed more marginal bone loss and complications, and a failure odds ratio of 2.09 whose interval just includes 1. The evidence does not show equal survival.
+
+## Limitations
+
+- Heterogeneous selection criteria, loading protocols and surgical procedures; very high I² for bone loss.
+- Most studies had 12 months of follow-up.
+- Two pairs of reports share cohorts, so there are 9 independent studies.
 
 ## Related Papers
 - [[immediate-implant/gap-grafting/seyssens-2022-immediate-implant-socket-grafting-sr-ma]] — socket grafting in IIP — 보완재 효과

@@ -1,6 +1,6 @@
 ---
 title: "The Influence of Implant Macro-Design, Length, Diameter, and Bone Quality on Primary Implant Stability"
-authors: Stoilov M, Pramatarova V, Yankov S
+authors: Stoilov M, Shafaghi R, Stark H, Marder M, Kraus D, Enkling N
 year: 2023
 doi: 10.3390/jfb14090469
 journal: Journal of Functional Biomaterials 14:469
@@ -12,47 +12,48 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro PU foam study: diameter > length for primary stability
+In vitro study (polyurethane foam blocks of 10, 15, 25 and 35 PCF; two parallel-walled and one tapered SIC implant type; lengths 7.5–14.5 mm, diameters 3.4–5.2 mm; one standard drilling protocol) of insertion torque (IT) and ISQ.
 
-tapered (TE) macro-design outperforms parallel in all bone densities
+Density, diameter and length each raised IT (all p<0.001; the regression was run on IT, not ISQ). The tapered implant reached the target IT of 25–50 Ncm in 13/40 groups vs 8/40 and 9/40 for the parallel-walled types, an effect considerably smaller than that of length or diameter; at 10 PCF no group exceeded 25 Ncm or ISQ 60.
 
-drilling protocol must adapt to simulated bone quality for optimal IT and ISQ.
+With one standard protocol, adequate stability was reached in only about one third of cases. Torque was often excessive in hard bone, where the authors cite tapping or a next-larger drill, and insufficient in very soft bone, where they mention under-preparation and advise against immediate loading.
 
 ## 세줄요약
 
-In vitro PU foam study: diameter > length for primary stability
+체외 연구(폴리우레탄 폼 10·15·25·35 PCF, SIC 평행형 2종과 테이퍼형 1종, 길이 7.5–14.5 mm, 직경 3.4–5.2 mm, 표준 드릴링 프로토콜 1종): 삽입 토크(Insertion Torque, IT)와 임플란트 안정성 지수(Implant Stability Quotient, ISQ) 측정.
 
-tapered (TE) macro-design outperforms parallel in all bone densities
+골밀도·직경·길이가 모두 IT를 높임(모두 p<0.001; 회귀분석은 ISQ가 아니라 IT에 대한 것). 목표 IT 25–50 Ncm 도달은 테이퍼형 13/40군, 평행형 8/40·9/40군이며 이 차이는 길이·직경의 효과보다 훨씬 작음. 10 PCF에서는 25 Ncm나 ISQ 60을 넘은 군이 없음.
 
-drilling protocol must adapt to simulated bone quality for optimal IT and ISQ.
+표준 프로토콜 하나로는 약 3분의 1에서만 적정 안정성에 도달했다. 단단한 골에서는 토크가 과도한 경우가 많아 탭이나 한 단계 큰 드릴을, 매우 무른 골에서는 과소형성을 언급하며 즉시부하는 권하지 않았다.
 
 ## 1. Document Information
 - Journal: Journal of Functional Biomaterials 14:469 (2023)
 - DOI: 10.3390/jfb14090469
 - Design: In vitro, polyurethane foam 35/25/15/10 PCF, 3 implant systems × multiple lengths/diameters
 
-## 2. Key Contributions
-- Diameter is a stronger determinant of primary ISQ than length
-- Tapered Effect (TE) macro-design consistently produces higher ISQ and IT than parallel-walled
-- Drilling protocol must be adapted to simulated bone quality (PCF density)
-
 ## 3. Methodology
-- PU foam blocks of 4 densities: 35 PCF (D1), 25 PCF (D2), 15 PCF (D3), 10 PCF (D4)
-- 3 implant systems tested (tapered vs parallel macro-designs)
-- ISQ measured immediately post-placement with Osstell ISQ
-- IT measured with digital torque wrench
-- Variables: length (8–16mm), diameter (3.5–5.5mm), macro-design, bone density
+
+Three SIC implant types (SICace and SICmax, parallel-walled; SICtapered) with lengths of 7.5, 9.5, 13 and 14.5 mm and diameters of 3.4–5.2 mm, placed in polyurethane blocks of four densities with one standard drilling protocol. Insertion torque was recorded by the surgical motor (Implantmed Plus) and ISQ by resonance frequency analysis.
 
 ## 4. Key Results
-- Tapered (TE) optimal IT: 13 Ncm (35 PCF), 40 Ncm (25 PCF); parallel: 8–9 Ncm across groups
-- Diameter increase: most significant driver of ISQ increase (p<0.01)
-- Length increase: smaller marginal effect than diameter
-- Dense foam (D1/D2): macro-design differences largest; soft foam (D3/D4): differences attenuate
+
+- Insertion torque model: diameter F(1, 597) = 1069, length F(1, 597) = 794, density F(3, 596) = 1817 (all p<0.001). ISQ was reported descriptively only.
+- Groups within 25–50 Ncm: SICace 8/40, SICmax 9/40, SICtapered 13/40.
+- Groups with ISQ >60: SICmax 25/40, SICtapered 24/40, SICace 23/40.
+- In 10/15 PCF the tapered type had 18.4% higher torque than SICace (p = 0.001) and 5.3% higher than SICmax (p = 0.041).
+- The effect of length fell in soft blocks; the effect of diameter was not systematically affected by density, so diameter may be the more reliable factor in low-density bone.
+- 10 PCF: no group above 25 Ncm or ISQ 60. Hard blocks: most groups above 50 Ncm, and some implants were not fully seated at 80 Ncm.
 
 ## 5. Limitations
-- In vitro PU foam ≠ clinical human bone (no cortical layer differentiation)
-- Only immediate placement ISQ (no healing phase)
-- Limited to 3 implant systems
+
+- Polyurethane foam, no healing phase, one manufacturer.
+- Only one standard drilling protocol was used; adapting the protocol was not tested.
+
+## Clinical Relevance
+
+1. Diameter may be more dependable than length for stability in low-density bone.
+2. The tapered design gave higher torque than the parallel-walled types in 10/15 PCF, but its advantage was small and it was not ahead of SICmax on ISQ.
+3. Drilling adaptation was discussed, not tested: a tap or the next-larger drill in hard bone, under-preparation in soft bone. The follow-up study tested protocols directly: [[implants/osteotomy-thermal/stoilov-2025-influence-drilling-protocol-primary-implant]].
 
 ## 6. Related Work
 - Nandini 2022: in vivo confirmation that tapered > cylindrical ISQ
