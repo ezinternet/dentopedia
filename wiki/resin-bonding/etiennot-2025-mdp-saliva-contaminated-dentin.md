@@ -15,30 +15,23 @@ tags: [10-mdp, saliva-contamination, katana-cleaner, clearfil-se-bond, universal
 
 ## Three-line Summary
 
-In vitro µTBS study (KU Leuven BIOMAT, Van Meerbeek group; bur-cut dentin, 4 decontamination conditions, immediate + 50,000-thermocycle aging) comparing 2-step SE Clearfil SE Bond 2 (CSE2) vs 1-step SE Clearfil Universal Bond Quick (CUBQ) on saliva-contaminated dentin.
+In vitro microtensile bond strength (µTBS) study of saliva-contaminated bur-cut dentin comparing a 2-step self-etch adhesive (Clearfil SE Bond 2, CSE2) and a universal adhesive (Clearfil Universal Bond Quick, CUBQ), immediately and after 50,000 thermocycles.
 
-CSE2 (2-step SE) maintained satisfactory µTBS after saliva contamination without additional decontamination; CUBQ (1-step SE) required Katana Cleaner (10-MDP-containing) or CSE2 primer decontamination for full bond recovery; CSE2 outperformed CUBQ overall.
+CSE2 performed satisfactorily without separate decontamination, but adding Katana Cleaner (KC) before CSE2 gave its lowest bond strengths, below even untreated saliva (44.1 vs 58.7 MPa immediate). For CUBQ, decontamination with KC or with CSE2 primer brought values in line with the clean control, and CSE2 primer was better than KC after aging.
 
-For 2-step SE adhesives, saliva contamination may not require separate decontamination; for 1-step SE/universal adhesives, always decontaminate with a 10-MDP-containing cleaner or separate primer — rubber dam remains the primary safeguard.
+The authors strongly recommend additional decontamination for the universal adhesive. No rinsing step was used after contamination, and only one universal adhesive was tested.
 
 ## 세줄요약
 
-In vitro 미세인장결합강도(Microtensile Bond Strength, µTBS) 연구(KU Leuven BIOMAT, Van Meerbeek 그룹; 버 절삭 상아질, 4가지 오염제거 조건, 즉시 + 열순환 50,000회 노화): 타액 오염 상아질에서 2-step SE Clearfil SE Bond 2(CSE2) vs 1-step SE Clearfil Universal Bond Quick(CUBQ) 비교.
+타액에 오염된 버 삭제 상아질의 체외 미세인장결합강도(Microtensile Bond Strength, µTBS) 연구: 2단계 자가부식 접착제(Clearfil SE Bond 2, CSE2)와 유니버설 접착제(Clearfil Universal Bond Quick, CUBQ)를 즉시 및 열순환 50,000회 후 비교.
 
-CSE2(2-step SE)는 타액 오염 후 별도 오염제거 없이도 만족스러운 µTBS 유지; CUBQ(1-step SE)는 Katana Cleaner(10-MDP 함유) 또는 CSE2 프라이머로 오염제거가 있어야 결합강도 완전 회복; CSE2가 전반적으로 CUBQ보다 우수.
+CSE2는 별도 오염 제거 없이도 만족스러웠고, 오히려 Katana Cleaner(KC)를 먼저 쓰면 결합강도가 가장 낮아져 타액을 그대로 둔 경우보다도 낮음(즉시 44.1 대 58.7 MPa). CUBQ는 KC나 CSE2 프라이머로 오염을 제거하면 오염되지 않은 대조군 수준이었고, 노화 후에는 CSE2 프라이머가 KC보다 나음.
 
-2-step SE 접착제는 타액 오염 후 별도 오염제거 없이도 가능할 수 있으나, 1-step SE/유니버설 접착제는 10-MDP 함유 클리너 또는 별도 프라이머로 반드시 오염제거 필요 — 러버댐이 일차적 예방책임.
+저자들은 유니버설 접착제에서는 추가 오염 제거를 강하게 권고한다. 오염 후 수세 단계는 없었고 유니버설 접착제는 한 종만 시험했다.
 
 ## Summary
-In vitro µTBS study from KU Leuven BIOMAT (Van Meerbeek group). Two Kuraray adhesives — Clearfil SE Bond 2 (2-step SE, CSE2) and Clearfil Universal Bond Quick (1-step SE, CUBQ) — were tested for bond strength to saliva-contaminated bur-cut dentin under various decontamination protocols: Katana Cleaner (KC, 10-MDP-containing), CSE2 primer (CSE2p), no decontamination (negative control), and no saliva (positive control). Specimens tested immediately (1-week water storage) and aged (50,000 thermocycles). Linear mixed modeling (REML, α=0.05).
 
-**Key finding**: CSE2 (2-step SE) outperformed CUBQ (1-step SE) overall and maintained satisfactory bond strength without separate decontamination. CUBQ required either CSE2p or KC decontamination for full bond recovery on saliva-contaminated dentin.
-
-## Key Contributions
-- First head-to-head test of Kuraray's gold-standard 2-step SE vs simplified 1-step SE under clinically realistic saliva contamination
-- Validates Katana Cleaner as effective intraoral decontaminant (rivals CSE2p)
-- Provides adhesive-specific clinical decision rule
-- Reinforces classical Van Meerbeek finding that 2-step SE remains more robust than 1-step SE
+In vitro microtensile bond strength (µTBS) study of saliva-contaminated bur-cut dentin comparing a 2-step self-etch adhesive (Clearfil SE Bond 2, CSE2) and a universal adhesive (Clearfil Universal Bond Quick, CUBQ), immediately and after 50,000 thermocycles. CSE2 performed satisfactorily without separate decontamination, but adding Katana Cleaner (KC) before CSE2 gave its lowest bond strengths, below even untreated saliva (44.1 vs 58.7 MPa immediate). For CUBQ, decontamination with KC or with CSE2 primer brought values in line with the clean control, and CSE2 primer was better than KC after aging.
 
 ## Methodology
 - **Design**: In vitro µTBS comparative
@@ -53,16 +46,23 @@ In vitro µTBS study from KU Leuven BIOMAT (Van Meerbeek group). Two Kuraray adh
 - **Statistics**: LMM with REML estimation, α=0.05
 
 ## Results
-- **Overall**: CSE2 > CUBQ
-- **Best decontamination**: CSE2p, closely followed by KC
-- **CSE2 without decontamination**: satisfactory performance — saliva contamination NOT a significant disruptor
-- **CUBQ without decontamination**: bond strength reduced; recoverable with KC or CSE2p
+
+- CSE2 outperformed CUBQ overall.
+- CSE2 + KC: 44.1 MPa immediate and 47.9 MPa aged, vs 58.7 and 50.6 MPa without decontamination and 66.5 MPa for the clean control (immediate).
+- CSE2 primer as decontaminant: significantly better than KC with CSE2 (immediate and aged) and with CUBQ after aging.
+- CUBQ + KC was consistent with the clean control. Immediately, untreated saliva was lower than CSE2 primer and the clean control.
+- The abstract states that KC and CSE2 primer both left bonding unaltered; for KC with CSE2 the table does not support this.
 
 ## Clinical Implications
-- For 2-step SE Clearfil SE Bond 2: no mandatory separate decontamination after saliva contamination
-- For 1-step SE Clearfil Universal Bond Quick: ALWAYS perform decontamination (Katana Cleaner or CSE2 primer) after suspected saliva contamination
-- Generalization to other adhesives requires caution — only Kuraray products tested
-- Rubber dam isolation remains primary defense; decontamination is a backup
+
+- With CSE2, do not add Katana Cleaner after saliva contamination on the basis of this study; the adhesive's own primer sufficed.
+- With the universal adhesive tested, decontaminate with a 10-MDP cleaner or the CSE2 primer.
+- Rubber dam isolation remains the first safeguard (not tested here).
+
+## Limitations
+
+- In vitro, two adhesives from one manufacturer, bur-cut dentin.
+- No water rinse after contamination, which the authors say could have been beneficial.
 
 ## Related Papers
 - [[resin-bonding/hardan-2021-universal-adhesive-dentin-bond-sr-ma]] — broader universal adhesive bond improvement strategies

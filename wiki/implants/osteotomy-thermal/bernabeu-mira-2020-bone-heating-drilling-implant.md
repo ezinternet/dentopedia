@@ -15,25 +15,23 @@ tags: [drill-design, drill-material, twisted-blade, DLC-coating, drill-wear, hea
 
 ## Three-line Summary
 
-In vitro study (3 drill groups — SS straight, DLC-coated straight, DLC-coated twisted — 50 drillings each, 800 rpm, no irrigation, automated press) testing contributions of drill material, geometry, and wear to bone heating.
+In vitro study (stainless steel straight, DLC-coated straight and DLC-coated twisted drills; 50 drillings each, 800 rpm, no irrigation, synthetic blocks, automated press) of drill heating.
 
-Drill design (twisted < straight) dominated over material (SS ≈ DLC, NS overall) for progressive and final drills (p<0.01); initial and pilot drills generated more heat than progressive/final drills regardless of group.
+Material made no overall difference (5.45 vs 5.07 °C) except for the pilot drill, where steel heated more than DLC (7.42 vs 5.45 °C). Twisted blades heated less than straight blades (3.24 vs 4.37 °C), and initial and pilot drills heated more than progressive and final drills.
 
-Temperature rose progressively across all 50 uses in every group, confirming wear as an independent heat driver; results apply to relative comparisons only — no irrigation means absolute temperatures exceed clinical conditions.
+Thermal change rose linearly over 50 uses. The study did not rank material, design and wear against each other, and without irrigation the absolute values do not transfer to the clinic.
 
 ## 세줄요약
 
-인비트로 (Materials 2020, 800 rpm, irrigation 없음, 자동 프레스): 스테인리스 스틸 (Stainless Steel, SS) 직선·다이아몬드유사탄소 (Diamond-Like Carbon, DLC) 직선·DLC 트위스트 3개 군, 드릴당 50회 시추.
+체외 연구(스테인리스 스틸 직선형, DLC 코팅 직선형, DLC 코팅 트위스트형 드릴, 각 50회, 800 rpm, 주수 없음, 합성골, 자동 프레스): 드릴 발열 측정.
 
-Drill 디자인 (twisted < straight, p<0.01)이 재질 (SS ≈ DLC, NS)보다 발열에 큰 영향; initial·pilot drill 단계가 progressive·final보다 발열 크다.
+재질은 전체 평균에서 차이가 없었으나(5.45 대 5.07 °C) 파일럿 드릴에서는 스틸이 DLC(Diamond-Like Carbon)보다 더 뜨거웠다(7.42 대 5.45 °C). 트위스트형은 직선형보다 발열이 적었고(3.24 대 4.37 °C), 첫 드릴과 파일럿 드릴이 이후 드릴보다 발열이 컸다.
 
-50회 누적 사용 동안 모든 군에서 점진적 온도 상승 확인 — 재질보다 마모·교체주기 관리가 임상적으로 중요; 단, irrigation 미사용이므로 절대온도는 임상에 직접 적용 불가.
+50회 사용하는 동안 온도 변화는 선형으로 증가. 재질·디자인·마모의 상대적 중요도는 비교하지 않았고, 주수가 없어 절대값은 임상에 옮길 수 없다.
 
 ## Summary
-Three drill groups — stainless-steel (SS) straight, DLC-coated straight, DLC-coated twisted — were tested in a fully automated press across 50 drillings per drill, in standardized synthetic bone, without irrigation. The overall mean thermal change did not differ significantly between SS and DLC, isolating drill **design** (twisted blade) as the dominant thermal driver: twisted geometry produced significantly less heat than straight blades for progressive and final drills (p<0.01). Initial and pilot drills generated more heat than progressive and final drills. All drills, irrespective of group, showed gradual temperature elevation across 50 uses, confirming wear as an independent factor.
 
-## Key Contributions
-First study to decompose material, design, and wear contributions in a single controlled design — concluding that geometry (twisted vs straight) outranks material (SS vs DLC) for thermal management.
+In vitro study (stainless steel straight, DLC-coated straight and DLC-coated twisted drills; 50 drillings each, 800 rpm, no irrigation, synthetic blocks, automated press) of drill heating. Material made no overall difference (5.45 vs 5.07 °C) except for the pilot drill, where steel heated more than DLC (7.42 vs 5.45 °C). Twisted blades heated less than straight blades (3.24 vs 4.37 °C), and initial and pilot drills heated more than progressive and final drills.
 
 ## Methodology
 - 3 groups × 4 sequential drills (initial, pilot, progressive, final).
@@ -45,20 +43,26 @@ First study to decompose material, design, and wear contributions in a single co
 - Stats: t-test, ANOVA, multiple linear regression (α = 0.05).
 
 ## Results
-| Effect | Direction | p |
+
+| Comparison | Mean thermal change | p |
 |---|---|---|
-| Material (SS vs DLC) overall mean | NS | >0.05 |
-| Material on pilot drill specifically | Different | <0.05 |
-| Design: twisted < straight (progressive) | Lower heat | <0.01 |
-| Design: twisted < straight (final) | Lower heat | <0.01 |
-| Initial/pilot vs progressive/final | Higher heat | Significant |
-| 50-use trend | Progressive ↑ | — |
+| Steel vs DLC, overall | 5.45 vs 5.07 °C | NS |
+| Steel vs DLC, pilot drill | 7.42 ± 0.68 vs 5.45 ± 1.01 °C | <0.05 |
+| Straight vs twisted blade, overall | 4.37 vs 3.24 °C | <0.01 for progressive and final drills |
+
+- Initial and pilot drills produced more heat than progressive and final drills; the authors note that the first drills cut most of the material.
+- Thermal change increased linearly over 50 uses.
 
 ## Clinical Implications
-- Drill 선택 시 재질 변경보다 **twisted flute 디자인 채택**이 발열 감소에 더 효과적 — 특히 progressive·final drill 단계에서.
-- Initial·pilot drill 단계 발열이 큼 — 가장 작은 직경이지만 cortical bone과 접촉 면적/시간이 길어 마찰열 누적. 이 단계 irrigation에 주의.
-- 50회 사용 동안 누적 마모로 점진적 발열 — 교체 주기 준수 근거.
-- **단, 본 실험은 irrigation 미사용** — 임상 절대온도는 직접 적용 불가. 상대적 비교는 유효.
+
+- Twisted blades heated less than straight blades in the later drill steps.
+- Drills heated more with repeated use; no replacement interval was tested.
+
+## Limitations
+
+- Synthetic blocks, no irrigation, one speed; absolute temperatures do not transfer to the clinic.
+- Twisted blades were tested only with DLC coating.
+- The authors call for studies explaining the lower thermal effect of the DLC pilot drill.
 
 ## Related Papers
 - [[implants/osteotomy-thermal/marenzi-2018-micromorphological-structure-implant-drills]] — drill surface micromorphology by manufacturer

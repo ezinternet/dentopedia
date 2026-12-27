@@ -15,7 +15,7 @@ STROBE-compliant retrospective cohort study (88 short implants ≤6.5 mm vs 88 l
 
 No statistically significant differences were found in survival, marginal bone level changes, or prosthetic complications; MBL ≥2 mm occurred in 1/88 vs 3/88 (p=0.312).
 
-Short implants (≤6.5 mm) appear non-inferior to longer implants for single-crown posterior restorations at medium-term follow-up, but the retrospective single-surgeon design limits evidence strength.
+Short implants (≤6.5 mm) showed similar clinical performance to longer implants for single-crown posterior restorations, but non-inferiority was not tested and the groups differed in diameter, residual bone height and location.
 
 ## 세줄요약
 
@@ -23,7 +23,7 @@ STROBE 준수 후향적 코호트 연구(단임 술자, 동일 보철 프로토�
 
 생존율, 변연골 소실(Marginal Bone Level, MBL), 보철 합병증 모두 유의차 없었으며; MBL ≥2 mm는 1/88 대 3/88(p=0.312).
 
-단축 임플란트(≤6.5 mm)는 구치부 단일 크라운에서 중기적으로 일반 임플란트와 동등한 성과를 보이지만, 후향적 단임 술자 연구로 근거 강도가 제한된다.
+단축 임플란트(≤6.5 mm)는 구치부 단일 크라운에서 중기적으로 비슷한 임상 성적을 보였으나, 비열등성은 검정하지 않았고 두 군의 직경·잔존골 높이·부위가 달랐다.
 
 ## 1. Document Information
 - **Title:** Single-crown restorations in premolar–molar regions: short (≤ 6.5) vs longer implants: retrospective cohort study
@@ -33,13 +33,13 @@ STROBE 준수 후향적 코호트 연구(단임 술자, 동일 보철 프로토�
 - **Study type:** retrospective
 
 ## 2. Key Contributions
-Single-operator/single-protocol design isolates implant length as the variable. Provides medium-term evidence that short implants are non-inferior for single-crown indications in posterior regions.
+Medium-term comparison of short and longer implants for posterior single crowns with one surgeon and one prosthetic protocol; the groups were not matched for diameter, residual bone height, crown-to-implant ratio or location.
 
 ## 3. Methodology and Architecture
 Retrospective cohort following STROBE. 88 short + 88 long implants. Outcomes: survival, marginal bone level changes, prosthetic complications.
 
 ## 4. Key Results and Benchmarks
-No statistical differences. Median follow-up 31 (short) vs 35 (long) months. Prosthetic complications: screw loosening 2 vs 5, ceramic chipping 1 vs 0. MBL ≥2 mm in 1/88 vs 3/88 (p=0.312).
+No statistical differences. Median follow-up 31 (short) vs 35 (long) months. Prosthetic complications: screw loosening 2 vs 5, chipping 1 (resin) vs 1 (ceramic) in Table 3. MBL ≥2 mm in 1/88 vs 3/88 (p=0.312).
 
 ## 5. Limitations and Future Work
 Retrospective; non-randomized; single surgeon; medium follow-up. Inclusion bias possible.

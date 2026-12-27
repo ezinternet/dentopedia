@@ -16,48 +16,46 @@ tags: [immediate-implant, open-healing, closed-healing, PES, Pink-Esthetic-Score
 
 ## Three-line Summary
 
-RCT (n=46 patients/48 implants, Heidelberg University, Int J Implant Dent 2026) randomizing immediate implant placement to open healing (n=25) vs closed/submerged healing (n=23) with Pink Esthetic Score (PES) as primary outcome at 12 months.
+RCT (46 patients, 48 implants; one center) of immediate implants in anterior and premolar sites (42 of 48 were premolars), comparing open healing (flapless, healing abutment, n=25) with closed healing (flap with releasing incisions, submerged, n=23).
 
-The open-healing group achieved significantly higher PES than the closed-healing group (mean difference 1.49, 95% CI 0.62–2.36, p=0.0014); both implant survival and volumetric tissue outcomes were also assessed.
+Pink Esthetic Score (PES), summarized over the 3- and 12-month visits, was 1.49 points higher with open healing (95% CI 0.62–2.36, p=0.0014). Survival was 100% in both groups and total volume change did not differ significantly.
 
-Open healing is the PES-superior choice for esthetic-zone immediate implant placement when wound closure permits; thin biotype or high volumetric resorption risk may still justify closed healing on biological grounds not captured by PES alone.
+The healing mode was combined with flap elevation, so the PES difference cannot be attributed to open healing alone. The sample size was set by feasibility, and compromised buccal walls and low insertion torque were excluded.
 
 ## 세줄요약
 
-RCT (n=46명/48개 임플란트, 하이델베르크 대학, Int J Implant Dent 2026): 즉시식립 후 개방 치유(n=25) vs 폐쇄/매몰 치유(n=23)를 12개월 시점 분홍 심미 지수(Pink Esthetic Score, PES)로 비교.
+RCT(46명, 임플란트 48개, 단일기관): 전치·소구치(48개 중 42개가 소구치) 즉시식립에서 개방 치유(무피판, 힐링 어버트먼트, n=25)와 폐쇄 치유(감장 절개를 동반한 피판 거상 후 매몰, n=23)를 비교.
 
-개방 치유군이 폐쇄 치유군보다 PES 유의하게 우수(MD 1.49, 95% CI 0.62–2.36, p=0.0014); 생존율과 조직 용적 변화도 평가.
+3개월과 12개월을 합쳐 분석한 핑크 심미 점수(Pink Esthetic Score, PES)는 개방 치유가 1.49점 높음(95% CI 0.62–2.36, p=0.0014). 생존율은 양군 100%, 전체 부피 변화는 유의차 없음.
 
-창상 폐쇄가 가능한 경우 심미 구역 즉시식립에서 개방 치유가 PES 기준으로 우선 선택이지만, 얇은 생체형이나 높은 용적 흡수 위험 증례에서는 PES만으로 평가되지 않는 생물학적 이유로 폐쇄 치유가 정당화될 수 있다.
+치유 방식에 피판 거상 여부가 함께 묶여 있어 PES 차이를 개방 치유만의 효과로 볼 수 없다. 표본 수는 실행 가능성으로 정했고, 협측 골벽이 손상되었거나 삽입 토크가 낮은 부위는 제외되었다.
 
 ## Summary
-Prospective RCT comparing open vs closed (submerged) healing approaches in immediate implant placement. Forty-six patients received a total of 48 implants, randomized to open healing (n=25) or closed healing (n=23). Clinical and radiographic assessment at three timepoints: T1 pre-extraction, T2 3 months post-op, T3 12 months post-op.
 
-Primary endpoint Pink Esthetic Score (PES; 7 soft tissue parameters, max 14): open healing group showed significantly higher PES outcomes (mean difference -1.49 favoring open, 95% CI -2.36 to -0.62, p=0.0014). A higher baseline (specific parameter in paper) also predicted better outcomes. Secondary outcomes included implant survival and volumetric tissue changes.
-
-## Key Contributions
-- Direct RCT comparison of open vs closed healing in immediate implant placement — long-debated technique choice.
-- PES superiority of open healing quantified.
-- Single linear mixed-effects model for repeated-measures analysis.
+RCT (46 patients, 48 implants; one center) of immediate implants in anterior and premolar sites (42 of 48 were premolars), comparing open healing (flapless, healing abutment, n=25) with closed healing (flap with releasing incisions, submerged, n=23). Pink Esthetic Score (PES), summarized over the 3- and 12-month visits, was 1.49 points higher with open healing (95% CI 0.62–2.36, p=0.0014). Survival was 100% in both groups and total volume change did not differ significantly.
 
 ## Methodology
 Prospective RCT; randomized 1:1; 3 assessment timepoints; primary PES; secondary implant survival + volumetric change; linear mixed-effects model.
 
 ## Results
-[확인]
-| Endpoint | Open vs Closed |
+
+| Outcome | Open vs closed healing |
 |---|---|
-| PES at 12 mo | Open higher by MD 1.49 (p=0.0014) |
-| Implant survival | (in paper) |
-| Volumetric tissue change | (in paper) |
+| PES (3 and 12 months, mixed model) | 1.49 points higher with open (95% CI 0.62–2.36, p = 0.0014) |
+| Implant survival | 100% in both groups |
+| Total volume change | Not significant (lower region 6.4 vs 10 mm³, p = 0.579; upper 8.8 vs 10 mm³, p > 0.999) |
+| Lower-region change, 3 to 12 months | −3.3 vs +4.1 mm³, favoring closed (p = 0.025) |
 
 ## Limitations
-- Single-center (Heidelberg)
-- 12-month follow-up (no longer-term aesthetic data)
-- Patient esthetic preference / pre-op tissue biotype variability
 
-## Clinical Implication
-For Korean immediate implant aesthetic-zone cases: open healing protocol is supported as the PES-superior choice when wound closure permits. For cases with thin biotype, gap distance, or expected significant volumetric resorption, closed healing may still be defensible for biologic reasons not addressed by PES alone.
+- Flap elevation was part of the closed arm only, so the two factors are confounded.
+- Single center, 12 months, 41 of 48 implants followed, registered retrospectively, sample size based on feasibility.
+- Excluded: compromised buccal wall, insertion torque below 30 Ncm, immediate provisionalization.
+- No subgroup analysis by soft-tissue phenotype or gap size.
+
+## Clinical Relevance
+
+For immediate implants with an intact buccal wall, mostly in premolar sites, a flapless approach with a healing abutment gave better PES than a flap with submerged healing.
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/nassani-2025-immediate-vs-delayed-implant-bony-defect-commentary]] — defect immediate.

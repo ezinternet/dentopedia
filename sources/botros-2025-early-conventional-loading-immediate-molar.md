@@ -14,7 +14,7 @@ source_collection: external
 
 RCT (27 patients, 30 implants) comparing early loading at 6 weeks (G1, n=15) vs conventional loading at 3 months (G2, n=15) following fully guided flapless immediate implant placement in molar sites with screw-retained monolithic zirconia restorations.
 
-Survival rate was 100% in both groups (p=1); ISQ by RFA (G1 74.4±5.54 vs G2 73.67±5.70) and DCA (G1 79.07±5.75 vs G2 78.93±4.48) showed no significant difference at the prosthetic phase.
+Survival rate was 100% in both groups (p=1); 12-month marginal bone loss was 0.17 vs 0.18 mm (p = 0.639); ISQ by RFA (G1 74.4±5.54 vs G2 73.67±5.70) and DCA (G1 79.07±5.75 vs G2 78.93±4.48) showed no significant difference at the prosthetic phase.
 
 6-week early loading is clinically safe in guided flapless immediate molar implants with adequate primary stability, reducing treatment time; findings are limited by small sample size and short follow-up.
 
@@ -43,6 +43,7 @@ Non-invasive quantitative ISQ (RFA, DCA) at multiple time points. 6-week (G1, n=
 
 ## 4. Key Results
 - Survival: 100% both groups (p=1).
+- Marginal bone loss at 12 months: 0.17 mm (SD 0.07) with early vs 0.18 mm (SD 0.08) with conventional loading (p = 0.639).
 - ISQ at prosthetic phase: G1 RFA 74.4 (5.54), DCA 79.07 (5.75); G2 RFA 73.67 (5.7), DCA 78.93 (4.48) — no significant difference.
 - No significant ISQ difference between loading time points.
 

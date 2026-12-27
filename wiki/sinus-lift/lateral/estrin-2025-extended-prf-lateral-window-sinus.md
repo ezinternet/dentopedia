@@ -10,44 +10,50 @@ evidence_level: prospective
 pdf_path: /Users/oracleneo/llm-wiki/papers/estrin-2025-extended-prf-lateral-window-sinus.pdf
 pdf_filename: estrin-2025-extended-prf-lateral-window-sinus.pdf
 source_collection: external
+full_text: false
 tags: [lateral-window, sinus-lift, e-prf, autologous-membrane, schneiderian]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-Multicenter prospective case series (22 patients / 22 lateral-window sinus lifts / 31 implants) using heat-treated extended PRF (e-PRF) as the sole barrier membrane over the lateral antrostomy, at 3 clinical sites from 2022–2023.
+Multicenter case series (22 patients, 22 lateral window sinus lifts, 31 implants, June 2022 to December 2023) using extended platelet-rich fibrin (e-PRF) as the membrane over the lateral window.
 
-Mean endosinus bone gain was 8.0 mm and mean post-op sinus height 12.3 mm; all 31 implants survived to second-stage surgery at ~6 months with 100% uneventful healing and no soft-tissue invagination.
+All patients healed without postoperative complications, with no soft tissue invagination or graft displacement. At 6 months mean sinus height was 12.3 mm and mean endosinus gain 8.0 mm; e-PRF was used to repair one sinus perforation.
 
-e-PRF provides a fully autologous, low-cost alternative to collagen membrane for lateral-window SFE, and a single layer sufficed to manage one intraoperative Schneiderian membrane perforation.
+The authors call for larger longitudinal studies comparing e-PRF with standard resorbable membranes. The abstract gives no implant survival figure.
 
 ## 세줄요약
 
-다기관 전향적 케이스 시리즈 (22명 / 22 측방창 상악동거상술 / 31 임플란트): 확장형 혈소판 풍부 피브린 (extended Platelet-Rich Fibrin, e-PRF) 단독 차폐막을 2022–2023년 3개 기관에서 적용.
+다기관 증례군 연구(22명, 측방창 상악동거상 22건, 임플란트 31개, 2022년 6월–2023년 12월): 확장형 혈소판 풍부 피브린(extended Platelet-Rich Fibrin, e-PRF)을 측방창 차폐막으로 사용.
 
-부비동 내 골 증대량 평균 8.0 mm, 술후 부비동 높이 12.3 mm; 31개 임플란트 모두 약 6개월 2차 수술 시 생존, 합병증·연조직 침입 0건.
+모든 환자가 술후 합병증 없이 치유되었고 연조직 함입이나 이식재 변위 없음. 6개월 평균 상악동 높이 12.3 mm, 상악동 내 골증가 8.0 mm이며, 한 증례에서는 e-PRF로 상악동 천공을 수복.
 
-e-PRF는 콜라겐 막 대체 완전 자가유래 저비용 옵션이며 슈나이더막 (Schneiderian Membrane) 천공 1건도 단층으로 처리 가능함을 임상적으로 처음 입증.
+저자들은 표준 흡수성 막과 비교하는 더 큰 종단 연구가 필요하다고 했다. 초록에는 임플란트 생존율 수치가 없다.
 
 ## Summary
-This first case series used heat-treated extended PRF (e-PRF) — with denatured albumin extending resorption from ~2 weeks (standard PRF) to 4–6 months — as the sole barrier membrane covering the lateral window in maxillary sinus floor elevation. Across 22 lateral window sinus lifts with sticky-bone grafts (allograft, xenograft, or autologous dentin), all 31 placed implants survived to second-stage surgery at ~6 months, with mean endosinus bone gain of 8.0 mm and no soft tissue invagination.
 
-## Key Contributions
-- First clinical demonstration of e-PRF as a stand-alone barrier membrane over the lateral antrostomy.
-- Proposes a fully autologous, low-cost alternative to collagen membrane in lateral window sinus lift.
-- Shows a single e-PRF membrane sufficient to repair a Schneiderian membrane perforation.
+Multicenter case series (22 patients, 22 lateral window sinus lifts, 31 implants, June 2022 to December 2023) using extended platelet-rich fibrin (e-PRF) as the membrane over the lateral window. All patients healed without postoperative complications, with no soft tissue invagination or graft displacement. At 6 months mean sinus height was 12.3 mm and mean endosinus gain 8.0 mm; e-PRF was used to repair one sinus perforation.
 
 ## Methodology
-- 22 patients (12 F / 10 M, mean age 58.8 y), 3 clinical sites, June 2022 – December 2023.
-- Standard lateral window sinus lift with sticky bone (allograft / xenograft / autologous dentin matrix).
-- PPP layer heat-denatured to fabricate e-PRF; used as sole window cover.
-- Post-op CBCT at ~6 months for endosinus bone-level analysis; second-stage implant survival at 6 mo.
+
+22 patients (12 women, 10 men; mean age 58.8 years) at three centers. Lateral window sinus lift with e-PRF over the window; 31 implants placed. CBCT at 6 months; survival at second-stage surgery (about 6 months) was planned to be calculated.
 
 ## Results
-- 100% uneventful healing; no complications, no graft displacement, no soft tissue invagination.
-- Mean post-op sinus height: 12.3 mm; mean endosinus bone gain: 8.0 mm.
-- 31 implants placed at second-stage; all survived.
-- e-PRF used in one case to repair an intraoperative Schneiderian membrane perforation.
+
+- All patients healed uneventfully without postoperative complications.
+- Mean sinus height at 6 months 12.3 mm; mean endosinus gain 8.0 mm.
+- No soft tissue invagination through the window and no graft displacement into the buccal mucosa.
+- One sinus perforation was repaired with e-PRF.
+- The abstract does not report implant survival.
+
+## Limitations
+
+- Only the abstract is held.
+- No comparison group; the authors call for comparison with standard resorbable membranes and long-term follow-up.
+- Conflict of interest: one author holds intellectual property on PRF production and founded a related company.
 
 ## Related Papers
 - [[sinus-lift/lateral/yue-2022-sinus-floor-elevation-before-extraction]] — collagen membrane (Bio-Gide) at lateral window for comparison.

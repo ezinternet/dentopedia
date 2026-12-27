@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Comprehensive narrative review (Journal of Oral and Facial Pain and Headache 2026) systematically evaluating management strategies for burning mouth syndrome (BMS) — pharmacological (clonazepam, TCAs, gabapentinoids, capsaicin), psychological (CBT), and physical therapies — with critical appraisal of available RCT evidence.
+Narrative review (2026) of burning mouth syndrome (BMS) management: clonazepam, antidepressants, gabapentinoids, other drugs, psychological and physical therapies.
 
-No single therapy achieves complete remission; topical clonazepam (rinse-and-spit) has the highest RCT evidence base as first-line pharmacological treatment, while CBT reduces psychological distress, and low-dose TCAs/gabapentinoids are used as adjuncts with significant side-effect profiles.
+Clonazepam is described as a cornerstone treatment; in the placebo-controlled trial a 1 mg tablet was held at the painful site for three minutes and then spat out. Among antidepressants, tricyclics should be prescribed cautiously, SSRIs and SNRIs are increasingly used, and vortioxetine is called a leading treatment.
 
-Long-term RCT evidence is scarce, placebo effects are large, and the multifactorial nature of BMS makes a combined multimodal approach the only pragmatic clinical strategy.
+The authors state that evidence for preferring one therapy over another is inadequate and recommend individualized, multidisciplinary care.
 
 ## 세줄요약
 
-서술적 고찰(J Oral Facial Pain Headache 2026): BMS 약물치료(클로나제팜·삼환계항우울제·가바펜티노이드·캡사이신), 인지행동치료(CBT, Cognitive Behavioral Therapy), 물리치료 전략의 RCT 근거를 종합 평가.
+구강작열감증후군(Burning Mouth Syndrome, BMS) 치료에 대한 내러티브 리뷰(2026): 클로나제팜, 항우울제, 가바펜티노이드, 기타 약물, 심리·물리 치료.
 
-단일 치료법으로 완치 불가; 국소 클로나제팜(Clonazepam) 구강세척(rinse-and-spit)이 가장 높은 RCT 근거(1차 치료), CBT는 심리적 고통 경감, 저용량 TCA·가바펜티노이드는 부작용 프로파일을 고려한 보조 치료.
+클로나제팜을 핵심 치료로 소개하며, 위약 대조 시험에서는 1 mg 정제를 통증 부위에 3분간 머금은 뒤 뱉게 했다. 항우울제 중 삼환계는 신중히 처방하고, SSRI·SNRI 사용이 늘고 있으며, 보티옥세틴을 주요 치료로 평가.
 
-장기 RCT 부족·위약 효과 크며, BMS의 다요인 특성상 복합 다학제적 접근이 유일한 현실적 임상 전략이다.
+저자들은 어느 치료가 더 낫다고 할 근거는 부족하다고 밝히고, 개별화된 다학제 진료를 권고한다.
 
 ## 1. Document Information
 - **Title**: Management strategies for burning mouth syndrome: a comprehensive review
@@ -34,19 +34,20 @@ Long-term RCT evidence is scarce, placebo effects are large, and the multifactor
 - **Study Type**: narrative-review
 - **Category**: oral-medicine
 
-## 2. Key Contributions
-- 국소 clonazepam 구강세척(rinse-and-spit) 1차 치료 근거 정리
-- Cognitive Behavioral Therapy(CBT)의 심리적 고통 완화 효과
-- 저용량 삼환계항우울제(TCA), gabapentinoids 적응증 및 부작용
-
 ## 3. Methodology and Architecture
-PubMed 체계적 검색 기반 서술적 고찰.
+
+Narrative review with targeted searches of PubMed, Scopus and Web of Science; the authors state that it does not follow systematic review protocols.
 
 ## 4. Key Results and Benchmarks
-단일 치료법으로 완치 불가; 복합 접근이 증상 경감에 효과적. Clonazepam 국소 적용이 가장 근거 수준 높음(RCT 다수).
+
+- Clonazepam: cornerstone treatment; placebo-controlled trial of a 1 mg tablet held at the painful site for 3 minutes and expectorated; an oral rinse was studied only in an open pilot (18 patients).
+- Antidepressants: tricyclics to be prescribed cautiously; SSRIs and SNRIs increasingly used because of milder adverse events; vortioxetine described as a leading treatment (96.6% functional recovery at 6 months in the cited study); paroxetine 70.4% pain remission in the cited study.
+- Multidisciplinary care is considered more likely to give the best outcome, though hard to implement in routine practice.
 
 ## 5. Limitations and Future Work
-장기 RCT 부족; 위약 효과 크다.
+
+- Narrative review; evidence for preferring one therapy over another is described as inadequate.
+- Few long-term randomized trials.
 
 ## 6. Related Work
 - [[oral-medicine/burning-mouth-syndrome/canfora-2025-burning-mouth-syndrome-pathogenesis-review]] — related

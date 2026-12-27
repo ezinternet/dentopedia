@@ -15,41 +15,46 @@ tags: [TSFE, scoping-review, osteotome, ISQ, MBL, implant-failure, 25-year-revie
 ---
 
 ## Three-line Summary
-PRISMA-ScR scoping review (Michigan group; 633 records screened, 37 included) mapping 25 years of transcrestal sinus floor elevation (TSFE) clinical and radiographic evidence across 4 treatment modalities.
 
-The review classifies TSFE into 4 modalities (osteotome plus 3 alternatives), and synthesizes primary outcomes of radiographic bone levels and implant failure beyond 5 years, with ISQ at placement and complication rates as secondary outcomes — no statistical pooling was performed due to study heterogeneity.
+PRISMA-ScR scoping review (37 studies: 9 RCTs, 19 prospective cohorts, 9 case series; at least 1 year of follow-up) of transcrestal sinus floor elevation (TSFE) over 25 years.
 
-This scoping review provides the most comprehensive landscape map of TSFE evolution; for site-specific decisions, it should be paired with modality-specific meta-analyses and long-term stability data.
+Four techniques were identified: osteotome, piezoelectric surgery, osseodensification and hydraulic (including balloon) techniques. Overall implant failure was 2.55%; mean membrane perforation was 3.6% with osteotomes, 3.9% with piezoelectric surgery, 3.13% with osseodensification and 9% with hydraulic techniques (range 0–45%).
+
+All techniques showed high implant survival and no superior approach could be identified; results were not pooled.
 
 ## 세줄요약
-Michigan 그룹이 수행한 25년간의 경치조골 상악동거상술(TSFE)에 대한 PRISMA-ScR 범위 고찰(633편 검색 → 37편 포함, 4가지 술식 분류).
 
-TSFE를 오스테오톰 + 3가지 대안(골밀도화, 풍선, 유압 등) 4개 술식으로 분류하고, 5년 이상 방사선학적 골수준·임플란트 실패율을 1차 결과로, ISQ와 합병증을 2차 결과로 종합; 이질성으로 인해 통계적 통합 불가.
+PRISMA-ScR 주제범위 고찰(37편: RCT 9, 전향 코호트 19, 증례군 9; 최소 1년 추적): 25년간의 치조정 상악동거상술(Transcrestal Sinus Floor Elevation, TSFE).
 
-이 범위 고찰은 TSFE 발전 전반을 가장 포괄적으로 정리한 지형도 역할을 하며, 술식 선택에는 술식별 메타분석 및 장기 안정성 데이터와 함께 활용해야 한다.
+네 가지 술식을 확인: 오스테오톰, 피에조 수술, 골밀도화(Osseodensification, OD), 유압식(풍선 포함). 전체 임플란트 실패율 2.55%, 평균 막 천공률은 오스테오톰 3.6%, 피에조 3.9%, OD 3.13%, 유압식 9%(범위 0–45%).
+
+모든 술식에서 생존율이 높았고 더 우수한 술식은 확인되지 않았으며, 결과를 통계적으로 합성하지는 않았다.
 
 ## Summary
-PRISMA-ScR scoping review of 25-year TSFE literature. 633 records → 37 included. Identifies **4 treatment modalities** (osteotome + 3 alternatives). Primary endpoints: radiographic bone levels + implant failure >5 yr; secondary: ISQ at placement + complications.
 
-## TSFE Modality Landscape
-1. Traditional osteotome (control reference)
-2. + 3 alternative modalities (osseodensification, balloon, hydraulic, etc. — see paper for full taxonomy)
-
-## Why This Paper Matters
-- **Synthesizes 25 years of TSFE evolution** — useful map of what's been studied
-- Primary outcome focus on **5-year failure** is unusually long for sinus lift reviews
-- Includes ISQ as secondary outcome — bridges to RFA literature
-- Same Michigan group as Stuhr 2025 (long-term review) → consistent framework
+PRISMA-ScR scoping review (37 studies: 9 RCTs, 19 prospective cohorts, 9 case series; at least 1 year of follow-up) of transcrestal sinus floor elevation (TSFE) over 25 years. Four techniques were identified: osteotome, piezoelectric surgery, osseodensification and hydraulic (including balloon) techniques. Overall implant failure was 2.55%; mean membrane perforation was 3.6% with osteotomes, 3.9% with piezoelectric surgery, 3.13% with osseodensification and 9% with hydraulic techniques (range 0–45%).
 
 ## Clinical Relevance
-- For evidence-based TSFE decisions, this is the **landscape map**
-- For long-term stability framework, pair with [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]]
-- For modality-specific MA, see [[sinus-lift/transcrestal/starch-jensen-2025-transcrestal-sinus-osseodensification-meta-analysis]]
+
+Choice among the four techniques cannot be based on demonstrated superiority. For modality-specific pooling see [[sinus-lift/transcrestal/starch-jensen-2025-transcrestal-sinus-osseodensification-meta-analysis]] and for long-term stability [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]].
 
 ## Caveats
-- Scoping review — no statistical pooling
-- Heterogeneous study designs included
-- Outcome reporting variability across studies
+
+- Scoping review without statistical pooling.
+- Mixed designs, including nine case series, and inconsistent outcome reporting.
+
+## Results
+
+| Technique | Mean membrane perforation |
+|---|---|
+| Osteotome | 3.6% |
+| Piezoelectric | 3.9% |
+| Osseodensification | 3.13% (0–6.25%) |
+| Hydraulic (including balloon) | 9% (0–45%, skewed by one study) |
+
+- Overall implant failure 2.55% across all follow-up periods. The abstract names failure beyond 5 years as an outcome, but no such result is reported and most studies ran 1–2 years.
+- Radiographic outcomes were residual bone height, immediate height increase and mean bone height; marginal bone loss was not reported.
+- ISQ is given only as an average of 68.9 for piezoelectric studies.
 
 ## Related Papers
 - [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]] — sibling paper, long-term stability

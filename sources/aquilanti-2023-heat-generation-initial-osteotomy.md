@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro IR-thermography study (315 osteotomies, 9 groups, artificial bone blocks) comparing rotary drills vs piezo-surgical inserts for implant site initial osteotomy under different cooling conditions.
+In vitro study (315 osteotomies in artificial bone, 9 groups, infrared camera and SEM) comparing rotary drills and a piezo-surgical insert for the initial implant osteotomy with different saline volumes and temperatures (5 °C vs 20 °C).
 
-Piezo inserts produced ΔT 53–65°C (max 75–88°C in some groups), well above the 47°C necrosis threshold; rotary drills never exceeded 40°C (p<0.001); lower saline temperature reduced heat significantly, but increased irrigation volume did not.
+Rotary groups stayed near 19–23 °C. Two piezo groups (G, H) reached mean peaks of about 75–88 °C, above the 47 °C threshold, while the third (I), drilled intermittently with 1 s on and 1 s off, reached 33.1 °C at 9 mm. Colder saline limited the temperature rise; doubling the volume did not.
 
-Clinicians should be aware of the thermal risk of piezo osteotomy at initial drilling, especially if technique deviates from manufacturer recommendations; the 9.8 N load used exceeded piezo guidelines, potentially overstating the finding.
+The constant 9.8 N load was above the 100–400 g suggested in the literature for piezo surgery and the setup could not reproduce the quarter-turn movement, so absolute piezo temperatures may be overstated; correct technique was not tested.
 
 ## 세줄요약
 
-시험관 내 IR 열화상 연구(315회 오스테오토미, 인공 골 블록) — 임플란트 초기 오스테오토미에서 압전술식 인서트와 회전 드릴의 발열을 비교.
+체외 연구(인공골 골형성 315회, 9군, 적외선 카메라와 SEM): 첫 임플란트 골형성에서 회전 드릴과 피에조 인서트를 생리식염수 양과 온도(5 °C, 20 °C)를 달리해 비교.
 
-압전 인서트: ΔT 53–65°C(일부 그룹 최대 88°C), 골괴사 역치(47°C) 초과; 회전 드릴: 항상 40°C 미만(p<0.001); 생리식염수 온도 낮추면 발열 유의 감소, 용량 증가는 유의미한 효과 없음.
+회전 드릴군은 19–23 °C 부근 유지. 피에조 두 군(G, H)은 평균 최고 약 75–88 °C로 47 °C 임계를 넘었으나, 1초 작동·1초 후퇴로 간헐 적용한 I군은 9 mm에서 33.1 °C였다. 찬 식염수는 온도 상승을 줄였고 양을 두 배로 늘리는 것은 효과가 없었다.
 
-임상에서 압전 오스테오토미 사용 시 열 위험성에 유의해야 하나, 적용 하중이 제조사 권장치(100–400 g) 초과(9.8 N) — 압전 결과가 과장됐을 가능성.
+고정 하중 9.8 N은 문헌이 제시한 피에조 하중 100–400 g보다 크고 4분의 1 회전 동작도 재현하지 못해 피에조의 절대 온도는 과대평가되었을 수 있다. 올바른 술식 자체는 시험하지 않았다.
 
 ## 1. Document Information
 - Journal: Journal of Maxillofacial and Oral Surgery, 2023;22(2):313–320
@@ -31,11 +31,6 @@ Clinicians should be aware of the thermal risk of piezo osteotomy at initial dri
 - Affiliation: Università Politecnica delle Marche, Ancona, Italy
 - Published online: 27 October 2022
 - 9 groups × 35 utilizations = 315 osteotomies
-
-## 2. Key Contributions
-- Quantitative head-to-head comparison: rotary drills vs piezo-surgical inserts at initial osteotomy.
-- Identifies saline temperature (not volume) as the actionable cooling variable.
-- SEM confirms rotary drills show negligible wear over 35 uses, while piezo inserts accumulate smear layer.
 
 ## 3. Methodology and Architecture
 - Artificial bone block samples.
@@ -47,23 +42,33 @@ Clinicians should be aware of the thermal risk of piezo osteotomy at initial dri
 - Statistical analysis with comparison vs ΔT and maximum temperature.
 
 ## 4. Key Results and Benchmarks
-- Piezo-surgical insert groups: ΔT 53–65°C, max temperature 75–88°C in some groups (Groups G, H, I) — clearly above necrosis threshold.
-- Rotary drill groups (Groups A–F): max temperature ≤22°C, never reached 40°C.
-- Piezo > rotary, p < 0.001.
-- Lower saline temperature → significant temperature decrease (p < 0.001).
-- Increasing cooling volume → no significant temperature decrease.
-- SEM: rotary drills show no wear at 35 uses; piezo inserts accumulate smear layer (organic residue from artificial bone), more pronounced over use.
+
+| Group | Method | Peak at 9 mm | ΔT at 9 mm |
+|---|---|---|---|
+| A–F | Rotary drill | about 19–23 °C | −0.6 to +0.2 °C |
+| G | Piezo, single cooling | 82.2 ± 30.6 °C | 59.8 °C |
+| H | Piezo, double cooling | 88.3 ± 35.8 °C | 65.4 °C |
+| I | Piezo, intermittent 1 s on / 1 s off | 33.1 ± 12.2 °C | 10.9 °C |
+
+- Piezo vs rotary: p<0.001.
+- Lower saline temperature gave a significantly smaller temperature change; cooling volume had no significant effect.
+- In rotary groups temperature rose with the number of uses (for example rho = 0.58, p<0.001 in group A), which the authors link to loss of sharpness, although values stayed low.
+- SEM: smear layer accumulated on the piezo inserts.
 
 ## 5. Limitations and Future Work
-- 9.8 N load exceeded piezo manufacturer recommendation (100–400 g) — may have biased piezo results.
-- Sliding arm could not replicate the quarter-turn rotation recommended for piezo handling — known to reduce piezo heat.
-- Artificial bone block left organic residue on piezo tip, possibly altering cutting efficacy.
-- Single rotational speed; specific protocol details limit generalization.
-- Future: piezo testing with manufacturer-recommended technique; in vivo validation.
+
+- 9.8 N load exceeded the range suggested in the literature for piezo surgery (100–400 g).
+- The sliding arm could not reproduce rotational hand movement.
+- Artificial bone; only the initial osteotomy was tested.
+
+## Clinical Relevance
+
+- Continuous piezo cutting under heavy load can overheat bone; intermittent application kept the mean below 47 °C in this model.
+- The authors advise saline at 5 °C; temperature mattered more than volume.
 
 ## 6. Related Work
 - Eriksson & Albrektsson — 47°C/1 min necrosis threshold.
-- Prior comparisons of piezoelectric vs conventional drilling (Migliorati, dos Santos, Barrak, etc.).
+- Piezoelectric vs conventional drilling comparisons cited in the paper: Rashad 2011, Lajolo 2018.
 - Implant survival not different between piezo and rotary (cited references).
 
 ## 7. Glossary

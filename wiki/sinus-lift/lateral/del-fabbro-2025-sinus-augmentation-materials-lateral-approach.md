@@ -16,38 +16,47 @@ tags: [sinus-lift, graft-material, dbbm, implant-survival, lateral-approach, sys
 
 ## Three-line Summary
 
-Systematic review of 49 RCTs (1,722 maxillary sinus floor augmentations via lateral approach) comparing different graft materials for implant survival outcomes.
+Systematic review of 49 RCTs (1,265 patients, 1,722 lateral-approach sinus augmentations) on graft materials, asking about graft stability and implant survival; no quantitative synthesis was possible.
 
-Implant survival ranged 84.6–100% with no significant difference among DBBM (xenograft), autogenous bone ± DBBM, and synthetic HA/β-TCP; all graft classes performed equivalently for short-term implant survival.
+Descriptively, implant survival was reported as 84.6–100% without a relevant difference by material (one table lists 73.9% for a growth-factor arm). Volume loss at 6 months was highest with autogenous bone alone (weighted mean 45.0%, 44 sinuses) and lowest with xenograft (15.7%, 180 sinuses).
 
-Graft choice should rest on biological risk profile, source considerations, and cost — not on survival expectations; high-quality long-term bone-stability data remain insufficient across all material classes.
+The authors hypothesize that success may not depend on graft type in the short term; material choice can follow patient and clinician preference, cost, and ethical or religious considerations. Long-term data on graft stability are lacking.
 
 ## 세줄요약
 
-측방 접근 상악동거상술에서 이식재 종류에 따른 임플란트 생존율을 비교한 RCT 49편 체계적 고찰(1,722 상악동거상술(Maxillary Sinus Floor Augmentation, MSFA)).
+측방 접근 상악동거상술의 이식재에 대한 체계적 문헌고찰(RCT 49편, 1,265명, 1,722건): 이식재 안정성과 임플란트 생존을 질문했으나 정량 합성은 불가능했음.
 
-임플란트 생존율 84.6–100%; 탈회우골미네랄(Demineralized Bovine Bone Mineral, DBBM)·자가골±DBBM·합성 HA/β-TCP 간 단기 생존율 유의차 없음.
+기술통계로 본 임플란트 생존율은 84.6–100%로 재료 간 뚜렷한 차이가 없었다(표에는 성장인자 군 73.9%도 있음). 6개월 부피 감소는 자가골 단독이 가장 크고(가중평균 45.0%, 44개 상악동) 이종골이 가장 작음(15.7%, 180개).
 
-이식재 선택은 생존율 예측이 아닌 생물학적 위험·공급원·비용을 기준으로 결정 — 모든 재료 군에서 장기 골안정성 고품질 데이터 부족.
+저자들은 단기 성공이 이식재 종류에 좌우되지 않을 수 있다는 가설을 제시하며, 재료는 환자·술자 선호, 비용, 윤리·종교적 고려로 고를 수 있다고 했다. 장기 안정성 자료는 부족하다.
 
 ## Summary
-SR (49 RCT, 1722 MSFA). **이식재 종류 무관 임플란트 생존율 84.6-100%; 이종골·자가골·합성골 간 유의차 없음**. 이식재 선택이 단기 생존율에 미치는 영향 없음 — 단, 장기 골안정성 데이터 부족.
 
-## Key Finding
-
-| 이식재 | 임플란트 생존율 | 근거 |
-|---|---|---|
-| DBBM (이종골) | 84.6-100% | 가장 풍부 |
-| 자가골 + DBBM | 동등 | — |
-| 합성 HA/β-TCP | 동등 | 증가 추세 |
-| Graftless | 데이터 있음 | 장기 불명 |
-
-→ **이식재 선택은 생물학적 위험·공급원·비용 고려**
+Systematic review of 49 RCTs (1,265 patients, 1,722 lateral-approach sinus augmentations) on graft materials, asking about graft stability and implant survival; no quantitative synthesis was possible. Descriptively, implant survival was reported as 84.6–100% without a relevant difference by material (one table lists 73.9% for a growth-factor arm). Volume loss at 6 months was highest with autogenous bone alone (weighted mean 45.0%, 44 sinuses) and lowest with xenograft (15.7%, 180 sinuses).
 
 ## Clinical Relevance
-- 이종골(DBBM) 단독: 자가골 혼합과 동등 → 자가골 채취 불필요
-- 동시 식립: 잔존 골 충분 시 가능; 지연 식립: 4-6개월 후
-- 장기 골안정성 검증 위한 고품질 RCT 추가 필요
+
+Xenograft kept its volume best and autogenous bone alone lost most by 6 months. The review found no short-term survival reason to prefer one material.
+
+## Results
+
+| Material (6-month volume change) | Studies / sinuses | Weighted mean |
+|---|---|---|
+| Autogenous bone | 4 / 44 | 45.02% |
+| Autogenous + alloplast | 6 / 55 | 35.02% |
+| Alloplast | 6 / 59 | 34.73% |
+| Growth factor + graft | 3 / 34 | 29.74% |
+| Autogenous + xenograft | 4 / 32 | 22.14% |
+| Xenograft | 12 / 180 | 15.68% |
+
+- Implant survival 84.6–100% in the text; Table 3 also lists 73.9% (rhBMP-2/ACS) and 78.5–81.5% (autogenous bone) from one trial.
+- Sinus elevation without any biomaterial gave significantly less bone augmentation than with grafts.
+
+## Limitations
+
+- No meta-analysis; comparisons between materials are descriptive, so similar survival is not proof of equivalence.
+- Unit-of-analysis errors in included studies; 13 of 22 studies on survival had 12 months of follow-up and only two exceeded 36 months.
+- Risk of bias: 13 low, 30 some concerns, 6 high; GRADE not used.
 
 ## Related Papers
 - [[sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus]] — 짧은 임플란트 vs MSFA 대안 비교

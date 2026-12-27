@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro automated-press study (800 rpm, no irrigation, synthetic blocks, n=50 drillings per drill) comparing stainless-steel straight, DLC-coated straight, and DLC-coated twisted blades across 4 sequential drill sizes.
+In vitro study (stainless steel straight, DLC-coated straight and DLC-coated twisted drills; 50 drillings each, 800 rpm, no irrigation, synthetic blocks, automated press) of drill heating.
 
-Drill design (twisted vs straight blades) was a stronger thermal driver than drill material (SS ≈ DLC overall); twisted blades generated significantly less heat in progressive and final drills (p<0.01); initial/pilot drills generated the most heat; all groups showed progressive temperature rise across 50 drillings.
+Material made no overall difference (5.45 vs 5.07 °C) except for the pilot drill, where steel heated more than DLC (7.42 vs 5.45 °C). Twisted blades heated less than straight blades (3.24 vs 4.37 °C), and initial and pilot drills heated more than progressive and final drills.
 
-In vitro with no irrigation limits direct clinical translation; these findings support twisted-blade geometry selection for minimizing bone heating during implant osteotomy.
+Thermal change rose linearly over 50 uses. The study did not rank material, design and wear against each other, and without irrigation the absolute values do not transfer to the clinic.
 
 ## 세줄요약
 
-자동 프레스 체외 실험(800 rpm, 관주 없음, 합성 블록, 드릴당 50회) — 스테인리스 직선날, DLC 직선날, DLC 꼬임날 3군, 4단계 드릴 크기 비교.
+체외 연구(스테인리스 스틸 직선형, DLC 코팅 직선형, DLC 코팅 트위스트형 드릴, 각 50회, 800 rpm, 주수 없음, 합성골, 자동 프레스): 드릴 발열 측정.
 
-드릴 설계(꼬임 vs 직선 날)가 드릴 재료(SS ≈ DLC)보다 열 발생에 더 강력한 영향; 꼬임 날은 점진·최종 드릴에서 유의하게 낮은 열 발생(p<0.01); 초기·파일럿 드릴에서 가장 높은 온도; 전 군에서 50회에 걸쳐 온도 점진 상승.
+재질은 전체 평균에서 차이가 없었으나(5.45 대 5.07 °C) 파일럿 드릴에서는 스틸이 DLC(Diamond-Like Carbon)보다 더 뜨거웠다(7.42 대 5.45 °C). 트위스트형은 직선형보다 발열이 적었고(3.24 대 4.37 °C), 첫 드릴과 파일럿 드릴이 이후 드릴보다 발열이 컸다.
 
-관주 없는 체외 연구이므로 임상 직접 적용에 한계 있으나, 임플란트 골삭제(Osteotomy) 시 열 최소화를 위한 꼬임 날 설계 선택을 지지.
+50회 사용하는 동안 온도 변화는 선형으로 증가. 재질·디자인·마모의 상대적 중요도는 비교하지 않았고, 주수가 없어 절대값은 임상에 옮길 수 없다.
 
 ## 1. Document Information
 - Journal: Materials 2020, 13, 1921
@@ -31,11 +31,6 @@ In vitro with no irrigation limits direct clinical translation; these findings s
 - Affiliation: University of Valencia, Faculty of Medicine and Dentistry, Oral Surgery Unit
 - Open access (CC-BY)
 - Published: 19 April 2020
-
-## 2. Key Contributions
-- Disentangles material, design, and wear contributions to drilling-induced bone heating in a single experimental design.
-- Identifies twisted blade geometry as a robust thermal-mitigation feature.
-- Shows that material choice (SS vs DLC) is statistically irrelevant at the overall mean level.
 
 ## 3. Methodology and Architecture
 - Three groups of drills:
@@ -50,27 +45,29 @@ In vitro with no irrigation limits direct clinical translation; these findings s
 - Statistics: Student's t-test, ANOVA, multiple linear regression; α = 0.05.
 
 ## 4. Key Results and Benchmarks
-| Comparison | Result | p-value |
+
+| Comparison | Mean thermal change | p |
 |---|---|---|
-| SS vs DLC overall mean | No significant difference | >0.05 |
-| SS vs DLC pilot drill (specific) | Significant difference | <0.05 |
-| Twisted vs straight blade — progressive drill | Twisted lower thermal change | <0.01 |
-| Twisted vs straight blade — final drill | Twisted lower thermal change | <0.01 |
-| Initial / pilot vs progressive / final | Initial/pilot higher thermal change | Significant |
-| Across 50 drillings | All drills: gradual mean temperature increase | — |
+| Steel vs DLC, overall | 5.45 vs 5.07 °C | NS |
+| Steel vs DLC, pilot drill | 7.42 ± 0.68 vs 5.45 ± 1.01 °C | <0.05 |
+| Straight vs twisted blade, overall | 4.37 vs 3.24 °C | <0.01 for progressive and final drills |
+
+- Initial and pilot drills produced more heat than progressive and final drills; the authors note that the first drills cut most of the material.
+- Thermal change increased linearly over 50 uses.
 
 ## 5. Limitations and Future Work
-- In vitro synthetic blocks — not biological bone variability.
-- **No irrigation** — magnifies effects and makes absolute values clinically inapplicable.
-- Single operational rpm (800).
-- Two coatings only (uncoated SS, DLC) — does not generalize to TiN, zirconia, or other surfaces.
-- Future: with irrigation, multiple rpm, additional materials, prospective comparison to BIC.
+
+- Synthetic blocks, no irrigation, one speed; absolute temperatures do not transfer to the clinic.
+- Twisted blades were tested only with DLC coating.
+- The authors call for studies explaining the lower thermal effect of the DLC pilot drill.
+
+## Clinical Relevance
+
+- Twisted blades heated less than straight blades in the later drill steps.
+- Drills heated more with repeated use; no replacement interval was tested.
 
 ## 6. Related Work
-- Marenzi 2018 — surface micromorphology characterization across manufacturers.
 - Eriksson & Albrektsson — 47°C/1 min necrosis threshold.
-- Allsobrook 2011 — drill wear over time.
-- Sorgato 2025 — wear–temperature relationship under different conditions.
 
 ## 7. Glossary
 - **DLC (Diamond-Like Carbon)**: hard amorphous carbon coating with sp² and sp³ bonding, high hardness and low friction.
