@@ -561,7 +561,7 @@ function render() {
       <div class="q-sub">${q.sub}</div>
       <div class="opts">
         ${q.opts.map(o => `
-          <button class="opt" onclick="choose('${q.id}', '${o.v}', ${o.score || 0}, ${o.block ? '"'+o.block+'"' : 'null'})">
+          <button class="opt" onclick="choose('${q.id}', '${o.v}', ${o.score || 0}, ${o.block ? '&quot;'+o.block+'&quot;' : 'null'})">
             <div class="opt-label">${o.label}</div>
             <div class="opt-desc">${o.desc}</div>
           </button>
