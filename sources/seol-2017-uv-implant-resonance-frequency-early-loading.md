@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-밀폐형 UV 처리 임플란트 증례보고: UV 광기능화로
+Case reports of 4 patients (10 implants, mostly type 2 bone) with sealed UV-treated implants followed by serial ISQ.
 
-초친수성·양전하 표면 구현 → stability dip 없이
+Loading was at 1 week in two cases and 4 weeks in one; in the sinus-graft case it was about 6 weeks on one side and 2 months on the other. In Case 1 ISQ rose from 69 to 81 (#36) by week 2, but other implants fell early, for example #16 from 82 to 76 at 10 days and #35 from 85 to 79.
 
-ISQ 조기 상승 → 식립 1주~4주 내 조기부하 성공.
+There was no control group. The authors suggest the treatment may reduce the stability dip and call for more clinical studies with longer follow-up. The paper gives no ISQ loading threshold.
 
 ## 세줄요약
 
-밀폐형 UV 처리 임플란트 증례보고: UV 광기능화로
+밀폐형 UV 처리 임플란트를 식립하고 ISQ를 연속 측정한 증례보고(4명, 임플란트 10개, 대부분 type 2 골).
 
-초친수성·양전하 표면 구현 → stability dip 없이
+부하 시점은 두 증례가 1주, 한 증례가 4주였고, 상악동 이식 증례는 한쪽 약 6주, 반대쪽 2개월이었다. 증례 1의 #36은 2주에 69에서 81로 올랐지만, #16은 10일에 82에서 76으로, #35는 85에서 79로 떨어지는 등 초기 감소도 있었다.
 
-ISQ 조기 상승 → 식립 1주~4주 내 조기부하 성공.
+대조군이 없다. 저자는 안정성 저하(stability dip)를 줄여 줄 가능성을 제시하며 더 많은 임상 연구와 중장기 추적이 필요하다고 했다. 부하 기준 ISQ는 제시하지 않았다.
 
 ## 1. Document Information
 - **Journal**: Implantology 2017;21(2):110-127 (대한구강악안면임플란트학회지)
@@ -32,41 +32,21 @@ ISQ 조기 상승 → 식립 1주~4주 내 조기부하 성공.
 - **Type**: 증례보고 (Case Report)
 - **Sample**: 복수 증례 — 발치와 즉시식립, 상악동 동시거상, 하악 조기부하 포함
 
-## 2. Key Contributions
-- UV 광기능화(photofunctionalization)의 임상 적용 증례 보고
-- **Stability dip 비출현**: UV 임플란트에서 ISQ가 식립 직후부터 지속 상승
-- **조기부하 성공**: 식립 후 1주 이내 부하에서도 ISQ 안정 유지
-- 기존 동물실험 결과(BIC 100%, 골유착 강도 3배)의 임상 확인
-
-## 3. UV 광기능화 원리
-| 특성 | 일반 Ti | UV 처리 Ti |
-|---|---|---|
-| 친수성(접촉각) | ~70° | **≈0° (초친수성)** |
-| 표면 탄소 조성 | 60-75% | **<20%** |
-| 표면 전하 | 음전하 | **양전하** |
-| BIC (동물실험) | 55% | **≈100%** |
-
-→ 세포 부착·증식·골형성 현저 촉진; 골유착 강도 3배 증가 (동물실험 기준)
-
 ## 4. Key Results (대표 증례)
 
-### Case #1: 발치와 즉시식립 + 조기부하
-| 시점 | #36 ISQ | #37 ISQ |
-|---|---|---|
-| 식립일 | 69 | 74 |
-| 1주 | 73 | 75 |
-| **2주** | **81** | **81** |
-| 3주 | 80 | 81 |
-| 4주 (조기부하) | 80 | 80 |
+| Case | Implants | Loading | ISQ |
+|---|---|---|---|
+| 1 | #36, #37 (#37 in a fresh socket) | 4 weeks | #36 69 → 73 → 81 → 80; #37 74 → 75 → 81 → 80 (placement, 1, 2, 4 weeks) |
+| 2 (sinus graft) | includes #16, #17, #26, #27 | about 6 weeks (#16, 17); 2 months (#26, 27) | #16 82 → 76 at 10 days; #27 stayed at 82–83 |
+| 3 | includes #35, #36 | 1 week | #36 70 → 71 → 68; #35 85 → 81 → 79 |
+| 4 | — | 1 week | — |
 
-- Stability dip 없음; 2주차에 급격 상승 후 안정 유지
-- 4주 후 조기부하, 임상·방사선학적 이상 없음
+- The BIC of about 100% and the integration strength quoted in the paper come from animal studies it cites. The UV-treated surface is described with a contact angle near 0°.
 
-## 5. Clinical Implications
-- UV 처리 → 골유착 신속화 → 조기부하 타이밍 앞당길 수 있음
-- ISQ 추적으로 조기부하 시점 결정 (ISQ ≥ 70 이상에서 안전)
-- 연질골·발치와 즉시식립 등 고위험 상황에서 UV 처리가 안전 마진 제공
-- Stability dip 없는 환자 → 즉시/조기 부하 프로토콜 적용 용이
+## Limitations
+
+- Uncontrolled case reports; no histology in patients.
+- No soft-bone case; no ISQ threshold for loading is given.
 
 ## 6. Related Work
 - Sennerby 2008 (this wiki): ISQ·stability dip의 생물학적 원리

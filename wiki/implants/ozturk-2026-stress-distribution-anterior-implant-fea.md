@@ -15,34 +15,41 @@ tags: []
 
 ## Three-line Summary
 
-3D finite element analysis (FEA) of a single implant placed in the anterior maxilla, modeled across clinical scenarios varying bone availability, loading angle, and restoration protocol.
+3D finite element study of a single anterior maxillary implant in three scenarios: healed bone with delayed loading, healed bone with immediate loading, and a fresh extraction socket with immediate placement and loading. Abutment angles of 5° and 10° and horizontal and oblique loads were tested (6 models, 12 analyses).
 
-Stress patterns in cortical and cancellous bone were sensitive to bone thickness and loading angle; high-risk geometric configurations were identified from a biomechanical standpoint.
+Immediate placement with immediate loading gave the highest stress concentrations, particularly in trabecular bone, and healed bone with delayed loading was the most favourable. In cortical bone the order differed: stress was highest in healed bone with immediate loading (P1 38.67–38.94 MPa) and lowest with immediate placement (P1 up to 4.32 MPa).
 
-FEA-derived stress maps provide biomechanical input for anterior single-implant decisions (immediate vs delayed placement); limitations include static loading assumptions and idealized bone geometry not reflecting clinical variability.
+Abutment angulation had a secondary effect. Cortical thickness was fixed at 2 mm, so the study does not address bone thickness. These are simulated stresses, not clinical outcomes.
 
 ## 세줄요약
 
-3D 유한요소분석 (Finite Element Analysis, FEA) — 전치부 상악 단일 임플란트를 골량·하중 방향·수복 프로토콜 등 임상 시나리오별로 모델링하여 응력 분포 평가.
+상악 전치부 단일 임플란트의 3차원 유한요소 연구. 치유골 지연부하, 치유골 즉시부하, 발치와 즉시식립·즉시부하 세 상황에서 지대주 각도 5°·10°, 수평·사선 하중을 비교(모델 6개, 해석 12회).
 
-피질골·해면골의 응력 패턴이 골 두께와 하중 방향에 민감하게 반응; 고위험 기하학적 구성을 역학적 관점에서 특정.
+즉시식립+즉시부하에서 응력 집중이 가장 컸고 특히 해면골에서 두드러졌으며, 치유골 지연부하가 가장 유리했다. 피질골에서는 순서가 달라 치유골 즉시부하가 가장 높고(P1 38.67–38.94 MPa) 즉시식립이 가장 낮았다(P1 최대 4.32 MPa).
 
-FEA 응력 지도는 전치부 즉시 식립 (Immediate Implant Placement, IIP) vs 지연 식립 의사결정에 생역학적 근거 제공; 단, 정적 하중 가정·이상화된 골 형태로 임상 가변성 반영 한계.
+지대주 각도의 영향은 부차적이었다. 피질골 두께는 2 mm로 고정돼 골 두께의 영향은 다루지 않았다. 임상 결과가 아니라 모의 응력이다.
 
 ## Summary
-3D finite element analysis of stress distribution for a single implant placed in the anterior maxilla across different clinical scenarios (bone availability, loading angle, restoration protocol).
 
-## Key Contributions
-Adds biomechanical reference for anterior single-implant scenarios that inform IIP versus delayed-placement trade-offs.
+3D finite element study of a single anterior maxillary implant in three scenarios: healed bone with delayed loading, healed bone with immediate loading, and a fresh extraction socket with immediate placement and loading. Abutment angles of 5° and 10° and horizontal and oblique loads were tested (6 models, 12 analyses). Immediate placement with immediate loading gave the highest stress concentrations, particularly in trabecular bone, and healed bone with delayed loading was the most favourable. In cortical bone the order differed: stress was highest in healed bone with immediate loading (P1 38.67–38.94 MPa) and lowest with immediate placement (P1 up to 4.32 MPa).
 
 ## Methodology
-3D FEA. Anterior maxilla model with varying bone configurations and loading conditions. Stress distribution in cortical/cancellous bone and implant components.
+
+- Two bone models (healed bone and fresh extraction socket), cortical bone 2 mm thick.
+- Three scenarios: healed with delayed loading, healed with immediate loading, fresh socket with immediate placement and loading.
+- Abutment angulation 5° or 10°; horizontal and oblique loads; 6 models, 12 analyses.
 
 ## Results
-Stress patterns sensitive to bone thickness and loading angle; identifies high-risk geometric scenarios from a mechanics standpoint.
+
+- Highest stress concentrations: immediate placement with immediate loading, particularly in trabecular bone.
+- Most favourable distribution: healed bone with delayed loading.
+- Cortical bone: highest in healed bone with immediate loading (P1 38.67–38.94 MPa), lowest with immediate placement (P1 up to 4.32 MPa).
+- Abutment angulation had a secondary effect.
 
 ## Limitations
-Pre-publication version (article in press); FEA idealizations; not clinical outcome.
+
+- Finite element model with fixed cortical thickness; no clinical outcomes.
+- Article in press when read.
 
 ## Related Papers
 - [[implants/full-arch/baki-2025-all-on-4-trefoil-five-implant-fea]]

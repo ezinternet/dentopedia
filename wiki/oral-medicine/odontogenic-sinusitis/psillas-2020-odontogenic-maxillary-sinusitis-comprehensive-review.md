@@ -15,29 +15,23 @@ tags: []
 
 ## Three-line Summary
 
-Comprehensive narrative review (Aristotle University, Greece; PubMed/Scopus/Cochrane search, articles after 2000) covering anatomy, epidemiology, etiology, bacteriology, diagnosis, and treatment of odontogenic maxillary sinusitis (OMS).
+Narrative review of odontogenic maxillary sinusitis (OMS): anatomy, epidemiology, etiology, bacteriology, diagnosis and treatment.
 
-Approximately 30% of unilateral maxillary sinusitis has a dental cause (up to 51.8% in some studies); root proximity to the sinus floor decreases from 2nd molar → 1st molar → 3rd molar → 2nd premolar; OMS bacteriology is polymicrobial/anaerobic oral flora — distinct from rhinogenic sinusitis.
+About 30% of unilateral maxillary sinusitis is given as odontogenic in the abstract, while the diagnosis section says more than 70%. In a cited review of 674 patients the cause was iatrogenic in 65.7%, apical periodontal pathology in 25.1% and marginal periodontitis in 8.3%; first molars were most often involved (35.6%).
 
-Dental cause elimination combined with functional endoscopic sinus surgery (ESS) is superior to either alone once mucosal changes are established; antibiotics are adjunctive only; multidisciplinary ENT-dental team management is mandatory.
+Treatment starts with appropriate antibiotics (amoxicillin-clavulanate preferred) and the dental source. Endoscopic sinus surgery (ESS) is recommended if symptoms persist, especially with a blocked osteomeatal complex and mucosal thickening above half the sinus height. Many authors favour managing both together, but the review states there is no consensus on the treatment plan.
 
 ## 세줄요약
 
-종합 서술 고찰(아리스토텔레스대, 그리스; PubMed·Scopus·코크란 검색, 2000년 이후) — 치성 상악동염(Odontogenic Maxillary Sinusitis, OMS)의 해부학·역학·병인·세균학·진단·치료를 전면 개관.
+치성 상악동염(Odontogenic Maxillary Sinusitis, OMS)의 해부, 역학, 원인, 세균, 진단, 치료를 다룬 서술적 고찰.
 
-단측 상악동염의 약 30%(일부 연구 최대 51.8%)가 치성 원인; 상악동 저부와의 근접도: 제2대구치 > 제1대구치 > 제3대구치 > 제2소구치; OMS 세균은 구강 혼합 호기성-혐기성 균주로 비성 부비동염과 상이.
+편측 상악동염 중 치성의 비율은 초록에서 약 30%, 진단 부분에서는 70% 초과로 적혀 논문 안에서 다르다. 인용된 674명 고찰에서 원인은 의인성 65.7%, 치근단 병소 25.1%, 변연 치주염 8.3%였고 제1대구치가 가장 많았다(35.6%).
 
-상악 점막 변화가 일단 형성되면 치과 원인 제거 단독보다 기능적 내시경 부비동 수술(Endoscopic Sinus Surgery, ESS)을 병행하는 복합 치료가 우월; 항생제는 보조적 역할만; 이비인후과-치과 다학제팀 필수.
+치료는 적절한 항생제(아목시실린-클라불란산 선호)와 치성 원인 처치로 시작한다. 증상이 지속되면 내시경 부비동 수술(Endoscopic Sinus Surgery, ESS)을 권하며, 특히 개구비도단위가 막히고 점막 비후가 상악동 높이의 절반을 넘을 때다. 동시 치료를 지지하는 저자가 많지만 치료 계획에 합의는 없다고 적었다.
 
 ## Summary
-This comprehensive narrative review from Aristotle University of Thessaloniki covers the full spectrum of odontogenic maxillary sinusitis (OMS): anatomy, epidemiology, etiology, bacteriology, diagnosis, and treatment. Key epidemiological finding: approximately 30% of unilateral maxillary sinusitis cases have an underlying dental cause (Patel & Ferguson), with some reports reaching 51.8% (Maillet et al.). The most commonly involved teeth are the maxillary second and first molars, whose roots are in closest anatomical proximity to the sinus floor. The Schneiderian membrane serves as the last barrier once alveolar bone thins with age. Treatment mandates eliminating the dental cause (extraction, endodontic therapy, implant removal, OAF repair) combined with ESS for drainage restoration in established disease.
 
-## Key Contributions
-- Summarizes all major OMS etiologies: dentoalveolar surgery > odontogenic infection > dental implants > endodontic material displacement
-- Establishes anatomical proximity hierarchy: 2nd molar > 1st molar > 3rd molar > 2nd premolar > 1st premolar
-- Distinguishes OMS bacteriology from rhinogenic sinusitis: polymicrobial, anaerobic-containing oral flora
-- Documents the diagnostic triad: unilateral symptoms + dental history + CT evidence of periapical/implant pathology
-- Confirms treatment principle: dental surgery alone may be insufficient once sinus mucosal changes are established; combined dental + ESS is preferred
+Narrative review of odontogenic maxillary sinusitis (OMS): anatomy, epidemiology, etiology, bacteriology, diagnosis and treatment. About 30% of unilateral maxillary sinusitis is given as odontogenic in the abstract, while the diagnosis section says more than 70%. In a cited review of 674 patients the cause was iatrogenic in 65.7%, apical periodontal pathology in 25.1% and marginal periodontitis in 8.3%; first molars were most often involved (35.6%).
 
 ## Methodology
 - Narrative (not systematic) review
@@ -48,34 +42,30 @@ This comprehensive narrative review from Aristotle University of Thessaloniki co
 
 ## Results
 
-### Anatomy
-- Maxillary sinus: average volume 15–20 mL; full development at 12–14 years
-- Root proximity to sinus floor (descending order): 2nd molar → 1st molar → 3rd molar → 2nd premolar → 1st premolar
-- Aging → alveolar bone thinning → Schneiderian membrane as sole barrier
-- Pneumatization can cause premolars/canines/3rd molars to protrude into sinus cavity
-
-### Epidemiology
-- ~30% of unilateral maxillary sinusitis: dental etiology (Patel & Ferguson)
-- Up to 51.8% in some studies (Maillet et al.)
-- Pre-1970s estimate: 10–12%; rising with FESS adoption
-
-### Etiology
-- Most common: dentoalveolar surgery → OAF formation / Schneiderian membrane perforation
-- Others: apical periodontitis, periodontal disease, dental implants (displacement/peri-implantitis), endodontic material overfill
+### Epidemiology and etiology
+- Share of unilateral maxillary sinusitis that is odontogenic: close to 30% in the abstract and epidemiology section, more than 70% in the diagnosis section; up to 51.8% in one cited study.
+- 674-patient review: iatrogenic 65.7%, apical periodontal pathology 25.1%, marginal periodontitis 8.3%.
+- Teeth involved: first molar 35.6%, second molar 22%, third molar 17.4%, second premolar 14.4%.
+- Root proximity to the sinus floor, closest first: second molar, first molar, third molar, second premolar, first premolar.
 
 ### Bacteriology
-- Mixed aerobic-anaerobic; oral flora (streptococci, anaerobes, gram-negative rods)
-- Distinct from non-odontogenic sinusitis (typically S. pneumoniae, H. influenzae)
+- Mixed aerobic and anaerobic flora. Main aerobes in chronic OMS: *S. aureus* and *S. pneumoniae*; *H. influenzae* and *M. catarrhalis* were not found (one cited study, 12 patients).
 
 ### Diagnosis
-- Unilateral nasal obstruction, discharge, foul odor; dental history of posterior maxillary treatment
-- CT (or CBCT): unilateral opacification + periapical pathology / displaced material
-- Nasal endoscopy: pus in middle meatus, mucosal edema
+- Unilateral nasal symptoms with a history of posterior maxillary dental treatment; CT or CBCT for the dental source.
+- Anterior rhinoscopy or flexible nasolaryngoscopy can be used.
 
 ### Treatment
-- Dental intervention (cause elimination) + ESS (sinus drainage) — combined approach superior to either alone
-- Antibiotics: adjunctive, not curative
-- Multidisciplinary ENT + dental/oral surgery team mandatory
+- Appropriate antibiotics initially; amoxicillin with clavulanate is preferred. OMS is often refractory to initial antibiotics.
+- Treat the dental source first when it is clear.
+- ESS if symptoms persist after antibiotics and dental treatment, especially with a blocked osteomeatal complex and mucosal thickening above half the sinus height.
+- For implant-related OMS: antibiotics first, ESS if it persists.
+- Many authors support concomitant dental and sinus management; 33% in one cited series resolved with sinus surgery alone.
+
+## Limitations
+
+- Narrative review without quality appraisal.
+- The authors state that there is no consensus on the treatment plan.
 
 ## Related Papers
 - [[oral-medicine/odontogenic-sinusitis/lin-2024-odontogenic-maxillary-sinusitis-expert-consensus]] — expert consensus (2024); more structured classification and multidisciplinary treatment algorithms

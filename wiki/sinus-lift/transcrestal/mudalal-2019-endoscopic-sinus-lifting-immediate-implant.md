@@ -16,14 +16,14 @@ tags: [transcrestal, sinus-lift, endoscope, prf, pess, immediate-implant, low-rb
 ## Three-line Summary
 Case report (40-year-old female, tooth #16, residual bone height [RBH] 3.53 mm) introducing the PESS protocol (PRF + Endoscope + Simultaneous implant placement + Sinus floor elevation) for transcrestal sinus lifting in severely atrophic posterior maxilla.
 
-A 4.8×12 mm Straumann implant was placed at 30 N·cm simultaneous with 12 mm of transcrestal sinus elevation using PRF alone; ISQ rose from 67.4 at 3 months to 71.0 at 6 months, and the zirconia crown was delivered at 3 months — compressing the conventional 12-month workflow to 3 months.
+A 4.8×12 mm Straumann implant was placed at 30 N·cm simultaneous with transcrestal sinus elevation to a total height of 12 mm using PRF alone; ISQ rose from 67.4 at 3 months to 71.0 at 6 months, and the zirconia crown was delivered at 3 months — compressing the conventional 12-month workflow to 3 months.
 
 Feasibility of RBH < 4 mm TSFE with immediate implant is demonstrated, but n=1 evidence cannot support generalization of this combined protocol.
 
 ## 세줄요약
 증례보고 (40세 여성, #16, 잔존골높이(Residual Bone Height, RBH) 3.53 mm) — PRF + 내시경 + 즉시식립 + 상악동거상술(PESS) 복합 프로토콜 최초 보고.
 
-4.8×12 mm Straumann 임플란트 30 N·cm로 동시 식립, PRF 단독으로 12 mm 거상; 임플란트 안정성 지수(Implant Stability Quotient, ISQ) 3개월 67.4 → 6개월 71.0, 지르코니아 보철 3개월 완료 — 기존 12개월 워크플로우를 3개월로 단축.
+4.8×12 mm Straumann 임플란트 30 N·cm로 동시 식립, PRF 단독으로 총 높이 12 mm까지 거상; 임플란트 안정성 지수(Implant Stability Quotient, ISQ) 3개월 67.4 → 6개월 71.0, 지르코니아 보철 3개월 완료 — 기존 12개월 워크플로우를 3개월로 단축.
 
 RBH < 4 mm에서 즉시 경치조골 거상 실현 가능성을 제시하나, n=1 증거로 일반화 불가.
 
@@ -48,7 +48,7 @@ This case report describes the first use of a combined PESS (PRF + Endoscope + S
 - Uneventful healing; CBCT at 2 mo showed good osseointegration.
 - ISQ 67.4 at 3 mo; 71.0 at 6 mo.
 - Zirconia-ceramic crown delivered at 3 mo.
-- 6-mo follow-up: stable bone height, no peri-implant pathology.
+- 6-mo follow-up: stable bone height, ISQ 71.0.
 
 ## Related Papers
 - [[immediate-implant/ayubianmarkazi-2018-immediate-implant-sinus-elevation-crestal]] — retrospective case series of similar combined protocol.

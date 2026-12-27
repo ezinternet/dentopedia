@@ -15,40 +15,41 @@ tags: [implant-drill, surface-roughness, micromorphology, tribology, heat-genera
 
 ## Three-line Summary
 
-In vitro study (BioMed Res Int 2018, Ø 2.0 mm implant drills from 5 manufacturers) using confocal white-light laser interferometry and multivariate discriminant analysis to characterize microstructural surface roughness at multiple cut-off filter lengths.
+In vitro study of implant drills from five named manufacturers (Straumann, Nobel Biocare, Xive, Global D, Sweden & Martina; diameters 2.0–2.5 mm) measuring surface roughness with confocal microscopy and white-light interferometry at two cut-off lengths (0.08 and 0.25 mm).
 
-All five manufacturers were statistically separable on microstructural roughness parameters at every cut-off length tested, and no two manufacturers shared an identical surface signature; these differences are large enough to plausibly drive different heat generation and wear behavior in clinical use.
+Discriminant analysis separated the manufacturers on roughness parameters along the drill axis, although the authors note the separation between all groups is not very strong. Individual parameters differed for some manufacturer pairs only, no differences were found in the transversal direction, and Global D had the highest data dispersion.
 
-Drill quality cannot be inferred from macroscopic geometry alone — manufacturer-specific micromorphology is a measurable, statistically separable variable that maps to clinical tribology; changing drill manufacturer should be assumed to alter heat generation patterns.
+Heat generation, wear and durability were not measured. The link from roughness to clinical performance is the authors' suggestion, and drill diameter differed between manufacturers.
 
 ## 세줄요약
 
-인비트로 (In Vitro, BioMed Res Int 2018, n=5 제조사 Ø 2.0 mm 임플란트 drill): 공초점 백색광 레이저 간섭계로 다중 컷오프 필터 길이에서 미세표면 거칠기 파라미터 측정 + 다변량 판별분석.
+실명이 공개된 5개 제조사(Straumann, Nobel Biocare, Xive, Global D, Sweden & Martina, 직경 2.0–2.5 mm) 임플란트 드릴의 표면 거칠기를 공초점 현미경·백색광 간섭계로 두 컷오프(0.08, 0.25 mm)에서 측정한 체외 연구.
 
-5개 제조사 모두 모든 컷오프 길이에서 미세표면 거칠기 파라미터로 통계적으로 구별 가능; 동일한 표면 프로파일 보유 제조사 없음 — 이 차이가 임상 발열·마모 거동 차이를 일으킬 가능성 충분.
+판별분석에서 드릴 축 방향 거칠기로 제조사가 구분됐지만, 저자는 전체 군의 분리가 아주 강하지는 않다고 적음. 개별 지표는 일부 제조사 쌍에서만 차이가 났고 횡방향에서는 차이가 없었으며, Global D의 산포가 가장 컸다.
 
-거시적 형태만으로 drill 품질 추론 불가 — 제조사별 미세형태가 임상 트라이볼로지의 측정 가능하고 통계적으로 분리 가능한 변수; 제조사 변경 시 발열 패턴이 달라질 수 있다고 가정해야 함.
+발열·마모·내구성은 측정하지 않았다. 거칠기가 임상 성능으로 이어진다는 것은 저자의 제안이며, 제조사마다 드릴 직경도 달랐다.
 
 ## Summary
-Implant drills (Ø 2.0 mm) from five manufacturers were characterized using confocal white-light laser interferometry. Multivariate discriminant analysis showed that microstructural surface roughness parameters significantly distinguish manufacturers at every cut-off length tested. The authors argue these differences predict different clinical durability and performance — particularly heat generation and wear onset — independently of macrostructural design (cutting lips, flute, helix angle).
 
-## Key Contributions
-Demonstrates that drill quality cannot be inferred from macroscopic geometry alone; manufacturer-specific micromorphology is a measurable, statistically separable variable that maps to clinical tribology.
+In vitro study of implant drills from five named manufacturers (Straumann, Nobel Biocare, Xive, Global D, Sweden & Martina; diameters 2.0–2.5 mm) measuring surface roughness with confocal microscopy and white-light interferometry at two cut-off lengths (0.08 and 0.25 mm). Discriminant analysis separated the manufacturers on roughness parameters along the drill axis, although the authors note the separation between all groups is not very strong. Individual parameters differed for some manufacturer pairs only, no differences were found in the transversal direction, and Global D had the highest data dispersion.
 
 ## Methodology
-- Five manufacturers, Ø 2.0 mm implant drills.
-- Confocal microscope + white-light laser interferometry.
-- Roughness parameters extracted at multiple cut-off filter lengths.
-- Multivariate discriminant analysis identifies parameters separating manufacturers per cut-off.
+
+- Pilot drills of approximately 2.0 mm from five manufacturers: A Straumann 2.2 mm, B Nobel Biocare 2.0 mm, C Xive 2.0 mm, D Global D 2.5 mm, E Sweden & Martina 2.5 mm.
+- Confocal microscope and white-light laser interferometry; cut-off lengths 0.08 and 0.25 mm.
+- Multivariate discriminant analysis of roughness parameters.
 
 ## Results
-- All five manufacturers statistically separable on microstructural parameters at each cut-off.
-- Surface differences large enough to plausibly drive different heat/wear behavior in clinical use.
-- No two manufacturers share an identical surface signature.
 
-## Clinical Implications
-- 같은 직경·디자인 drill이라도 제조사 간 미세거칠기 차이가 발열·마모에 직결될 수 있음 — 제조사 변경 시 발열 패턴이 달라질 수 있다고 가정해야 함.
-- 본 연구는 표면 특성만 측정 — 실제 drilling 발열은 [[implants/osteotomy-thermal/bernabeu-mira-2020-bone-heating-drilling-implant]], [[implants/osteotomy-thermal/sorgato-2025-drill-bit-wear-temperature]] 등에서 검증.
+- Along the drill axis, discriminant analysis separated the manufacturers at both cut-offs; the authors state that the separation between all groups is not very strong (0.08 mm).
+- Individual parameters differed significantly for some manufacturer pairs only.
+- No significant differences in the transversal direction.
+- Global D (D) was the worst case with the highest data dispersion (Rq 8.61 vs 0.10 for Straumann).
+
+## Limitations
+
+- Only surface roughness was measured; no heat, wear or durability testing.
+- Drill diameter and design were not matched between manufacturers.
 
 ## Related Papers
 - [[implants/osteotomy-thermal/chakraborty-2024-implant-drill-materials-heat-osteotomy]] — SR concluding drill wear predicts heat more reliably than material

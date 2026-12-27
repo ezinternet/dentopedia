@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Triple-blinded RCT (n=26 women, same cohort as the temporalis-focused companion paper) showing BoNT-A
+Triple-blind RCT in 26 women with masseter hypertrophy (Merz II–V). All received 75 U abobotulinumtoxinA per masseter at baseline; at 3 months they were randomized to saline (G1, 10 completers) or a second dose (G2, 12 completers) and followed to 6 months.
 
-is effective for masseter hypertrophy but **repeated injections cause persistent decreases in masseter
+At 6 months the left masseter was thinner in G2 (p < 0.02) with no group difference on the right, and EMG was lower in G2 on both sides (p < 0.005 right, p < 0.044 left). Masticatory performance was worse than baseline at every follow-up in both groups (p < 0.03), with no difference between groups.
 
-thickness, EMG activity, and masticatory performance** — i.e. clinically relevant functional adverse effects.
+Prominence at rest improved in both groups; prominence on contraction improved only in G2. G2 was better at 1 month only, before the second injection was given, so that difference cannot be credited to it. The dose was the same regardless of severity, and rest-position ultrasound data were partly lost.
 
 ## 세줄요약
 
-Triple-blinded 무작위 대조 시험 (RCT) (n=26 women, same 코호트 (Cohort) as the temporalis-focused companion paper) showing BoNT-A
+교근비대(Merz II–V) 여성 26명 삼중눈가림 RCT. 전원 교근당 아보보툴리눔톡신A 75 U를 맞고, 3개월에 식염수(G1, 완료 10명) 또는 2차 주사(G2, 완료 12명)로 무작위배정해 6개월까지 추적.
 
-is effective for masseter hypertrophy but **repeated injections cause persistent decreases in masseter
+6개월에 좌측 교근은 G2가 더 얇았고(p < 0.02) 우측은 군간 차이가 없었다. 근전도는 양측 모두 G2가 낮았다(우 p < 0.005, 좌 p < 0.044). 저작 효율은 두 군 모두 매 시점 기저치보다 나빴고(p < 0.03) 군간 차이는 없었다.
 
-thickness, EMG activity, and masticatory performance** — i.e. 임상적 (Clinical)ly relevant functional adverse effects.
+안정 시 돌출은 두 군 모두 개선됐고, 수축 시 돌출은 G2만 개선됐다. G2가 더 나았던 시점은 1개월뿐인데 이는 2차 주사 전이라 재주사 효과로 볼 수 없다. 중증도와 무관하게 같은 용량을 썼고 안정 시 초음파 자료 일부가 유실됐다.
 
 ## 1. Document Information
 - Study type: Randomized, triple-blinded, placebo-controlled clinical trial (primary masseter-outcome analysis)
@@ -33,13 +33,6 @@ thickness, EMG activity, and masticatory performance** — i.e. 임상적 (Clini
 - Registry: Brazilian Registry of Clinical Trials RBR-7tdjcn5 (24/01/2024)
 - Reporting: CONSORT, Helsinki Declaration
 - Primary outcome: Masseter muscle thickness on ultrasound
-
-## 2. Key Contributions
-1. Confirms BoNT-A effectiveness for MH on subjective Merz scale, but **with measurable functional cost**.
-2. Distinguishes single vs multiple-injection effects on the masseter itself (single = transient ↓; multiple = persistent ↓).
-3. Quantifies **masticatory performance decline** (color-mixing method, ViewGum) — present in both groups across all follow-ups.
-4. Provides the masseter-side dataset that pairs with the temporalis-side companion paper (de Souza Nobre et al. 2024, *Aesthetic Plast Surg*).
-5. Frames the central clinical question: *"Is it worthwhile to affect such an important muscle as the masseter muscle solely for aesthetic purposes?"*
 
 ## 3. Methodology and Architecture
 - Population, intervention, randomization, blinding, statistics: identical to the companion paper (de Souza Nobre 2024, Aesth Plast Surg) — same 26 patients, same protocol. See that source for full design details.
@@ -86,12 +79,11 @@ thickness, EMG activity, and masticatory performance** — i.e. 임상적 (Clini
 - Inter-group: G2 superior to G1 only at 1 mo in both rest (p<0.020) and contracted (p<0.036).
 
 ## 5. Limitations and Future Work
-- Only women included; cultural/aesthetic framing biases generalization.
-- Single brand (Dysport / abobotulinumtoxinA); requires bridging to onabotulinumtoxinA equivalents.
-- 6-month observation window cannot capture long-term outcomes such as bony changes, fatty infiltration, or recovery after stopping.
-- Masticatory performance test (color-mixing) reflects mixing efficiency but not bite force; complementary bite-force / occlusal force studies still needed.
-- No assessment of patient satisfaction, psychological impact, or quality of life.
-- Possible Hawthorne effect since the trial setting is overtly aesthetic.
+
+- Same dose regardless of severity of hypertrophy.
+- Part of the rest-position ultrasound data was lost and not reported.
+- Women only; 22 completers; 6-month follow-up (3 months after the second injection).
+- No TMD or bruxism group was studied.
 
 ## 6. Related Work
 - Companion paper, same cohort: de Souza Nobre et al. *Aesthetic Plast Surg* 2024;48:3979-3987 (DOI 10.1007/s00266-024-04064-4) — temporalis outcomes (thickness, EMG, pain).

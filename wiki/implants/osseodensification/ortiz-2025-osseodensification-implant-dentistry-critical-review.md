@@ -1,6 +1,6 @@
 ---
 title: "Densifying the Future: A Critical Review of Osseodensification and Implant Dentistry"
-authors: Ricardo Ortiz, Pedro Maurício, Pedro S. Mascarenhas
+authors: Rafael Ortiz, Paulo Maurício, Paulo Sobral Mascarenhas
 year: 2025
 date: 2025-10-09
 doi: 10.3390/dj13100461
@@ -15,32 +15,40 @@ tags: [osseodensification, Densah, primary-stability, D3-bone, sinus-lift, criti
 
 ## Three-line Summary
 
-Critical narrative review (Dent J 2025) evaluating the evidence base for osseodensification (OD) across multiple clinical outcomes in implant dentistry.
+Critical review (Dentistry Journal 2025) of osseodensification (OD) in implant dentistry, graded by Oxford evidence levels without a formal risk-of-bias assessment.
 
-Primary stability (insertion torque) is consistently higher with OD vs conventional drilling; ISQ advantage is present in some studies but inconsistent; benefits are most pronounced in D3/D4 soft bone and transcrestal sinus floor elevation; long-term RCTs and standardized protocols are absent.
+OD raised mean insertion torque by around 45% (range 32–59%) and initial ISQ by 3–10 units compared with conventional drilling. Animal studies showed 12–28% higher BIC at 4–12 weeks. One paired study in the tables (Stacchi) had slightly lower ISQ with OD (70 vs 72).
 
-OD has a defensible role in soft bone and transcrestal sinus augmentation, but the absence of long-term RCT data and inconsistent ISQ findings prevent recommending OD as a universal drilling replacement.
+Short follow-up and varied surgical parameters limit conclusions; the authors ask for long-term RCTs with standardized protocols before universal recommendations. Reported risks include cortical overcompression or necrosis in Type I bone, buccal plate fracture (3–5%) and sinus perforation (0–2%).
 
 ## 세줄요약
 
-비판적 서술 고찰 (Dent J 2025) — 임플란트 치과에서 골밀도화 (Osseodensification, OD) 기법의 근거 평가.
+임플란트 치의학에서 골밀도화(Osseodensification, OD)를 다룬 비판적 고찰(Dentistry Journal 2025). 옥스퍼드 근거수준을 썼고 정식 비뚤림 평가는 하지 않았다.
 
-1차 안정성 (삽입 토크) 향상은 일관되게 확인; 임플란트 안정성 지수 (ISQ) 이점은 일부 연구에서만 확인, 가변적; D3/D4 연질 골 및 경치조골 상악동 거상 (Crestal Sinus Floor Elevation, CSFE)에서 효과 가장 뚜렷; 장기 무작위대조시험 (RCT) 및 표준화 프로토콜 부재.
+OD는 일반 드릴링보다 평균 삽입토크를 약 45%(범위 32–59%), 초기 ISQ를 3–10 높였다. 동물 연구에서 4–12주 BIC가 12–28% 높았다. 표에 실린 짝비교 연구 1편(Stacchi)은 OD의 ISQ가 약간 낮았다(70 대 72).
 
-OD는 연질 골·경치조골 거상에서 방어 가능한 근거 있음; 그러나 장기 RCT 부재·ISQ 불일치로 범용 드릴링 대체로 권고 불가.
+추적이 짧고 술식 조건이 제각각이라 결론이 제한되며, 저자는 보편적 권고 전에 표준화된 장기 RCT가 필요하다고 한다. 보고된 위험은 Type I 골의 피질골 과압박·괴사, 협측판 골절(3–5%), 상악동막 천공(0–2%).
 
 ## Summary
-Critical narrative review evaluating the evidence base for osseodensification (OD) in implant dentistry. Consistently confirms higher primary implant stability with OD vs conventional drilling. ISQ advantage is present in some studies but inconsistent across reports. OD benefits are most pronounced in D3/D4 (soft) bone quality and transcrestal sinus augmentation. Major limitation: absence of long-term RCTs and standardised protocols.
 
-## Evidence Summary
-| Outcome | OD finding | Evidence quality |
-|---------|-----------|-----------------|
-| Primary stability (IT) | Consistently higher | Moderate |
-| ISQ | Higher in some studies; inconsistent | Low–moderate |
-| BIC (human) | Insufficient data | Very low |
-| D3/D4 benefit | Most pronounced | Moderate |
-| CSFE benefit | Consistent improvement | Moderate |
-| Long-term survival | No long-term RCT data | Very low |
+Critical review (Dentistry Journal 2025) of osseodensification (OD) in implant dentistry, graded by Oxford evidence levels without a formal risk-of-bias assessment. OD raised mean insertion torque by around 45% (range 32–59%) and initial ISQ by 3–10 units compared with conventional drilling. Animal studies showed 12–28% higher BIC at 4–12 weeks. One paired study in the tables (Stacchi) had slightly lower ISQ with OD (70 vs 72).
+
+## Results
+
+| Outcome | Finding with OD |
+|---|---|
+| Insertion torque | About 45% higher (range 32–59%) |
+| Initial ISQ | 3–10 units higher; one paired study slightly lower (70 vs 72) |
+| BIC (animal) | 12–28% higher at 4–12 weeks |
+| Complications | Overcompression or cortical necrosis in Type I bone; buccal plate fracture 3–5%; sinus perforation 0–2% |
+
+- Early failures were reported in extremely low-density Type IV bone.
+- Residual height below 4 mm still needs grafting and/or lateral elevation.
+
+## Limitations
+
+- No formal risk-of-bias assessment.
+- Mostly short-term data with heterogeneous surgical parameters.
 
 ## Related Papers
 - [[implants/osseodensification/huwais-2017-novel-osseous-densification-osteotomy-primary-stability]] — foundational OD in-vitro study
