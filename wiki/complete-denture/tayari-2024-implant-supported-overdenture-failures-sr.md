@@ -15,30 +15,28 @@ tags: [implant-overdenture, risk-factors, failure-rate, attachment-systems, load
 
 ## Three-line Summary
 
-PRISMA systematic review of 20 studies (PubMed/Cochrane/LILACS, 2018–2023; 13 RCTs, 1 prospective CT, 5 observational) identifying risk factors for implant-supported overdenture (IOD) failures across implant and prosthetic failure categories.
+PRISMA systematic review of 20 studies published 2018–2023 (13 RCTs, 1 prospective clinical trial, 6 observational) on factors related to implant and prosthetic failure of implant-supported overdentures (IOD).
 
-Key risk factors: maxillary arch (higher implant failure ~5% vs mandibular ~3.3%), fewer than 2 mandibular / 4 maxillary implants, immediate loading (all failures in one trial within 12 weeks), poor systemic health (diabetes/smoking/bisphosphonates), and missing metal-framework reinforcement (one study reported 60–70% prosthetic failure for maxillary prostheses with partial palatal coverage and no framework).
+Implant failure averaged about 5% in the maxilla and 3.3% in the mandible, and 0–8.9% with a single mandibular implant. Maxillary prosthetic failure was 60–70% with partial palatal coverage and no metal framework, 37.9% with total coverage but no framework, and 8.33% with both. In one trial of a single mandibular implant, all failures under immediate loading occurred within 12 weeks, while other included studies found no loading effect.
 
-The most reasonable maxillary results were reported with four implants, a bar, total palatal coverage and metal reinforcement; a two-implant mandibular design as standard and avoiding immediate loading in compromised hosts are our reading [inference].
+The authors relate failure to general condition, arch, implant number and loading protocol, and stress operator skill and regular follow-up. No factor was pooled, and several attachment figures differ between the paper's text and its Table 3.
 
 ## 세줄요약
 
-PRISMA 체계적 고찰 (20편, 2018–2023) — 임플란트 피개의치(IOD)의 임플란트 실패와 보철 실패 위험인자를 환자·악궁·임플란트 수·부하 프로토콜·어태치먼트·의치 설계 등 다영역으로 분류.
+임플란트 지지 피개의치(IOD)의 임플란트·보철 실패와 관련된 요인을 모은 PRISMA 체계적 문헌고찰. 2018–2023년 20편(RCT 13, 전향 임상시험 1, 관찰연구 6).
 
-주요 위험인자: 상악 악궁(실패율 ~5% vs 하악 ~3.3%), 임플란트 수 부족(하악<2개/상악<4개), 즉시 부하(1 연구에서 모든 실패가 12주 내 발생), 불량 전신 상태(당뇨·흡연·비스포스포네이트), 금속 보강 없는 설계(상악 부분 구개피개·무보강 의치에서 보철 실패 60–70%, 연구 1편).
+임플란트 실패는 상악 평균 약 5%, 하악 3.3%, 하악 단일 임플란트 0–8.9%. 상악 보철 실패는 부분 구개피개에 금속 프레임이 없을 때 60–70%, 전체 피개에 프레임이 없을 때 37.9%, 둘 다 갖추면 8.33%. 하악 단일 임플란트 시험 하나에서는 즉시부하 실패가 모두 12주 안에 생겼지만, 포함된 다른 연구에서는 부하 방식의 영향이 없었다.
 
-상악에서는 임플란트 4개+바+전부 구개피개+금속 보강 조합이 가장 무난한 결과; 하악 2임플란트를 표준으로 보고 전신 불량 환자의 즉시 부하를 피하는 것은 해석 [추론].
+저자는 실패를 전신 상태, 악궁, 임플란트 수, 부하 방식과 연결하고 술자의 숙련과 정기 관리를 강조한다. 요인별로 합산한 분석은 없고, 어태치먼트별 수치 일부는 본문과 표 3이 서로 다르다.
 
 ## Summary
-This PRISMA-compliant systematic review (Journal of Indian Prosthodontic Society, 2024) by Tayari et al. from the University of Monastir synthesizes evidence on variables associated with failure of implant-supported overdentures (IODs). Searching MEDLINE/PubMed, Cochrane, and LILACS for studies published between 2018 and 2023, the authors retained 20 articles — 13 RCTs, 1 prospective clinical trial, 3 prospective cohorts, 2 retrospective studies, and 1 cross-sectional study. Risk of bias was assessed using the Cochrane Collaboration tool.
 
-The review distinguishes implant failure (osseointegration defect, implant loss/fracture, advanced peri-implantitis) from prosthetic failure (attachment/screw fracture/loss, attachment overload due to axial discrepancy, unexplained prosthetic tooth or base fracture, patient dissatisfaction).
+PRISMA systematic review of 20 studies published 2018–2023 (13 RCTs, 1 prospective clinical trial, 6 observational) on factors related to implant and prosthetic failure of implant-supported overdentures (IOD). Implant failure averaged about 5% in the maxilla and 3.3% in the mandible, and 0–8.9% with a single mandibular implant. Maxillary prosthetic failure was 60–70% with partial palatal coverage and no metal framework, 37.9% with total coverage but no framework, and 8.33% with both. In one trial of a single mandibular implant, all failures under immediate loading occurred within 12 weeks, while other included studies found no loading effect.
 
 ## Key Contributions
-- Provides a multi-domain risk factor map for IOD failure covering patient factors, arch anatomy, implant number, loading protocol, attachment type, and prosthetic design.
-- Reaffirms the McGill/York consensus on mandibular 2-implant OD (cited as background) while collecting conditions under which implant overdentures fail.
-- Highlights the inverse relationship between implant failure and prosthetic base failure in maxillary IODs: fewer implants → higher implant failure but lower prosthetic failure; more implants → lower implant failure but more prosthetic maintenance.
-- Identifies metal framework reinforcement and total palatal coverage as key protective design features for maxillary IODs.
+
+- Maps patient, arch, implant number, loading, attachment and prosthetic design factors for implant and prosthetic failure separately.
+- Reports a trade-off in the maxilla: prosthetic base failure was inversely proportional to implant failure, and rose with partial palatal coverage and no metal reinforcement.
 
 ## Methodology
 - **Databases**: MEDLINE (PubMed), Cochrane Central, LILACS + manual search
@@ -51,68 +49,43 @@ The review distinguishes implant failure (osseointegration defect, implant loss/
 
 ## Results
 
-### Implant Failure Rates by Arch and Implant Number
-| Scenario | Implant Failure Rate |
+### Implant failure
+| Scenario | Rate |
 |---|---|
-| Single mandibular implant | 0%–8.9% |
-| Two mandibular implants | 0%–2.5% |
-| Maxillary 4-implant OD (best case) | ~5% average |
-| Maxillary 4-implant + locator (worst cases) | 13.8%–27.5% |
-| Maxillary 4-implant + GBR (Kappel, no bone graft) | 18.9% |
+| Maxilla, average | about 5% |
+| Mandible, average | 3.3% |
+| Single mandibular implant | 0–8.9% |
+| Two mandibular implants | 0–2.5% |
+| Maxilla, four implants with locators (highest) | 13.8%–27.5% |
+| Maxilla, minimally invasive augmentation without bone graft (Kappel) | 18.9% |
 
-- Average maxillary implant failure rate ~5% vs mandibular ~3.3%
-- Single midline mandibular implant: acceptable performance with locator attachment; all studies reported 0% implant failure at 10-year follow-up when well-selected
+- Only one single-implant study had ten-year follow-up, with no implant failure. Kern (5 years) had 11.1% with immediate and 1.9% with delayed loading.
+- Beyond four maxillary implants, the discussion reports no significant difference in implant or prosthetic failure.
+- GBR before placement: 4.7%, 1.7% and 0% in three studies.
 
-### Prosthetic Failure Rates
-- Single-implant mandibular OD (ball attachment): prosthetic failure 36.3%–72%, mainly base fractures
-- Two-implant mandibular OD with bar: prosthetic failure ~12.7%
-- Maxillary 4-implant + bar + total palatal coverage + metal framework: only 8.33% prosthetic failure
-- Maxillary 4-implant + partial palatal coverage without metal reinforcement: 60%–70% prosthetic failure
-- 6-implant maxillary OD: higher prosthetic maintenance burden but lower implant failure
+### Prosthetic failure
+| Scenario | Rate |
+|---|---|
+| Maxilla, partial palatal coverage, no metal framework | 60–70% |
+| Maxilla, total coverage, no framework | 37.9% |
+| Maxilla, total coverage with framework (Kappel, locators) | 8.33% |
+| Two mandibular implants (ELsyad 2022, Table 3) | bar 48.1%, telescopic 47.4%, locator 12.7% |
+| Single mandibular implant, locator type | 40% |
+| Single mandibular implant, ball | up to 72% |
 
-### Key Risk Factors Identified
+- Six maxillary implants needed more prosthetic maintenance (Slot).
 
-**1. Edentulous arch (악궁 유형)**
-- Maxillary bone has lower density (Type III/IV) → higher implant failure risk
-- Mandibular midline offers denser cortical bone with more predictable osseointegration
+### Loading and patient factors
+- Immediate loading: Kern's failures all occurred within the first 12 weeks. A single implant with a locator had no failure under either protocol, and Slot's six-implant immediate loading group had 0%.
+- Conditions identified in the included studies were diabetes, hypertension, cardiovascular disease, smoking and alcohol. The effect of each was not analysed.
 
-**2. Number of implants (임플란트 수)**
-- Minimum 2 implants for mandibular IOD; ≥4 for maxillary IOD
-- More implants reduce per-implant load but may increase total prosthetic maintenance events
+### Peri-implant tissue
+- Ten years, six maxillary implants: mucositis 52.9–65%, peri-implantitis 20% and 23.5%. A four-implant group had peri-implantitis 38.5%.
 
-**3. Loading protocol (부하 프로토콜)**
-- Immediate loading increases failure risk: all failures in Kern's trial occurred within first 12 weeks
-- Immediate incorporation of attachments into resin bases when tissues are swollen → thin resin → higher fracture risk
-- Recommended: delayed loading in compromised hosts; if immediate loading, use metal reinforcement and thermopolymerizable resin
+## Limitations
 
-**4. Patient systemic health (환자 전신 상태)**
-- Diabetes, smoking, bisphosphonates, head/neck irradiation — all elevate implant failure risk
-- Compromised hosts warrant conventional loading and closer recall intervals
-
-**5. Attachment type (부착 시스템 종류)**
-- Ball attachment (single implant): highest prosthetic failure rate (40% with single maxillary implant)
-- Bar attachment: better load distribution; lower peri-implantitis rate vs locator in maxilla (Slot et al.)
-- Locator: higher peri-implantitis incidence reported; convenient but more maintenance
-- Telescopic crown locator: lowest plaque index and gingival index in one RCT (ElSyad 2018)
-
-**6. Prosthetic design (의치 설계)**
-- Metal framework reinforcement: consensus across authors as essential for fracture prevention
-- Total palatal coverage vs partial: partial coverage increases stress on implants without bar splinting
-- Maxillary prosthesis without metal framework: markedly higher fracture rates (confirmed by Osman SR)
-
-**7. Antagonist arch**
-- Natural dentition antagonist increases failure risk for maxillary IODs (Bouhy 2020)
-- No significant risk for mandibular IODs from natural dentition antagonists (Ohkubo/Baek SR)
-
-**8. Bone grafting and GBR**
-- GBR prior to implant placement reduced implant failure: rates of 4.7%, 1.7%, and 0% in three studies
-- Minimally invasive augmentation (osteotome/internal sinus lift) without bone graft: failure rate 18.9%
-
-### Peri-implant Tissue Complications
-- Peri-implant mucositis and peri-implantitis were reported across all study types
-- Bar attachment groups showed lower peri-implantitis incidence than locator groups
-- Long-term (10 years) maxillary IOD on 6 implants: peri-implant mucositis 52.9%–65%, peri-implantitis 20%–38.5%
-- Probing depths >5 mm and bone loss >3 mm recorded in some implants even when prostheses survived
+- No pooling; failure definitions, designs and follow-up varied.
+- Text and tables disagree. The text assigns 12.7% to a two-implant bar, while Table 3 gives that figure to the locator group and 48.1% to the bar group. The discussion favours four implants with a bar, citing a study whose bar group had 37.5% prosthetic failure in Table 3.
 
 ## Related Papers
 - [[complete-denture/prasad-2024-attachment-systems-mandibular-implant]] — SR+MA on attachment system performance for mandibular IOD; complementary to this failure-risk synthesis

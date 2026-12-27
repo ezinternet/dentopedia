@@ -1,7 +1,7 @@
 ---
 title: "C-shaped canal의 절단면 분석을 통한 근관형태의 변화와 근관과 치아외벽간의 최소거리 분석에 관한 연구"
 authors: Song, Byung-Chul; Cho, Yong-Bum
-year: 2008
+year: 2007
 doi: ""
 date: 2008-01-01
 source: song-2008-cross-sectional-morphology-and-minimum-canal.md
@@ -16,143 +16,40 @@ tags: [C-shaped-canal, root-canal-anatomy, cross-sectional-analysis, mandibular-
 
 ## Three-line Summary
 
-Cross-sectional anatomical study of C-shaped canals in mandibular molars: in Asian populations prevalence reaches 30–50%, with the canal configuration changing continuously from coronal (true C-shape) to middle and apical thirds, where separate or partially connected patterns may emerge.
+Cross-sectional study of 30 extracted mandibular molars pre-selected for C-shaped canals (J Kor Acad Cons Dent 2007), measuring canal configuration and wall thickness at the subpulpal, middle, apical 3 mm and apical 1 mm levels.
 
-At the buccal concavity and the central C groove the canal wall approaches the external root surface with critically thin dentin (minimum ~0.26 mm at the lingual aspect), creating high strip-perforation risk that standard lateral-compaction instrumentation cannot safely accommodate.
+The C-shape was continuous (C I) in 22 of 30 teeth at the orifice but in only 8 of 30 at 1 mm from the apex. The lingual wall was thinner than the buccal wall at every level, without a statistically significant difference; mean thickness at the apical 1 mm level was 0.529 mm lingual and 0.84 mm buccal, with a minimum of 0.133 mm in the table.
 
-Clinical implication: treatment must use conservative, anatomy-adapted shaping (accept undersized files in danger zones, continuous-wave obturation preferred over lateral condensation) and pre-treatment CBCT or multiple-angle radiographs to map the danger zones before instrumentation.
+The authors advise against files larger than #25 in the isthmus and caution with Gates-Glidden burs, because of the risk of strip perforation.
 
 ## 세줄요약
 
-하악 대구치 C-shaped 근관 해부 횡단면 연구: 아시아인 유병률 30–50%; 근관 형태가 치관부(진성 C형)→중간·근단부로 갈수록 연속적으로 변함(분리형·부분 연결형).
+C형 근관을 가진 하악 대구치 발거치 30개를 미리 골라 치수저 바로 아래(subpulpal)·중간·치근단 3 mm·치근단 1 mm 단면에서 근관 형태와 벽 두께를 잰 단면 연구(대한치과보존학회지 2007).
 
-협측 오목부와 중심 C 홈에서 근관벽이 외벽에 매우 근접(설측 최소 약 0.26 mm) → 스트립 천공 고위험; 일반 측방 가압 기구조작 불가.
+근관구에서는 연속된 C형(C I)이 30개 중 22개였지만 치근단 1 mm에서는 8개뿐이었다. 설측 벽이 모든 높이에서 협측보다 얇았으나 통계적 유의차는 없었다. 치근단 1 mm의 평균 두께는 설측 0.529 mm, 협측 0.84 mm이고 표의 최솟값은 0.133 mm.
 
-임상 의미: 위험 구역에서는 소사이즈 파일 수용·연속파 충전 선호; 기구조작 전 CBCT 또는 다각도 방사선으로 위험 구역 사전 파악 필수.
+저자는 스트립 천공 위험 때문에 협부(isthmus)에서 #25보다 큰 파일을 쓰지 말고 Gates-Glidden 버도 주의하라고 권한다.
 
-# C-Shaped Canal Anatomy: Morphology and Safety Margins
+## Results
 
-**Source**: [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]]  
-**Year**: 2008 | **Study Type**: Anatomical morphological analysis | **Tooth Type**: Mandibular molars
+| Level | Mean buccal wall (mm) | Mean lingual wall (mm) |
+|---|---|---|
+| Subpulpal | 2.260 | 2.034 |
+| Middle | 1.74 | 1.422 |
+| Apical 3 mm | 1.17 | 0.739 |
+| Apical 1 mm | 0.84 | 0.529 |
 
-## Clinical Significance
+- Buccal and lingual walls did not differ significantly.
+- Canal type at the orifice: C I 22, C II 6, C III 2. At the apical 1 mm: C I 8, C II 12, C III 9, C IV 1.
+- Minimum lingual thickness: 0.133 mm in Table 5; the text cites a section of 0.267 mm.
+- Prevalence figures in the paper are cited background: Japanese and Chinese 31.5%, Caucasian 2.7–8%, Lebanese 19.14%.
+- Recommendations: no file larger than #25 in the isthmus, caution with Gates-Glidden burs, anti-curvature filing, and thermoplasticized gutta-percha with vertical compaction or ultrasonic placement.
 
-### C-Shaped Canal System
-**C-shaped canals represent significant anatomical variation** in mandibular molars, requiring modified treatment approach compared to conventional separate mesiobuccal and mesiolingual canals.
+## Limitations
 
-**Prevalence**: Variable by population; mandibular molars in Asian populations show 30-50% prevalence (higher than Western populations).
+- 30 pre-selected extracted teeth, two-dimensional sections.
+- The authors note that radiographs cannot diagnose the C-shape reliably.
 
-## Anatomical Classification and Characteristics
+## Related Papers
 
-### Cross-Sectional Morphology Variation
-C-shaped canal system shows continuous variation from coronal to apical:
-
-- **Coronal third**: Often appears as merged mesial canal (true C-shape)
-- **Middle third**: May narrow or show canal configuration changes
-- **Apical third**: May revert toward separate mesiobuccal/mesiolingual pattern or remain connected
-
-### Critical Clinical Finding: Minimum Distance to Root Wall
-**The canal wall lies very close to the external root surface** in specific regions, particularly:
-- **Buccal aspect**: Minimum dentin thickness critical
-- **Central groove area**: Least thickness often at C's concavity
-- **Specific cross-sectional levels**: Risk zones identified
-
-**Implication**: Over-instrumentation can perforate outer root surface without warning.
-
-## Clinical Instrumentation Challenges
-
-### Risk Zones Identified
-1. **Buccal concavity**: Thinnest dentin, highest perforation risk
-2. **Central C area**: Narrow dentin thickness
-3. **Specific coronal levels**: Variable risk by tooth anatomy
-4. **Apical region variability**: Risk changes at different depths
-
-### Instrumentation Constraints
-- **Cannot instrument to full normal diameter** in high-risk zones
-- **Aggressive shaping compromises safety** in these anatomical constraints
-- **Standard techniques** designed for separate-canal anatomy inadequate
-- **Anatomical limitations override instrument size preference**
-
-## Treatment Implications
-
-### Modified Instrumentation Approach
-**Traditional root canal treatment assumes 3 separate canals**:
-- Mesiobuccal canal
-- Mesiolingual canal
-- Distal canal
-
-**C-shaped anatomy requires different strategy**:
-- Continuous canal connection limits independent instrumentation
-- Shaping must accommodate merged anatomy
-- Cannot completely separate and instrument mesiobuccal/mesiolingual independently
-- Lateral instrumentation may be risky in concave areas
-
-### Safe Instrumentation Protocol
-1. **Identify anatomy early**: Radiographs often underestimate complexity
-2. **Assess narrowing with SEM or CBCT** if available
-3. **Select instruments carefully**: Avoid oversized files in dentin-thin areas
-4. **Technique modification**: Use continuous wave condensation rather than lateral, step-back shaping
-5. **Risk assessment**: Accept less-than-perfect obturation if safety compromised
-6. **Consider referral**: Specialist treatment for severe cases
-
-## Diagnostic Approach
-
-### Radiographic Assessment
-- **Standard radiographs inadequate** for detecting C-shaped system
-- **Multiple angles** sometimes reveal continuous canal
-- **Calcification in concavity** may suggest C-shape
-- **Unusual canal configuration** warrants assumption of possible C-shape
-
-### Clinical Signs Suggesting C-Shape
-- Unexpected resistance during canal negotiation
-- Pulp anatomy inconsistent with tooth morphology
-- Difficulty locating "expected" mesiobuccal and mesiolingual canals
-- Canal trajectory unexpected compared to tooth outline
-
-### Confirmatory Techniques
-- **Cone beam CT (CBCT)**: Gold standard for three-dimensional anatomy
-- **Ultrasonic inspection**: Helps identify canal boundaries
-- **Careful exploratory probing**: Gentle canal following reveals anatomy
-
-## Treatment Decision-Making
-
-### When C-Shaped Canal Suspected
-```
-Apparent mesiobuccal/mesiolingual anatomy unusual
-│
-├─ Is CBCT available and justified?
-│  ├─ YES → Obtain CBCT before treatment initiation
-│  └─ NO → Proceed with assumption of C-shaped variant
-│
-├─ Modify technique:
-│  ├─ Avoid aggressive lateral instrumentation in concave areas
-│  ├─ Use conservative shaping
-│  ├─ Consider continuous wave obturation
-│  └─ Accept non-standard obturation if necessary for safety
-│
-├─ Risk assessment:
-│  ├─ High risk of perforation with standard technique?
-│  └─ If yes → Consider specialist referral
-│
-└─ Monitor and document:
-   ├─ Document anatomy findings and modifications
-   └─ Radiograph post-treatment documents result
-```
-
-## Perforation Prevention
-
-### Critical Safety Rule
-**Prevention >> repair**: Perforation difficult to treat, decreases prognosis
-
-### Prevention Strategy
-- **Conservative approach**: Underfill acceptable; overshape dangerous
-- **Anatomical knowledge**: Understanding C-shaped presence reduces aggressive technique
-- **Respect dentin thickness**: When in doubt, instrument less aggressively
-- **Multiple canal seeking**: Avoid continuous aggressive exploration
-- **Operator skill**: Experience with complex anatomy reduces complication rate
-
-## Evidence Grade
-**Anatomical Morphological Study** — Ground sections provide precise morphological data; in vitro specimens may vary from in vivo anatomy; three-dimensional imaging (CBCT) now preferred for clinical assessment
-
----
-**Related**: [[endodontics/anatomy/jo-2017-fundamentals-and-clinical-applications]] | Root canal anatomy variations | Complex endodontic treatment
+- [[endodontics/anatomy/jo-2017-fundamentals-and-clinical-applications]]

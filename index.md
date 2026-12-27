@@ -136,7 +136,7 @@ tags: []
 - [[implants/osseodensification/munkwitz-2025-osseodensification-versus-subtractive-drilling-in]] — 양 하악 피질골 임플란트 64개 전임상: 골밀도화 (Osseodensification, OD) vs 기존 드릴링, 식립토크·BIC·BAFO 3~24주 전 시점 유의차 없음(p>0.06), OD에서 괴사·염증·미세골절 소견 없음(비언더사이징 조건)
 - [[implants/osseodensification/wang-2017-effects-of-condensation-on-peri]] — 생쥐 모델(초록 수준): 골 압축(osteotome)은 계면 골밀도(BV/TV)↑이나 식립 1일째 미세골절·파골세포 활성, 높은 계면 변형률, 변연골 흡수 동반, 임플란트 안정성 개선 없음
 - [[implants/osseodensification/buchter-2005-biological-and-biomechanical-evaluation-of]] — 미니피그 경골 56개 임플란트(초록만): 골압축기(Osteotome) 술식군이 7일째 제거토크 안정성 유의하게 낮고(P=0.004, 28일 대조군 47% 높음), 7일째 임플란트 주위 골소주 골절 관찰; 저자는 미세골절 기인으로 결론
-- [[implants/stilwell-2024-occlusal-considerations-implant-maintenance]] — 서술적 고찰(BDJ 2024): 임플란트 유지관리 교합 점검 총론 — 임플란트 파절 0.5%; PDL 없어 과부하 위험; 4단계 연간 교합 평가 프로토콜; 이갈이 보호장치 필수
+- [[implants/stilwell-2024-occlusal-considerations-implant-maintenance]] — BDJ 서술적 종설: 교합력 위험은 주로 보철물(10년 도재 chipping 20.31%, 나사 풀림), 임플란트 파절 약 0.5%; 교합 과부하·이갈이와 생물학적 합병증의 인과 근거는 불충분; 연 1회 4단계 교합 점검, 이갈이엔 스플린트 고려
 - [[implants/kim-2026-proximal-contact-loss-implants-10years]] — cross-sectional(JPIS 2026;56:31, n=142, >10년): 인접면 접촉 소실률 53.7%; 근심 65.6%>>원심 28.3%; 구치부 위치·인접치 치주상태 불량이 유의한 위험인자
 - [[implants/james-2025-future-dental-implants-trends-technologies]] — 서술적 고찰(Cureus 2025, 2015-2025): 임플란트 미래 — 지르코니아·Ti-Zr 합금, AI·로보틱스·3D프린팅, 바이오액티브 표면, 스마트 임플란트; 비용·장기데이터 부족이 현실 장벽
 - [[implants/peri-implantitis/hong-2024-peri-implantitis-treatment-protocol-flowchart]] — 서술적 고찰(JPIS 2024;54:295, 연세대/서울대): 임플란트 주위염 단계적 치료 프로토콜 제안 — 실패vs실패중 분류→비수술(소파±항생제)→수술(결손형태별)→SPT; 플로우차트 포함
@@ -409,7 +409,7 @@ tags: []
 - [[implants/osteotomy-thermal/marenzi-2018-micromorphological-structure-implant-drills]] — In vitro(5개 제조사 드릴, 직경 2.0–2.5 mm): 축 방향 미세거칠기로 제조사 구분 가능하나 분리는 강하지 않음, 횡방향 차이 없음; 발열·마모는 측정하지 않음
 - [[implants/osteotomy-thermal/heuzeroth-2021-thermal-exposure-osteotomy-osseointegration]] — 미니피그 in vivo(COIR 2021, n=36): 신형 drill+축약 시퀀스 → 골내 최고온도 35.4 vs 46.5°C(p=.0021), BIC 2주 44.9 vs 31.3%(p<.0001) — drill 발열 감소 → 골유착 향상 직접 증거
 - [[implants/osteotomy-thermal/saxena-2024-guided-implant-drilling-bone-temperature]] — SR(체외·동물골 11편): 가이드 드릴링은 대체로 열이 더 나지만 일부 비교는 비유의; 1500·2000 RPM에서 역치 초과 보고, 금속 슬리브 완전가이드는 400–800 RPM+냉각 관주 제안
-- [[implants/osteotomy-thermal/sorgato-2025-drill-bit-wear-temperature]] — 인비트로(PLOS ONE 2025, CNC, 150 hole/set): drill 마모(SEM, TiN 코팅 손실)와 온도 상승 직접 정비례 — 제조사 권장 25–30회 이전에 이미 발열 진행
+- [[implants/osteotomy-thermal/sorgato-2025-drill-bit-wear-temperature]] — In vitro(합성골, 무주수): 드릴 마모와 온도 상승 상관(온도 평가는 50홀까지, 마모는 150홀), 일부 단계는 첫 사용부터 ΔT 9.1–11.6 K, 50홀 최대 15.16 K; 권장 횟수 초과 시 온도 상승 유의
 - [[implants/osteotomy-thermal/bernabeu-mira-2020-bone-heating-drilling-implant]] — 인비트로(800 rpm, 주수 없음): 트위스트형이 직선형보다 발열 적음(3.24 vs 4.37°C); 재질은 전체 차이 없으나 파일럿 드릴에서는 스틸>DLC(7.42 vs 5.45°C); 50회 동안 선형 증가
 - [[implants/osteotomy-thermal/aquilanti-2023-heat-generation-initial-osteotomy]] — 인비트로(315회, IR): 첫 골형성에서 연속 피에조 군은 평균 최고 75–88°C, 간헐 적용 피에조 군은 33.1°C(9 mm), 회전 드릴은 19–23°C; 찬 식염수(5°C)가 온도 상승을 줄임; 9.8 N 하중이라 피에조 과대평가 가능
 - [[implants/osteotomy-thermal/bento-2023-steel-versus-zirconia-drills-heat]] — SR+MA(Saudi Dent J 2024, 10편 in vitro, 4편 통합): 지르코니아 drill이 SS drill보다 골내 온도 변화 0.50 °C 낮음(P=0.01); 개별 연구는 유리 3·무차이 5·불리 2로 엇갈림
@@ -419,10 +419,10 @@ tags: []
 - [[implants/osteotomy-thermal/kim-2019-double-spiral-condensing-screw-implant]] — 특허(등록 10-2304707, (주)해냄/김성주): 이중 스파이럴 콘덴싱 스크류 — 압착나사산부+본파우더안내홈+하부압착돔으로 측방·근단 동시 골치밀화, 단일 기구 상악동 거상; 해냄버 설계 근거 (Densah CCW 가역방향과 대비)
 - [[implants/osteotomy-thermal/kosior-2025-histological-histomorphometric-implant-bed-preparation]] — SR(J Clin Med 2025, 29편): 5개 bed prep 방법 조직학 비교 — 전통 drilling이 microcracks·thermal injury 최다, %BIC 최저; 적정 parameter 시 동등 가능
 - [[implants/osteotomy-thermal/rugova-2024-thermal-evaluation-bone-drilling-sequential]] — 인비트로(Bioengineering 2024, IR, **irrigation 없음**): pilot drill >100°C, 70°C 발열이 측방 10mm 확산 — 후속 enlarging drill(~4.2mm) 절제 반경(~2mm) 초과; ※ 정상 임상(irrigation + vital bone 혈류)에선 후속 drilling이 thermal-damaged 영역 대부분 절제 — 적용은 D1 + irrigation 부족 + 마모 drill 3중 조건 한정
-- [[implants/osteotomy-thermal/stubinger-2015-piezosurgery-implant-dentistry]] — 서술적 고찰(CCIDE 2015): piezo 임상 overview — 정밀·선택적 cutting, 연조직 보존, IAN lateralization·sinus elevation 적용; "열손상 회피" 주장은 aquilanti·jain SR이 반박
+- [[implants/osteotomy-thermal/stubinger-2015-piezosurgery-implant-dentistry]] — 압전수술 서술적 종설: 선택적 골절삭·신경/상악동막 보호가 장점, 저자가 든 단점은 수술 시간 약간 증가뿐; 열손상 회피를 주장하면서도 압전이 온도 상승 최대였던 돼지 턱뼈 연구를 인용
 - [[immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma]] — ITI Consensus SR+MA (COIR 2023 Suppl 26, Hamilton, 3,118 screened/68 included, 37.2 implants/study, 2.8y follow-up): 상악 심미부위 single tooth Type 1A (즉시식립+즉시부하) selection criteria — 엄격한 환자·부위 선정 시 high survival; facial gap >2 mm (+3.1 PP, p=0.04), 근관 감염 부재 (+2.6 PP, p=0.004), post-2012 술기 (+1.9 PP, p=0.02) 유의한 우호 인자
 - [[implants/osteotomy-thermal/timon-2019-thermal-osteonecrosis-bone-drilling-orthopedic]] — 서술적 고찰(Cureus 2019, 정형외과): thermal osteonecrosis 50°C critical; external irrigation이 단일 가장 중요 mitigation 변수; cross-specialty 검증
-- [[implants/osteotomy-thermal/woods-2022-does-irrigating-while-drilling-decrease]] — in vivo dog tibia(Iowa Orthop J 2022, Level II, 5 device): saline irrigation + sharp drill bit가 발열·급성 osteonecrosis 유의 감소; trocar-tip K-wire 최악
+- [[implants/osteotomy-thermal/woods-2022-does-irrigating-while-drilling-decrease]] — 개 경골 천공 in vivo(군당 5): 주수의 온도 효과 유의하지 않음(P>0.1), 날카로운/무딘 드릴도 유의차 없음, 트로카 K-wire만 손상 유의하게 큼; 초록은 주수·날카로운 드릴 권고(결과와 불일치)
 - [[implants/osteotomy-thermal/slete-2018-histomorphometric-comparison-three-osteotomy-techniques]] — ex vivo 돼지 경골 파일럿(n=6/군 × 3군): 즉시 BIC OD 60.3% > 오스테오톰 40.7% > 표준 드릴링 16.3%; OD에서만 일관된 apical 골 압축; p-value 미보고 파일럿
  - [[implants/osteotomy-thermal/almo-2025-bone-density-drill-heat-osteotomy]] — 인비트로(BMC Oral Health 2025): 골밀도와 drill type 상호작용 — 단일 vs 순차 drill 발열 비교, 과열 → 섬유성 포위(fibrous encapsulation) → 골유착 실패 기전; 저밀도골·순차 드릴 발열 영향 정량화
 - [[implants/osteotomy-thermal/sadek-2025-peri-implant-bone-behavior-after-single]] — Sadek 2025 · RCT (n=32, 상악 구치부 즉시부하, 12개월): 단일 드릴링(HaeNaem One Drill System Kit) vs 축경 드릴링 — 전 지표 군간 동등(IT ≥35 Ncm, ISQ 74–78, 협측 MBL 0.47 vs 0.70 mm, P>0.05), 생존 100%; 발열↓·술시각 단축은 저자 주장 (DOI 10.1186/s12903-025-06360-0)
@@ -836,7 +836,7 @@ tags: []
 - [[sinus-lift/lateral/ramirez-fernandez-2017-implant-stability-biological-hydroxyapatites-sinus]] — 무작위 분할구강 (10명, 60개): 상악동거상 후 ISQ BBM 63.8→73.5→74.65, PBM 62.6→67.0→72.9 (0·3·6개월); 6개월에도 BBM이 유의하게 높다고 보고(차이 <2); 3개 골유착 실패
 - [[sinus-lift/lateral/park-2025-maxillary-sinus-hypoplasia-implant-review]] — 서술적 고찰(JPIS 2025;55:425, Zurich/Hanyang/경희): 상악동 저형성(MSH) 3변형 — 만성 무기폐·하비도 함기화·사골상악동; 각 변형별 거상술 수술 계획 변경; CBCT 3D 진단 필수
 - [[sinus-lift/lateral/lim-2026-reentry-sinus-elevation-membrane-perforation]] — animal(JPIS 2026;56:161, 토끼 n=6): 완전 막 천공(≥10mm) 8주 후 재시도 거상 — 신생골 면적 유의 감소(5.8 vs 10.5 mm², P<0.05); 대천공 후 재거상 시 골형성 손상
-- [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] — 대형 (>10 mm) 슈나이더리안 막 (Schneiderian membrane) 천공 시 콜라겐 막을 상악동 내측·외측벽에 택 (tack)으로 고정해 동시 골이식을 가능하게 하는 측방창 (Lateral window) 술기 노트.
+- [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] — 술식 보고(초록만 보유): >10 mm 상악동막 천공에 콜라겐막을 근심·외측벽에 택으로 고정해 골증대를 동시에 진행; 증례 수·결과는 초록에 없음
 - [[sinus-lift/lateral/altayar-2023-cbct-maxillary-sinus-septa-yemeni]] — 예멘 인구 440명 880개 상악동의 콘빔CT (Cone-Beam CT, CBCT) 단면 연구. 환자 63.9%, 상악동 47%에서 격벽 (Septa)이 존재하며 평균 높이 5.2 mm, 대부분 바닥 기시·중간부·관상방향·완전형.
 - [[sinus-lift/lateral/pinto-2018-leukocyte-platelet-rich-fibrin-sinus-membrane]] — 측방창 (Lateral window) 상악동거상술 중 발생한 대형 슈나이더리안 막 (Schneiderian membrane) 천공을 백혈구 혈소판풍부피브린 (Leukocyte Platelet-Rich Fibrin, L-PRF)과 콜라겐 막으로 봉합하고, 8개월 후 외육각형 임플란트 2개를 식립한 케이스 리포트.
 - [[sinus-lift/lateral/ananda-2015-anatomical-considerations-first-maxillary-molar]] — 횡단 CBCT 연구 (n=60 East Asian): 상악 제1대구치 발치와 평균 골 높이 ~7 mm, 50%에서 치근첨이 상악동저로 돌출 — 7 mm 이상 임플란트는 sinus lift/OD 없이는 천공 위험.
@@ -886,7 +886,7 @@ tags: []
 - [[sinus-lift/lateral/soares-2024-sinus-membrane-perforation-repair-review]] — 체계적 문헌고찰·메타분석 (Systematic Review + Meta-Analysis, SR+MA, 130개 연구 / 1,972 부비동): 슈나이더 막 천공 (Sinus Membrane Perforation, SMP) 적절 수복 시 임플란트 소실률 4% (95% 신뢰구간 2–8%) — 무손상 대비 차이 없음; 천공 크기와 임플란트 소실 간 관련성 없음 (P=0.86).
 - [[sinus-lift/lateral/starch-jensen-2017-sinus-floor-augmentation-treatment-modalities]] — 리뷰: 이식재 병용 측방 접근(RBH ≤5 mm), 이식재 없는 측방 막 거상(단일 임플란트 한정), 오스테오톰 거상(>5 mm); 생존율은 모두 높음, 막 천공이 가장 흔한 합병증; 오스테오톰+≤6 mm 임플란트는 생존율 저하
 - [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]] — SR+MA (6 RCTs): 측창 차폐막 사용 vs 미사용 — 생존율·골형성·합병증 모두 유의차 없음; 루틴 사용 근거 부족
-- [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] — 대형 (>10 mm) 슈나이더리안 막 (Schneiderian membrane) 천공 시 콜라겐 막을 상악동 내측·외측벽에 택 (tack)으로 고정해 동시 골이식을 가능하게 하는 측방창 (Lateral window) 술기 노트.
+- [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] — 술식 보고(초록만 보유): >10 mm 상악동막 천공에 콜라겐막을 근심·외측벽에 택으로 고정해 골증대를 동시에 진행; 증례 수·결과는 초록에 없음
 - [[sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus]] — 메타분석(RCT 14편, 901개): 짧은 임플란트(≤6 mm) vs 표준+상악동거상, 생존율 유의차 없음(RR 1.02, p=0.09); MBL은 짧은 쪽이 0.11 mm(≤1년)·0.23 mm(>1년) 적으나 임상적 의미는 작을 수 있음
 - [[sinus-lift/lateral/turker-2026-maxillary-sinus-septa-perforation-risk]] — 콘빔 전산화 단층촬영 (Cone Beam Computed Tomography, CBCT) 후향 분석 (300명): 상악동 격벽은 91.7%가 내외측 (mediolateral) 방향이고 40.0%가 소구치 영역에 위치, 변형 7급 방사선학적 위험 분류 상 슈나이더리안 막 (Schneiderian Membrane, SM) 천공 위험 1급 33.0%·3급 32.7%가 가장 흔함. 격벽 위치는 위험과 유의한 연관 (p < 0.001), 잔존 치아 수 및 격벽 방향은 무관.
 - [[sinus-lift/lateral/wen-2023-lateral-sinus-floor-defects-retrospective]] — 후향적 cohort (Retrospective, n=35 patients/36 sinuses, 1–9년 추적): 기존 상악동저 결손 (Sinus Floor Defect) 환자에서 측방 상악동 거상술 (Lateral Sinus Floor Elevation, LSFE) + 흡수성 콜라겐막 (Resorbable Collagen Membrane) 으로 결손 봉합 후 골이식 — 1차 완성률 97.2%, 슈나이더 막 (Schneiderian Membrane, SM) 천공 27.8%, 임플란트 누적 생존율 (Cumulative Survival Rate, CSR) 1/3/5/7년 96.5%, 8년 64.3%. 결손이 있어도 적절히 관...
@@ -952,7 +952,7 @@ tags: []
 - [[sinus-lift/transcrestal/farina-2018-morbidity-transcrestal-lateral-sinus-floor-elevation]] — RCT(tSFE 29 vs lSFE 28, RBH 3–6 mm): 수술 당일 통증은 lSFE가 낮음, 이후 비슷(양군 VAS <15); tSFE는 부종(1–11일)·멍(0–11일)·비출혈(5·7·8일) 적음; lSFE군만 덱사메타손 투여
 - [[sinus-lift/transcrestal/guo-2020-non-grafted-platelet-concentrations-grafted-transcrestal-sinus]] — SR+MA(18편): TSFE 1년 생존율 비이식 97% vs 혈소판 농축물 99%, 유의차 없음; 비이식은 RBH <4 mm에서도 97%; 골이식재는 비교하지 않음
 - [[sinus-lift/transcrestal/decker-2024-clinical-radiographic-transcrestal-sinus-augmentation]] — TSFE 25년 scoping review(37편, 추적 ≥1년): 오스테오톰·피에조·골밀도화·유압식 4가지; 전체 실패율 2.55%, 평균 천공률 3.6/3.9/3.13/9%; 우월한 술식 확인 안 됨
-- [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]] — Narrative review (Periodontology 2000): TSFE long-term framework + proposed standardized clinical/outcome-reporting checklist
+- [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]] — TSFE 장기 안정성 서술적 종설(3–10년 연구 14편): 평균 생존율 96.01%, MBL 변화 0.97 mm, 막 천공 0–17%; 결정 요인은 잔존골 높이·상악동 형태·이식재; 보고 체크리스트 제안
 - [[sinus-lift/transcrestal/starch-jensen-2025-transcrestal-sinus-osseodensification-meta-analysis]] — SR+MA (6 RCTs, low GRADE): TSMEOD (osseodensification) **significantly higher ISQ** at placement + abutment vs OMSFE and MSFA; survival equal
 - [[sinus-lift/transcrestal/jia-2025-accuracy-robotic-cais-tsfe-posterior-maxilla]] — Jia 2025 · case-series(n=40, 후방 상악 단일치 임플란트, 80% 지연식립, RBH 4–9 mm) · r-CAIS(Remebot)+수동 TSFE — 각도 편차 1.25°±0.61°, 막천공 2.5%(1/40; 타 연구 7.2%와는 연구 간 비교); 1-mm 안전마진 프로토콜
 - [[sinus-lift/transcrestal/kadkhodazadeh-2024-transcrestal-maxillary-sinus-elevation-sr-ma]] — SR+MA (17 RCTs, 10 meta-analyzed; abstract-only): pooled implant survival **100% (95% CI 99–100%)** for grafted+non-grafted hand-osteotome transcrestal lifts, follow-up time non-significant; hand-osteotome–specific perforation + vertigo caveat (DOI 10.1016/j.bjoms.2024.05.006)
@@ -983,7 +983,7 @@ tags: []
 - [[sinus-lift/transcrestal/mudalal-2019-endoscopic-sinus-lifting-immediate-implant]] — 잔존골 높이(Residual Bone Height, RBH) 3.5 mm 케이스 리포트: 혈소판 풍부 피브린(Platelet-Rich Fibrin, PRF) + 내시경 + 즉시식립 + 상악동거상술(PESS) 조합으로 총 높이 12 mm까지 거상, 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 3개월 67.4 → 6개월 71.0로 상승, 치료 기간을 12개월에서 3개월로 단축.
 - [[sinus-lift/transcrestal/shalash-2023-crestal-sinus-elevation-densah-oblique]] — 전향적 단일군(n=16, RBH 4–7 mm, 경사진 상악동저): Densah bur 치조정 거상+동종골; 평균 거상 4.42 mm, 삽입토크 35.5 Ncm, 천공 1/16, 1년 성공 100%; 대조군 없음
 - [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] — SR(36편, 2,732건): 최소침습 VSA·LSA 기법 서술 — 기법별 결과 없음, 천공 미보고 15편, 21편 critical RoB; 5 mm 기준은 서론의 유병률 문장일 뿐
-- [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]] — Periodontology 2000 내러티브 리뷰: TSFE 장기 안정성 결정 인자(환자선택·술기·술후 관리) 종합; 표준화 임상·결과보고 체크리스트 제안
+- [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]] — TSFE 장기 안정성 서술적 종설(3–10년 연구 14편): 평균 생존율 96.01%, MBL 변화 0.97 mm, 막 천공 0–17%; 결정 요인은 잔존골 높이·상악동 형태·이식재; 보고 체크리스트 제안
 - [[sinus-lift/transcrestal/wu-2023-dynamic-navigation-transcrestal-sinus-floor]] — 후향적 파일럿 연구 (28명, 28개 임플란트, 베이징대학교 구강병원, 후방 상악 경치조골 상악동거상술 (Transcrestal Sinus Floor Elevation, TSFE)): 동적 네비게이션 (Dynamic Computer-Aided Implant Surgery, dCAIS) + 압전 (Piezoelectric) 기구 사용 시 각도 편차 3.66 ± 1.67°, 진입점 수평 편차 1.07 ± 0.69 mm, 첨단 수평 편차 1.09 ± 0.67 mm로, 비-TSFE dCAIS 정확도와 동등하며 술 직후 콘빔 컴퓨터단층촬영 (Cone-Beam Computed Tomography, CBCT)에서 명백한 슈나이더 막...- [[sinus-lift/transcrestal/stacchi-2022-transcrestal-sinus-complications-low-rbh]] — 후향 다기관(n=430, RBH≤5mm, retrospective): 조기 실패 2.8%; 협구개 상악동 폭 >12mm(OR 8.5)·막천공(OR 4.21)이 조기 실패 독립 위험인자; 천공률 좁은 동 1.1% vs 넓은 동 16.1% (2022)
 - [[sinus-lift/transcrestal/al-aroomi-2024-cgf-maxillary-sinus-augmentation-sr]] — SR(13편, 경치조골+측방창): CGF 단독·이식재 병용 모두 신생골·술후 후유증·생존 개선 경향이나 이질성·RCT 부족으로 확정 불가 (2024)
 - [[sinus-lift/transcrestal/duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma]] — SR+MA(22편/864 임플란트): 무이식 거상 동시식립 생존율 97.9%·수직 골증대 3.8mm; VBG 결정인자 = 술식·임플란트 길이·즉시 돌출길이(PILi, R² 83.9%) (2017)
@@ -1127,7 +1127,7 @@ tags: []
 - [[endodontics/anatomy/wolf-2024-maxillary-canines-root-canal-configuration-sr-ma]] — Wolf 2024 · sr+ma · 상악 견치 근관형태 22편: Vertucci I(단일 근관) 75.4–100% 우세, 최대 ~25% 변이 (DOI 10.1186/s12903-024-04682-z)
 - [[endodontics/anatomy/gonzalez-mancilla-2022-dens-invaginatus-cbct-prevalence-sr-ma]] — González-Mancilla 2022 · sr+ma · CBCT 치내치 통합 유병률 9.0% (2D의 약 2배), 상악 측절치 호발·Oehlers Type I 최다 (DOI 10.4317/jced.59849)
 - [[endodontics/anatomy/tulegenova-2025-cshaped-canal-second-mandibular-premolar-sr-ma]] — Tulegenova 2025 · sr+ma · 하악 제2소구치 C-형 근관 유병률 풀링 1.31%(환자)/0.96%(치아); 남미 최고·호주 최저, I²=90–93% (DOI 10.4103/ijdr.ijdr_682_24)
-- [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]] — C-shaped canal morphology 30–50% prevalence in Asian populations; buccal concavity minimum dentin thickness creates high perforation risk; conservative instrumentation essential
+- [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]] — C형 근관 하악 대구치 30개 단면 분석(2007): 연속 C형이 근관구 22/30 → 치근단 1 mm 8/30, 설측 벽이 협측보다 얇음(유의차 없음), 치근단 평균 설측 0.529 mm·최소 0.133 mm; 협부 #25 초과 파일 금지 권고
 - [[endodontics/anatomy/jo-2017-fundamentals-and-clinical-applications]] — 전문가 칼럼: MB 치수각 쪽 접근, 근단 1 mm 작업장, 희석하지 않은 NaOCl 30–40분, 실러의 역할에 대한 임상 견해(환자 자료 없음)
 - [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]] — Scoping review (3,697→10 studies): ConsAC → more debris; TradAC/guided → superior canal orifice localization precision
 - [[endodontics/anatomy/floratos-2017-intraoperative-cbct-calcified-canals]] — 3-case series: GP point + intraoperative CBCT → 3D distance to obliterated canal orifice; no perforation
@@ -1148,7 +1148,7 @@ tags: []
 - [[endodontics/anatomy/kapetanaki-2021-access-cavity-designs-endodontic-review]] — 문헌고찰: 최소침습 접근와동(MIA)은 근거 불충분 — 전통적 직선 접근와동이 기구 조작·의원성 합병증 예방에 더 안전한 표준.
 - [[endodontics/anatomy/mohammadi-2016-methods-decrease-missed-root-canals]] — 서술적 리뷰: 놓친 근관 감소를 위한 5가지 전략(술전 CBCT, 접근와동 디자인, 초음파, DOM 확대, 투과조명) 종합 정리
 - [[endodontics/anatomy/ribeiro-2022-guided-endodontics-static-dynamic-review]] — 문헌고찰 (63편): 정적·동적 컴퓨터 유도 근관치료 모두 석회화 및 복잡 해부 구조에서 정확한 최소침습 접근 제공 — 임상 상황에 따라 각 방법의 적응증이 다름.
-- [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]] — C형 근관 아시아인 30–50% 유병률; 협측 오목부 최소 상아질 두께 → 천공 고위험; 보존적 기구조작 필수  # C-Shaped Canal Anatomy: Morphology and Safety Margins  **Source**: [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]]   **Year**: 2008 | **Study Type**: Anatomical morphological analysis | **Tooth Type**: Mandibular molars
+- [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]] — C형 근관 하악 대구치 30개 단면 분석(2007): 연속 C형이 근관구 22/30 → 치근단 1 mm 8/30, 설측 벽이 협측보다 얇음(유의차 없음), 치근단 평균 설측 0.529 mm·최소 0.133 mm; 협부 #25 초과 파일 금지 권고
 - [[endodontics/anatomy/sujith-2014-microscope-ultrasonic-mb2-detection-vivo]] — In vivo 60명(상악 제1대구치): MB2 발견율 — 육안 20% → DOM 55% → DOM+초음파 70%; 유의차는 육안과 DOM 사이만(p<0.001)
 - [[endodontics/anatomy/wu-2025-mb2-prevalence-maxillary-molar-han-cbct-sr]] — SR+MA (14개 CBCT 연구, 35,929치): 한족 상악 제1대구치 MB2 유병률 63.7%, 제2대구치 23.3% — 남성이 유의하게 높은 오즈비 (OR 1.53–1.79), 이분산성 매우 높음.
 
@@ -1396,7 +1396,7 @@ tags: []
 - [[prosthetic-materials/tomar-2026-prosthetic-complications-complete-arch-umbrella]] — Umbrella review (7 SRs, ≥5y follow-up): implant-supported complete-arch prosthesis survival 89.5–100%, screw loosening 5–15%, veneer chipping 15–35% (veneered > monolithic zirconia, P<.05), peri-implantitis 4–18% (2026)
 - [[prosthetic-materials/pjetursson-2023-implant-fdp-material-design-outcomes-sr-ma]] — Pjetursson 2023 SR+MA (32 studies): 후방부 임플란트 다단위 FDP — PFM/베니어 Zr/단일층 Zr/LDS 3년 생존율 동등; 베니어 보철 칩핑·파절 유의하게 높음(p<0.01); Clin Oral Implants Res Suppl [sr+ma]
 - [[prosthetic-materials/laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr]] — SR 개요 (38편, ~10,000 수복물): 지르코니아 치아·임플란트 지지 단관·FDP 5년 생존율 양호; 베니어 도재 치핑 가장 흔한 합병증.
-- [[prosthetic-materials/waltenberger-2025-zirconia-implant-dentistry-guideline]] — DGI/DGZMK S3 가이드라인: 단관 리튬 디실리케이트·지르코니아 권장(3년 96–97%); FDP·전악 3Y-TZP만 근거 충분; 폴리머 침윤 세라믹 금기.
+- [[prosthetic-materials/waltenberger-2025-zirconia-implant-dentistry-guideline]] — 독일 S3 지침: 단일관은 LS2·실리케이트·지르코니아 권고(3년 약 96–97%), 구치부 3–4본 FDP는 3Y-TZP, 전악은 3Y-TZP 가능하나 근거 불충분이고 금속도재가 gold standard; 폴리머 침투 세라믹 비권고
 - [[prosthetic-materials/lampl-2025-crown-failures-primary-teeth-sr-ma]] — Lampl 2025 · sr+ma (PMC 풀텍스트, RCT 13편+임상연구 5편, 1172+2667 크라운) · 유치관 5년 유지율 재료별: SSC 97.88%·지르코니아 97.09%·컴포지트레진 92.18%·RMGIC 90.30%·컴포머 88.90%·스트립관 83.48%; 합병증 — 이차우식(지르코니아 최대 21.8%), 변연적합 문제(컴포머 최대 22.2%) (DOI 10.2196/57958)
 - [[complete-denture/yoo-2023-implant-surveyed-crown-rpd-disabled-patients]] — Soo-Yeon Yoo 2023 (대한치과의사협회지, SNU 보철) · narrative-review · 중증 장애 환자용 IC-RPD(임플란트 써베이드 크라운 유지 국소의치) — 통상 의치·전악 고정성 보철 어려운 경우의 중간 대안; MBL·생존 고찰(구체 수치 [미검증])
 - [[complete-denture/patel-2025-implant-overdenture-attachment-systems-sr-ma]] — SR+MA(RCT/크로스오버 14편, 2010–2020, 모두 저비뚤림): 임플란트 오버덴쳐 어태치먼트 — 바=유지력 최고·텔레스코픽=만족도 최고·로케이터=협소 악간공간·자석=열위; 임플란트 생존율은 어태치먼트와 무관
@@ -1465,7 +1465,7 @@ tags: []
 - [[complete-denture/thu-2024-digital-complete-denture-clinical-laboratory]] — SR of 39 clinical studies mapping digital complete denture fabrication procedures: border-molded impression and trial denture placement remain essential; 205–233 min chairtime saved but 37.5% retention loss and 31.3% remake rates reported
 - [[complete-denture/padmanabhan-2020-single-implant-retained-overdenture-treatment]] — SR+MA (17 studies) establishing 5-year implant survival of 91.93% and 10-year survival of 84.62% for single implant-retained mandibular overdentures, with delayed loading optimal and locator abutments requiring most maintenance
 - [[complete-denture/leao-2018-splinted-unsplinted-overdenture-attachment-systems]] — SR+MA (9 studies, 984 implants) finding no significant difference between splinted and unsplinted overdenture attachments in marginal bone loss, prosthetic complications, or implant survival
-- [[complete-denture/tayari-2024-implant-supported-overdenture-failures-sr]] — PRISMA SR (20 studies, 2018–2023) mapping risk factors for implant-supported overdenture failures: arch, implant number, loading protocol, systemic health, and prosthetic design
+- [[complete-denture/tayari-2024-implant-supported-overdenture-failures-sr]] — IOD 실패 요인 SR 20편: 임플란트 실패 상악 약 5%·하악 3.3%, 상악 보철 실패는 부분 피개+무프레임 60–70% vs 전체 피개+금속 프레임 8.33%; 즉시부하 영향은 연구마다 다름; 요인별 합산 분석 없음
 - [[complete-denture/potdukhe-2023-extraoral-gothic-arch-condylar-guidance-sr-ma]] — Potdukhe 2023 · sr+ma (n=325, 20편) · 무치악 수평과로각: 구외 고딕아치 vs cephalogram(+10.6°/+10.2°)·OPG(+5.1°) 유의↑, CBCT·왁스 차이없음; OPG가 최적 대체법
 - [[complete-denture/de-moraes-melo-neto-2021-centric-relation-condylar-reproducibility-sr]] — de Moraes Melo Neto 2021 · sr (6편) · 중심위 과두위치 재현성: 완전치열·비TMD에서 양손조작(bimanual)이 턱끝유도보다 우세/동등 (graphic·고딕아치 비교 연구 부재)
 - [[complete-denture/jasz-2024-centric-relation-methods-digital-mandibular-motion]] — Jász 2024 · cross-sectional (n=34) · 중심위 술식 7종 vs 디지털 하악운동분석기: Dawson 양손조작·혀끝 경구개경계법이 MIP에 최근접, 턱 후퇴법은 후방 변위(전부 ±1mm 내)
@@ -1705,7 +1705,7 @@ tags: []
 - [[digital-workflow/alkadi-2023-intraoral-scanner-accuracy-factors]] — 스코핑 리뷰 (Diagnostics 2023): IOS 정확도는 스캐너 종류·술자 경험·스캔 방식·표면 재료·수분의 영향; 전악이 부분 악궁보다 편차 큰 경향, 재스캔은 정확도 저하
 - [[digital-workflow/ciocan-2024-intraoral-scanners-comparison-four-in-vitro]] — In vitro (Diagnostics 2024): 4 IOS head-to-head on a dentate full arch — MAD 112–127 µm, difference between systems <26 µm; all within the authors' 200 µm threshold
 - [[digital-workflow/achmadi-2025-intraoral-scanner-edentulous-accuracy-scoping]] — Scoping review (BDJ Open 2025, 8 studies): IOS vs lab scanner edentulous — IOS promising but smooth ridge limits accuracy; lab scanner generally superior for fully edentulous
-- [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] — IOS 전악 스캔 정확도 SR + 네트워크 MA — 기기별 trueness·precision 순위 제시, 스캔 전략·악궁 연장 시 오차 증가.
+- [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] — 전악 IOS 스캔 SR+NMA 53편(체외 50): 유치악 3종·무치악 3종·무치악+임플란트 1종만 기준 스캔과 유의차 없음, 임플란트 있는 부분무치악은 전 기종 유의차; 근거 확실성 낮음
 - [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] — 전악 인상 in vitro: 통상 인상 진도 24.5 µm로 최고, IOS 7종은 30.5(Primescan)–95.0 µm(Emerald Green)로 모두 <100 µm
 - [[digital-workflow/borbola-2024-virtual-fit-complete-arch-ios-accuracy]] — in vitro(7개 IOS, 가상적합법): 프라임스캔 변연 간격 42 µm 2위(Mediti700·EmeraldS 동일그룹); MAE 정밀도 2그룹; 4개 IOS(EmeraldS·Mediti700·Primescan·Trios5) 완전궁 기준 충족 (2024)
 - [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] — in vitro(12 무치악 경간 시나리오, Primescan vs TRIOS 3): TRIOS 3 RMS 0.296 mm < Primescan 0.338 mm; 프라임스캔 경간 의존성 더 강함(R²=0.892 vs 0.674) — 경간 길이 증가 시 TRIOS 3 유리 (2025)
@@ -1902,11 +1902,11 @@ tags: []
 - [[endodontics/regenerative/aae-2021-regenerative-endodontic-clinical-considerations]] — AAE REP 임상 고려사항 2021 개정 — Ca(OH)₂ TAP 대안으로 강조, 항생제 최소 농도(1mg/mL), 적응증 확장.
 - [[endodontics/regenerative/meschi-2023-revitalization-apical-periodontitis-sr-ma]] — SR+MA (IEJ 2023): 미성숙·성숙치 모두 포함; 치근첨 주위염 동반 재생치료 성공률 85%; 미성숙치 치근 성숙 68%; 성숙치 치근첨 병소 치유 RCT 근거 부족
 - [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — SR+MA(RCT 18+비무작위 14): RET 대 근단형성술 생존·성공 유사; 치근 길이 증가 MD 1.98(−0.36–4.32)로 유의차 없음, I² 98%; 벽 두께는 통합 비교 없음
-- [[endodontics/regenerative/stefanidou-2024-revitalization-apexification-immature-sr-ma]] — SR+MA (Cureus 2024): 미성숙 영구치 재생 vs 근단형성술 — 재생치료 치근 성숙 달성률 66–76%; 근단형성술(MTA/Ca(OH)₂) 기능적 치유 동등; RCT 부족
+- [[endodontics/regenerative/stefanidou-2024-revitalization-apexification-immature-sr-ma]] — SR+MA 6편 260치: 재생치료가 근단형성술보다 치근 길이 MD 5.91%(2.43 mm)·상아질 벽 두께 MD 10.94%(0.16 mm) 더 증가; 생존·성공률은 분석 안 함
 - [[endodontics/regenerative/meschi-2023-revitalization-apical-periodontitis-sr-ma]] — 치수괴사+치근단 치주염에서 revitalization SR+MA(IEJ 2023): 임상 증상 소실 및 치근단 치유 양호, 성숙치 적용 증거 제한적.
 - [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — SR+MA(RCT 18+비무작위 14): RET 대 근단형성술 생존·성공 유사; 치근 길이 증가 MD 1.98(−0.36–4.32)로 유의차 없음, I² 98%; 벽 두께는 통합 비교 없음
 - [[endodontics/regenerative/sellami-2023-regenerative-endodontic-microbiology-outcome]] — 미성숙 영구치 치수괴사 REP 미생물 감소와 임상·방사선 결과 (Front Dent Med 2023): 14명 qPCR 4시점; 1.5% NaOCl 1회 세션에서 총 세균 부하 유의 감소; F. nucleatum·T. denticola·E. faecalis 100% 검출; LPRF 군 재치료 발생 → LPRF 비권장.
-- [[endodontics/regenerative/stefanidou-2024-revitalization-apexification-immature-sr-ma]] — 미성숙 비활력치 revitalization vs apexification SR+MA(Cureus 2024): 치근 길이·상아질 벽 두께 모두 revitalization 유의 우위.
+- [[endodontics/regenerative/stefanidou-2024-revitalization-apexification-immature-sr-ma]] — SR+MA 6편 260치: 재생치료가 근단형성술보다 치근 길이 MD 5.91%(2.43 mm)·상아질 벽 두께 MD 10.94%(0.16 mm) 더 증가; 생존·성공률은 분석 안 함
 - [[endodontics/regenerative/torabinejad-2017-ret-mta-apical-plug-sr-ma]] — 미성숙 치수괴사치 RET vs MTA apical plug SR+MA: 생존율(RET 97.8%/MAP 97.1%), 성공율(RET 91.3%/MAP 94.6%) — 유의차 없음, 근거 수준 낮음.
 - [[endodontics/regenerative/zhou-2022-regenerative-endodontic-immature-teeth-trauma]] — 외상 미성숙 영구치(IPT) 재생근관치료(REP) 접근법 비교 리뷰 (Front Dent Med 2022): 치수보존술·Ca(OH)₂·MTA 근단폐쇄·혈관재생 등 장단점 비교; 근단폐쇄 vs 근관발달 재개 목표 구분; 술식 이질성 높아 표준 프로토콜 미정.
 - [[endodontics/regenerative/alovisi-2026-intracanal-medicaments-regenerative-endo-sr-ma]] — SR+MA (Int Endod J 2026): intracanal medicaments (TAP/DAP/Ca(OH)₂) in REP — which medicament optimizes regenerative outcomes
@@ -2744,7 +2744,7 @@ tags: []
 - [[tmj/kim-2023-treatment-tmj-osteoarthritis]] — Ji Rak Kim 2023 (대한치과의사협회지 특집) · narrative-review · TMJ 골관절염 치료 ladder: 자가관리→NSAIDs(GI 시 celecoxib)→교합안정장치(경성·전악·상하악 동등)→관절강세정술(HA+스테로이드)→수술 최후; 이개측두신경 마취 시 안면신경 측두가지 동반마취 주의
 - [[tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology]] — Hwanhee Song 2023 (대한치과의사협회지 특집) · narrative-review · TMJ OA 기전(과부하→저산소증/HIF-1→VEGF·MMP)·역학(여성·고령 우세하나 비일관)·진단(CT gold standard κ=0.71 vs MRI 0.46 vs 파노라마 0.16; DC/TMD 임상 민감도 0.55·특이도 0.61; 침식·연골하낭종이 단순 편평화보다 진단적)
 - [[tmj/macias-hernandez-2022-home-based-exercise-tmj-osteoarthritis]] — Macías-Hernández 2022 (대한구강악안면외과학회지 JKAOMS) · prospective(단일군 전후비교, n=15명·26관절, 임상+방사선 확진 TMJ OA) · 6개월 가정 물리치료(온열·마사지·스트레칭·관절가동·강화운동) → 통증·Helkimo 기능지수 중증→경증 유의개선(p=0.001), NSAID 사용 미미, 초음파 관절원판 관찰률 증가
-- [[tmj/valesan-2021-tmd-prevalence-sr-ma]] — SR+MA: 악관절증(TMD) 유병률 ~31%, 통증성 TMD ~11–13%; 여성 1.5–2배, 20–45세 호발
+- [[tmj/valesan-2021-tmd-prevalence-sr-ma]] — SR+MA 21편(초록만 보유): TMJD 유병률 성인·노인 31.1%, 소아·청소년 11.3%; 관절원판 변위 19.1%/8.3%, 퇴행성 9.8%/0.4%; 최다는 정복성 원판 변위 25.9%/7.4%
 - [[tmj/salloum-2024-stabilization-splint-ultrasound-myofascial-pain-rct]] — 근막통증증후군 4군 RCT (n=80): 초음파·SS VAS 1.1 vs 저작근 운동 VAS 4.7 (p=0.013), 5개월 시점 운동 범위 동등
 - [[tmj/sa-2024-conservative-invasive-tmd-disc-displacement-sr]] — 성인 TMD 디스크 변위 환자 대상 보존적·최소침습·수술 치료 비교 RCT 38편 SR; 7개 치료군 모두 통증↓·MMO↑ 효과, HILT 통증 48% 감소로 TENS 대비 우수, 단계적 보존치료 우선 원칙 지지
 - [[tmj/emshoff-2026-subchondral-bone-splint-tmd-arthralgia-cbct]] — CBCT SBA 중증도가 TMJ 관절통 스플린트 6개월 기능 결과 예측: 중증 SBA군 JFLS-M 개선 불량 (p=0.027), n=109
@@ -2997,7 +2997,7 @@ tags: []
 - [[immediate-implant/anatomic-assessment/panda-2018-cbct-incisive-canal-anterior-maxillary]] — Mousumi Panda 2018 · cross-sectional · CBCT 300명 — 절치관 직경 2.12 mm·길이 10.66 mm, 상악 전치부 골 두께 평균 8.36 mm(비극 10.94, 하부 순측 치조골 7.16)
 - [[immediate-implant/anatomic-assessment/dossantos-2019-buccal-bone-root-inclination-alveolar-cbct]] — Joana Gomes dos Santos 2019 · cross-sectional · 상악 1,463치 CBCT — 치관쪽 협측골 50%가 0.6 mm 미만, 협측골 >1 mm는 중절치 12.5%·견치 14.9%·제1소구치 9.5%
 - [[immediate-implant/anatomic-assessment/petaibunlue-2019-anterior-arch-root-position-angulation]] — Suweera Petaibunlue 2019 · cross-sectional · Influence of the anterior arch shape and root position on root angulation in the maxillary esthetic area
-- [[immediate-implant/esthetic-soft-tissue/yang-2019-labial-bone-thickness-esthetics-iipp]] — Xingmei Yang 2019 · prospective · The thickness of labial bone affects the esthetics of immediate implant placement and provisionalization in the esthetic zone: A prospective cohort study
+- [[immediate-implant/esthetic-soft-tissue/yang-2019-labial-bone-thickness-esthetics-iipp]] — IIPP 전향 코호트 40명 50개(초록만 보유): 순측골 0.5–1 mm군은 ≥1 mm군과 1년 골흡수·퇴축 유의차 없음, 0–0.5 mm군만 유의하게 나쁨; 적응증 확대 시사
 - [[immediate-implant/chu-2020-itrt-platform-switched-subcrestal-angle-correction]] — Stephen J. Chu 2020 · prospective · Immediate Tooth Replacement Therapy in Postextraction Sockets: A Comparative Prospective Study on the Effect of Variable Platform-Switched Subcrestal Angle Correction Implants
 - [[immediate-implant/anatomic-assessment/kong-2020-srp-maxillary-anterior-korean-population]] — Hyun-Jun Kong 2020 · cross-sectional · A study on sagittal root position of maxillary anterior teeth in Korean
 - [[immediate-implant/esthetic-soft-tissue/ostman-2020-macro-hybrid-implant-anterior-postextraction]] — Östman 2020 · 전향 단일군 19명(13–25개월): 상악 전치부 즉시식립 역전형 body-shift 임플란트, 생존 100%, PES 13; 대조군·퇴축 측정 없음, 제조사 자문 COI
@@ -3061,7 +3061,7 @@ tags: []
 - [[implants/short-narrow/anitua-2022-short-vs-longer-implants-single-crown]] — Eduardo Anitua 2022 · retrospective · Single-crown restorations in premolar–molar regions: short (≤ 6.5) vs longer implants: retrospective cohort study
 - [[implants/short-narrow/barausse-2024-4mm-short-implants-posterior-atrophic-8year]] — Carlo Barausse 2024 · retrospective · Four-mm-short implants in the rehabilitation of posterior atrophic jaws: A retrospective study on 212 patients with a mean follow-up of 8.02 years
 - [[implants/short-narrow/hockova-2025-short-implants-microvascular-free-flaps]] — Barbora Hocková 2025 · prospective · Quality of life of patients receiving short dental implants in microvascular free flaps: a five year prospective study
-- [[implants/short-narrow/sivolella-2025-extra-short-5-6mm-implants-5year]] — Stefano Sivolella et al. 2025 · retrospective · Extra-short (5–6 mm) implants under immediate loading: 5-year survival, MBL, and the impact of intermediate abutment use
+- [[implants/short-narrow/sivolella-2025-extra-short-5-6mm-implants-5year]] — 후향 코호트(초단 5–6 mm 56개, 34명, 5년): 생존 89%(통상 87%, 즉시 94%; 실패 4개가 한 환자, 제외 시 97% vs 94%), 즉시부하 MBL +0.21 mm, 중간 지대주 −0.23 mm는 단변량 결과
 
 ### oral-surgery (added 2026-05-24, batch b)
 
@@ -3855,7 +3855,7 @@ tags: []
 - [[implants/surface/plasma/lee-2022-plasma-contaminated-zirconia-gingivalis-osteoblast]] — in vitro(지르코니아): NTP 60초는 P.gingivalis 억제+골모세포↑, 300초+는 세균부착 오히려↑(비단조)
 
 <!-- BATCH INGEST 2026-05-31 (2nd): plasma surface treatment — 11 more papers incl. 3 human (Stacchi RCT, Kwon RCT, Kim retrospective) -->
-- [[implants/surface/plasma/stacchi-2025-vacuum-plasma-early-implant-stability-rct]] — 사람 split-mouth RCT(24명/48임플란트): 진공플라즈마(Plasma X Motion, MegaGen, DBD 3kV/<13mbar/~50초) 60·90일 ISQ 유의↑(P=0.04,0.03), 절대차 작음, 토크 차이 없음
+- [[implants/surface/plasma/stacchi-2025-vacuum-plasma-early-implant-stability-rct]] — 분할구강 RCT(24명 48개): 진공 플라즈마 처리 ISQ 60일 75.9 vs 74.0(P=0.04), 90일 77.2 vs 76.5(P=0.03), 기저치는 처리군이 낮음(74.8 vs 77.1); 차이 작고 부하·장기 생존 미평가
 - [[implants/surface/plasma/kwon-2024-actlink-plasma-rct-osseointegration-bone-regeneration]] — 사람 RCT(28명, SLA±플라즈마 ACTILINK <10torr/3kV DBD/~1분): 안정성·골결손 차이 없음, 변연골 변화만 유의↑(혼재 결과)
 - [[implants/surface/plasma/kim-2025-plasma-surface-treatment-implant-stability-retrospective]] — 사람 후향코호트(47명/73임플란트, 단일군, ACTILINK Reborn 진공 5-10torr 60초x2회 — 논문초록은 "대기압"으로 오기): ISQ 78.97→83.74(8주,p<0.001)·stability dip 없음; 저ISQ·하악·짧은 fixture 이득 최대
 - [[implants/surface/plasma/danna-2015-atmospheric-pressure-plasma-implant-osseointegration]] — 동물(비글 7마리): 80초 APP texture Ti 6주 BIC만 유의↑(P<0.001), CaP·3주·BAFO 무효 — 표면·시점 의존

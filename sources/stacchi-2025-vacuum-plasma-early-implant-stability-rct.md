@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Single-blind split-mouth RCT (24 patients, 48 implants; Plasma X Motion device) measuring ISQ at 9 timepoints up to 90 days to assess whether vacuum plasma activation immediately before insertion improves early implant stability.
+Single-blind split-mouth RCT (24 patients, 48 implants) of vacuum plasma activation (Plasma X Motion) just before insertion versus untreated controls, on a nanostructured calcium-incorporated surface, with ISQ at placement and at 7, 14, 21, 28, 42, 60 and 90 days.
 
-Plasma-treated implants showed significantly higher ISQ than untreated controls at 60 days (P=0.04) and 90 days (P=0.03), while insertion torque did not differ (P=0.86) and all 48 implants osseointegrated without adverse events; the absolute ISQ difference between groups remained limited.
+Test implants started lower (ISQ 74.8 vs 77.1) and were 1.9 points higher at 60 days (75.9 vs 74.0, P = 0.04) and 0.7 points higher at 90 days (77.2 vs 76.5, P = 0.03). Both groups were lowest at 21 days; insertion torque did not differ (P = 0.86) and all implants integrated without adverse events.
 
-Vacuum plasma activation is a safe, easy-to-use chairside adjunct that accelerates early ISQ recovery, though the small absolute effect and limited sample size (24 patients) call for larger trials before routine integration into loading protocols.
+The differences are small, and the 90-day P value is hard to reconcile with the reported means and SDs (about 8.5). Loading and long-term survival were not evaluated, and the authors limit the findings to this implant surface.
 
 ## 세줄요약
 
-단일맹검 split-mouth RCT(환자 24명, 임플란트 48개; Plasma X Motion 기기): 식립 직전 진공 플라즈마 활성화가 초기 임플란트 안정성지수(ISQ, Implant Stability Quotient)에 미치는 영향을 90일간 9개 시점에서 측정.
+식립 직전 진공 플라즈마 처리(Plasma X Motion)와 무처리를 비교한 단일눈가림 분할구강 RCT(24명, 48개, 칼슘 결합 나노구조 표면). ISQ는 식립 시와 7, 14, 21, 28, 42, 60, 90일에 측정.
 
-60일(P=0.04)·90일(P=0.03)에 플라즈마군이 대조군보다 유의하게 높은 ISQ를 보였고, 삽입 토크는 차이 없음(P=0.86), 48개 임플란트 모두 골유착 성공; 다만 두 군의 ISQ 절대 차이는 작았다.
+처리군은 시작 값이 낮았고(74.8 대 77.1), 60일에 1.9(75.9 대 74.0, P = 0.04), 90일에 0.7(77.2 대 76.5, P = 0.03) 높았다. 두 군 모두 21일에 가장 낮았다. 삽입토크는 차이가 없었고(P = 0.86) 전부 부작용 없이 골유착했다.
 
-진공 플라즈마는 의자옆에서 간단히 적용 가능하고 초기 안정성 회복을 가속하는 안전한 보조수단이나, 소규모 연구(24명)의 한계로 하중 프로토콜 개선 여부는 대규모 연구로 확인 필요.
+차이가 작고, 90일 P값은 보고된 평균과 표준편차(약 8.5)로는 설명하기 어렵다. 부하와 장기 생존은 평가하지 않았으며 저자는 이 표면에 한정된 결과라고 적었다.
 
 ## 1. Document Information
 
@@ -35,11 +35,6 @@ Vacuum plasma activation is a safe, easy-to-use chairside adjunct that accelerat
 - DOI: 10.5037/jomr.2025.16205
 - Study type: single-blind, split-mouth randomized controlled trial (human)
 - Device: Plasma X Motion (MegaGen)
-
-## 2. Key Contributions
-
-- One of the few human RCTs of pre-insertion plasma activation — fills the clinical-evidence gap.
-- Tracks the full early stability curve (placement, 7/14/21/28/42/60/90 d) by RFA/ISQ.
 
 ## 3. Methodology and Architecture
 
@@ -49,16 +44,21 @@ Vacuum plasma activation is a safe, easy-to-use chairside adjunct that accelerat
 
 ## 4. Key Results and Benchmarks
 
-- All 48 implants osseointegrated at 90 days; no adverse events.
-- Mean insertion torque: no significant between-group difference (P=0.86).
-- Both groups showed typical early stability dip, lowest ISQ at 21 days.
-- Plasma group: significantly higher ISQ than control at 60 days (P=0.04) and 90 days (P=0.03).
-- Absolute ISQ difference between groups remained limited.
+| Time | Control ISQ (SD) | Plasma ISQ (SD) | P |
+|---|---|---|---|
+| Placement | 77.1 (9) | 74.8 (10.5) | — |
+| 60 days | 74.0 (9) | 75.9 (8.9) | 0.04 |
+| 90 days | 76.5 (8.2) | 77.2 (8.8) | 0.03 |
+
+- Lowest ISQ at 21 days in both groups. Insertion torque did not differ (P = 0.86).
+- All 48 implants integrated; no adverse events over 90 days.
+- Only the plasma group had 60- and 90-day values above its own baseline.
 
 ## 5. Limitations and Future Work
 
-- Small (24 patients); significance only at later timepoints; absolute effect small.
-- Larger cohorts and longer follow-up needed to assess clinical significance.
+- 24 patients, 90 days; no loading or survival outcome (restoration after 4 months).
+- The reported P values are not easily explained by the tabulated means and SDs.
+- Tested on one surface (AnyRidge, Xpeed) with one device; the authors advise against generalizing.
 
 ## 6. Related Work
 

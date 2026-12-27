@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro CNC-controlled study (PLOS ONE 2025): direct positive correlation between drill bit
+CNC-controlled in vitro study (PLOS ONE 2025) of two drill protocols in synthetic bone without irrigation. Wear was followed by SEM for 150 holes per set; temperature and its correlation with wear were evaluated for the first 50 holes only.
 
-wear (assessed by SEM) and bone temperature increase across 150 holes per drill
+Drill wear correlated with temperature rise, although the rise was not steady from hole to hole. Several drill steps were already critical at first use (9.13–11.60 K at hole 1), and the highest rises at hole 50 were 14.78 K and 15.16 K, against thresholds of 8 K for cell damage and 10 K for osseointegration. Hole geometry was only weakly affected.
 
-set — far beyond the manufacturer-recommended ~25–30 use limit; correlation with hole geometry is weaker.
+The authors warn that exceeding the manufacturer's recommended number of uses significantly raised temperature. Absolute temperatures do not transfer to irrigated clinical drilling.
 
 ## 세줄요약
 
-In vitro CNC-controlled study (PLOS ONE 2025): direct positive correlation between drill bit
+합성골에서 주수 없이 두 드릴 프로토콜을 CNC로 시험한 체외 연구(PLOS ONE 2025). 마모는 세트당 150홀까지 SEM으로 봤지만, 온도와 마모-온도 상관은 처음 50홀만 평가.
 
-wear (assessed by SEM) and bone temperature increase across 150 holes per drill
+드릴 마모와 온도 상승은 상관이 있었으나 홀마다 꾸준히 오르지는 않았다. 일부 드릴 단계는 첫 사용부터 임계치를 넘었고(1홀 9.13–11.60 K), 50홀에서 최고 상승은 14.78 K와 15.16 K였다. 기준은 세포 손상 8 K, 골유착 10 K. 홀 형태는 마모의 영향이 약했다.
 
-set — far beyond the manufacturer-recommended ~25–30 use limit; correlation with hole geometry is weaker.
+저자는 제조사 권장 사용 횟수를 넘기면 온도 상승이 유의하게 커진다고 경고한다. 주수를 하는 임상에 절대 온도를 그대로 적용할 수는 없다.
 
 ## 1. Document Information
 - Journal: PLOS ONE 20(3):e0319492, 19 March 2025
@@ -31,11 +31,6 @@ set — far beyond the manufacturer-recommended ~25–30 use limit; correlation 
 - Bone substitute: synthetic block reproducing human bone characteristics
 - CNC-controlled drilling for reproducibility; no irrigation/lubrication
 - Affiliations: University of Padova (Industrial Engineering, Dentistry); Malmö University
-
-## 2. Key Contributions
-- Demonstrates a quantitative, monotonic relationship between drill wear and intraosseous temperature rise.
-- Tests drill bits up to 150 uses — 5–6× the manufacturer recommendation — providing direct evidence for the "replace your drills" claim.
-- Combines real-time thermocouple temperature measurement, SEM wear assessment, and CMM geometric inspection.
 
 ## 3. Methodology and Architecture
 - Drill sets: AT and PT protocols, 4 steps each.
@@ -49,17 +44,20 @@ set — far beyond the manufacturer-recommended ~25–30 use limit; correlation 
 - Implant placement phase: torque + temperature measured.
 
 ## 4. Key Results and Benchmarks
-- Direct correlation: drill wear (TiN coating loss area, SEM) ↔ peak drilling temperature rise.
-- Weaker correlation between wear and hole geometry deviation (CMM).
-- Implantation phase temperatures and torques within acceptable ranges (no necrosis-level breach at insertion).
-- Manufacturer recommendation (~25–30 holes) is conservative; performance degrades well before 150.
+
+| Variable | Finding |
+|---|---|
+| Drilling temperature (holes 1–50) | Correlated with wear (Pearson); not monotonic, for example PT1 7.57 K at hole 40 and 6.72 K at hole 50 |
+| First use | Several steps already critical: 9.13–11.60 K at hole 1 |
+| Hole 50 | Highest rises 14.78 K (AT3) and 15.16 K (PT3) |
+| Reference thresholds | 8 K cell damage, 10 K osseointegration |
+| Hole geometry (holes 1–50) | Weakly related to wear |
+| Implantation phase | Temperature and torque within acceptable ranges |
 
 ## 5. Limitations and Future Work
-- In vitro synthetic bone — no live tissue, vascular cooling, or biological variation.
-- No irrigation (deliberate, to isolate variables) — clinically all drilling uses coolant; absolute temperatures not directly applicable.
-- CNC drilling removes operator-related variability that exists clinically.
-- Two protocol sets compared, not all manufacturer designs.
-- Future: in vivo validation with irrigation; correlation with osseointegration outcomes.
+
+- No irrigation, synthetic bone, two drill systems.
+- The wear and temperature link is a correlation over successive holes.
 
 ## 6. Related Work
 - Bernabeu-Mira 2020 — drill material/design/wear over 50 drillings.

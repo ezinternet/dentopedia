@@ -11,30 +11,25 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative clinical review (Clin Cosmet Investig Dent 2015;7:115–124) of piezoelectric bone surgery in implant dentistry — principal claimed advantages
+Narrative clinical review (Clin Cosmet Investig Dent 2015) of piezoelectric bone surgery in implant dentistry, covering implant site preparation, bone grafting, sinus floor elevation, ridge splitting and lateralization of the inferior alveolar nerve (IAN).
 
-precise/selective cutting, avoidance of thermal damage, preservation of soft tissue; indications
+The authors value selective cutting of mineralized tissue, protection of nerves, vessels and the sinus membrane, and visibility. The only disadvantage they name is a slightly longer operating time.
 
-implant site prep, bone grafting, sinus floor elevation, ridge splitting, IAN lateralization.
+Heat is not settled within the review itself: it lists avoidance of thermal damage as an advantage, yet cites a porcine jaw study (Heinemann et al.) in which piezosurgery had the highest temperature rise, and says temperature depends on tip, cutting manner and bone.
 
 ## 세줄요약
 
-Narrative 임상적 (Clinical) review (Clin Cosmet Investig Dent 2015;7:115–124) of piezoelectric bone surgery in implant dentistry — principal claimed advantages
+임플란트 치의학에서 압전 골수술을 다룬 서술적 종설(Clin Cosmet Investig Dent 2015). 식립부 형성, 골이식, 상악동저 거상, 치조정 분할, 하치조신경(IAN) 측방이동을 다룬다.
 
-precise/selective cutting, avoidance of thermal damage, preservation of soft tissue; indications
+저자는 석회화 조직만 선택적으로 자르는 점, 신경·혈관·상악동막 보호, 시야 확보를 장점으로 든다. 단점으로 적은 것은 수술 시간이 조금 길다는 것 하나뿐이다.
 
-implant site prep, bone grafting, sinus floor elevation, ridge splitting, IAN lateralization.
+발열은 이 종설 안에서도 결론이 엇갈린다. 열손상 회피를 장점으로 들면서도, 돼지 턱뼈 연구(Heinemann 등)에서는 압전 기구의 온도 상승이 가장 컸다고 인용하고 팁·절삭 방식·골질에 따라 다르다고 적었다.
 
 ## 1. Document Information
 - Journal: Clinical, Cosmetic and Investigational Dentistry 2015;7:115–124
 - Affiliation: University of Basel (Switzerland), Columbia University
 - Type: Narrative clinical review
 - Open access (CC BY-NC 3.0)
-
-## 2. Key Contributions
-- Comprehensive clinical overview of piezosurgery indications in implant dentistry.
-- Historical and technical background (piezoelectric effect, Curie brothers 1880, Catuna 1953).
-- Standardizes the clinical claims that later SRs (Jain 2024) test empirically.
 
 ## 3. Methodology and Architecture
 - Narrative review of literature.

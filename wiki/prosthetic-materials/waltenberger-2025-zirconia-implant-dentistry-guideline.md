@@ -15,30 +15,28 @@ tags: [zirconia, guideline, all-ceramic, implant, lithium-disilicate, DGI, DGZMK
 
 ## Three-line Summary
 
-German DGI/DGZMK S3 clinical guideline (highest AWMF evidence level) on implant-supported all-ceramic restorations, based on systematic literature review + AGREE II/GRADE formal expert consensus, covering single crowns, short-span FDPs, and full-arch restorations.
+German S3 guideline (DGI/DGZMK) on implant-supported all-ceramic restorations, covering single crowns, 3–4 unit fixed dental prostheses (FDP) and full-arch restorations, by systematic review and formal consensus.
 
-For single crowns, lithium disilicate, silicate ceramics, and all zirconia generations are recommended (~96–97% 3-year survival); for short-span FDPs and full-arch, only 3Y-TZP zirconia has sufficient evidence; polymer-infiltrated ceramics are explicitly not recommended.
+Single crowns in lithium disilicate, silicate ceramic or zirconia are recommended (about 96–97% survival at 3 years) and polymer-infiltrated ceramics are not. Posterior 3–4 unit FDPs should be 3Y-TZP. For full-arch restorations 3Y-TZP can be used, but the evidence is insufficient, high complication rates are reported, and metal-ceramic remains the gold standard.
 
-High-translucency zirconia (4Y, 5Y-TZP) has increased esthetics but reduced strength and lacks long-term implant validation — use with caution and patient education.
+Full-arch patients shall be told about the limited evidence, and the restoration shall be removable, through screw retention. Newer translucent zirconias lack long-term implant data.
 
 ## 세줄요약
 
-독일 DGI/DGZMK S3 임상 가이드라인(최고 AWMF 근거등급): 임플란트 지지 전도재 수복물(단일 크라운·단위 FPD·전악)에 대해 체계적 문헌고찰 + AGREE II/GRADE 전문가 합의 기반.
+임플란트 지지 전부도재 수복에 대한 독일 S3 진료지침(DGI/DGZMK). 단일관, 3–4본 고정성 보철물(FDP), 전악 수복을 체계적 문헌고찰과 공식 합의로 다룬다.
 
-단일 크라운: 리튬 디실리케이트·모든 세대 지르코니아 권장(3년 생존율 96–97%); 단위 FPD·전악 수복: 3Y-TZP만 충분한 근거; 폴리머 침윤 세라믹(PICN) 명시적 금기.
+단일관은 리튬 디실리케이트·실리케이트 세라믹·지르코니아를 권고하고(3년 생존 약 96–97%), 폴리머 침투 세라믹은 권고하지 않는다. 구치부 3–4본 FDP는 3Y-TZP를 쓰도록 권고한다. 전악은 3Y-TZP를 쓸 수 있으나 근거가 불충분하고 합병증 보고가 많아 금속도재가 여전히 표준(gold standard)이다.
 
-고투명 지르코니아(4Y, 5Y-TZP)는 심미성 향상되나 강도 저하·임플란트 장기 데이터 부족 — 주의 사용 및 환자 교육 필수.
+전악 환자에게는 근거가 부족하다는 점을 설명해야 하고, 나사 유지로 철거할 수 있게 만들어야 한다. 최신 고투과 지르코니아는 임플란트 장기 자료가 없다.
 
 ## Summary
-The German S3 clinical guideline (highest evidence level in the German AWMF system) on implant-supported all-ceramic restorations, developed by the German Association of Oral Implantology (DGI) with DGZMK. Based on systematic literature review + formal expert consensus using AGREE II and GRADE. The guideline covers three indication categories: single crowns, short-span FDPs (3–4 units), and full-arch restorations. For **single crowns**, lithium disilicate, silicate ceramics, and all zirconia generations show acceptable ~96–97% 3-year survival. For **FDPs and full-arch**, only 3Y-TZP zirconia has sufficient clinical evidence. Polymer-infiltrated ceramics are explicitly not recommended. Translucent (high-Y) zirconia generations, while more esthetic, lack long-term implant validation.
+
+German S3 guideline (DGI/DGZMK) on implant-supported all-ceramic restorations, covering single crowns, 3–4 unit fixed dental prostheses (FDP) and full-arch restorations, by systematic review and formal consensus. Single crowns in lithium disilicate, silicate ceramic or zirconia are recommended (about 96–97% survival at 3 years) and polymer-infiltrated ceramics are not. Posterior 3–4 unit FDPs should be 3Y-TZP. For full-arch restorations 3Y-TZP can be used, but the evidence is insufficient, high complication rates are reported, and metal-ceramic remains the gold standard.
 
 ## Key Contributions
-- Highest-level German guideline (S3) specifically for all-ceramic implant-supported restorations
-- Three-part structure matching clinical indications: single crown, FDP, full-arch
-- Explicit "shall/should/can" recommendation strengths based on GRADE evidence quality
-- First guideline to explicitly flag polymer-infiltrated ceramics as unsuitable for implant crowns
-- Addresses design features (monolithic, micro-veneering) to reduce chipping risk
-- Emphasizes patient education where evidence is limited (newer materials, full-arch cases)
+
+- Separate recommendations for single crowns (A), 3–4 unit FDPs (B) and full-arch restorations (C).
+- Recommendation wording: A "shall", B "should", 0 "can".
 
 ## Methodology
 - **Guideline type**: S3 (evidence + formal consensus); AWMF regulatory framework
@@ -49,27 +47,22 @@ The German S3 clinical guideline (highest evidence level in the German AWMF syst
 - **Three sections**: Part A (single crowns), Part B (short-span FDPs), Part C (full-arch)
 
 ## Results
-**Part A — Single crowns:**
-| Material | 3-Year Survival | Recommendation |
-|---|---|---|
-| Lithium disilicate | ~96–97% | Recommended |
-| Silicate ceramics | ~96–97% | Recommended |
-| All zirconia generations (incl. translucent) | ~96–97% | Recommended (with caveats for translucent) |
-| Polymer-infiltrated ceramics | Inferior | NOT recommended |
 
-**Part B — Short-span FDPs (3–4 units):**
-- 3Y-TZP zirconia only — sufficient clinical evidence
-- Micro-veneering and monolithic designs preferred (reduce chipping)
+**Part A, single crowns**
+- Lithium disilicate, silicate ceramics and zirconia recommended (about 96–97% survival at 3 years).
+- Zirconia is not limited to a generation, but support for 6Y-PSZ is one 2-year clinical study.
+- No robust evidence for monolithic zirconia crowns in the anterior region.
+- Polymer-infiltrated ceramics: inferior, not recommended.
 
-**Part C — Full-arch restorations:**
-- 3Y-TZP zirconia only — adequate evidence
-- Patient education critical; limited evidence for newer materials
-- Interdisciplinary collaboration required
+**Part B, 3–4 unit FDPs**
+- Posterior region: zirconia should be used, with 3Y-TZP supported.
+- Monolithic or micro-veneered designs reduce chipping.
 
-**Design principles applicable to all indications:**
-- Adhere to bonding protocols for ceramic-to-implant-abutment interface
-- Monolithic or micro-veneered designs over full-veneered to minimize chipping
-- Highly translucent zirconia (4Y, 5Y-TZP): increased esthetics but reduced strength; long-term implant data lacking — use with caution
+**Part C, full-arch**
+- A fully veneered or micro-veneered monolithic 3Y-TZP restoration can be used; no preference on veneering.
+- Metal-ceramic remains the gold standard because evidence for all-ceramic alternatives is limited.
+- Patients shall be informed of the insufficient evidence, short observation periods and partly high technical complication rates.
+- Removability and reinsertion shall be ensured by screw retention (titanium bases, angled screw channels or multi-unit abutments).
 
 ## Related Papers
 - [[prosthetic-materials/pjetursson-2026-metal-ceramic-all-ceramic-crowns-survival-sr-ma]] — SR+MA on tooth-supported crown survival rates, material comparisons

@@ -15,25 +15,27 @@ tags: [saline-irrigation, sharp-drill, K-wire, in-vivo, dog-tibia, osteonecrosis
 
 ## Three-line Summary
 
-Controlled in vivo canine study (Iowa Orthopedic Journal 2022, Level II evidence; 5 devices × ± saline irrigation, bicortical tibial drilling in anesthetized research dogs): temperature rise and acute histologic osteonecrosis were measured as paired outcomes.
+Controlled in vivo canine study (Iowa Orthop J 2022) of bicortical tibial drilling with five devices, with and without saline irrigation (n = 5 per group), measuring drill-tip temperature and histologic damage.
 
-Saline irrigation and sharp drill bits both significantly reduced temperature rise and osteonecrosis; conventional trocar-tip Kirschner wires produced the largest temperature rise and the most osteonecrosis.
+Irrigation did not change temperature significantly for any device (P > 0.1), and dulled bits did not differ significantly from sharp ones; both comparisons only trended toward less damage. Spade-tip (trocar) K-wires caused significantly more osteocyte loss and thermal injury. The Osteocentric bit with irrigation scored lower than the dulled bits, the drill-tip K-wire without irrigation and the sharp bit without irrigation.
 
-Saline irrigation and sharp instrumentation are the key mitigation principles — this in vivo evidence base (orthopedic model) is transferable to dental implant osteotomy planning, with caution for industry-disclosure bias.
+The abstract nevertheless recommends irrigation and sharp bits. The model is orthopaedic, bone temperature was not measured, and Osteocentric provided research funding while the senior author is its unpaid design consultant.
 
 ## 세줄요약
 
-통제 in vivo 개 연구(Iowa Orthop J 2022, Level II; 5가지 기구 × 생리식염수 냉각 유무, 경골 양피질 천공): 온도 상승과 급성 조직학적 골괴사(osteonecrosis)를 쌍으로 측정.
+개 경골을 다섯 기구로 양측 피질골까지 천공하며 식염수 주수 유무를 비교한 생체 내 대조 연구(Iowa Orthop J 2022, 군당 5개). 드릴 끝 온도와 조직 손상을 쟀다.
 
-생리식염수 냉각과 날카로운 드릴 비트는 온도 상승과 골괴사를 모두 유의하게 감소시켰으며, 전통적 trocar-tip K-wire는 가장 높은 온도 상승과 가장 많은 골괴사를 보였다.
+주수에 따른 온도 차이는 어느 기구에서도 유의하지 않았고(P > 0.1), 무딘 드릴과 날카로운 드릴의 차이도 유의하지 않았다. 손상이 적은 경향만 있었다. 스페이드(트로카) 끝 K-wire는 골세포 소실과 열손상이 유의하게 많았다. 주수한 Osteocentric 드릴은 무딘 드릴, 무주수 드릴팁 K-wire, 무주수 날카로운 드릴보다 손상 점수가 낮았다.
 
-생리식염수 냉각과 예리한 기구 유지가 핵심 방어 원칙이며, 이 in vivo 정형외과 근거는 치과 임플란트 골삭제에도 적용 가능하나 산업체 후원 편향은 고려해야 한다.
+그런데도 초록은 주수와 날카로운 드릴을 권고한다. 정형외과 모델이고 골 온도를 직접 재지 않았으며, Osteocentric은 연구비를 댔고 책임저자가 이 회사의 무보수 설계 자문이다.
 
 ## Summary
-A controlled preclinical in vivo study in anesthetized research dogs evaluating bicortical tibial drilling with five different devices, with and without saline irrigation, and correlating temperature change with histologic acute osteonecrosis. Saline irrigation and sharp drill bits both produced smaller temperature increases and less acute osteonecrosis. Conventional trocar-tip Kirschner wires produced the largest temperature rise and the most osteonecrosis. The authors recommend avoiding dull drill bits and standard-tip K-wires and consistently using saline irrigation and sharp drill bits. Level II evidence.
+
+Controlled in vivo canine study (Iowa Orthop J 2022) of bicortical tibial drilling with five devices, with and without saline irrigation (n = 5 per group), measuring drill-tip temperature and histologic damage. Irrigation did not change temperature significantly for any device (P > 0.1), and dulled bits did not differ significantly from sharp ones; both comparisons only trended toward less damage. Spade-tip (trocar) K-wires caused significantly more osteocyte loss and thermal injury. The Osteocentric bit with irrigation scored lower than the dulled bits, the drill-tip K-wire without irrigation and the sharp bit without irrigation.
 
 ## Key Contributions
-Rare in vivo (canine) validation of the irrigation + sharp-drill benefit, with histology rather than just temperature as endpoint. Provides a higher evidence-level anchor for what dental implant literature mostly shows in vitro.
+
+- In vivo comparison with histology as well as temperature, across five devices with and without irrigation.
 
 ## Methodology
 - Anesthetized research dogs, bicortical drilling of each tibial diaphysis.
@@ -41,18 +43,25 @@ Rare in vivo (canine) validation of the irrigation + sharp-drill benefit, with h
 - Outcomes: temperature rise; acute histologic osteonecrosis.
 
 ## Results
-| Variable | Effect on temperature | Effect on osteonecrosis |
-|---|---|---|
-| Saline irrigation | ↓ | ↓ |
-| Sharp drill bits | ↓ | ↓ |
-| Trocar-tip K-wire | ↑↑ (largest) | ↑↑ (most) |
-| Dull drill bit | ↑ | ↑ |
 
-## Clinical Implications
-- **Saline irrigation은 비협상 standard** — 임플란트·정형외과 공통.
-- **Sharp drill bit 유지** = drill 교체 주기 준수와 같은 결론 (sorgato 2025, bernabeu-mira 2020와 일치).
-- 정형외과 K-wire 결과는 dental에선 직접 적용 안 됨 — 그러나 "blunt instrument는 발열·osteonecrosis 양면에서 손해"라는 원칙은 동일.
-- 저자 산업체 disclosure(Osteocentric, DePuy Synthes) 존재 — sponsorship bias 고려.
+| Total histopathologic score (max 12, higher is worse) | Irrigated | Not irrigated |
+|---|---|---|
+| Sharp drill bit | 5.6 ± 0.8 | 6.0 ± 2.2 |
+| Dulled drill bit | 5.8 ± 1.0 | 6.3 ± 2.6 |
+| Osteocentric drill bit | 4.6 ± 1.5 | 5.2 ± 1.1 |
+| Drill-tip K-wire | 5.3 ± 1.9 | 6.2 ± 1.2 |
+| Spade-tip (trocar) K-wire | 8.5 ± 1.4 | 9.1 ± 1.5 |
+
+- Temperature: no significant irrigation effect for any device (P > 0.1); no significant difference for dulled bits.
+- Histology: irrigated scores were lower for every device, without a reported significant irrigation effect.
+- Spade-tip K-wires had significantly higher osteocyte loss and thermal injury than all other groups (P < 0.05).
+- The abstract states that irrigation reduces temperature change and osteonecrosis, which is stronger than these results.
+
+## Limitations
+
+- Canine tibia, 2.5 mm bits and 1.6 mm K-wires at 910 rpm; not a dental protocol.
+- Temperature was read at the device tip by infrared, not in bone; n = 5 per group.
+- Osteocentric gave research funding and in-kind support; the senior author is its unpaid design consultant and a paid consultant for DePuy Synthes.
 
 ## Related Papers
 - [[implants/osteotomy-thermal/timon-2019-thermal-osteonecrosis-bone-drilling-orthopedic]] — orthopedic literature review (같은 분야, irrigation 강조)

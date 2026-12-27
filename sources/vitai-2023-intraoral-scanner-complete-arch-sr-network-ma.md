@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-구치열 전체 스캔에서 구강
+Systematic review and network meta-analysis (J Dent 2023) of 53 studies (50 in vitro, 2 cadaver, 1 clinical) comparing 26 intraoral scanners (IOS) with reference scans for complete-arch scanning.
 
-내 스캐너(IOS) 정확도 비교
+Accuracy did not differ significantly from the reference scan for some scanners in dentate arches (three IOSs), edentulous arches (three) and edentulous arches with implants (one). In partially edentulous arches with implants, all scanners differed significantly. Scanners also differed from each other in every scenario.
 
-SR + network MA.
+The authors advise choosing the scanner by arch type. Certainty was low (GRADE), and because the evidence is almost all in vitro, no conclusion could be drawn for intraoral use.
 
 ## 세줄요약
 
-구치열 전체 스캔에서 구강
+전악 스캔에서 구강스캐너(IOS) 26종을 기준 스캔과 비교한 체계적 문헌고찰·네트워크 메타분석(J Dent 2023). 53편(체외 50, 사체 2, 임상 1).
 
-내 스캐너(IOS) 정확도 비교
+기준 스캔과 유의차가 없었던 기종은 유치악궁 3종, 무치악궁 3종, 임플란트가 있는 무치악궁 1종이었다. 임플란트가 있는 부분무치악궁에서는 모든 기종이 유의하게 달랐다. 기종 간 차이는 모든 상황에서 있었다.
 
-SR + network MA.
+저자는 악궁 유형에 맞춰 스캐너를 고르라고 권한다. 근거 확실성이 낮고(GRADE) 거의 체외 연구라 구강 내 사용에 대한 결론은 내리지 못했다.
 
 ## 1. Document Information
 - **Title**: Evaluation of the accuracy of intraoral scanners for complete-arch scanning: A systematic review and network meta-analysis
@@ -34,19 +34,29 @@ SR + network MA.
 - **Study Type**: sr+ma
 - **Category**: digital-workflow
 
-## 2. Key Contributions
-- Network MA: 기기별 정확도(trueness, precision) 순위 제시
-- 부분 무치악에서 전악 스캔 오차 누적(error propagation) 확인
-- 스캔 전략(scan path) 및 구치부 연장에 따른 정확도 차이
-
 ## 3. Methodology and Architecture
-PubMed/Embase 체계적 검색; in vitro 연구 포함; network MA 적용.
+
+- Medline, Scopus, Web of Science, EMBASE and CENTRAL; in vitro and clinical studies.
+- 53 studies: 50 in vitro, 2 on human cadavers, 1 clinical. 26 scanners in 10 network systems; subgroups by arch type.
+- QUADAS-2 for risk of bias; GRADE for certainty.
 
 ## 4. Key Results and Benchmarks
-전악 스캔 시 IOS 정확도는 기기, 스캔 전략, 악궁 형태에 따라 유의하게 다름. 부분 무치악 확장 시 오차 증가.
+
+| Arch type | Scanners not significantly different from reference |
+|---|---|
+| Dentate | 3 |
+| Edentulous | 3 |
+| Edentulous with implants | 1 |
+| Partially edentulous with implants | None |
+
+- Significant differences between scanners regardless of scenario.
+- The conclusion states that IOSs do not provide accurate complete-arch impressions in cases with implants.
+- Arch length and scan path were not analysed.
 
 ## 5. Limitations and Future Work
-대부분 in vitro; 임상 조건과 차이.
+
+- Almost all studies in vitro; no conclusion for direct intraoral use.
+- Low certainty (GRADE); moderate to high risk of bias.
 
 ## 6. Related Work
 - [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] — related
