@@ -15,46 +15,47 @@ tags: [periodontitis, implant, peri-implantitis, survival-rate, bone-loss, pocke
 
 ## Three-line Summary
 
-SR+MA (Dent J 2024; 5 databases, 10,775 articles screened, 8 qualitative studies / 10 quantitative) examining implant health outcomes in patients with a history of treated periodontitis versus periodontally healthy controls.
+Systematic review and meta-analysis (Dent J 2024; 5 databases, searched June 2024; 10,775 records, 18 studies: 8 qualitative only, 10 comparative studies pooled) of implants in patients with a history of periodontitis versus periodontally healthy patients.
 
-A history of treated periodontitis conferred approximately 4.8× higher odds of peri-implantitis (statistically significant), along with reduced implant survival rates and greater mean pocket depth and peri-implant bone loss.
+A history of periodontitis was associated with higher odds of peri-implantitis (OR 4.80, p < 0.05), lower implant survival (OR 0.60, p < 0.05), greater mean peri-implant bone loss (0.77 mm) and greater mean pocket depth (0.56 mm).
 
-Pre-implant and post-implant periodontal disease management is essential; the ~4.8× peri-implantitis risk increase supports integrating periodontitis history into pre-implant counseling and long-term maintenance planning.
+The pooled studies are prospective or retrospective observational comparisons using the Armitage 1999 classification, so the odds ratios describe association; they are not risk ratios.
 
 ## 세줄요약
 
-SR+MA (Dent J 2024; 5개 데이터베이스, 10,775편 검색, 정성 8편·정량 10편): 치주염 기왕력 환자와 치주 건강 대조군의 임플란트 건강 결과 비교.
+체계적 고찰·메타분석 (Dent J 2024; 5개 데이터베이스, 2024년 6월 검색; 10,775건 중 18편, 정성 분석만 8편, 비교연구 10편 통합): 치주염 기왕력 환자와 치주 건강 환자의 임플란트 결과 비교.
 
-치주염 기왕력이 치주위임플란트염(Peri-implantitis) 발생률을 약 4.8배 높였으며(통계적으로 유의), 임플란트 생존율 감소·탐침깊이·임플란트 주위 골소실 증가.
+치주염 기왕력은 임플란트 주위염 (Peri-implantitis) 오즈비 (Odds Ratio, OR) 4.80, 생존 OR 0.60, 평균 골소실 0.77 mm 증가, 평균 탐침깊이 0.56 mm 증가와 연관됨(모두 p < 0.05).
 
-임플란트 식립 전후 치주 질환 관리가 필수적이며, 약 4.8배의 치주위임플란트염 위험 증가는 수술 전 상담과 장기 유지관리 계획에 치주염 기왕력 반영을 뒷받침한다.
+통합된 연구는 Armitage 1999 분류를 쓴 전향·후향 관찰 비교연구이므로 연관성을 보여 주며, 4.80은 위험이 4.8배라는 뜻이 아니라 오즈비다.
 
 ## Summary
-Systematic review and meta-analysis evaluating the role of periodontitis history on implant failure outcomes. Searched 5 databases (MEDLINE, Embase, ScienceDirect, LILACS, Cochrane Library; June 2024). 10,775 potentially eligible articles screened; 8 included in qualitative analysis, 10 in quantitative synthesis. Primary outcomes: peri-implantitis incidence and implant survival rate. Secondary outcomes: mean pocket depth and mean peri-implant bone loss.
 
-Patients with a history of treated periodontitis had approximately 4.8× higher odds of developing peri-implantitis vs periodontally healthy controls. Implant survival rates were also lower. Pocket depth and peri-implant bone loss were greater in periodontitis history patients.
-
-## Key Contributions
-- Quantifies risk: peri-implantitis ~4.8× more likely in treated periodontitis patients — clinical implication for pre-implant counseling
-- Implant survival also reduced (not only complications), suggesting that periodontitis history is a systemic host factor, not just local inflammation
-- Reinforces that periodontal health must be established and maintained before and after implant placement
-- Strong search (5 databases, June 2024); heterogeneity acknowledged as limitation
+Eighteen studies were included; only the ten that compared patients with a history of periodontitis against healthy patients were pooled. Peri-implantitis rate and implant survival were the primary outcomes, mean pocket depth and mean peri-implant bone loss the secondary ones.
 
 ## Methodology
-- **Databases**: MEDLINE, Embase, ScienceDirect, LILACS, Cochrane Library + manual search
-- **Search date**: June 2024
-- **Qualitative analysis**: 8 studies; **Quantitative synthesis**: 10 studies
-- **Primary outcomes**: Peri-implantitis incidence, implant survival rate
-- **Secondary outcomes**: Mean pocket depth, mean peri-implant bone loss
+
+- MEDLINE, Embase, ScienceDirect, LILACS, Cochrane Library plus manual search (June 2024)
+- 10,775 records; 8 studies in the qualitative synthesis (no healthy comparison group) and 10 in the meta-analysis (5 prospective, 4 retrospective, 1 retrospective case-control)
+- Periodontitis classified with the Armitage 1999 system in the included studies
 
 ## Results
 
-| Outcome | Result |
-|---|---|
-| Peri-implantitis risk | ~4.8× higher (statistically significant) |
-| Implant survival rate | Reduced vs healthy controls |
-| Mean pocket depth | Increased in periodontitis history |
-| Mean peri-implant bone loss | Greater in periodontitis history |
+| Outcome | Comparison | Pooled result |
+|---|---|---|
+| Peri-implantitis | Periodontitis history vs healthy | OR 4.80, p < 0.05 |
+| Peri-implantitis | Aggressive vs healthy | OR 6.00, p < 0.05 |
+| Peri-implantitis | Chronic vs healthy | OR 4.55, p < 0.05 |
+| Implant survival | Periodontitis history vs healthy | OR 0.60, p < 0.05 |
+| Mean peri-implant bone loss | Periodontitis history vs healthy | 0.77 mm greater, p < 0.05 |
+| Mean pocket depth | Periodontitis history vs healthy | 0.56 mm greater, p < 0.05 |
+
+Osseointegration failure was not a pooled outcome.
+
+## Limitations
+
+- Observational comparisons only; no randomized trials of this exposure
+- Eight of the 18 studies had no healthy comparison group
 
 ## Related Papers
 - [[periodontics/jung-2019-periodontitis-spt-disease-progression-sr]] — disease stability under SPT; predictors of progression

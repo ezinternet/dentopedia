@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR and NMA of 30 RCTs (3–20 years post-op) showing periodontal regenerative/reconstructive
+Systematic review with Bayesian network meta-analysis (30 RCTs, 21 in the network; follow-up 3–20 years) of regenerative surgery versus open flap debridement (OFD) in intrabony defects.
 
-therapy in intrabony defects produces significantly better residual PD and CAL gain
+OFD was least effective and most, but not all, regenerative options were significantly better (exceptions: GTR plus blood-derived growth factor constructs (BC), and EMD plus grafting plus BC); combination versus single approaches did not differ significantly and no clear hierarchy emerged.
 
-than open flap debridement, with combination approaches (GTR+grafting, EMD+grafting) appearing most efficacious.
+Loss of teeth definitely due to periodontitis was 0.4% versus 2.8% (all causes 1.9% versus 5.4%), but the authors say no superiority in tooth retention should be assumed.
 
 ## 세줄요약
 
-SR and NMA of 30 무작위 대조 시험 (RCT)s (3–20 years post-op) showing periodontal regenerative/reconstructive
+체계적 고찰·베이지안 네트워크 메타분석 (RCT 30편, 네트워크 21편; 추적 3–20년): 골내결손 재생술과 개방 피판 소파술 (Open Flap Debridement, OFD) 비교.
 
-therapy in intrabony defects produces significantly better residual PD and CAL gain
+OFD의 효과가 가장 낮았고 대부분의 재생술이 유의하게 나았지만 전부는 아님 (혈액유래 성장인자 (Blood-derived growth factor Constructs, BC)를 더한 GTR+BC, EMD+이식+BC는 제외); 병용과 단독의 차이는 유의하지 않고 뚜렷한 우열도 없음.
 
-than open flap debridement, with combination approaches (GTR+grafting, EMD+grafting) appearing most efficacious.
+치주염 때문에 확실히 상실된 치아는 0.4% 대 2.8% (모든 원인 1.9% 대 5.4%)이지만, 치아 유지에서 재생술이 우월하다고 보아서는 안 된다고 저자가 명시.
 
 ## 1. Document Information
 - **Journal**: Journal of Clinical Periodontology, 2021; 48(3):410–430
@@ -31,13 +31,6 @@ than open flap debridement, with combination approaches (GTR+grafting, EMD+graft
 - **First published**: 01 December 2020 (online)
 - **Access**: Open Access
 - **Study type**: Systematic review with Bayesian random-effects network meta-analysis (NMA)
-
-## 2. Key Contributions
-- First NMA providing a hierarchy of periodontal regenerative/reconstructive procedures for medium- to long-term outcomes (3–20 years)
-- Demonstrates OFD is the least efficacious treatment; all regenerative approaches outperform it
-- Combination therapies (GTR + grafting, EMD + grafting) appear superior to monotherapies
-- Tooth loss after regenerative treatment is rare (0.4%) vs OFD (2.8%)
-- Provides evidence-based framework for selecting treatment modality in intrabony defects
 
 ## 3. Methodology and Architecture
 - **Design**: Systematic review with Bayesian random-effects network meta-analysis (NMA)
@@ -51,34 +44,22 @@ than open flap debridement, with combination approaches (GTR+grafting, EMD+graft
 - **Statistics**: Descriptive statistics + Bayesian random-effects NMA where data permitted
 
 ## 4. Key Results and Benchmarks
-**PD (Probing Depth) outcomes from NMA (21 RCTs):**
-- OFD was least efficacious
-- Regenerative treatments significantly shallower residual PD in 4/8 comparisons
-- Range of mean differences: −2.37 to −0.60 mm (favoring regeneration)
 
-**CAL gain outcomes from NMA:**
-- Regenerative treatments larger CAL gain in 6/8 comparisons
-- Range of mean differences: 1.26 to 2.66 mm (favoring regeneration)
+| Outcome | Regenerative vs OFD | Significant comparisons |
+|---|---|---|
+| Residual probing depth | MD −2.37 to −0.60 mm | 4 of 8 in the abstract (the main text wording differs) |
+| Clinical attachment gain | MD +1.26 to +2.66 mm | 6 of 8 |
+| Tooth loss, definitely periodontal | 0.4% vs 2.8% | Not tested |
+| Tooth loss, all causes | 1.9% vs 5.4% | Not tested |
 
-**Tooth loss:**
-| Treatment | Tooth loss rate |
-|---|---|
-| Regenerative/reconstructive | 0.4% |
-| OFD | 2.8% |
-
-**Combination approaches (GTR+grafting, EMD+grafting):**
-- Appeared most efficacious overall, but clear hierarchy could not be established due to limited evidence
-
-**Radiographic outcomes:**
-- Sparse data; no relevant comparisons possible for NMA
+- Not superior to OFD: GTR + BC and EMD + grafting + BC
+- Combination versus single approaches: differences not statistically significant
+- Highest SUCRA values belong to grafting + BC (92% and 87%), but from only two arms
 
 ## 5. Limitations and Future Work
-- Evidence overall weak; clear hierarchy among regenerative approaches could not be established
-- Sparse radiographic data limiting NMA on bone outcomes
-- Heterogeneity in defect morphology, patient populations, and follow-up durations
-- Tooth loss evidence sparse, preventing definitive conclusions
-- Head-to-head RCTs comparing combination vs monotherapy modalities needed
-- Need for standardized reporting of long-term outcomes
+
+- Sparse radiographic and long-term data; most tooth losses were reported in studies beyond 5 years
+- Low overall evidence quality; no hierarchy among regenerative options
 
 ## 6. Related Work
 - Manresa et al. 2018 — Cochrane SR on SPT; maintenance context after regeneration

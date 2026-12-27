@@ -63,6 +63,6 @@ Systematic review and meta-analysis of in vitro studies comparing the XP-Endo Fi
 
 ## Related Papers
 - [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] — sonic vs. ultrasonic for smear layer / push-out SR+MA
-- [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] — clinical Ca(OH)₂ dressing benefit SR+MA
+- [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] — clinical SR+MA; found no benefit of Ca(OH)₂ multi-visit dressing over single visit
 - [[endodontics/irrigation/tonini-2022-irrigating-solutions-activation-methods-sr]] — irrigation solutions and activation SR
 - [[endodontics/irrigation/kumar-2023-irrigant-activation-working-length-sr-meta-analysis]] — irrigant activation and working length SR+MA

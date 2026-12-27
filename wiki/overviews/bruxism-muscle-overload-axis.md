@@ -123,7 +123,7 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 | [[cracked-tooth/li-2021-cracked-tooth-syndrome-etiology-review]] | narrative-review | 이갈이·parafunction이 cracked tooth syndrome 주요 병인 인자 |
 | [[cracked-tooth/ferracane-2023-cracked-tooth-registry-3year-network]] | prospective (registry) | 균열치 임상 코호트 — 과부하·교합 인자 관찰 |
 | [[dental-materials/zirconia/alfrisany-2019-occlusal-adjustments-zirconia-enamel-wear]] | in-vitro (500k cycle) | 연마 Zr이 유약·PVZ보다 대합치 마모 ↑; 재료 표면이 마모 결정 |
-| [[prosthetic-materials/laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr]] | sr | 지르코니아 장기 보철 — 이갈이는 파절·합병증 위험 변수 |
+| [[prosthetic-materials/laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr]] | sr | 지르코니아 장기 보철 — 5년 생존 양호, 베니어 칩핑이 주 합병증 |
 | [[inlay/fan-2021-inlay-onlay-overlay-long-term-sr-ma]] | sr+ma | inlay/onlay 장기 생존 — parafunction이 실패 인자 |
 | [[dental-materials/zirconia/bomicke-2026-ceramic-crowns-sleep-bruxism-rct]] | rct (n=109, 3y) | EMG 확진 수면이갈이 × 모놀리식 LDS/지르코니아 대구치 단일관 — 교합장치 미사용에도 기술적 합병증·생존·성공 모두 SB 영향 NS (기술 합병증 0건) |
 

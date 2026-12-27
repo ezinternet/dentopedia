@@ -11,32 +11,30 @@ source_collection: external
 
 ## Three-line Summary
 
-J Prosthodont Res 2022;66(1):12-18: SR of 20 studies, 288 patients, socket shield technique with immediate implant — 9.5% complication rate
+Systematic review (J Prosthodont Res 2022;66(1):12–18; 20 studies, 288 patients, follow-up 3–60 months) of the socket shield technique with immediate implant placement; 14 of the 20 studies are case reports.
 
-90.5% survival without complications
+Complications or adverse effects occurred in 26 of 274 cases (9.5%), but only one of the 20 studies reported them and 25 of the 26 came from that single 128-case retrospective series (19.5% there), so the pooled 9.5% probably understates the true rate; the authors themselves raise under-reporting.
 
-follow-up 3-60 months; long-term evidence insufficient.
+Quality was rated good in 12 studies and moderate in 8, yet long-term predictability cannot be confirmed because high-quality comparative evidence is lacking.
 
 ## 세줄요약
 
-J Prosthodont Res 2022;66(1):12-18: SR of 20 studies, 288 patients, socket shield technique with immediate implant — 9.5% complication rate
+체계적 고찰 (J Prosthodont Res 2022; 20편, 288명, 추적 3–60개월): 즉시식립에 병용한 소켓실드 기법 (Socket Shield Technique, SST); 20편 중 14편이 증례보고.
 
-90.5% survival without complications
+합병증은 274증례 중 26건 (9.5%)이지만 26건 중 25건이 128증례짜리 후향 연구 한 편에서 나왔고(그 연구에서는 19.5%) 나머지 연구는 거의 보고하지 않아, 실제보다 낮게 잡혔을 가능성을 저자도 지적.
 
-follow-up 3-60 months; long-term evidence insufficient.
+질 평가는 good 12편, moderate 8편; 다만 질 높은 비교연구가 부족해 장기 예측성은 확인할 수 없음.
 
 ## 1. Key Results
-- PubMed, Google Scholar, ScienceDirect; January 2000–December 2018
-- 20 studies: 1 RCT, 2 cohort, 14 case reports, 3 retrospective case series
-- 288 patients; follow-up 3–60 months
-- Complications/adverse effects: 26/274 cases = 9.5%
-- Survival without complications: 90.5%
-- 12/20 studies rated good quality
-- Complication types: failed osseointegration, shield mobility + infection, shield exposure, shield migration, apical root resorption
-- Cases >12 months: mostly good esthetic appearance
 
-## 2. Clinical Implications
-- Socket shield technique (SST) shows feasibility with low complication rate
-- Evidence base: predominantly case reports — low level
-- Long-term predictability cannot be confirmed with available evidence
-- Japan Prosthodontic Society-affiliated review
+- Complications: 26/274 cases (9.5%); 25 of these are from one retrospective series of 128 cases (19.5%)
+- Complication-free cases: 90.5% (not a survival rate)
+- Reported types: failed osseointegration (5), shield mobility with infection, shield exposure, shield migration, apical root resorption
+- Most cases followed beyond 12 months had a good esthetic appearance
+- Quality assessment: 12 good, 8 moderate, none poor
+
+## Limitations
+
+- Mostly case reports; complication reporting is almost confined to one study, and the authors note likely under-reporting
+- The paper gives 288 patients but 274 cases without explaining the difference
+- Long-term predictability cannot be confirmed

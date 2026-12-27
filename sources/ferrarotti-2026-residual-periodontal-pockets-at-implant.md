@@ -77,7 +77,7 @@ Risk of bias: the 3 retrospective studies moderate; the prospective study (Zhang
 - Future: prospective designs with standardized definitions of residual periodontitis and peri-implantitis, multivariable adjustment (smoking, systemic disease, implant factors, SPC/SPIC adherence), and furcation-specific studies.
 
 ## 6. Related Work
-- Roccuzzo 2022: 20-year cohort showing periodontitis history lowers implant survival with SPT compliance as the key modifier.
+- Roccuzzo 2022: 20-year cohort in which implant survival did not differ significantly by periodontitis history (p = .29).
 - Giok 2024 / Tarce 2025: umbrella reviews placing periodontitis history among the top peri-implantitis risk factors.
 - Lee 2026: SPT largely offsets periodontitis-related survival penalty.
 

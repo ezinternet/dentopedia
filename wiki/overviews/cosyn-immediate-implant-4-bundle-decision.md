@@ -132,7 +132,7 @@ Cosyn 4편은 *각 변수의 독립 효과*만 평가한다. 4변수 모두 동�
 
 **Sanz 2017 (rct)** — DBBM-C 간극 충전 RCT(86명, 16주). 협측 수평 흡수 충전군 1.1 mm(29%) vs 비충전 1.6 mm(38%), P=0.02. → 차이 ≈ 0.5 mm. Seyssens 2022 통합값(0.59 mm)과 같은 방향이다.
 
-**Paknejad 2017 (rct)** — Flapless + SG (이종골) 협측 틈새 충전. 6·12mo 흡수 유의 감소. → Flapless + SG 조합 가능 + 추가 우위.
+**Paknejad 2017 (rct)** — Flapless + SG (이종골) 협측 틈새 충전. 4–6개월 협측골 높이 변화는 충전군 −1.30, 비충전군 −1.66 mm로 유의차 없음(P=0.72). → 충전이 협측골 흡수를 막는다는 근거가 아니다. 기저치 불균형(1.92 대 0.95 mm)과 소표본(n=27) 한계.
 
 **Stagnaro-Borgia 2022 (rct)** — SG 자가골 (결절) vs 이종골 1년. 치조제 두께 변화 <0.5 mm로 두 재료 유의차 없음 (n=31). → SG의 *재료 선택*은 결과에 큰 차이 없음 — 술자 친숙도·환자 부담 기준으로 선택. [확인]
 
@@ -140,7 +140,7 @@ Cosyn 4편은 *각 변수의 독립 효과*만 평가한다. 4변수 모두 동�
 
 **Azadi 2025 (NMA, 21 RCT)** — 연조직 graft material 직접·간접 비교. CTG는 STT 증가에서만 유의; SUCRA 순위 CTG가 MIBL/KTW/STT/PH/MGML 1위. 단층 이종 콜라겐 매트릭스가 PES 1위. → *CTG의 우위가 통계적으로는 marginal*; thin biotype이 아니면 이종 collagen matrix로 대체 가능. [확인]
 
-**Mansouri 2025 (sr+ma)** — Flapless + bone grafting 조합 SR+MA. RCT만 포함; 골이식 군 hard tissue 보존 경향.
+**Mansouri 2025 (sr+ma)** — Flapless + bone grafting 조합 SR+MA. RCT만 포함; 골 변화는 4–5 mm 부위에서만 이식군이 유의하게 유리(WMD 0.484), 0–3 mm와 중안면 연조직은 유의차 없음.
 
 **Qin 2023 + Sutariya 2022** — IP의 midfacial 이득은 Qin 2023에서 0.48 mm로 유의했고(Pitman 2022와 같은 방향), Sutariya 2022에서는 비유의였다(−0.47 mm, P=0.09). PES는 Sutariya만 통합해 IP 우위(+1.54)를 보였으나 7편 중 비교군이 있는 연구는 2편뿐이다. Qin은 IP군의 BoP가 약간 많다고도 보고했다. [확인]
 

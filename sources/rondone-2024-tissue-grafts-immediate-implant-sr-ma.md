@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-즉시식립(Immediate Implant, Type-1) 시 골·연조직 이식 병용 효과 SR+MA
+Systematic review and meta-analysis (J Clin Med 2024; 9 RCTs, 403 patients, 425 implants) of hard and soft tissue grafts combined with immediate (type 1) implant placement.
 
-(J Clin Med 2024): 임플란트 안정성 지수(Implant Stability Quotient,
+Facial bone thickness favored the experimental group (0.37 mm, 95% CI 0.25–0.50; two RCTs, one carrying 97.4% of the weight) and so did mid-facial mucosa level (SMD 0.79, 0.18–1.40), a comparison between grafted groups; Pink Esthetic Score did not differ (SMD −0.03, −0.59 to 0.53, p = .91).
 
-ISQ), 골소실, 치은후퇴, 핑크 심미지수(Pink Esthetic Score, PES) 평가.
+ISQ was compared only between graft materials and did not differ; the authors conclude that grafting is valuable for limiting tissue reduction but not fundamental.
 
 ## 세줄요약
 
-즉시식립(Immediate Implant, Type-1) 시 골·연조직 이식 병용 효과 SR+MA
+체계적 고찰·메타분석 (J Clin Med 2024; RCT 9편, 403명, 임플란트 425개): 즉시식립에 병용한 경조직·연조직 이식.
 
-(J Clin Med 2024): 임플란트 안정성 지수(Implant Stability Quotient,
+협측골 두께는 실험군이 0.37 mm 유리 (95% CI 0.25–0.50; RCT 2편, 한 편이 가중치 97.4%), 중앙 협측 점막 위치도 유리 (SMD 0.79, 0.18–1.40)했으나 이는 이식군끼리의 비교; 심미지수 (Pink Esthetic Score, PES)는 차이 없음 (SMD −0.03, p = .91).
 
-ISQ), 골소실, 치은후퇴, 핑크 심미지수(Pink Esthetic Score, PES) 평가.
+임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 이식재끼리만 비교했고 차이가 없었음; 저자 결론은 이식이 필수는 아니지만 조직 감소를 줄이는 데 유용하다는 것.
 
 ## 1. Document Information
 - **Journal**: Journal of Clinical Medicine 2024, 13, 821
@@ -31,32 +31,23 @@ ISQ), 골소실, 치은후퇴, 핑크 심미지수(Pink Esthetic Score, PES) 평
 - **Published**: 31 January 2024
 - **Study type**: Systematic review + meta-analysis
 
-## 2. Key Contributions
-- Evaluated efficacy of hard and/or soft tissue grafts combined with type-1 (immediate) implant placement on healing and outcomes
-- PICO strategy: patients requiring type-1 implants; tissue grafts (hard/soft/combined) vs no graft; multiple outcomes
-- **Primary outcomes**: implant survival rate, pocket depth, marginal peri-implant recession, bone loss, volumetric bone change, interproximal bone level, papilla migration, radiographic evaluation
-- **Secondary outcomes**: Pink Esthetic Score (PES), ISQ, Visual Analogue Score (VAS), biological complications (fistula, pain, mucositis, peri-implantitis)
-
 ## 3. Methodology
-- **Design**: SR+MA following PICO
-- **Setting**: Universidade Católica Portuguesa, Viseu, Portugal
-- **Inclusion**: Clinical studies on immediate (type-1) implant placement with tissue grafts; reporting at least one defined outcome
-- **Meta-analysis**: Conducted for outcomes with sufficient data (ISQ, bone loss, recession, PES)
+
+PICO-based SR+MA; 9 RCTs (403 patients, 425 implants); risk of bias low in 4, moderate in 4, high in 1.
 
 ## 4. Key Results
-- Tissue grafts (hard or soft) associated with:
-  - Improved ISQ values (greater primary stability) vs non-grafted controls
-  - Reduced marginal peri-implant recession
-  - Better volumetric bone preservation
-  - Improved PES (esthetic outcomes)
-- Bone loss and biological complications: variable across studies; grafting generally favorable but heterogeneity limits conclusions
-- Combined hard + soft grafts showed strongest benefits for esthetic outcomes (PES)
+
+| Outcome | Pooled result | I² |
+|---|---|---|
+| Mid-facial mucosa level (between graft groups) | SMD 0.79 (0.18–1.40), p = .01 | 46% |
+| Total PES | SMD −0.03 (−0.59 to 0.53), p = .91 | 45% |
+| Facial bone thickness | 0.37 mm (0.25–0.50), p < .00001 | 0% |
+| ISQ | No significant difference between graft materials | — |
 
 ## 5. Limitations
-- High heterogeneity in graft material type (xenograft, allograft, autograft, connective tissue, collagen matrix)
-- Short-term follow-up in many included studies
-- Varying protocols for gap filling, flap management, and provisional restoration
-- Selection bias: immediate implant cases may represent favorable anatomy
+
+- Few RCTs per outcome; the bone-thickness result rests almost entirely on one trial
+- Comparisons mix graft versus no graft with graft versus graft
 
 ## 6. Related Work
 - [[immediate-implant/]] — immediate implant placement SR+MA studies

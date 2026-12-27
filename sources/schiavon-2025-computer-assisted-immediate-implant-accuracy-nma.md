@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+NMA (7 RCT, 338 임플란트, 291명, Univ Zurich): 즉시식립에서 Computer-Assisted Implant Surgery (CAIS)
+Systematic review and network meta-analysis (J Periodontal Res 2025;60:1067–1085; 7 RCTs, 291 patients) of computer-assisted implant surgery (CAIS) versus freehand placement for immediate implants.
 
-dynamic/full static/partial static
+All CAIS types reduced angular deviation; at the cervical level only dynamic CAIS was significantly better than freehand (−3.77 mm, p = .021; static p = .166, partial static p = .262), and at the apex partial static CAIS was not (CI crosses zero).
 
-vs freehand 정확도 비교; CAIS가 freehand 대비 angular/coronal/apical deviation 일관되게 우수.
+No significant differences were found between CAIS types; heterogeneity was very high (I² 83.2% angular, 97.4% cervical), and the abstract's statement that all CAIS types were superior goes beyond the results.
 
 ## 세줄요약
 
-SR+NMA (7 RCT, 338 임플란트, 291명, Univ Zurich): 즉시식립에서 Computer-Assisted Implant Surgery (CAIS)
+체계적 고찰·네트워크 메타분석 (J Periodontal Res 2025;60:1067–1085; RCT 7편, 291명): 즉시식립에서 컴퓨터 보조 임플란트 수술 (Computer-Assisted Implant Surgery, CAIS)과 맨손 식립의 정확도 비교.
 
-dynamic/full static/partial static
+각도 편차는 모든 CAIS가 줄였지만, 경부 편차는 동적 CAIS만 유의하게 나았고 (−3.77 mm, p = .021; 정적 p = .166, 부분 정적 p = .262) 근단 편차에서 부분 정적 CAIS는 유의하지 않음 (신뢰구간이 0 포함).
 
-vs freehand 정확도 비교; CAIS가 freehand 대비 angular/coronal/apical deviation 일관되게 우수.
+CAIS 종류 간 유의차는 없음; 이질성이 매우 크고 (I² 각도 83.2%, 경부 97.4%), 모든 CAIS가 우수하다는 초록 문장은 본문 결과보다 강함.
 
 ## 1. Document Information
 - **Title**: Does Computer-Assisted Surgery Improve the Accuracy of Immediate Implant Placement? A Systematic Review and Network Meta-Analysis
@@ -35,24 +35,26 @@ vs freehand 정확도 비교; CAIS가 freehand 대비 angular/coronal/apical dev
 - **Study Type**: sr+ma
 - **Category**: digital-workflow
 
-## 2. Key Contributions
-PICO: In IIP, does CAIS lead to higher accuracy than freehand? MEDLINE/Scopus/Cochrane Jan 2014-Sep 2024. RCTs only. 2064 records screened, 7 RCTs included.
-
 ## 3. Methodology
-PRISMA-NMA. Bayesian/frequentist NMA. Outcomes: angular deviation, coronal deviation, apical deviation. SUCRA ranking among freehand, dynamic CAIS, full static CAIS, partial static CAIS.
+
+Frequentist network meta-analysis (netmeta) of 7 two-arm RCTs. Outcomes: angular, cervical and apical deviation.
 
 ## 4. Key Results
-- 7 RCTs included (338 implants, 291 patients).
-- CAIS (all subtypes) > freehand for accuracy.
-- Dynamic vs full static vs partial static 간 직접 비교는 한정적.
-- 평균 angular deviation: CAIS 군이 freehand 대비 유의하게 작음.
 
-## 5. Clinical Relevance
-즉시식립처럼 발치와로 인한 시야·해부 변형이 있는 case에서 CAIS (특히 fully guided 또는 dynamic navigation)가 freehand 대비 임플란트 위치 정확도 향상. 비용·learning curve 대비 cost-effective 여부는 case별. ITI 2023 consensus의 가이드 수술 적용 권고와 일치.
+| Outcome vs freehand | Dynamic | Full static | Partial static |
+|---|---|---|---|
+| Angular deviation | Better | Better | Better |
+| Cervical deviation | −3.77 mm, p = .021 | −3.89 mm, p = .166 | −3.63 mm, p = .262 |
+| Apical deviation | Better | Better | −1.21 mm (−2.77 to 0.36), not significant |
+
+No significant differences between CAIS approaches. The abstract gives 338 implants, the results section 388.
 
 ## 6. Related Work
 - [[immediate-implant/qian-2024-anterior-maxillary-implants-placement-loading-nma]] — anterior maxillary IIP timing NMA
 - [[digital-workflow]] — 디지털 워크플로우 일반
 
 ## 7. Limitations and Future Work
-- 자세한 한계·후속 연구 방향은 원문 Discussion/Conclusion 참고.
+
+- I² 83.2% (angular) and 97.4% (cervical); 2 of 7 RCTs at high risk of bias
+- Some comparisons are indirect only; follow-up does not exceed 6 months
+- No robotic arm

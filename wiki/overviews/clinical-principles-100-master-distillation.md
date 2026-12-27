@@ -61,7 +61,7 @@ source_wiki:
 >
 > **■ 반직관·과잉진료방지 핵심**
 > - "덜 하는 게 낫다": 저긴장 socket 봉합·판막·미세술기는 대개 결과 동등; 즉시 vs 다회 근관치료 차이 없음; 짧은·좁은 임플란트가 골증대+긴 것과 동등; 무증상 비우식성치경부병소 (Noncarious Cervical Lesion, NCCL)·경도 정출·슈도시스트·초기 균열치는 관찰 우선.
-> - 생체모방수복 (Biomimetic) 프로토콜 중 근거 있는 건 심부변연거상 (Deep Margin Elevation, DME) 뿐; 임플란트 보철 부적합 (misfit) 은 나사합병증은 유발하나 골소실 연관은 약함.
+> - 생체모방수복 (Biomimetic) 프로토콜 중 쓸 만한 대안으로 평가된 건 심부변연거상 (Deep Margin Elevation, DME) 뿐(낮은 수준의 임상 근거); 임플란트 보철 부적합 (misfit) 은 나사합병증은 유발하나 골소실 연관은 약함.
 >
 > **■ 읽는 법**: 각 원칙은 영어 규칙 1줄 + 근거등급 + 근거 overview wikilink, 그 아래 완전한 한글 번역이 병기된다. 규칙은 "무엇을 하라"의 압축, 조건·수치·예외의 전모는 링크된 overview에. 케이스가 링크 overview의 결정 트리 분기에 걸리면 반드시 원문을 열 것.
 
@@ -328,8 +328,8 @@ The wiki holds 182 `wiki/overviews/` synthesis pages. No clinician re-reads 182 
 71. **NCCLs are multifactorial (stress + friction + biocorrosion) and abfraction-as-sole-cause is unproven — monitor asymptomatic lesions, and when restoring, retention depends on the etch/adhesive step (skipping adhesive = failure).** 🟡 → [[nccl-etiology-diagnosis-management-overview]]
    — 한글: 비우식성 치경부병소 (Noncarious Cervical Lesion, NCCL) 는 다인자성 (응력 + 마찰 + 생부식) 이고 abfraction 단독 원인설은 미입증이다 — 무증상 병소는 관찰하고, 수복 시 유지는 부식/접착 단계에 달려 있다 (접착 생략 = 실패).
 
-72. **Of the biomimetic-restorative protocols, only deep margin elevation is evidence-supported** — caries-detector dyes, aluminum-oxide air abrasion, posterior enamel beveling, and "elected best" adhesives lack demonstrated superiority. 🟡 → [[reis-2024-biomimetic-restorative-myths-narrative]]
-   — 한글: 생체모방수복 (Biomimetic) 프로토콜 중 근거가 뒷받침되는 것은 심부변연거상 (Deep Margin Elevation, DME) 뿐이다 — 우식탐지염료·산화알루미늄 air abrasion·후방 법랑질 beveling·"선택된 최고" 접착제는 우월성이 입증되지 않았다.
+72. **Of the biomimetic-restorative protocols, only deep margin elevation is judged a viable option, on low-level clinical evidence** — caries-detector dyes, aluminum-oxide air abrasion, posterior enamel beveling, and "elected best" adhesives lack demonstrated superiority. 🟡 → [[reis-2024-biomimetic-restorative-myths-narrative]]
+   — 한글: 생체모방수복 (Biomimetic) 프로토콜 중 쓸 만한 대안으로 평가된 것은 심부변연거상 (Deep Margin Elevation, DME) 뿐이며 그 임상 근거도 수준이 낮다 — 우식탐지염료·산화알루미늄 air abrasion·후방 법랑질 beveling·"선택된 최고" 접착제는 우월성이 입증되지 않았다.
 
 73. **Glass ionomer earns its place in specific restorative/preventive/bioactive indications (real fluoride release and bioactivity) but its bulk mechanical limits cap load-bearing use.** 🟡 → [[glass-ionomer-clinical-decision-overview]]
    — 한글: 글래스아이오노머 (Glass Ionomer Cement, GIC) 는 특정 수복·예방·생활성 적응증에서 (실제 불소 방출과 생활성) 제 몫을 하지만, 벌크 기계적 한계가 하중부담 용도를 제한한다.

@@ -15,23 +15,23 @@ text_filename: kwon-2026-thread-depth-guided-immediate-implant-isq-rct.txt
 
 ## Why Ingested
 
-ISQ/RFA 2026 surveillance에서 추출한 신규 RCT. 기존 isq 카테고리의 macro-design→1차 안정성 근거([[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]], [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]])는 대부분 healed ridge·in vitro 기반인데, 본 RCT는 thread depth 효과를 **즉시식립+fully guided** 라는 복잡 시나리오에서 직접 검증해 그 외삽 가능성을 한정한다. 또 [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]](osteotomy→ISQ)와 짝을 이뤄 "무엇이 immediate ISQ를 정하는가"의 implant-design 축을 보강. thread depth가 IT는 올리지만 longitudinal ISQ·MBL은 동등하고 오히려 angular deviation을 키운다는 결과는 digital-workflow 정확도 논의([[digital-workflow]])와도 연결.
+ISQ/RFA 2026 surveillance에서 추출한 신규 RCT. 기존 isq 카테고리의 macro-design→1차 안정성 근거([[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]], [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]])는 대부분 healed ridge·in vitro 기반인데, 본 RCT는 thread depth 효과를 **즉시식립+fully guided** 라는 복잡 시나리오에서 직접 검증해 그 외삽 가능성을 한정한다. 또 [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]](osteotomy→ISQ)와 짝을 이뤄 "무엇이 immediate ISQ를 정하는가"의 implant-design 축을 보강. thread depth를 깊게 해도 IT 증가는 유의하지 않고(p=0.062) longitudinal ISQ·MBL은 동등하고 오히려 angular deviation을 키운다는 결과는 digital-workflow 정확도 논의([[digital-workflow]])와도 연결.
 
 ## Three-line Summary
 
 Single-blinded RCT (n=54, 3 arms: BLT/MST/MDT; Yonsei University) isolating thread depth as a macro-design variable in fully guided flapless immediate extraction-socket placement with 12-month follow-up.
 
-Deeper thread depth (MDT) raised insertion torque (≥40 Ncm in 14/18 vs 8/18 BLT) but did not improve longitudinal ISQ/ISV or 12-month MBL (all p>0.30); it significantly increased angular deviation vs standard thread (MST vs MDT p=0.029), with the 4 largest deviations (9.2–10.4°) all in MDT mandibular molars.
+Insertion torque was numerically higher with deeper threads (MDT 43.89 vs MST 40.00 vs BLT 35.28 Ncm, p=0.062; ≥40 Ncm in 14/18, 12/18 and 8/18), while ISQ, ISV and 12-month bone level did not differ significantly between groups; it significantly increased angular deviation vs standard thread (MST vs MDT p=0.029), with the 4 largest deviations (9.2–10.4°) all in MDT mandibular molars.
 
-In immediate sockets, primary stability is governed by local anatomy (septum, residual walls) more than thread depth — deeper threads buy torque but exact an angular-accuracy penalty with no ISQ or marginal-bone payoff.
+In immediate sockets, the authors attribute primary stability to local anatomy (septum, residual walls) more than thread depth; deeper threads carried an angular-accuracy penalty without an ISQ or marginal-bone advantage.
 
 ## 세줄요약
 
 완전 가이드 즉시식립 RCT(54개, 3군: BLT/MST/MDT; 연세대 치과병원): 스레드 깊이 (Thread Depth)를 변수로 독립적으로 분리한 첫 번째 임상 시험으로 12개월 추적.
 
-더 깊은 스레드(MDT)는 삽입토크를 높였으나(≥40 Ncm 달성률 MDT 14/18 vs BLT 8/18), 시간에 따른 임플란트 안정성 지수 (ISQ)/ISV 및 12개월 변연골 소실 (Marginal Bone Loss, MBL)은 군 간 유의차 없음(모두 p>0.30); 각도 편차는 MDT에서 유의하게 증가(MST vs MDT p=0.029, 특히 하악 대구치 9.2–10.4°).
+삽입토크는 깊은 스레드(MDT)에서 수치상 높았으나 유의하지 않았고(MDT 43.89·MST 40.00·BLT 35.28 Ncm, p=0.062; ≥40 Ncm 달성 14/18·12/18·8/18), 임플란트 안정성 지수 (ISQ)/ISV와 12개월 변연골 높이(변화량이 아닌 절대값)도 군 간 유의차 없음; 각도 편차는 MDT에서 유의하게 증가(MST vs MDT p=0.029, 특히 하악 대구치 9.2–10.4°).
 
-즉시 발치와에서 1차 안정성은 스레드 깊이보다 국소 해부(격벽, 잔존벽, 첨단 접촉)에 더 의존함; 깊은 스레드는 토크를 올리지만 각도 정확도 손실을 초래하며 ISQ·변연골 장점이 없다.
+즉시 발치와에서 1차 안정성은 스레드 깊이보다 국소 해부(격벽, 잔존벽, 첨단 접촉)에 더 의존함; 깊은 스레드는 각도 정확도가 떨어졌고 ISQ·변연골 이득은 보이지 않았다.
 
 ## 1. Document Information
 - RCT, single-blinded, 3-arm parallel; Yonsei University Dental Hospital (IRB 2-2020-0101). Aug 2021–May 2025. CONSORT 2025. Trial reg KCT0009402 (retrospective).
@@ -50,7 +50,7 @@ In immediate sockets, primary stability is governed by local anatomy (septum, re
 
 ## 4. Key Results and Benchmarks
 - Insertion torque: BLT 35.28 / MST 40.00 / MDT 43.89 Ncm (p=0.062); ≥40 Ncm in 14/18 MDT vs 12/18 MST vs 8/18 BLT.
-- ISQ/ISV: no group difference at any timepoint (all p>0.30); steady rise over time (largest 1→3 mo, 3→12 mo); 12-mo ISQ ~81–85 all arms.
+- ISQ/ISV: no significant group difference at any timepoint (lowest p 0.12, ISV); steady rise over time (largest 1→3 mo, 3→12 mo); 12-mo ISQ ~81–85 all arms.
 - Positional accuracy: angular MDT 5.57° vs MST 3.58° (overall p=0.062; **matched MST vs MDT subgroup p=0.029**); horizontal/vertical/platform/apex no sig diff. 4 largest angular deviations (9.2–10.4°) all MDT mandibular molars.
 - MBL 12-mo: BLT −0.40 / MST −0.68 / MDT −0.53 mm (p=0.65), all coronal to platform.
 - 3 early failures (MST 1, MDT 2) — attributed to local socket anatomy, not thread design.

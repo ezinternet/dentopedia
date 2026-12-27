@@ -7,23 +7,26 @@ category: [caries]
 pdf_path: /Users/oracleneo/llm-wiki/papers/schmidt-2024-root-caries-restorative-adhesive-nma.pdf
 pdf_filename: schmidt-2024-root-caries-restorative-adhesive-nma.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-NMA of 9 RCTs (1,263 root caries lesions, 473 patients) finds no statistically
+Systematic review and network meta-analysis of nine RCTs (1,263 root caries restorations in 473 patients) comparing adhesive and restorative strategies for cavitated root caries, with survival at 6, 12 and 24 months.
 
-significant winner among restorative strategies for root caries; weak trend favoring 2-3-step etch-and-rinse
+At 24 months there was a tendency for higher survival with two-/three-step etch-and-rinse adhesive plus composite (OR 2.65, 95% CI 1.45–4.84) and with resin-modified glass ionomer (OR 2.05, 95% CI 1.17–3.61) versus conventional glass ionomer; the authors state that neither was statistically significant and that confidence was low.
 
-+ composite or RMGIC over conventional GIC at 24 months. CINeMA confidence: low.
+The authors conclude that an evidence-based choice of restorative strategy for cavitated root caries is currently impossible; the reported intervals exclude 1, which does not fit their statement of non-significance and cannot be resolved from the held text.
 
 ## 세줄요약
 
-NMA of 9 무작위 대조 시험 (RCT)s (1,263 root caries lesions, 473 patients) finds no statistically
+와동이 생긴 치근우식의 접착·수복 전략을 비교한 무작위 대조시험 (Randomized Controlled Trial, RCT) 9편(환자 473명, 수복 1,263개)의 체계적 문헌고찰·네트워크 메타분석 (Network Meta-Analysis, NMA). 6·12·24개월 생존을 평가했다.
 
-significant winner among restorative strategies for root caries; weak trend favoring 2-3-step etch-and-rinse
+24개월에 2~3단계 산부식 접착제+복합레진(OR 2.65, 95% CI 1.45–4.84)과 레진강화형 글라스아이오노머 (Resin-Modified Glass Ionomer Cement, RMGIC)(OR 2.05, 95% CI 1.17–3.61)가 일반 글라스아이오노머 (Glass Ionomer Cement, GIC)보다 생존이 높은 경향이었으나, 저자들은 통계적으로 유의하지 않고 신뢰도도 낮다고 밝혔다.
 
-+ composite or RMGIC over conventional GIC at 24 months. CINeMA confidence: low.
+저자 결론은 '근거에 기반한 수복 전략 선택은 현재 불가능하다'이다. 제시된 신뢰구간이 1을 포함하지 않아 '유의하지 않다'는 서술과 맞지 않는데, 보유한 텍스트만으로는 어느 쪽이 맞는지 판정할 수 없다.
 
 ## 1. Document Information
 - **Journal**: Journal of Dentistry 142 (March 2024) 104776
@@ -33,34 +36,23 @@ significant winner among restorative strategies for root caries; weak trend favo
 - **Risk of bias**: Cochrane RoB-2
 - **NMA confidence**: CINeMA framework, low confidence
 
-## 2. Key Contributions
-- First NMA of root caries restoration approaches comparing all combinations of adhesives (1-SE, 2-SE, 2-ER, 3-ER) × restorative materials (CC, GIC, RMGIC)
-- Demonstrates the evidence vacuum: clinically meaningful hierarchy cannot be established from current literature
-- Identifies critical research need: standardized, well-designed RCTs for root caries restoration
-- Includes special populations: nursing home residents (1 trial) and head-and-neck radiotherapy patients (2 trials)
-
 ## 3. Methodology and Architecture
-- **Design**: SR + network meta-analysis (NMA)
-- **Inclusion**: RCTs with ≥2 restorative strategies for cavitated root caries lesions in adults
-- **Primary outcome**: Survival rate of restorations at 6/12/24 months
-- **Statistics**: Random-effects NMA stratified by follow-up; I-statistics for variance ratio
-- **Material/adhesive combinations**: 1-SE, 2-3ER, with CC, GIC, RMGIC
-- **Confidence**: CINeMA assessment of NMA
+
+Medline, Web of Science, Embase, Cochrane Library, Scopus and grey literature; RCTs comparing two or more restorative strategies in adults. Adhesives: one-step self-etch or two-/three-step etch-and-rinse; materials: conventional composite, GIC, RMGIC. Random-effects NMA stratified by follow-up; RoB 2 and CINeMA. Populations: healthy (6 trials), nursing-home residents (1), head-and-neck radiotherapy (2).
 
 ## 4. Key Results and Benchmarks
-- 547 studies screened → 9 eligible for NMA
-- Population: 473 patients, 1,263 root caries lesions
-- 24-month survival (NMA point estimates):
-  - 2-3ER/CC vs GIC: OR 2.65 (95% CI 1.45–4.84) — tendency to favor composite
-  - RMGIC vs GIC: OR 2.05 (95% CI 1.17–3.61)
-- Caveat: findings not statistically significant after NMA confidence adjustment; CINeMA confidence low
+
+| 24-month survival vs GIC | OR (95% CI) |
+|---|---|
+| Two-/three-step etch-and-rinse + composite | 2.65 (1.45–4.84) |
+| RMGIC | 2.05 (1.17–3.61) |
+
+The authors describe both as non-significant tendencies with low NMA confidence.
 
 ## 5. Limitations and Future Work
-- Only 9 trials eligible — sparse network
-- High clinical heterogeneity (patient populations: healthy / nursing home / post-radiotherapy)
-- Survival rate outcomes vary in definition across studies
-- Working only with the ScienceDirect export PDF (abstract + intro); full Methods/Discussion not in PDF — need to retrieve full text for deeper extraction
-- Need standardized RCTs with consistent outcome reporting, follow-up beyond 24 months, and stratification by patient risk
+
+- Only the publisher's page (abstract and section snippets) is held; league tables and the authors' full limitations could not be read.
+- Internal inconsistency: both intervals exclude 1 although the results are called non-significant.
 
 ## 6. Related Work
 - Complements Ge 2023 (GIC vs amalgam vs composite for secondary caries in primary/permanent)

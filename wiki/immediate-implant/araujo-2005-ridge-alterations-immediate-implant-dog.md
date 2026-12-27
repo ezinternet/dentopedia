@@ -10,49 +10,50 @@ evidence_level: animal
 pdf_path: /Users/oracleneo/llm-wiki/papers/araujo-2005-ridge-alterations-immediate-implant-dog.pdf
 pdf_filename: araujo-2005-ridge-alterations-immediate-implant-dog.pdf
 source_collection: external
+full_text: false
 tags: [immediate-implant, ridge-resorption, bundle-bone, beagle, SLA, histomorphometry]
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-Beagle dog experimental study (n=5, J Clin Periodontol 2005) placing SLA implants immediately into fresh mandibular premolar extraction sockets with histomorphometric assessment at 3 months.
+Dog experiment (five beagles, mandibular premolars, 3 months): implants placed in fresh distal-root sockets on the right, the matching sockets left to heal without implants on the left.
 
-Buccal bone-to-implant contact (BIC) margin was 2.6±0.4 mm apical to the SLA surface (vs lingual 0.2±0.5 mm), bundle bone resorbed completely, and buccal resorption significantly exceeded lingual (p<0.05).
+At implants, bone-to-implant contact lay 2.6 ± 0.4 mm apical to the SLA level buccally and 0.2 ± 0.5 mm lingually; the final height of the buccal and lingual walls was similar at implant and unimplanted sites.
 
-Immediate implant placement does NOT prevent post-extraction ridge resorption — the foundational animal study underpinning modern protocols requiring buccal gap grafting and palatal implant positioning.
+Immediate implant placement failed to prevent socket-wall remodelling, and vertical bone loss was more pronounced buccally; the authors say this resorption must be considered when placing implants in fresh sockets.
 
 ## 세줄요약
 
-동물실험 (n=5 비글견, J Clin Periodontol 2005): 하악 소구치 즉시식립 후 3개월 조직계측 분석.
+비글견 5마리의 하악 소구치에서 원심근만 제거한 신선 발치와에 우측은 임플란트를 식립하고 좌측은 그대로 치유시켜 3개월 뒤 비교한 동물 실험.
 
-협측 골-임플란트 접촉(BIC) 경계가 SLA 표면 치근단 방향으로 2.6±0.4 mm까지 이동(설측 0.2±0.5 mm), 속골 (Bundle bone)은 완전 소실, 협측 흡수가 설측보다 유의하게 컸음(p<0.05).
+임플란트 부위의 골-임플란트 접촉 위치는 SLA 경계에서 협측 2.6 ± 0.4 mm, 설측 0.2 ± 0.5 mm 하방이었고, 3개월 후 협·설측 골벽 높이는 임플란트 부위와 비식립 부위가 비슷했다.
 
-즉시식립은 발치 후 치조제 흡수를 막지 못한다는 결론의 원조 동물 연구; 협측 간극 이식과 구개측 임플란트 위치 설정의 생물학적 근거를 확립.
+즉시식립은 발치와 벽의 재형성을 막지 못했고 수직 골소실은 협측에서 더 뚜렷했다. 저자들은 신선 발치와에 식립할 때 이 흡수를 고려해야 한다고 했다.
 
 ## Summary
-Beagle dog (n=5) experimental study placing SLA-surface implants immediately in fresh extraction sockets. Histomorphometric analysis at 3 months shows buccal bone resorption exceeds lingual, bundle bone disappears entirely, and implant does not prevent post-extraction ridge remodeling. Companion animal study to Botticelli 2004.
 
-## Key Contributions
-- Bundle bone (tooth-dependent) resorbs completely after extraction regardless of implant
-- Buccal BIC established 2.6±0.4mm apical to SLA surface margin
-- Lingual BIC: 0.2±0.5mm apical to SLA margin (much closer to crest)
-- Buccal bone resorption > lingual — asymmetric dimensional change
-- Osseointegration confirmed histologically at 3 months
-- Immediate implant does NOT prevent post-extraction ridge resorption
+Dog experiment (five beagles, mandibular premolars, 3 months): implants placed in fresh distal-root sockets on the right, the matching sockets left to heal without implants on the left. At implants, bone-to-implant contact lay 2.6 ± 0.4 mm apical to the SLA level buccally and 0.2 ± 0.5 mm lingually; the final height of the buccal and lingual walls was similar at implant and unimplanted sites.
 
 ## Methodology
-- 5 beagle dogs; bilateral split design
-- Mandibular 3rd/4th premolar extraction + immediate SLA implant
-- Histological processing, histomorphometric measurement
-- Bone-to-implant contact (BIC), marginal bone levels assessed
+
+Third and fourth premolars hemisected; distal roots removed, mesial roots retained as surgical control teeth. SLA implants on the right side, spontaneous healing on the left. Histological ground sections after 3 months.
 
 ## Results
-| Parameter | Value |
-|-----------|-------|
-| Buccal BIC apical margin | 2.6±0.4mm below SLA |
-| Lingual BIC apical margin | 0.2±0.5mm below SLA |
-| Bundle bone | Completely resorbed |
-| Buccal > lingual resorption | Yes (p<0.05) |
+
+| Site | Measure | Buccal | Lingual |
+|---|---|---|---|
+| Implant | Bone contact level below SLA level | 2.6 ± 0.4 mm | 0.2 ± 0.5 mm |
+| Unimplanted socket | Vertical distance between buccal and lingual crests | 2.2 ± 0.9 mm | — |
+| Retained mesial root | Attachment loss | 0.5 ± 0.5 mm | 0.2 ± 0.3 mm |
+
+Wall height at 3 months was similar at implant and unimplanted sites.
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- Five dogs, 3 months. No p-values are given, and grafting or implant position was not tested.
 
 ## Related Papers
 - [[immediate-implant/botticelli-2004-immediate-implant-hard-tissue]] — human in-vivo study, same conclusion

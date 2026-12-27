@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Open-access tutorial (Int J Environ Res Public Health 2021;18:5669) defining and contrasting the four most common effect/risk measures in medical research
+Tutorial (Int J Environ Res Public Health 2021;18:5669) explaining odds ratio (OR), relative risk (RR), absolute risk and number needed to treat (NNT) from 2×2 tables with worked medical examples.
 
-odds ratio, relative risk, absolute risk, and number needed to treat
+The OR always overstates the size of an effect compared with the RR (smaller than RR when RR is below 1, larger when RR is above 1), and the gap widens as the event becomes more common; RR cannot be calculated directly from a case-control study.
 
-with real-world worked examples.
+The authors advise reporting absolute alongside relative measures and being cautious with studies that report only relative ones; the paper gives no numeric cut-off for a "rare" outcome.
 
 ## 세줄요약
 
-Open-access tutorial (Int J Environ Res Public Health 2021;18:5669) defining and contrasting the four most common effect/risk measures in medical research
+튜토리얼 (IJERPH 2021;18:5669): 2×2 표와 의학 예시로 오즈비 (Odds Ratio, OR)·상대위험 (Relative Risk, RR)·절대위험 (Absolute Risk)·치료필요수 (Number Needed to Treat, NNT)를 설명.
 
-odds ratio, relative risk, absolute risk, and number needed to treat
+OR은 항상 RR보다 효과를 크게 보이게 하고(RR이 1보다 작으면 더 작게, 크면 더 크게) 사건이 흔할수록 차이가 커지며, 환자대조군 연구에서는 RR을 직접 구할 수 없음.
 
-with real-world worked examples.
+상대 지표와 절대 지표를 함께 보고하고 상대 지표만 제시한 연구는 조심해서 읽으라고 권고; 몇 % 이하를 '드문 결과'로 볼지의 기준은 원문에 없음.
 
 ## 1. Document Information
 - Journal: Int J Environ Res Public Health 2021, 18, 5669
@@ -31,27 +31,25 @@ with real-world worked examples.
 - Open Access (CC-BY)
 - Authors: multi-institution (UT Southwestern, Yale, SUNY Downstate, Penn, Ghent, Vanderbilt)
 
-## 2. Key Contributions
-- Disentangles OR vs RR vs AR vs NNT — the four measures that share notation but answer different questions.
-- States the case-control vs cohort/RCT design dependency: OR is the natural metric for case-control (where incidence is not directly estimable); RR/AR/NNT are for cohort/RCT.
-- Demonstrates how OR can substantially overstate RR when the outcome is common (>10% baseline risk) — a clinically critical pitfall.
-
 ## 3. Methodology and Architecture
-- Tutorial format with multiple worked examples from urology and general medicine.
-- Defines each measure with 2×2 table arithmetic:
-  - RR = risk in exposed / risk in unexposed
-  - OR = odds in exposed / odds in unexposed
-  - AR (or ARR) = risk in unexposed − risk in exposed
-  - NNT = 1 / ARR
-- Shows divergence of OR from RR as baseline risk increases.
+
+Tutorial with 2×2 tables and worked examples from medicine.
 
 ## 4. Key Results and Benchmarks
-- No original empirical results — pedagogical paper.
-- Establishes the rule: for rare outcomes (<10%) OR ≈ RR; for common outcomes OR overstates RR substantially.
+
+- OR overstates the effect relative to RR in either direction; the discrepancy grows with event frequency
+- In case-control studies incidence is not known, so OR is used; it can approximate RR when the outcome is exceedingly uncommon, a technique the authors call controversial
+- Absolute risk is not the same as absolute risk reduction or risk difference
+- NNT = 1 / absolute risk reduction
 
 ## 5. Limitations and Future Work
-- Frequentist only.
-- Does not cover hazard ratios (covered by Barraclough 2011) or correlation/regression coefficients.
+
+- Teaching paper; no original results
+- Hazard ratios are not covered
+
+## Clinical Relevance
+
+When a dental study reports only an OR for a common outcome, do not restate it as "times the risk"; look for the event rates and report the absolute difference too. (Reading guidance for this wiki; the paper's own examples are medical.)
 
 ## 6. Related Work
 - Companion to Flechner 2011 (p-value/CI/NNT) and Barraclough 2011 (HR) — together they form a complete clinician's primer on effect-size interpretation.

@@ -53,7 +53,7 @@ fiber inserts) — finding most lack 무작위 대조 시험 (RCT)/SR-level evid
 | 4 | Chlorhexidine MMP inactivation | No clinical evidence of improved restoration longevity |
 | 5 | "Elected" gold-standard adhesives | Perform no better than other good systems |
 | 6 | Immediate dentin sealing (IDS) + resin coating | Similar post-op sensitivity and longevity to DDS in clinical data |
-| 7 | Deep margin elevation | Viable alternative for subgingival margins (the only one largely supported) |
+| 7 | Deep margin elevation | Viable alternative for subgingival margins (low-level clinical evidence; not shown to be superior) |
 | 8 | "Decoupling" with time | Lacks scientific evidence |
 | 9 | Fiber inserts on pulpal floor / axial wall | No benefits over current alternatives |
 
@@ -63,12 +63,12 @@ fiber inserts) — finding most lack 무작위 대조 시험 (RCT)/SR-level evid
 - Narrative review — selection bias possible despite RCT/SR focus
 - Some BRD protocols may show benefit in specific scenarios not captured in current RCTs
 - Authors' position is intentionally polemical/corrective
-- Future need: high-quality RCTs designed and conducted by BRD-neutral or skeptic groups
-- Author conflict of interest: Reis/Loguercio group has long-standing position critical of biomimetic claims
+- Future need: more laboratory studies, well-designed RCTs and systematic reviews
+- The authors declare no conflicts of interest and note that every review is influenced by the authors' personal experiences
 
 ## 6. Related Work
 - Directly critiques Magne/Belser biomimetic textbook (2002, 2022)
-- Contradicts Samartzi 2021 / Hardan 2022 IDS narrative + in vitro support — but argues clinical data does not show DDS inferiority
+- Wiki reading: sits against Samartzi 2021 / Hardan 2022 (narrative and in vitro support for IDS); Reis 2024 argues that clinical data do not show DDS to be inferior
 - Aligns with broader EBD critiques of laboratory-derived protocol claims
 - Worth pairing with Hardan 2021 (universal adhesive bond strategies) for technique-level evaluation
 
@@ -76,6 +76,6 @@ fiber inserts) — finding most lack 무작위 대조 시험 (RCT)/SR-level evid
 - **BRD (Biomimetic Restorative Dentistry, 생체모방 수복치과학)**: Movement claiming to mimic natural tooth biomechanics; led by Alleman, Magne
 - **MMP inhibition with chlorhexidine**: Use of 2% CHX rinse to inactivate dentin-bound metalloproteinases
 - **Deep margin elevation (DME)**: Composite buildup to relocate subgingival margin coronally before indirect restoration
-- **Decoupling**: BRD concept that intermediate composite layer absorbs polymerization stress
+- **Decoupling**: BRD concept of a time delay (at least 5 minutes, up to 30) after IDS, resin coat and a ≤1.5 mm composite layer before further layering or curing
 - **Butt-joint preparation**: 90° cavosurface margin (no bevel)
 - **Bio-Emulation Group™**: International think tank of dentists/researchers; trademarked term

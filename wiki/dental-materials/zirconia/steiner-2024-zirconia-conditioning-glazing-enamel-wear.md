@@ -10,32 +10,48 @@ evidence_level: in-vitro
 pdf_path: /Users/oracleneo/llm-wiki/papers/steiner-2024-zirconia-conditioning-glazing-enamel-wear.pdf
 pdf_filename: steiner-2024-zirconia-conditioning-glazing-enamel-wear.pdf
 source_collection: external
+full_text: false
 tags: [Y-TZP, glazing, polishing, conditioning, enamel-wear, surface-roughness, 3D-scan]
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-In vitro study (Clin Oral Investig 2024) tested 3Y-TZP zirconia under 6 surface conditions (polished, sintered, rough ± glaze) against natural enamel over 10,000 cycles using 3D volumetric scanning.
 
-Polishing alone produced the least antagonist enamel wear (0.4 mm³); glazing over a rough surface did not reduce wear to the same level as polishing, demonstrating that the surface condition beneath the glaze is the primary determinant of antagonist wear.
+In vitro chewing simulation (60 3Y-TZP specimens in six groups of 10; extracted molars as antagonists; 10,000 cycles, 49 N) on how the zirconia surface before glazing affects enamel wear.
 
-Clinically, if zirconia requires chairside adjustment, polishing the adjusted area is essential — glazing over the roughened surface does not adequately protect the opposing enamel.
+Antagonist volume loss was lowest with polishing alone (0.4 ± 0.2 mm³), followed by glazed polished (1.4 ± 0.5), natural enamel control (1.6 ± 0.7) and 46-µm-finished (1.7 ± 0.6); glazed as-sintered (3.5 ± 0.9), glazed 106-µm-finished (3.8 ± 1.1) and unglazed 106-µm-finished zirconia (4.6 ± 2.5) wore more.
+
+The surface under the glaze influences wear: polishing before glazing gave acceptable wear, but polishing alone performed better.
 
 ## 세줄요약
-in-vitro(Clin Oral Investig 2024): 3Y-TZP 지르코니아 6가지 표면 조건(연마·소결·조면 ± 유약) × 자연 에나멜 대합치, 10,000 사이클, 3D 부피 스캔 평가.
 
-연마 단독 최소 대합치 마모(0.4 mm³); 조면 위 유약 처리는 연마만큼 마모 감소를 달성하지 못함 — 유약 아래 표면조도가 대합치 마모의 결정인자.
+글레이징 전 지르코니아 표면 상태가 대합 법랑질 마모에 미치는 영향을 본 체외 저작 시뮬레이션(3Y-TZP 시편 60개, 6군×10개, 발치 대구치 대합, 10,000회, 49 N).
 
-임상적으로 지르코니아 구내 조정 후 해당 부위를 반드시 연마해야 하며, 조면 위에 유약을 도포하는 것만으로는 대합치 에나멜을 충분히 보호할 수 없다.
+대합치 부피 손실은 연마 단독(0.4 ± 0.2 mm³)이 가장 적었고, 연마 후 글레이징 1.4 ± 0.5, 자연 법랑질 대조군 1.6 ± 0.7, 46 µm 버 마감 1.7 ± 0.6 순이었다. 소결면 글레이징 3.5 ± 0.9, 106 µm 마감 후 글레이징 3.8 ± 1.1, 106 µm 마감 무글레이징 4.6 ± 2.5는 더 컸다.
+
+글레이즈 아래 표면이 마모에 영향을 준다. 글레이징 전 연마로 마모는 허용 수준이 되지만 연마 단독이 더 낫다.
 
 ## Summary
-2024 study demonstrating that the surface condition BENEATH the glaze determines antagonist enamel wear. Glazing over a rough surface does not achieve the same protection as polishing alone — only polishing as a solo treatment minimizes wear.
 
-## Key Contributions
-- 6 groups; 10,000 cycles; 3D volumetric scan
-- Volume loss order (most→least): rough Zr > glazed-rough > glazed-sintered > 46μm-finish ≈ control > glazed-polished > **polished alone (0.4mm³)**
-- Key message: **glazing does not cancel out underlying roughness**
-- Polish → glaze: better than rough → glaze, but still worse than polish alone
-- Sub-surface condition is the key determinant of antagonist wear
+In vitro chewing simulation (60 3Y-TZP specimens in six groups of 10; extracted molars as antagonists; 10,000 cycles, 49 N) on how the zirconia surface before glazing affects enamel wear. Antagonist volume loss was lowest with polishing alone (0.4 ± 0.2 mm³), followed by glazed polished (1.4 ± 0.5), natural enamel control (1.6 ± 0.7) and 46-µm-finished (1.7 ± 0.6); glazed as-sintered (3.5 ± 0.9), glazed 106-µm-finished (3.8 ± 1.1) and unglazed 106-µm-finished zirconia (4.6 ± 2.5) wore more.
+
+## Results
+
+| Zirconia surface | Antagonist volume loss (mm³) |
+|---|---|
+| Polished only | 0.4 ± 0.2 |
+| Polished, then glazed | 1.4 ± 0.5 |
+| Natural enamel (control) | 1.6 ± 0.7 |
+| 46-µm-grit diamond-finished | 1.7 ± 0.6 |
+| As-sintered, glazed | 3.5 ± 0.9 |
+| 106-µm-grit diamond-finished, glazed | 3.8 ± 1.1 |
+| 106-µm-grit diamond-finished | 4.6 ± 2.5 |
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- In vitro; no pairwise p-values are given in the abstract.
 
 ## Related Papers
 - [[dental-materials/zirconia/janyavula-2013-wear-polished-glazed-zirconia-enamel]] — foundational polished < glazed

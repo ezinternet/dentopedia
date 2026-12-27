@@ -31,7 +31,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 구강내과 7축 decision ladder — (1) OPMD 일반, (2) 백반증(Leukoplakia, OLK) 악성전환 monitoring, (3) 구강편평태선(Oral Lichen Planus, OLP), (4) 구강작열감증후군(Burning Mouth Syndrome, BMS), (5) 재발성 아프타구내염(Recurrent Aphthous Stomatitis, RAS), (6) 치성 상악동염(Odontogenic Maxillary Sinusitis, OMS), (7) 수포·궤양성 면역매개 점막질환.
 > - OLK: pooled 악성변환률 6.64% (95% CI 5.21–8.21, Pimenta-Barros 2025 SR+MA, 55연구 n=41,231); 비균질형(non-homogeneous) RR=4.23, 이형성(Oral Epithelial Dysplasia, OED) RR=2.75, 설측연 절대 MT=12.71% (Pimenta-Barros 2025). 수술 후 재발 OL은 비재발 대비 악성변환 위험 7.39배 (Sapkota 2024 SR+MA, n=7,614). 균질형+소병소+위험인자 통제가능 → 위험인자 제거+3–6개월 monitoring. 비균질형·고위험부위(혀 측면·구강저) → biopsy 우선. 이형성 진단 → 외과 절제.
-> - OLP: 진정한 악성전환률 0.5–1.4%(고품질 연구만, Gonzalez-Moles 2021) — 과거 5% 보고는 진단 오류 가능성(Kaur 2022 비판). 과대 위험 인식 회피. 단 OLP는 전신 동반질환 marker이기도 — 당뇨(OR 1.64)·하시모토(OR 2.23)·셀리악(OR 18.44)·C형간염(OR 4.09)·정서장애(우울 OR 6.15) 위험↑, 다수 무증상·암 위험인자 → 병력청취·필요시 내과 의뢰(Warnakulasuriya 2025).
+> - OLP: 악성전환율 2.28%(95% CI 1.49–3.20, 고품질 10편 통합, Gonzalez-Moles 2021). 엄격한 연구일수록 비율이 높았으므로 "실제로는 더 낮다"고 설명하지 않는다. 단 OLP는 전신 동반질환 marker이기도 — 당뇨(OR 1.64)·하시모토(OR 2.23)·셀리악(OR 18.44)·C형간염(OR 4.09)·정서장애(우울 OR 6.15) 위험↑, 다수 무증상·암 위험인자 → 병력청취·필요시 내과 의뢰(Warnakulasuriya 2025).
 > - OLP 치료: 망상형(reticular, 무증상) → 위험인자 통제+monitoring, 약물 불필요. 미란·위축형(erosive·atrophic) → 국소 스테로이드(clobetasol 0.05% BID, Lodi 2020 Cochrane: 위약 대비 통증해소 RR 1.91, 낮은 근거). 불응 시 국소 tacrolimus 0.1%(고가, Sandhu 2022).
 > - OPMD 명칭·분류는 WHO 2020 합의로 표준화(Warnakulasuriya 2021). 이형성 등급(OED)이 핵심 악성전환 예측인자.
 > - BMS: 1차 — clonazepam 국소 도포(1 mg 머금기 TID 2–3주)+인지행동치료(CBT)+저용량 삼환계 항우울제(TCA, amitriptyline 10–25 mg HS). ICD-11에서 BMD로 재명명 합의(Chmieliauskaite 2020 Delphi). 진단 전 2차 원인(빈혈·당뇨·갑상선·Sjögren·Candida·보철 부적합) 제거.
@@ -51,7 +51,7 @@ relations:
 
 Synthesis of the oral-medicine papers across 7 axes — OPMD general, oral leukoplakia (OLK) malignant-transformation monitoring, oral lichen planus (OLP), burning mouth syndrome (BMS), recurrent aphthous stomatitis (RAS), odontogenic maxillary sinusitis (OMS), and vesiculo-ulcerative/immune-mediated mucosal disease (HSV/EM/GVHD/PFAPA): OLK pooled malignant transformation rate is 6.64% (95% CI 5.21–8.21; Pimenta-Barros 2025 SR+MA, 55 studies, n=41,231), with non-homogeneous type RR 4.23, dysplasia RR 2.75, post-surgical recurrence RR 7.39 (Sapkota 2024 SR+MA) — these drive the biopsy-vs-monitor decision.
 
-OLP true malignant transformation is only 0.5–1.4% (high-quality studies only; past 5% figures reflect diagnostic error, Kaur 2022); OLP is also a systemic-disease marker (diabetes OR 1.64, Hashimoto OR 2.23, celiac OR 18.44, HCV OR 4.09); unilateral maxillary sinus opacification is 30–72% odontogenic (Lin 2024, Psillas 2020); RAS moderate-to-severe refractory cases have thalidomide complete-response RR 6.95 but peripheral neuropathy/thrombosis RR 1.87 and absolute pregnancy contraindication (Jian 2024 SR+MA, 21 RCTs, n=1,668).
+OLP malignant transformation is 2.28% (95% CI 1.49–3.20) when the ten highest-quality papers are pooled (Gonzalez-Moles 2021); OLP is also a systemic-disease marker (diabetes OR 1.64, Hashimoto OR 2.23, celiac OR 18.44, HCV OR 4.09); unilateral maxillary sinus opacification is 30–72% odontogenic (Lin 2024, Psillas 2020); RAS moderate-to-severe refractory cases have thalidomide complete-response RR 6.95 but peripheral neuropathy/thrombosis RR 1.87 and absolute pregnancy contraindication (Jian 2024 SR+MA, 21 RCTs, n=1,668).
 
 The evidence spine is WHO 2020 consensus (OPMD nomenclature) + Cochrane SR (OLP management) + Delphi (BMS ICD-11 renaming to BMD), with much of the field resting on narrative reviews — axes 3–5 (OLP/BMS/RAS) are consensus-level, while axes 2 (OLK) and 6 (OMS) are evidence-strong.
 
@@ -61,7 +61,7 @@ The evidence spine is WHO 2020 consensus (OPMD nomenclature) + Cochrane SR (OLP 
 
 구강내과 7축(OPMD 일반 · 백반증(OLK) 악성전환 monitoring · 구강편평태선(OLP) · 작열감증후군(BMS) · 재발성 아프타(RAS) · 치성 상악동염(OMS) · 수포·궤양성 면역매개 질환) 종합: OLK pooled 악성전환률 6.64%(Pimenta-Barros 2025 SR+MA, 55편 n=41,231; 비균질형 RR 4.23, 이형성 RR 2.75, 수술 후 재발 RR 7.39) — 이 수치가 biopsy vs monitor 분기를 결정한다.
 
-OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 진단 오류 가능성) + 전신질환 marker(당뇨 OR 1.64·하시모토 OR 2.23·셀리악 OR 18.44); 단측 상악동 혼탁의 30–72%가 치성(Lin 2024·Psillas 2020); 중증·난치성 RAS에 탈리도마이드(thalidomide)는 완전반응 RR 6.95이나 말초신경병증·혈전 RR 1.87·**임신 절대금기**(Jian 2024 SR+MA, 21 RCT n=1,668).
+OLP 악성전환율은 2.28%(95% CI 1.49–3.20, 고품질 10편 통합; Gonzalez-Moles 2021) + 전신질환 marker(당뇨 OR 1.64·하시모토 OR 2.23·셀리악 OR 18.44); 단측 상악동 혼탁의 30–72%가 치성(Lin 2024·Psillas 2020); 중증·난치성 RAS에 탈리도마이드(thalidomide)는 완전반응 RR 6.95이나 말초신경병증·혈전 RR 1.87·**임신 절대금기**(Jian 2024 SR+MA, 21 RCT n=1,668).
 
 근거 spine: WHO 2020 합의(OPMD 명칭) + Cochrane SR(OLP 치료) + Delphi(BMS → ICD-11 BMD 재명명); 축 2(OLK)·6(OMS)은 [확인], 축 3–5(OLP·BMS·RAS)는 [확인](narrative 위주).
 
@@ -71,7 +71,7 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 
 핵심 명제 5개:
 1. **OLK (Leukoplakia) pooled 악성변환률 6.64% (95% CI 5.21–8.21). 비균질형 RR=4.23, 이형성 RR=2.75, 설측연 절대 MT=12.71% — 균질형 단순 monitoring, 비균질형·고위험부위 적극 biopsy** — Pimenta-Barros 2025 SR+MA (55연구, n=41,231); 수술 후 재발 OL 악성변환 RR=7.39 — Sapkota 2024 SR+MA (80연구, n=7,614). [확인]
-2. **OLP (Oral Lichen Planus) 진정한 악성전환률 0.5-1.4% (고품질 연구만). 과거 5% 보고는 진단 오류 가능성** — Gonzalez-Moles 2021 SR, Kaur 2022 비판. [확인]
+2. **OLP (Oral Lichen Planus) 악성전환율 2.28% (95% CI 1.49–3.20, 고품질 10편 통합)** — Gonzalez-Moles 2021 SR. [확인] (2026-12-27 정정: 기존 0.5–1.4%는 원문에 없음)
 3. **OPMD 명칭·분류는 WHO 2020 consensus 표준화** — Warnakulasuriya 2021 WHO consensus. [확인]
 4. **BMS 1차 치료 — clonazepam 국소 도포 + CBT + 저용량 TCA. ICD-11에서 BMD로 재명명 합의** — Canfora 2026 review, Chmieliauskaite 2020 Delphi. [확인]
 5. **단측 상악동 혼탁의 30-72%가 치성 원인 (OMS). 치과+ENT 다학제 + ESS 병행 표준** — Lin 2024 expert consensus, Psillas 2020 review. [확인]
@@ -109,7 +109,7 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[oral-medicine/opmd/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr]] | sr | 고품질 연구만 — 악성전환 0.5-1.4% |
+| [[oral-medicine/opmd/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr]] | sr | 고품질 10편 통합 — 악성전환 2.28% (1.49–3.20) |
 | [[oral-medicine/opmd/kaur-2022-oral-lichen-planus-malignant-disorder-appraisal]] | narrative-review | OLP를 OPMD로 분류 비판 — 진단 오류 가능성 |
 | [[oral-medicine/lichen-planus/patel-2023-lichen-planus-review-idoj]] | narrative-review | LP 전신 임상양상·T세포 면역병리 |
 | [[oral-medicine/lichen-planus/srivastava-2022-oral-lichen-planus-diagnosis-management-review]] | narrative-review | OLP 진단 (WHO/Van der Meij)·6 임상유형·1차 국소 스테로이드 |
@@ -123,7 +123,7 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 2. **Erosive·atrophic — 증상 있음** → 국소 스테로이드 (clobetasol 0.05% ointment BID 2-4w → tapering). 근거: Lodi 2020 Cochrane — 위약 대비 통증해소 우월 가능하나 근거수준 낮음. [확인(SR+MA)이나 effect certainty 낮음]
 2-b. **스테로이드 불응·부작용** → 국소 tacrolimus 0.1%. Lodi 2020에서 통증해소 우월 가능성(매우 낮은 근거). 비용은 Sandhu 2022 — tacrolimus 고가.
 3. **OLP-like 병변** → biopsy로 확진 (Van der Meij 기준).
-4. **악성전환 monitoring** — 진정한 위험 0.5-1.4%. 과대 위험 인식 회피. 단 erosive·atrophic에서 위험 약간↑.
+4. **악성전환 monitoring** — 통합 2.28% (95% CI 1.49–3.20). 단 erosive·atrophic에서 위험 약간↑.
 5. **약물 유발 (lichenoid drug reaction)** — 의심 약물 stop + 내과 협진.
 6. **전신 동반질환 vigilance** — OLP 진단 환자는 당뇨(OR 1.64)·갑상선(Hashimoto OR 2.23)·셀리악(OR 18.44)·간염(HCV OR 4.09)·정서장애(우울 OR 6.15, 불안 OR 3.51) 위험이 유의하게 높다. 다수가 무증상·암 위험인자 → 병력청취·필요시 내과/혈액검사 의뢰. 단 일상 선별검사를 정당화할 근거는 아직 없음(근거: Warnakulasuriya 2025 critical review, MA backbone). 국소 스테로이드 처방 시 DM·고혈압 상호작용 고려.
 
@@ -308,7 +308,7 @@ Bandara 2025 (PROSPERO-registered SR, 15 studies: 2 RCTs + 5 NRCTs + 8 observati
 
 **Q2.** OLP(구강편평태선) 환자가 "인터넷에서 암 될 수 있다고 했는데 위험한가요?"라고 물었습니다. 이 오버뷰에 근거해 정확하게 설명하세요. *(근거: Gonzalez-Moles 2021 + Warnakulasuriya 2025)*
 
-> **모범답안**: **"5%가 암이 된다"는 수치는 과장으로, 진정한 악성변환률은 0.5–1.4%**이다(Gonzalez-Moles 2021, 고품질 연구만 분석). 과거 5% 수치는 진단 오류(OLK·이형성이 OLP로 잘못 분류된 증례 포함) 가능성이 높다(Kaur 2022). 단, 두 가지를 추가로 설명해야 한다: ① OLP는 전신 질환의 marker일 수 있다 — 당뇨(OR 1.64)·하시모토(OR 2.23)·셀리악(OR 18.44)·C형간염(OR 4.09) 위험 증가와 연관되므로 필요 시 내과 의뢰를 고려한다(Warnakulasuriya 2025). ② 위험인자(흡연·음주)를 제거하고 정기 추적을 받는 것이 최선이다. 치료는 증상에 따르며: 망상형(reticular, 무증상) → 관찰, 미란·위축형 → 국소 스테로이드(clobetasol 0.05%).
+> **모범답안**: **위험은 있지만 낮다. 고품질 10편을 통합한 악성전환율은 2.28%(95% CI 1.49–3.20)**, 100명 중 2–3명 수준이다(Gonzalez-Moles 2021). 저자들은 엄격한 연구일수록 비율이 높았다고 했으므로 "사실상 걱정 없다"고 말하지 않는다. 두 가지를 추가로 설명해야 한다: ① OLP는 전신 질환의 marker일 수 있다 — 당뇨(OR 1.64)·하시모토(OR 2.23)·셀리악(OR 18.44)·C형간염(OR 4.09) 위험 증가와 연관되므로 필요 시 내과 의뢰를 고려한다(Warnakulasuriya 2025). ② 위험인자(흡연·음주)를 제거하고 정기 추적을 받는 것이 최선이다. 치료는 증상에 따르며: 망상형(reticular, 무증상) → 관찰, 미란·위축형 → 국소 스테로이드(clobetasol 0.05%).
 
 **Q3.** 단측 상악동 불투명 소견이 파노라마에서 발견됐습니다. ENT에 바로 의뢰해야 합니까? 이 오버뷰의 처치 원칙을 설명하세요. *(근거: Lin 2024 + Psillas 2020 — 치성 상악동염 OMS)*
 

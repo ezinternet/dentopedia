@@ -10,48 +10,50 @@ evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/couso-queiruga-2021-post-extraction-dimensional-changes-systematic.pdf
 pdf_filename: couso-queiruga-2021-post-extraction-dimensional-changes-systematic.pdf
 source_collection: external
+full_text: false
 tags: [ridge-resorption, post-extraction, systematic-review, meta-analysis, benchmark]
 relations:
   - type: refines
     target: tan-2012-post-extractional-alveolar-dimensional-changes
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-PRISMA SR+MA (PROSPERO-registered, 28 studies, 20 pooled, J Clin Periodontol 2021) quantifying alveolar ridge resorption from unassisted post-extraction healing across non-molar and molar sites, stratified by clinical vs. radiographic measurement.
+Systematic review of 28 articles (20 pooled) on alveolar ridge dimensional change after extraction with unassisted healing, analysed by site and by measurement method.
 
-Non-molar clinical horizontal loss: −2.73 mm (95% CI 2.36–3.11); mid-facial vertical: −1.71 mm; radiographic: −2.54 mm / −1.65 mm; molar radiographic horizontal: −3.61 mm — demonstrating molars lose significantly more horizontal width than non-molars.
+Horizontal reduction was 2.73 mm clinically and 2.54 mm radiographically at non-molar sites and 3.61 mm radiographically at molar sites; vertical mid-facial reduction was 1.71 mm (clinical) and 1.65 mm (radiographic) at non-molars and 1.46 mm at molars.
 
-These values are the current benchmark "no treatment" baseline against which any ARP, immediate implant, or socket-shield protocol must be measured, replacing the single pooled −3.79 mm figure from Tan 2012 with tooth-type-specific estimates.
+The amount of resorption depends on tooth type: molar sites had the larger horizontal estimate but not a larger mid-facial vertical one; no between-group test is reported in the abstract.
 
 ## 세줄요약
 
-PRISMA 체계적 문헌고찰 및 메타분석 (Systematic Review with Meta-Analysis, SR+MA, PROSPERO 등록, 28편, 20편 풀링, J Clin Periodontol 2021): 치조제 보존술 (ARP) 미시행 시 자연치유로 발생하는 치조제 흡수 정량 — 비대구치·대구치, 임상·방사선 측정 층화.
+발치 후 자연 치유한 치조제의 크기 변화를 본 28편(20편 통합)의 체계적 문헌고찰. 부위(비대구치·대구치)와 측정법(임상·방사선)별로 나눠 분석했다.
 
-비대구치 임상 수평 손실 −2.73 mm (95% CI 2.36–3.11); 협측 수직 −1.71 mm; 방사선 수평 −2.54 mm/협측 수직 −1.65 mm; 대구치 방사선 수평 −3.61 mm — 대구치가 비대구치보다 수평 폭 소실이 유의하게 큼.
+수평 감소는 비대구치 임상 2.73 mm·방사선 2.54 mm, 대구치 방사선 3.61 mm였고, 순측 중앙 수직 감소는 비대구치 임상 1.71 mm·방사선 1.65 mm, 대구치 1.46 mm였다.
 
-현재 ARP·즉시 임플란트·소켓 실드 효과 비교의 "무처치 기준 수치" — Tan 2012의 단일 풀링값 (−3.79 mm)을 치아 유형별 특이적 추정치로 대체.
+흡수량은 치아 종류에 따라 다르다. 대구치는 수평 추정치가 더 크지만 순측 중앙 수직 추정치는 더 크지 않으며, 군 간 검정 결과는 초록에 없다.
 
 ## Summary
-Couso-Queiruga et al. (2021, J Clin Periodontol) is a PRISMA-compliant systematic review with random-effects meta-analysis quantifying the magnitude of alveolar ridge resorption that occurs after tooth extraction when no socket management is performed. Pre-registered in PROSPERO (CRD42020178857), the review pooled 28 studies (20 in quantitative synthesis) and stratified outcomes by measurement modality (clinical vs radiographic) and by anatomic site (non-molar vs molar). The headline numbers — ~2.5–2.7 mm horizontal and ~1.4–1.7 mm vertical loss at non-molar sites and ~3.6 mm horizontal at molars — serve as the benchmark "no treatment" baseline against which any ARP, immediate implant, or socket-shield protocol must be judged.
 
-## Key Contributions
-- Establishes evidence-based reference values for unassisted post-extraction ridge resorption.
-- Demonstrates molar sites resorb more horizontally than non-molar sites.
-- Stratifies clinical vs radiographic measurements — clarifies modality-dependent estimates.
-- Provides the comparator baseline for any preservation/augmentation intervention study.
+Systematic review of 28 articles (20 pooled) on alveolar ridge dimensional change after extraction with unassisted healing, analysed by site and by measurement method. Horizontal reduction was 2.73 mm clinically and 2.54 mm radiographically at non-molar sites and 3.61 mm radiographically at molar sites; vertical mid-facial reduction was 1.71 mm (clinical) and 1.65 mm (radiographic) at non-molars and 1.46 mm at molars.
 
 ## Methodology
-- PRISMA, PROSPERO-registered SR+MA.
-- Human studies of unassisted extraction socket healing with ≥3 month follow-up; no grafting/membrane.
-- Outcomes: horizontal width, mid-facial height, mid-lingual height change.
-- Random-effects pooling; stratified by clinical vs radiographic and non-molar vs molar.
+
+PRISMA-compliant, PROSPERO CRD42020178857; random-effects meta-analysis when at least two comparable studies reported the same outcome. Eligibility criteria are not detailed in the abstract.
 
 ## Results
-- Non-molar clinical: horizontal -2.73 mm (95% CI 2.36–3.11), mid-facial vertical -1.71 mm, mid-lingual -1.44 mm.
-- Non-molar radiographic: horizontal -2.54 mm, mid-facial -1.65 mm, mid-lingual -0.87 mm.
-- Molar radiographic: horizontal -3.61 mm, mid-facial -1.46 mm, mid-lingual -1.20 mm.
-- Conclusion: unassisted healing yields tooth-type-dependent ridge resorption; molars lose more horizontal width.
+
+| Site / method | Horizontal, mm (95% CI) | Vertical mid-facial | Vertical mid-lingual |
+|---|---|---|---|
+| Non-molar, clinical | 2.73 (2.36–3.11) | 1.71 (1.30–2.12) | 1.44 (0.78–2.10) |
+| Non-molar, radiographic | 2.54 (1.97–3.11) | 1.65 (0.42–2.88) | 0.87 (0.36–1.38) |
+| Molar, radiographic | 3.61 (3.24–3.98) | 1.46 (0.73–2.20) | 1.20 (0.56–1.83) |
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
 
 ## Related Papers
 - [[bone-regeneration/ridge-preservation/araujo-2005-dimensional-ridge-alterations-tooth-extraction]] — original dog model.

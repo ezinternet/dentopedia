@@ -18,9 +18,9 @@ source: synthesis
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: Type-1 즉시식립 (Immediate Implant Placement)은 생존율 95–98%로 안전하나, **심미 위험이 가장 높은 타이밍**이다. immediate-implant 24편 + 교차 카테고리 로딩 우산리뷰 (umbrella review) 1편 통합.
 > - 3대 위험인자 (Chen 2009 ITI consensus, 91편): ① 얇은 협측벽 (≤1mm), ② 협측·근심 임플란트 위치, ③ 얇은 생체형 (biotype). 누적 시 type-2 (4–8주 지연)로 전환.
-> - 생리적 기초: 다발골 (bundle bone) 완전 소실은 즉시식립으로 막을 수 없다 (Araujo 2005 동물). 얇은 협측벽 (≤1mm)은 수직 소실 7.5mm vs 두꺼운 벽 1.1mm (Chappuis 2013). 발치 후 박벽형에서 연조직이 약 7배 두꺼워져 7.5mm 골소실을 감추므로 **연조직 윤곽이 양호해도 골부족 판단 불가** (Chappuis 2015). 전치부 90%가 협측벽 <1mm.
+> - 생리적 기초: 즉시식립은 발치와 벽의 리모델링을 막지 못하고 수직 골소실은 협측에서 더 크다 (Araujo 2005 개 실험). 얇은 협측벽 (≤1mm)은 수직 소실 7.5mm vs 두꺼운 벽 1.1mm (Chappuis 2013). 발치 후 박벽형에서 연조직이 약 7배 두꺼워져 7.5mm 골소실을 감추므로 **연조직 윤곽이 양호해도 골부족 판단 불가** (Chappuis 2015). 전치부 90%가 협측벽 <1mm.
 > - 사전 콘빔CT (CBCT) 5항목 평가: ① 협측벽 두께 — 전치부 50%가 ≤0.5mm (Januário 2011, n=250), 발치 시 87%가 ≤1mm·3%만 ≥2mm (Huynh-Ba 2010, n=93), micro-CT에선 0–9mm 전 구간 협측이 <0.5mm·bundle bone만·1/3에서 fenestration (Todorovic 2023) ② 협측벽 완전성 ③ 치근첨~비강/상악동 거리 ④ 인접치 골수준 (유두 (papilla) 보존) ⑤ 생체형.
-> - 수술 프로토콜 4요소: ① 협측 gap ≥2mm는 이종골/자가골 충전 (Sanz 2017 RCT, 흡수 유의 감소), ② 즉시 임시치관 (비기능부하 원칙, 연조직 안정성 유리), ③ 연조직 관리 (경+연조직 복합이식 시 분홍심미점수 (Pink Esthetic Score, PES) 최고, Rondone 2024), ④ 소켓실드는 보류 (합병증 9.5–17%).
+> - 수술 프로토콜 4요소: ① 협측 gap ≥2mm는 이종골/자가골 충전 (Sanz 2017 RCT, 흡수 유의 감소), ② 즉시 임시치관 (비기능부하 원칙, 연조직 안정성 유리), ③ 연조직 관리 (이식 시 협측골 두께·중안면 점막 높이는 유리했으나 분홍심미점수 (Pink Esthetic Score, PES)는 차이 없음, Rondone 2024), ④ 소켓실드는 보류 (합병증 9.5–17%).
 > - 부하 결정: 발치와에서 임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 인공적으로 낮으므로 (발치와 57.6 vs 치유골 72.9), 삽입토크 (Insertion Torque, IT) ≥35 Ncm을 1차 기준으로. 즉시부하는 IT ≥35 Ncm (Bavetta 2019) + ISQ ≥70 (Andersson 2019) 양조건 — 두 연구를 묶은 이 위키의 운영 기준이며, 이 조합을 직접 검증한 연구는 없다.
 > - 즉시부하 (Immediate Loading, IL) vs 비즉시부하 (Nonimmediate Loading, NIL) — 단일 임플란트 우산리뷰 (Rismanchian 2025, SR 24편·임플란트 18,373개): 생존 IL 92–97.8% vs NIL 95–99%, 변연골소실 (Marginal Bone Loss, MBL) IL 0.2–1 vs NIL 0.1–0.8mm, 모두 유의차 없음. **단 치유골·발치와 식립시기 미구분 혼합 근거** — Type-1에 직접 해당하는 수치는 즉시식립+즉시부하 (IPIL) 99.6% vs 즉시식립+지연부하 (IPDL) 97.9% (신뢰구간 겹침) 한 줄뿐.
 > - 이 우산리뷰는 심미 (PES·점막 퇴축)를 정량 보고하지 않고 IT/ISQ 임계값도 "논쟁 중"이라며 제시하지 않음 → Type-1의 결정 축(심미)과 IT ≥35 + ISQ ≥70 규칙은 **바뀌지 않음**. 서술적 종합 (narrative synthesis)이며 포함 SR 목록 미공개·본문 인용번호가 참고문헌과 불일치해 개별 수치의 원출처 추적 불가 — 보강 근거로만 사용.
@@ -32,15 +32,15 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of 24 immediate-implant papers (4 SR+MA, 2 SR, 4 RCT, 3 prospective, 6 narrative review, 1 consensus): Type-1 immediate implant placement is safe by survival (95–98%) but carries the highest esthetic risk; the three stacking risk factors are thin buccal wall (≤1 mm — 90% of anterior maxillary sites), buccal/mesial implant position, and thin biotype (Chen 2009 ITI consensus, 91 studies), with bundle-bone loss unavoidable regardless of placement timing (Araujo 2005; thin wall loses median 7.5 mm vs 1.1 mm for thick wall, Chappuis 2013).
+Synthesis of 24 immediate-implant papers (4 SR+MA, 2 SR, 4 RCT, 3 prospective, 6 narrative review, 1 consensus): Type-1 immediate implant placement is safe by survival (95–98%) but carries the highest esthetic risk; the three stacking risk factors are thin buccal wall (≤1 mm — 90% of anterior maxillary sites), buccal/mesial implant position, and thin biotype (Chen 2009 ITI consensus, 91 studies), with socket-wall remodelling not prevented by immediate placement (Araujo 2005, dogs; thin wall loses median 7.5 mm vs 1.1 mm for thick wall, Chappuis 2013).
 
-The best esthetic protocol combines buccal gap filling ≥2 mm (Sanz 2017 RCT; horizontal resorption reduced), immediate non-functional provisional (favorable for mucosal contour and papillae), and soft-tissue grafting (hard+soft combined yields highest PES, Rondone 2024); primary stability decision uses insertion torque ≥35 Ncm as the first criterion (ISQ is artifactually low in fresh sockets: 57.6 vs 72.9 in healed bone), with immediate loading only when IT ≥35 Ncm AND ISQ ≥70 both met.
+The best esthetic protocol combines buccal gap filling ≥2 mm (Sanz 2017 RCT; horizontal resorption reduced), immediate non-functional provisional (favorable for mucosal contour and papillae), and soft-tissue grafting (grafting favoured facial bone thickness and mid-facial mucosal level, but PES did not differ, Rondone 2024); primary stability decision uses insertion torque ≥35 Ncm as the first criterion (ISQ is artifactually low in fresh sockets: 57.6 vs 72.9 in healed bone), with immediate loading only when IT ≥35 Ncm AND ISQ ≥70 both met.
 
 Socket-shield technique shows ~0.5 mm buccal bone advantage but carries 5–17% shield-exposure complication with unclear long-term predictability — defer it; the standard gap-fill + provisional + soft-tissue graft protocol is safer, and patients must be consented to 20–30% recession risk.
 
 ## 세줄요약
 
-24편(SR+MA 4·SR 2·RCT 4·전향 3·서술적고찰 6·합의 1) 종합: Type-1 즉시식립(Immediate Implant Placement, IIP)은 생존율 95–98%로 안전하나 심미 위험이 가장 높은 타이밍; 위험인자 3가지(얇은 협측벽 ≤1 mm·협측 근심 식립 위치·얇은 생체형; Chen 2009 ITI 합의, 91편)가 누적되고 다발골(bundle bone) 소실은 불가피(Araujo 2005; 박벽형 수직 소실 중앙값 7.5 mm vs 후벽형 1.1 mm, Chappuis 2013).
+24편(SR+MA 4·SR 2·RCT 4·전향 3·서술적고찰 6·합의 1) 종합: Type-1 즉시식립(Immediate Implant Placement, IIP)은 생존율 95–98%로 안전하나 심미 위험이 가장 높은 타이밍; 위험인자 3가지(얇은 협측벽 ≤1 mm·협측 근심 식립 위치·얇은 생체형; Chen 2009 ITI 합의, 91편)가 누적되고 즉시식립은 발치와 벽 리모델링을 막지 못함(Araujo 2005, 개; 박벽형 수직 소실 중앙값 7.5 mm vs 후벽형 1.1 mm, Chappuis 2013).
 
 최선 심미 프로토콜 = 협측 gap ≥2 mm 충전(Sanz 2017 RCT) + 즉시 비기능 임시치관(점막 윤곽 유리) + 연조직 이식(경+연 복합 시 분홍심미점수(Pink Esthetic Score, PES) 최고); 1차 안정성 기준은 삽입토크(Insertion Torque, IT) ≥35 N·cm 우선(발치와에서 ISQ 인공적 저하: 57.6 vs 치유골 72.9), 즉시부하는 IT ≥35 N·cm + 임플란트안정성지수(Implant Stability Quotient, ISQ) ≥70 양조건.
 
@@ -67,14 +67,14 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 
 | Confidence | 출처 | 결론 | 수치 |
 |---|---|---|---|
-| **animal** | [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] | **즉시식립으로 치조제 흡수 예방 불가** — bundle bone 완전 소실 | 협측>설측 |
+| **animal** | [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] | **즉시식립으로 발치와 벽 리모델링 예방 불가** (개 5마리, 3개월) | 협측>설측 |
 | **in-vivo** | [[immediate-implant/botticelli-2004-immediate-implant-hard-tissue]] | 막·이식 없으면 4개월에 협측 56% 흡수 | n=21, 4mo |
 | **prospective** | [[immediate-implant/esthetic-soft-tissue/chappuis-2013-ridge-alterations-post-extraction-esthetic]] | **얇은 협측벽 (≤1mm) 수직 소실 7.5mm vs 두꺼운 벽 1.1mm** | CBCT, n=39 |
 | **prospective(n=50)** | [[immediate-implant/covani-2010-alveolar-ridge-remodelling-single-tooth]] | 협측 중간부 흡수 39.1% (근원심의 2배); 치조정 56–65% 설측 이동 | ≥6mo |
 | **narrative-review** | [[immediate-implant/esthetic-soft-tissue/chappuis-2017-dimensional-bone-soft-tissue-post-extraction]] | **전방 상악 90%에서 협측골 <1mm**; 2/3가 3개월 내 흡수 | — |
 | **prospective** | [[immediate-implant/esthetic-soft-tissue/chappuis-2015-soft-tissue-alterations]] | 연조직이 7배 두꺼워지며 골소실 7.5mm를 가림 — 연조직 윤곽 양호해도 골 부족 판단 불가 | 박벽형 ST 0.7→~5mm, 8wk |
 
-**핵심** [확인]: bundle bone 완전 소실은 즉시식립 자체가 막을 수 없다. **얇은 협측벽 (≤1mm)이 가장 강력한 위험인자**. 연조직 평가 단독으로는 골 상태 판단 불가 (Chappuis 2015).
+**핵심** [확인]: 발치와 벽 리모델링은 즉시식립 자체가 막을 수 없다. **얇은 협측벽 (≤1mm)이 가장 강력한 위험인자**. 연조직 평가 단독으로는 골 상태 판단 불가 (Chappuis 2015).
 
 ### 1.2 발치 전 CBCT 평가 5항목 [확인]
 
@@ -141,9 +141,9 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 | Confidence | 출처 | 결론 |
 |---|---|---|
 | **rct** | [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] | **Gap ≥3mm 이종골 충전 시 협측 흡수 유의 감소** (−0.46 vs −0.84mm) |
-| **rct** | [[immediate-implant/gap-grafting/paknejad-2017-flapless-immediate-implant-buccal-gap-rct]] | 무피판 즉시식립 + 이종골 충전 → 6·12개월 협측 흡수 유의 감소 |
+| **rct** | [[immediate-implant/gap-grafting/paknejad-2017-flapless-immediate-implant-buccal-gap-rct]] | 무피판 즉시식립 + 이종골 충전 대 비충전 → 4–6개월 협측골 높이 변화 유의차 없음 (−1.30 대 −1.66 mm, P=0.72) |
 | **rct** | [[immediate-implant/gap-grafting/stagnaro-borgia-2022-immediate-implant-buccal-defect-tuberosity-rct]] | 결절 자가골 vs 이종골 — 유의차 없음 (치조제 두께 변화 <0.5 mm, n=31) |
-| **sr+ma** | [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] | 경조직+연조직 복합 이식 = 최고 심미 결과 (PES) |
+| **sr+ma** | [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] | 이식군에서 협측골 두께 +0.37 mm·중안면 점막 높이 유리; PES는 차이 없음 (p=.91) |
 
 [확인] **Gap ≥2mm = 이종골/자가골 충전 표준.** 자가골 vs 이종골은 동등.
 
@@ -162,7 +162,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 
 | Confidence | 출처 | 결론 |
 |---|---|---|
-| **sr+ma** | [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] | **경조직 + 연조직 복합 이식이 PES 최고**; CTG·콜라겐 매트릭스 차이 미확정 |
+| **sr+ma** | [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] | **PES는 이식 여부로 차이 없음** (SMD −0.03, p=.91); 중안면 점막 높이는 유리 |
 
 [확인] 협측 점막 두께 부족 시 결합조직이식 (Connective Tissue Graft, CTG) 병용. 무피판 vs 피판 거상 결정은 협측벽 평가에 의존.
 
@@ -230,7 +230,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 | 출처 | PES | 비고 |
 |---|---|---|
 | Wittneben 2023 SR+MA | 1년간 효과크기 +0.82 (0.37–1.28) | 상악 심미부 단일치; 절대 점수 통합값 없음 |
-| Rondone 2024 SR+MA | 복합 이식 > 단일 이식 | 경+연조직 |
+| Rondone 2024 SR+MA | 협측골 두께·점막 높이 유리, PES 차이 없음 | 경+연조직 |
 
 [확인] PES 7–10/14 = 임상적으로 수용 가능. 점막 퇴축은 1–6개월에 가장 큼.
 
@@ -251,11 +251,11 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 | 적응증 핵심 위험 3대 | 협측벽 ≤1mm·임플란트 협측 위치·얇은 생체형 (Chen 2009 ITI) | CBCT 사전 평가 필수 (Chappuis 2017) | 두꺼운 협측벽 정량 cutoff |
 | 협측 gap 충전 | 간극 이식 시 수평 흡수 유의 감소 (Sanz 2017 RCT; 임계값 미보고) | 자가골 vs 이종골 동등 (Stagnaro 2022 RCT) | gap <2mm 결정 |
 | 즉시 임시치관 | 순측 중앙 퇴축 0.87 mm 적음, 생존 유의차 없음 (Pitman 2022 SR+MA) | 환자 만족 100% (Kan 2003) | 비기능부하 기준 정량화 |
-| 연조직 이식 | 복합 이식 PES 최고 (Rondone 2024 SR+MA) | CTG·콜라겐 매트릭스 동등 미확정 | 재료 비교 RCT |
+| 연조직 이식 | 점막 높이 유리, PES 차이 없음 (Rondone 2024 SR+MA) | CTG·콜라겐 매트릭스 동등 미확정 | 재료 비교 RCT |
 | 소켓 실드 | 협측 골 −0.5mm 우위 but 합병증 9.5–17% (Gharpure 2022, Ogawa 2022) | 장기 예측성 불명확 | 임상 표준화 |
 | 부하 결정 | IT ≥35 Ncm (Bavetta 2019, 우선) + ISQ ≥70 (Andersson 2019) — 위키 운영 기준 | 발치와 ISQ 인공 저하; IL≈NIL 생존·MBL (Rismanchian 2025 umbrella — 식립시기 혼합·narrative) | 발치와 전용 안정성 지표; Type-1 한정 IL vs NIL 심미 비교 |
 | 생존율 | 95–98% 모든 타이밍 (Thoma 2026 ITI) | — | 10년 이상 데이터 |
-| 심미 PES | 1년간 개선, 효과크기 0.82 (Wittneben 2023) | 복합 이식 우위 (Rondone 2024) | 얇은 생체형 환자 결과 |
+| 심미 PES | 1년간 개선, 효과크기 0.82 (Wittneben 2023) | 이식에 따른 PES 차이 없음 (Rondone 2024) | 얇은 생체형 환자 결과 |
 
 ---
 

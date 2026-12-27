@@ -113,7 +113,7 @@ Multivariate regression identified four independent predictors of CAL gain: trea
 
 ## Related Papers
 
-- [[periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] — Network meta-analysis establishing EMD ± graft as leading regenerative approach; BOOST extends these average results with pre-surgical optimization
+- [[periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] — Network meta-analysis finding most regenerative approaches better than OFD, without a clear hierarchy; BOOST extends these average results with pre-surgical optimization
 - [[periodontics/sanz-2020-treatment-stage-i-iii-periodontitis-efp]] — EFP guideline underpinning the MIST + EMD indication (step 3 therapy)
 - [[periodontics/herrera-2022-treatment-stage-iv-periodontitis-efp]] — EFP guideline for stage IV periodontitis (target population of this RCT)
 - [[periodontics/non-surgical-instrumentation/khattri-2020-adjunctive-systemic-antimicrobials-non-surgical-treatment]] — Adjunctive antimicrobials in non-surgical therapy; BOOST refines the delivery route (local) and optimal timing (pre-surgical, not during step 2)

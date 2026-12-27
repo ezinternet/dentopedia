@@ -170,7 +170,7 @@ NCCL 임상 질문은 세 갈래다 — (1) 무엇이 원인이고 어떻게 진
 | [[resin-bonding/chaple-gil-2026-adhesive-strategies-etching-nccl-sr-nma]] | SR + NMA (PROSPERO, CINeMA) | RCT 74편 (유지 61편·7338명, 변연 57편·6798명) | 전략 = 산부식×접착제×수복재, 기준 RMGI: SEE/E&R + 1U universal + 나노복합레진 유지 소실↓, SEE + universal + 나노 변연적합 실패↓; SE + 컴포머·일부 비유니버설 조합 불리. 대부분 CI 1 포함, E&R vs SE 직접 대비 없음, 수복물 단위(클러스터 미보정), RMGI 노드 희소 → Assis–Doshi 충돌 미해결 | sr+ma |
 | [[resin-bonding/hong-2021-universal-adhesive-etching-modes-sr-ma]] | SR+MA (일반 수복) | RCT 13편 | E&R 유지(OR 0.35)·변연적합·변연착색 우위 — NCCL 특이 아님 | sr+ma |
 | [[resin-bonding/peumans-2023-universal-adhesive-nccl-3year-rct]] | RCT | 251 | universal adhesive E&R vs SEE 모드 3년 무차이(성공 ~83%, 유지 ~87%) | rct |
-| [[resin-bonding/oza-2022-universal-adhesive-nccl-rct-2year]] | RCT (5-arm, 2 y) | 234 NCCLs | SE 단독 모드 6개 탈락 → 임상 부적합; SLE·E&R 모드 허용 | rct |
+| [[resin-bonding/oza-2022-universal-adhesive-nccl-rct-2year]] | RCT (환자 내, 5개 군, 2 y) | 234 NCCLs | 시험한 제품(CUQ)의 SE 단독 모드 생존율 87% → 임상 부적합 판정(다른 유니버설 접착제로 일반화 불가); SLE·E&R 모드 허용 | rct |
 | [[resin-bonding/omoto-2025-nccl-adhesion-strategies-4year-rct]] | RCT (split-mouth, 4 y) | 200 | SEE가 유지력 손실 감소; 생존곡선 무차이(p=0.315). ⚠ 5년 보고로 superseded | rct |
 | [[resin-bonding/omoto-2025-nccl-adhesion-strategies-5year-rct]] | RCT (split-mouth, 5 y; abstract) | 200 (119 재평가) | SBU·E-SBU·RMGIC·E-RMGIC 5년 생존 무차이 — **SEE 유지 이점 더는 제시 안 됨**; E-SBU는 변연 완전성 결함↑, ionomer는 표면질감↓; 유지 실패 예측: 소구치·경화상아질·치은퇴축 | rct |
 | [[resin-bonding/naupari-villasante-2025-universal-adhesive-7yr-rct]] | RCT (double-blind split-mouth, 2 centers, 7.5 y) | 200 (135 분석, recall 84%) | Futurabond U: SE 72.7%·SEE 76.5%·E&R dry 76.5%·E&R wet 79.4% 무차이(p>0.05); 변연착색·적합도 무차이 — NCCL universal adhesive 최장 추적 | rct |

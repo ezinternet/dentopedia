@@ -16,42 +16,46 @@ tags: [universal-adhesive, Clearfil-SE-Bond, NCCL, RCT, self-etch, etch-and-rins
 
 ## Three-line Summary
 
-5-arm 2-year RCT (234 NCCLs, 34 patients, Hacettepe University) comparing Clearfil Universal Bond Quick in SE, SLE, and E&R modes against Clearfil SE Bond and Tetric N-Bond Universal E&R for composite restoration of NCCLs.
+Two-year randomized trial (234 NCCLs in 34 patients, each receiving 5 or more restorations; Hacettepe University) of Clearfil Universal Bond Quick (CUQ) in self-etch (SE), selective enamel etch (SLE) and etch-and-rinse (ER) modes versus Clearfil SE Bond (CSEB) and Tetric N-Bond Universal ER (TBU-ER).
 
-Clearfil Universal Bond Quick in SE-only mode was clinically unacceptable at 24 months (6 restorations lost); SLE and E&R modes were acceptable; Clearfil SE Bond lost 4 restorations; marginal adaptation and discoloration were worse in SE/SE-Bond groups.
+At 24 months survival was 87% for CUQ-SE, 100% for CUQ-SLE, 100% for CUQ-ER, 91.5% for CSEB and 95.3% for TBU-ER; marginal adaptation and discoloration were worse in the CUQ-SE and CSEB groups (p < 0.05).
 
-Universal adhesives must not be used in SE-only mode for NCCLs with enamel margins; selective enamel etching (SLE) or full E&R is required, as MDP provides dentin bonding but insufficient enamel demineralization without phosphoric acid.
+The authors judged CUQ in SE mode clinically unacceptable; this was the only universal adhesive tested in SE mode, so the result should not be extended to all universal adhesives.
 
 ## 세줄요약
 
-5군 2년 RCT (NCCL 234개, 34명, Hacettepe대): Clearfil Universal Bond Quick의 SE·SLE·E&R 3가지 적용 모드와 Clearfil SE Bond 및 Tetric N-Bond Universal E&R을 비교.
+2년 무작위 임상시험 (비우식성 치경부 병소 (Non-carious Cervical Lesion, NCCL) 234개, 34명, 1인당 5개 이상 수복; 하제테페대): Clearfil Universal Bond Quick (CUQ)의 자가부식 (SE)·선택적 법랑질 부식 (SLE)·산부식 (ER) 모드와 Clearfil SE Bond (CSEB), Tetric N-Bond Universal ER (TBU-ER) 비교.
 
-Clearfil Universal Bond Quick SE 단독 모드 24개월 시점 임상적 부적합(6개 탈락), SLE·E&R 모드 허용; Clearfil SE Bond 4개 탈락; SE/SE-Bond군 변연 적합도·변색이 더 불량(p<0.05).
+24개월 생존율은 CUQ-SE 87%, CUQ-SLE 100%, CUQ-ER 100%, CSEB 91.5%, TBU-ER 95.3%; 변연 적합도와 변색은 CUQ-SE와 CSEB에서 더 나쁨 (p < 0.05).
 
-법랑질 변연이 있는 NCCL에서 universal adhesive를 SE 단독으로 사용하면 안 됨; MDP는 상아질 결합을 제공하지만 인산 산부식 없이는 법랑질 탈회 불충분하므로 SLE 또는 완전 E&R 모드가 필요.
+저자들은 CUQ의 SE 모드를 임상적으로 부적합하다고 판단; SE 모드로 시험한 유니버설 접착제는 이 제품 하나뿐이라 전체로 일반화할 수 없음.
 
 ## Summary
-5-arm 2-year RCT (234 NCCLs, 34 patients, Hacettepe University Turkey) comparing Clearfil Universal Bond Quick in 3 modes vs Clearfil SE Bond and Tetric N-Bond Universal E&R. Key finding: universal adhesive in SE mode is **clinically unacceptable** — 6 restorations lost. E&R and selective enamel-etch modes acceptable.
 
-## Retention at 24 Months
-
-| Group | Mode | Retention loss | Verdict |
-|---|---|---|---|
-| Clearfil Universal Bond Quick | SE | **6 lost** | ❌ Unacceptable |
-| Clearfil SE Bond | SE | 4 lost | ⚠️ Borderline |
-| Clearfil Universal Bond Quick | SLE | Acceptable | ✅ |
-| Clearfil Universal Bond Quick | E&R | Acceptable | ✅ |
-| Tetric N-Bond Universal | E&R | 1 lost | ✅ |
-
-- Marginal adaptation/discoloration: CUQ-SE and CSEB more bravo scores (p<0.05)
-- Secondary caries, sensitivity, color, texture: NS among all groups
+Within-patient trial comparing three application modes of one "no wait" universal adhesive with a two-step self-etch adhesive and a second universal adhesive used etch-and-rinse.
 
 ## Clinical Takeaway
-> **Universal adhesive in SE mode alone should NOT be used for NCCLs.** Use selective enamel etching (SLE) or full E&R mode when enamel margins are present.
 
-- SE mode insufficient enamel etching → marginal deterioration over time
-- MDP monomer (Kuraray) provides dentinal bonding but inadequate enamel demineralization without phosphoric acid
-- This is consistent with in vitro data (Sharifian 2023: SBU E&R > SE mode µTBS)
+For this product in NCCLs, use selective enamel etching or etch-and-rinse. The trial does not test the mechanism.
+
+## Results
+
+| Group | 24-month survival | Restorations lost |
+|---|---|---|
+| CUQ-SE | 87% | 6 of 46 |
+| CUQ-SLE | 100% | 0 |
+| CUQ-ER | 100% | 0 |
+| CSEB | 91.5% | 4 of 47 |
+| TBU-ER | 95.3% | 1 |
+
+- Marginal adaptation and discoloration: more bravo scores in CUQ-SE and CSEB (p < 0.05)
+- Secondary caries, sensitivity, color, texture: no significant difference among groups
+
+## Limitations
+
+- Recall 73.5% at 24 months
+- Patients with bruxism or dry mouth were excluded
+- Only one universal adhesive was tested in SE mode
 
 ## Related Papers
 - [[resin-bonding/mortazavi-2012-ethanol-wet-bonding-clinical-trial]] — 12-month NCCL RCT: SE Bond vs E&R vs EWB

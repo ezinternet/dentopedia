@@ -69,7 +69,7 @@ Design: SR+MA following PRISMA; protocol registered in PROSPERO (CRD42021281155)
 
 ## Related Papers
 
-- [[periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] — NMA suggesting combinations (EMD + graft) look most efficacious; this pairwise review finds no clinical gain over EMD alone at 12 months.
+- [[periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] — NMA finding no significant difference between combination and single approaches; this pairwise review finds no clinical gain over EMD alone at 12 months.
 - [[periodontics/mahintach-2026-ha-vs-emd-intrabony-defects-sr-ma]] — HA versus EMD in intrabony defects; same EMD-monotherapy reference arm.
 - [[periodontics/jasser-2021-effectiveness-beta-tricalcium-phosphate-comparison]] — beta-TCP as an alloplast in infra-bony defects; relevant to the alloplastic subgroup.
 - [[periodontics/jafari-2026-clinical-efficacy-of-bioactive-glass]] — bioactive glass in periodontal regeneration (abstract-only).

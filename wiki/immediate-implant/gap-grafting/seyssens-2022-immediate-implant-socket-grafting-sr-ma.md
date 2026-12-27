@@ -10,6 +10,7 @@ evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/seyssens-2022-immediate-implant-socket-grafting-sr-ma.pdf
 pdf_filename: seyssens-2022-immediate-implant-socket-grafting-sr-ma.pdf
 source_collection: external
+full_text: false
 tags: ['socket grafting', 'jump space graft', 'IIP', 'hard tissue', 'Cosyn']
 relations:
   - type: reinforces
@@ -18,6 +19,8 @@ relations:
 
 > [!warning] Correction (2026-12-22)
 > Re-read against the published abstract. Earlier versions gave no effect sizes and cited this paper for equivalent survival and for a ≥2 mm gap threshold. The abstract reports neither; the threshold comes from other sources ([[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] selected gaps ≥3 mm).
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 

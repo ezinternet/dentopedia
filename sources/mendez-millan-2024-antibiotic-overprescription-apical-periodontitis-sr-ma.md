@@ -12,40 +12,48 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (Univ Sevilla): 근첨치주염 (apical periodontitis, AP) 치료에서
+Systematic review and meta-analysis (University of Seville, Antibiotics 2024) of 39 cross-sectional surveys estimating the percentage of dentists who say they would prescribe antibiotics in apical periodontitis (AP) and apical abscess.
 
-치과의사 항생제 과잉처방률 정량화 — 비적응 케이스에 광범위
+Pooled prescribing percentages were 25.8% (95% CI 19.2–32.3) for symptomatic AP, 31.5% (25.4–37.7) for asymptomatic AP with sinus tract, 47.7% (39.0–56.4) for acute apical abscess with no or mild symptoms, and 88.8% (86.8–90.8) for acute abscess with moderate or severe symptoms, the scenario in which antibiotics are indicated.
 
-항생제 처방 흔함; 근관치료가 우선 치료라는 ESE/AAE 입장과 괴리.
+Endodontists prescribed more appropriately than general dentists (17.5%, 25.4%, 48.3% and 96.8%); certainty is low (GRADE) with I² of 97–99%, and the data are self-reported survey answers, not dispensing records.
 
 ## 세줄요약
 
-SR+MA (Univ Sevilla): 근첨치주염 (apical periodontitis, AP) 치료에서
+체계적 고찰·메타분석 (세비야대, Antibiotics 2024): 단면 설문 39편으로 근첨치주염 (Apical Periodontitis, AP)과 근첨농양에서 항생제를 처방하겠다고 답한 치과의사 비율을 통합.
 
-치과의사 항생제 과잉처방률 정량화 — 비적응 케이스에 광범위
+증상성 AP 25.8% (95% CI 19.2–32.3), 누공이 있는 무증상 AP 31.5% (25.4–37.7), 증상이 없거나 가벼운 급성 농양 47.7% (39.0–56.4), 항생제 적응증인 중등도 이상 증상의 급성 농양 88.8% (86.8–90.8).
 
-항생제 처방 흔함; 근관치료가 우선 치료라는 ESE/AAE 입장과 괴리.
+근관치료 전문의는 17.5%·25.4%·48.3%·96.8%로 더 적절했음; 근거 확실성은 낮고(GRADE low) I² 97–99%이며, 실제 처방 기록이 아니라 자기보고 설문이다.
 
 ## 1. Document Information
 - Authors: Méndez-Millán et al., Univ Sevilla Endodontic Section
 - Type: SR+MA
 - Journal: Antibiotics 2024;13:289
 
-## 2. Key Contributions
-1. Quantifies dentist antibiotic overprescription rate specifically for AP.
-2. Confirms guideline-practice gap (RCT/endodontic treatment, not antibiotics, is the indicated treatment).
-3. Strengthens the stewardship case in endodontics.
-
 ## 3. Methodology
-SR+MA of dental prescribing studies focused on apical periodontitis indication.
+
+- 39 cross-sectional survey studies; random-effects meta-analysis; Newcastle–Ottawa Scale; GRADE
+- Outcome: percentage of dentists prescribing antibiotics per clinical scenario
 
 ## 4. Key Results
-[확인] Antibiotic prescription rate exceeds the indicated threshold (typically <5-10% should require antibiotics; observed rates much higher). Pooled estimates available in paper.
+
+| Scenario | All dentists (95% CI) | Endodontists |
+|---|---|---|
+| Symptomatic AP | 25.8% (19.2–32.3) | 17.5% |
+| Asymptomatic AP with sinus tract | 31.5% (25.4–37.7) | 25.4% |
+| Acute apical abscess, no/mild symptoms | 47.7% (39.0–56.4) | 48.3% |
+| Acute apical abscess, moderate/severe symptoms (antibiotics indicated) | 88.8% (86.8–90.8) | 96.8% |
 
 ## 5. Limitations
-- Heterogeneity in study designs across countries
-- Self-reported prescribing data dominant
-- Definitions of "appropriate" vary by guideline
+
+- Low certainty (GRADE); I² 97–99%
+- Self-reported survey answers; 11 studies had response rates below 50%
+- 14 studies were 10 or more years old
+
+## Clinical Relevance
+
+Antibiotics are reserved for immunocompromised patients, systemic involvement, or progressive and spreading infection; they are not a substitute for endodontic treatment in AP without these features.
 
 ## 6. Related Work
 - [[endodontics/di-spirito-2022-endodontic-pain-management-overview]] — endodontic pain.

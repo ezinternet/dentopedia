@@ -23,7 +23,7 @@ tags: [digital-workflow, intraoral-scanner, cad-cam, guided-surgery, ai, llm, de
 > - 전악 IOS는 후방 연장 시 오차 누적(trueness 50–200µm), 구치부 오차 증가가 일관된 한계.
 > - 축1 보강(2026-09): 고정성 교정장치(브라켓±와이어) 존재 시엔 자연치 원칙이 뒤집혀 IOS가 알지네이트보다 우수(28–141 vs 103–212µm, Schlenz 2022); 클리어얼라이너 부착물 모형에서도 Primescan·TRIOS 3가 최상위 재확인, 오차 목표 ~50µm(Oğuz 2026); 정확도가 혼재된 상황에서도 chairside time·환자 편의는 측정된 연구 전부에서 IOS 우위이나 근거는 10편 중 2편 한정(Ramos-Morro 2026). [확인]
 > - **축1 보강(2026-11-29 Primescan 서베일런스 15편)**: 인레이 (inlay) — 프라임스캔 최우수(trueness 12.29 µm, revilla-leon-2025 SR+MA 15편); 넓은-깊은 준비(wide ≥2 mm, depth ≥2.5 mm)·금 인접이 Primescan 유리; 지르코니아 (zirconia) 인접 크라운은 Primescan trueness 최악·금 인접에서 최우수(kwon-2024). 역방향 스캔바디 (Reverse Scanbody) 워크플로: Primescan v5.2 미달(106.4 µm); TRIOS 5만 임상 허용(84.6 µm); 데스크탑 최우수(nuytens-2023) — 역방향에서는 TRIOS 5 또는 데스크탑 E4 RED 선택. 전악 임플란트 각도 정확도 — 직접 스캔바디에서 Primescan 최우수(0.35°, guimaraes-2025). 임플란트 고정성 국소 의치 (Fixed Partial Denture, FPD) — 짧은 후방 경간(3-unit)에서 Primescan > TRIOS 3 3D trueness(donmez-2023). 전악 임상 스캔 전략 유연성 — 전략·IOS·오퍼레이터 모두 정확도 영향 없음(cordaro-2023 임상 파일럿). 무치악 경간(edentulous span) 길이 증가 → IOS 오차 누적(mayer-2025). 포스트 준비 공간 (post space): Primescan 10 mm 허용·12 mm 감소(wildhagen-2026). 근관 접근 개방 (endodontic access): IOS 단순 형태·소형 접근 양호(grazziotin-2026). [확인]
-> - 축2 CAIS: 즉시식립·심미부·다중 임플란트는 full-static 또는 dynamic이 freehand 우위(Schiavon 2025 NMA, 7 RCT 338 임플란트). 단순 단일치는 freehand 가능, Free flap 재건은 가이드 거의 필수. [확인]
+> - 축2 CAIS: 즉시식립·심미부·다중 임플란트는 가이드가 freehand보다 각도 편차가 작음(Schiavon 2025 즉시식립 NMA, 7 RCT 338 임플란트; 경부 위치는 dynamic만 유의). 단순 단일치는 freehand 가능, Free flap 재건은 가이드 거의 필수. [확인]
 > - 축3 AI: 우식 검출 정확도 약 95%, 임플란트 종류 인식 93.8–98%, 골유착 예측·치근단 품질평가(AUC 0.924–1.000) — 모두 진단·교육 보조 단계, 임상 검증 부족, 자율 치료 결정은 아직. [확인]
 > - 축4 LLM: 치과 환자 응답 정확도 약 82%·임상 수용 약 70%, 모델 차이 큼 → instruction 초안 작성 후 술자 검토 필수, 직접 환자 제공 금지, 진단·결정 부적합. [확인]
 > - LLM·AI 공통 제약: 환자 식별정보 입력 절대 금지(개인정보보호법+HIPAA), 데이터 프라이버시·알고리즘 편향·블랙박스 인지 필수.
@@ -62,7 +62,7 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 
 핵심 명제 5개:
 1. **IOS 단관·소악궁 임상 표준. 전악·무치악은 trueness 50-200 μm + 후방 연장 시 오차 누적. 무치악은 기공실 스캐너 우위** — Vitai 2023 NMA, Vankos 2026 SR+MA (34 in-vitro), Singh 2025 umbrella (10 SR), Achmadi 2025 scoping. [확인]
-2. **즉시식립 CAIS (dynamic 또는 full-static) > freehand. NMA가 정확도 순위 정량화** — Schiavon 2025 SR+NMA (7 RCT 338 implant). [확인]
+2. **즉시식립 CAIS (dynamic 또는 full-static) > freehand (각도). 경부 위치는 dynamic만 유의, CAIS 간 유의차 없음** — Schiavon 2025 SR+NMA (7 RCT 338 implant). [확인]
 3. **AI 우식 검출 95% 정확도. 임플란트 종류 인식 93.8-98%. 임상 검증 부족 단계** — Najeeb 2025 SR (63편), Revilla-Leon 2021 SR (17편), Park 2023 retrospective. [확인]
 4. **LLM 치과 환자 응답 정확도 82%, 임상 수용 가능 응답 70%. 모델 차이 큼, 사용자 검토 필수** — Zhang 2025 SR+MA (25편). [확인]
 5. **AI CBCT 임플란트 drilling protocol 예측 93.8% 정확도. 1차 안정성 보조** — Sakai 2023 retrospective. [확인]
@@ -75,7 +75,7 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 |---|---|---|
 | [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] | sr+nma | 전악 IOS — trueness·precision 기기별 순위. 후방 연장 오차↑ |
 | [[digital-workflow/vankos-2026-digital-conventional-implant-impressions-edentulous]] | sr+ma (34편 in-vitro) | 무치악 전악 IOS vs 전통 인상 — RMS NS. 전통도 유효 |
-| [[digital-workflow/singh-2025-intraoral-scanners-accuracy-umbrella-review]] | sr+ma (umbrella, 10 SR) | TRIOS 3·Primescan 전악 최상. 무치악 한계 |
+| [[digital-workflow/singh-2025-intraoral-scanners-accuracy-umbrella-review]] | sr+ma (umbrella, 10 SR) | 유치악 전악에서 TRIOS 3·Primescan이 가장 신뢰할 만함(근거 NMA는 AMSTAR-2 critically low, 전체 순위 없음). 무치악 한계 |
 | [[digital-workflow/achmadi-2025-intraoral-scanner-edentulous-accuracy-scoping]] | sr (scoping, 8편) | 무치악 — 기공실 스캐너가 IOS보다 우위 |
 | [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] | in-vitro | 전악 trueness 50-200 μm. 기기 간 유의차. 구치부 오차↑ |
 | [[digital-workflow/ciocan-2024-intraoral-scanners-comparison-four-in-vitro]] | in-vitro (4종 IOS) | 유치악 전악 MAD 112–127 µm, 기기 간 차이 <26 µm (저자 기준 200 µm 이내). 단일 수복은 측정 안 함 |
@@ -114,7 +114,7 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[digital-workflow/schiavon-2025-computer-assisted-immediate-implant-accuracy-nma]] | sr+nma (7 RCT 338 imp 291명) | 즉시식립 dynamic/full-static/partial-static vs freehand — 정확도 순위 |
+| [[digital-workflow/schiavon-2025-computer-assisted-immediate-implant-accuracy-nma]] | sr+nma (7 RCT 338 imp 291명) | 즉시식립 dynamic/full-static/partial-static vs freehand — 각도는 모두 우위, 경부는 dynamic만, CAIS 간 유의차 없음 |
 | [[digital-workflow/lu-2021-digital-stackable-osteotomy-template-precision]] | case-report (n=4) | Stackable digital template — 절골+식립 가이드 일체 |
 | [[digital-workflow/jamil-2020-surgeon-reliability-implant-high-risk-panoramic]] | prospective (148 imp) | 파노라마만으로 길이 선택 — 술자 신뢰도 측정 |
 | [[oral-surgery/cebrian-carretero-2014-free-flap-implant-guided-surgery]] | narrative-review | Free flap 재건 환자 — guided implant가 골/금속 회피에 유리 |
@@ -288,7 +288,7 @@ Fouda 2025 (in vitro micro-CT, 10 full-arch titanium frameworks from TRIOS 5 IOS
 
 **Q2.** 상악 전치부 즉시식립에서 가이드 수술(CAIS)을 쓸지 프리핸드(freehand)로 할지 결정해야 합니다. 이 오버뷰의 증거는 무엇을 지지합니까? *(근거: Schiavon 2025 NMA — 즉시식립·심미부)*
 
-> **모범답안**: **즉시식립·심미부에는 full-static 또는 dynamic CAIS가 freehand보다 우월하다.** Schiavon 2025 NMA(7 RCT, 338 임플란트): 즉시식립·심미부·다중 임플란트 시나리오에서 full-static 또는 dynamic 가이드가 freehand 대비 각도·위치 편차를 유의하게 줄였다. 이 오버뷰에서 CAIS 결정 원칙: 단순 단일치 후방 식립은 freehand로 가능하지만, ① **즉시식립** ② **심미부(상악 전치)** ③ **다중 임플란트** 는 가이드 수술을 권장한다. 특히 상악 전치부 즉시식립은 협측 골벽·임플란트 위치·발출 축 정밀도가 장기 심미 결과를 결정하므로, 프리핸드의 인적 오차를 배제하는 가이드 수술의 이득이 명확하다.
+> **모범답안**: **즉시식립에는 CAIS가 freehand보다 각도 정확도가 높다.** Schiavon 2025 NMA(즉시식립 7 RCT, 338 임플란트): 모든 CAIS가 freehand 대비 각도 편차를 유의하게 줄였지만, 경부 위치 편차는 dynamic만 유의했고 CAIS 종류 간 차이는 없었다. 심미부·다중 임플란트는 따로 분석한 결과가 아니다. 이 오버뷰에서 CAIS 결정 원칙: 단순 단일치 후방 식립은 freehand로 가능하지만, ① **즉시식립** ② **심미부(상악 전치)** ③ **다중 임플란트** 는 가이드 수술을 권장한다. 특히 상악 전치부 즉시식립은 협측 골벽·임플란트 위치·발출 축 정밀도가 장기 심미 결과를 결정하므로, 프리핸드의 인적 오차를 배제하는 가이드 수술의 이득이 명확하다.
 
 **Q3.** AI가 방사선 사진에서 우식을 검출했다고 합니다. 이 결과를 환자에게 "AI가 우식이라고 확진했습니다"라고 전달해도 됩니까? *(근거: AI 진단 보조 단계 + 자율 치료 결정 부적합)*
 

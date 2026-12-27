@@ -14,49 +14,42 @@ tags: [immediate-implant, type-1, tissue-graft, hard-tissue-graft, soft-tissue-g
 ---
 
 ## Three-line Summary
-PICO-based SR+MA evaluating hard and/or soft tissue grafts combined with type-1 (immediate) implant placement, with primary outcomes of survival, recession, bone loss, and volumetric change, and secondary outcomes of ISQ and PES.
 
-Tissue grafts were associated with improved ISQ, reduced marginal recession, better volumetric bone preservation, and higher PES; combined hard + soft tissue grafts showed the strongest esthetic benefit.
+Systematic review and meta-analysis (J Clin Med 2024; 9 RCTs, 403 patients, 425 implants) of hard and soft tissue grafts combined with immediate (type 1) implant placement.
 
-High heterogeneity across graft material types (xenograft, allograft, CTG, collagen matrix) prevents material-specific recommendations.
+Facial bone thickness favored the experimental group (0.37 mm, 95% CI 0.25–0.50; two RCTs, one carrying 97.4% of the weight) and so did mid-facial mucosa level (SMD 0.79, 0.18–1.40), a comparison between grafted groups; Pink Esthetic Score did not differ (SMD −0.03, −0.59 to 0.53, p = .91).
+
+ISQ was compared only between graft materials and did not differ; the authors conclude that grafting is valuable for limiting tissue reduction but not fundamental.
 
 ## 세줄요약
-즉시식립(Type-1) 시 경조직·연조직 이식을 평가한 PICO 기반 SR+MA; 1차 결과 = 생존율·치은퇴축·골소실·용적 변화, 2차 결과 = ISQ·PES.
 
-이식 시행 군에서 ISQ 향상·치은퇴축 감소·용적 골보존 향상·PES 개선; 경조직+연조직 복합이식이 심미결과 최우수.
+체계적 고찰·메타분석 (J Clin Med 2024; RCT 9편, 403명, 임플란트 425개): 즉시식립에 병용한 경조직·연조직 이식.
 
-이식재 종류 간 이질성이 높아 재료별 구체적 권고는 어렵다.
+협측골 두께는 실험군이 0.37 mm 유리 (95% CI 0.25–0.50; RCT 2편, 한 편이 가중치 97.4%), 중앙 협측 점막 위치도 유리 (SMD 0.79, 0.18–1.40)했으나 이는 이식군끼리의 비교; 심미지수 (Pink Esthetic Score, PES)는 차이 없음 (SMD −0.03, p = .91).
+
+임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 이식재끼리만 비교했고 차이가 없었음; 저자 결론은 이식이 필수는 아니지만 조직 감소를 줄이는 데 유용하다는 것.
 
 ## Summary
-Systematic review and meta-analysis evaluating the efficacy of hard and/or soft tissue grafts combined with type-1 (immediate) implant placement. PICO-based strategy; Universidade Católica Portuguesa, Viseu, Portugal. Published January 2024.
 
-Primary outcomes: implant survival rate, pocket depth, marginal peri-implant recession, bone loss, bone thickness (volumetric change), interproximal bone level, papilla migration, radiographic evaluation. Secondary outcomes: Pink Esthetic Score (PES), Implant Stability Quotient (ISQ), VAS, biological complications.
-
-Tissue grafts associated with improved ISQ values, reduced marginal recession, better volumetric bone preservation, and improved PES vs non-grafted controls. Combined hard + soft tissue grafts showed strongest esthetic benefits. High heterogeneity across graft material types limits pooled conclusions.
-
-## Key Contributions
-- Tissue grafts improve all key immediate implant outcome measures: stability (ISQ), esthetics (PES), soft tissue margin (recession), bone preservation
-- Combined hard + soft grafts: best esthetic outcomes — synergistic effect on PES
-- Gap filling (between implant surface and socket wall) and connective tissue graft together maximize esthetic outcomes in immediate implant cases
-- Limitation: graft material heterogeneity (xenograft, allograft, CTG, collagen matrix) is so high that specific material recommendations cannot be made from available data
+Nine RCTs were included. The pooled data support a small gain in facial bone thickness, do not show an esthetic score advantage, and do not test whether grafting improves implant stability versus no graft. In one trial, socket shield without graft lost less buccal bone than xenograft.
 
 ## Methodology
-- **Design**: SR+MA following PICO
-- **Primary outcomes**: Survival rate, PD, recession, bone loss, volumetric change, interproximal bone, papilla, radiographic
-- **Secondary outcomes**: PES, ISQ, VAS, biological complications
-- **Meta-analysis**: Conducted for outcomes with sufficient data
+
+PICO-based SR+MA; 9 RCTs (403 patients, 425 implants); risk of bias low in 4, moderate in 4, high in 1.
 
 ## Results
 
-| Outcome | Direction with Graft |
-|---|---|
-| ISQ (implant stability) | Improved vs no graft |
-| Marginal recession | Reduced |
-| Volumetric bone preservation | Better |
-| PES (Pink Esthetic Score) | Improved |
-| Biological complications | Variable; generally favorable |
+| Outcome | Pooled result | I² |
+|---|---|---|
+| Mid-facial mucosa level (between graft groups) | SMD 0.79 (0.18–1.40), p = .01 | 46% |
+| Total PES | SMD −0.03 (−0.59 to 0.53), p = .91 | 45% |
+| Facial bone thickness | 0.37 mm (0.25–0.50), p < .00001 | 0% |
+| ISQ | No significant difference between graft materials | — |
 
-Combined hard + soft tissue graft: superior esthetic outcomes (PES) vs graft type alone
+## Limitations
+
+- Few RCTs per outcome; the bone-thickness result rests almost entirely on one trial
+- Comparisons mix graft versus no graft with graft versus graft
 
 ## Related Papers
 - [[implants/survival/marty-2024-implant-treated-periodontitis-sr-ma]] — periodontitis history increases peri-implantitis risk; relevant patient selection

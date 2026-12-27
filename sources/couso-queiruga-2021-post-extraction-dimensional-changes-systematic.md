@@ -7,23 +7,26 @@ category: bone-regeneration
 pdf_path: /Users/oracleneo/llm-wiki/papers/couso-queiruga-2021-post-extraction-dimensional-changes-systematic.pdf
 pdf_filename: couso-queiruga-2021-post-extraction-dimensional-changes-systematic.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-PRISMA-compliant SR+MA (28 studies, 20 pooled; PROSPERO CRD42020178857) quantifying alveolar ridge dimensional changes after unassisted post-extraction healing, stratified by measurement method (clinical vs radiographic) and tooth site (non-molar vs molar).
+Systematic review of 28 articles (20 pooled) on alveolar ridge dimensional change after extraction with unassisted healing, analysed by site and by measurement method.
 
-Non-molar sites lose 2.73 mm (clinical) / 2.54 mm (radiographic) horizontally and 1.44–1.71 mm mid-facially; molar sites lose more — 3.61 mm horizontally (radiographic), providing the most rigorous pooled benchmark for unassisted ridge resorption.
+Horizontal reduction was 2.73 mm clinically and 2.54 mm radiographically at non-molar sites and 3.61 mm radiographically at molar sites; vertical mid-facial reduction was 1.71 mm (clinical) and 1.65 mm (radiographic) at non-molars and 1.46 mm at molars.
 
-Molar sites resorb most severely; buccal bone thickness (a key modifier) was rarely stratified in included studies, limiting precision of the estimates.
+The amount of resorption depends on tooth type: molar sites had the larger horizontal estimate but not a larger mid-facial vertical one; no between-group test is reported in the abstract.
 
 ## 세줄요약
 
-PRISMA SR+MA (28편, 20편 메타분석 포함; PROSPERO CRD42020178857): 발치 후 자연 치유 시 치조제 수직·수평 변화를 임상 계측 vs 방사선 계측, 비구치 vs 구치 부위별로 층화.
+발치 후 자연 치유한 치조제의 크기 변화를 본 28편(20편 통합)의 체계적 문헌고찰. 부위(비대구치·대구치)와 측정법(임상·방사선)별로 나눠 분석했다.
 
-비구치 수평 흡수 2.73 mm(임상)/2.54 mm(방사선), 순측 수직 소실 1.44–1.71 mm; 구치 수평 흡수 3.61 mm(방사선) — 무처치 발치와 흡수량의 가장 엄밀한 기준값 제공.
+수평 감소는 비대구치 임상 2.73 mm·방사선 2.54 mm, 대구치 방사선 3.61 mm였고, 순측 중앙 수직 감소는 비대구치 임상 1.71 mm·방사선 1.65 mm, 대구치 1.46 mm였다.
 
-구치 부위가 가장 심한 흡수; 주요 수정변수인 협측골 두께에 따른 층화 분석은 포함 연구 대부분이 수행하지 않아 정확도에 한계.
+흡수량은 치아 종류에 따라 다르다. 대구치는 수평 추정치가 더 크지만 순측 중앙 수직 추정치는 더 크지 않으며, 군 간 검정 결과는 초록에 없다.
 
 ## 1. Document Information
 - **Journal**: Journal of Clinical Periodontology, Volume 48, Issue 1, pp. 127–145
@@ -33,41 +36,21 @@ PRISMA SR+MA (28편, 20편 메타분석 포함; PROSPERO CRD42020178857): 발치
 - **Study type**: PRISMA-compliant systematic review + random-effects meta-analysis
 - **Funding**: University of Iowa College of Dentistry, Department of Periodontics Graduate Student Research Fund
 
-## 2. Key Contributions
-- Provides the **most rigorous pooled estimate** of unassisted post-extraction ridge resorption magnitude, stratified by **assessment method** (clinical vs radiographic) and **tooth site** (non-molar vs molar).
-- Standardises a reference framework for comparing the benefit of alveolar ridge preservation (ARP) interventions against an evidence-based "no treatment" baseline.
-- Documents the molar site as the most severely resorbed location after unassisted healing.
-
 ## 3. Methodology and Architecture
-- PRISMA-compliant systematic review with protocol pre-registration in PROSPERO.
-- Eligibility: human studies measuring alveolar ridge dimensional change ≥3 months after tooth extraction with no concomitant grafting or socket management.
-- Outcomes: horizontal ridge width change, vertical mid-facial ridge height change, vertical mid-lingual/palatal ridge height change.
-- Random-effects pooled meta-analysis where ≥2 comparable studies reported the same outcome.
-- Sub-grouping by measurement modality (clinical caliper / cast vs radiographic CBCT or periapical) and by anatomic site (non-molar vs molar).
+
+PRISMA-compliant, PROSPERO CRD42020178857; random-effects meta-analysis when at least two comparable studies reported the same outcome. Eligibility criteria are not detailed in the abstract.
 
 ## 4. Key Results and Benchmarks
-**Non-molar sites — clinical measurement:**
-- Horizontal ridge reduction: **2.73 mm** (95% CI 2.36–3.11)
-- Vertical mid-facial reduction: **1.71 mm** (95% CI 1.30–2.12)
-- Vertical mid-lingual reduction: **1.44 mm** (95% CI 0.78–2.10)
 
-**Non-molar sites — radiographic measurement:**
-- Horizontal: **2.54 mm** (95% CI 1.97–3.11)
-- Vertical mid-facial: **1.65 mm** (95% CI 0.42–2.88)
-- Vertical mid-lingual: **0.87 mm** (95% CI 0.36–1.38)
-
-**Molar sites — radiographic measurement:**
-- Horizontal: **3.61 mm** (95% CI 3.24–3.98)
-- Vertical mid-facial: **1.46 mm** (95% CI 0.73–2.20)
-- Vertical mid-lingual: **1.20 mm** (95% CI 0.56–1.83)
-
-- 28 studies included; 20 contributed to quantitative synthesis.
+| Site / method | Horizontal, mm (95% CI) | Vertical mid-facial | Vertical mid-lingual |
+|---|---|---|---|
+| Non-molar, clinical | 2.73 (2.36–3.11) | 1.71 (1.30–2.12) | 1.44 (0.78–2.10) |
+| Non-molar, radiographic | 2.54 (1.97–3.11) | 1.65 (0.42–2.88) | 0.87 (0.36–1.38) |
+| Molar, radiographic | 3.61 (3.24–3.98) | 1.46 (0.73–2.20) | 1.20 (0.56–1.83) |
 
 ## 5. Limitations and Future Work
-- Heterogeneity in baseline ridge dimensions, follow-up duration, and reference landmarks among included studies.
-- Few studies stratified by buccal bone thickness — a known major modifier of resorption magnitude.
-- Limited evidence specifically on **mid-lingual** vertical loss at molar sites.
-- Most studies measure at 3–6 months; longer-term remodelling is under-characterised.
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
 
 ## 6. Related Work
 - Schropp 2003 — original 12-month clinical and radiographic single-tooth extraction study.

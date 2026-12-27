@@ -26,7 +26,7 @@ source_wiki:
 > - 재치료(Karaoğlan 2022 RCT n=100, 24개월): 88.6% vs 86.7% 치유(p>0.05), 예후인자는 내원 횟수가 아니라 병소 크기·술전 충전 길이 — 재치료에서도 유의차 없음.
 > - 술후 통증(Chaitanya 2024 RCT n=100): 24/48/72h VAS 동등, 단일내원이 오히려 치유율 상승 경향.
 > - nuance 1 — 단일내원 초기통증: 첫 1주 통증 RR 1.55(생활치 하위군 RR 2.16, 기계적 기구사용 시 RR 1.80), 단 일시적(1주 이후·강도·진통제 사용 차이 없음). Schwendicke의 flare-up RR 2.13은 TSA·민감도 분석(RR 1.85, NS)으로 firm하지 않음.
-> - nuance 2 — 상반된 치유 우위: Rossi-Fedele 2023 SR+MA가 단일내원 소폭 치유 우위(RR 1.10) 보고 → 즉시 충전이 내원간 재오염을 약간 줄일 가능성, 작은 효과로 "최소한 비열등, 가능하면 소폭 우위"로 해석.
+> - nuance 2 — 상반된 치유 우위: Rossi-Fedele 2023 SR+MA가 단일내원 소폭 치유 우위(RR 1.10) 보고. 다만 무증상 치아 3편뿐이고 한 편이 가중치 77.2%를 차지하며 그 편을 빼면 비유의 → 우위로 단정하지 않는다.
 > - 임상 결정: 한 번에 청소·건조 가능한 단순 단근치는 단일내원이 효율적 기본값, 건조 불가(지속 삼출·weeping canal·급성 농양)·복잡 해부는 다회내원+Ca(OH)₂(치유 촉진제가 아닌 내원간 항균 통제).
 > - 환자 상담: 생활치 단일내원 시 첫 주 불편감 가능성을 미리 알리고 진통제 선제 권고 — 금기가 아니라 상담 포인트.
 
@@ -67,7 +67,7 @@ The three recent RCTs each stress-test a specific scenario where one might expec
 Equivalence is the headline, but two findings complicate a flat "it doesn't matter":
 
 - **Early pain in single-visit (Mergoni 2022):** more single-visit patients report pain *within the first week* (RR 1.55, 95% CI 1.14–2.09, moderate certainty). This is concentrated in **vital teeth (RR 2.16)** and when mechanical instrumentation is used (RR 1.80) — and it is transient (no difference in pain intensity, analgesic use, or pain at ≥1 week). Schwendicke 2017 separately flagged a higher flare-up signal in single-visit (RR 2.13), but TSA and a one-study sensitivity analysis (dropping to RR 1.85, non-significant) showed this is **not firmly supported** — a spurious conventional-significance crossing, not real harm.
-- **A contrasting healing edge (Rossi-Fedele 2023):** the [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] SR+MA reported a *slight single-visit healing advantage (RR 1.10)* — pulling in the opposite direction to any multiple-visit "dressing helps healing" intuition. Combined with Chaitanya 2024's healing trend, this suggests immediate obturation may slightly reduce inter-appointment recontamination. The effect is small and not echoed by Mergoni's equivalent RR 0.93, so it should be read as "single-visit is at least non-inferior, possibly marginally better," not as a reason to abandon dressings.
+- **A contrasting healing edge (Rossi-Fedele 2023):** the [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] SR+MA reported a *slight single-visit healing advantage (RR 1.10)* — pulling in the opposite direction to any multiple-visit "dressing helps healing" intuition. Combined with Chaitanya 2024's healing trend, this suggests immediate obturation may slightly reduce inter-appointment recontamination. The effect rests on three trials in asymptomatic teeth, one carrying 77.2% of the weight, and is not significant without it; it is also not echoed by Mergoni's RR 0.93. It should not be read as proof of single-visit superiority or non-inferiority, nor as a reason to abandon dressings.
 
 ### 4. What actually tips the clinical decision
 
@@ -92,7 +92,7 @@ Because efficacy is equivalent, the decision is driven by **case factors and log
 | Bobba 2026 | RCT (single-blind) | 30 | PAI healing 12 mo (apical periodontitis) | 93.3% vs 86.7% success | NS (P>0.05) |
 | Chaitanya 2024 | RCT | 100 | Post-op pain VAS 24/48/72 h | Comparable; single trended ↑ healing | NS |
 | Karaoğlan 2022 | RCT (retreatment) | 100 | Healing 24 mo (periapical lesions) | 88.6% vs 86.7% healed | NS (p>0.05) |
-| Rossi-Fedele 2023 (contrast) | SR+MA | — | Healing (apical periodontitis) | RR 1.10 — slight single-visit edge | small effect |
+| Rossi-Fedele 2023 (contrast) | SR+MA | — | Healing (apical periodontitis) | RR 1.10 — slight single-visit edge, 3 trials | not significant without the trial carrying 77.2% weight |
 
 ## Related Pages
 

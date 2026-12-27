@@ -89,7 +89,7 @@ The bottom line is threefold. **Adding PRF works**: PRF on top of open flap debr
 
 ## Related Papers
 
-- [[periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] — companion indication: NMA ranking biologics/grafts/membranes for **intrabony** defects; this paper covers the **furcation** indication that NMA leaves open.
+- [[periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] — companion indication: NMA comparing biologics/grafts/membranes for **intrabony** defects (no clear hierarchy); this paper covers the **furcation** indication that NMA leaves open.
 - [[periodontics/nibali-2016-tooth-loss-furcation-involvement-sr-ma]] — prognostic counterpart: furcation-involved molars lose teeth faster; this SR shows which adjuncts move class II furcations toward closure.
 - [[periodontics/host-modulation/aimetti-2025-doxycycline-local-delivery-periodontal-regeneration-rct]] — related: adjunctive local biomolecule delivery in periodontal regeneration, echoing Group 3's "PRF as drug carrier" finding.
 - [[periodontics/host-modulation/miron-2024-autogenous-platelet-concentrates-intrabony-defects]] — reinforces: same group's autologous-platelet-concentrate SR/MA for the intrabony indication.

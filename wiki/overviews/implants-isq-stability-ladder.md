@@ -53,7 +53,7 @@ relations:
 > - 측정은 근·원·협·설 4방향으로 하고, 1방향만 평균과 ≥ 10 차이 나면 재측정.
 > - **임상 함의**: 식립 전 CBCT로 피질골 두께를 평가하면 ISQ를 예측 가능하며, 저밀도골에는 tapered design 우선 + 골밀도화(Osseodensification, OD) 보조 고려.
 > - 짧은 임플란트라도 적절한 macro-design + 피질골 고정(cortical anchorage) 확보 시 ISQ는 충분할 수 있다.
-> - **[2026-09-14 신규] 절개속도 300 rpm이 3개월 ISQ 최적**(konuklu-2026, 5군 병렬 RCT, n=100): 중등속(300 rpm)이 T4 ISQ 최고(Bonferroni p<0.05); 고속(800 rpm)은 피질골에서 초기 IT 최고; **골밀도화(Osseodensification, OD)는 중간 시점 일시적 ISQ 이득뿐 지속 우위 없음**; 골 응축(bone condensation)은 점진적 ISQ 저하로 최악의 프로토콜.
+> - **[2026-09-14 신규] 절개속도 300 rpm이 3개월 ISQ 최적**(konuklu-2026, 5군 병렬 RCT, n=100): 중등속(300 rpm)이 T4 ISQ 최고(Bonferroni p<0.05); 고속(800 rpm)은 피질골에서 초기 IT 최고; **골밀도화(Osseodensification, OD)는 중간 시점 일시적 ISQ 이득뿐 지속 우위 없음**; 골 응축(bone condensation)은 점진적 ISQ 저하.
 > - **[2026-09-14 신규] Tapered(BLX) 초기 IT 우위, 6주 ISQ는 Cylindrical(BL) 역전**(monje-2025, 병렬 RCT, 85개 임플란트, Straumann SLActive): 식립 시 BLX IT 42.35 vs BL 30.63 N·cm (p<0.001), 그러나 6주 ISQ는 BL 75.21 vs BLX 72.23 (p=0.02). **초기 높은 IT가 장기 ISQ를 보장하지 않는다** — tapered-cylindrical 선택은 IT가 아닌 ISQ 궤적으로 판단.
 > - **[2026-09-14 신규] 삽입토크 곡선(PITV) 분류 신뢰도 검증**(rosasdiaz-2026, 관찰 1,250건): High(≥50 Ncm)·Moderate(30–<50 Ncm)·Low(<30 Ncm) 3등급 — 검사자간 κ=0.84, AUC=0.69(중등도 예측). 임상 결과 연계 미검증이라 loading 결정 도구 아님 — IT 곡선 해석 표준화 도구로만.
 > - **Ali 2026 추가 (분할구 RCT, n=7, 상악 전치부)**: Densah bur OD → ISQ 70.1 (즉시부하 임계 달성), Magnetic Mallet OD → ISQ 49.0 (미달) (p<0.001). 상악 전치부 얇은 치조제에서 Magnetic Mallet은 합병증(협측골판 파절, 구개측 균열) 2건 발생 — 학습곡선 급격함. Densah bur가 심미 구역 OD의 1차 선택. [rct, n=7 — 예비적]
@@ -151,7 +151,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 | [[implants/isq/ragher-2025-iprf-venous-blood-synthetic-graft-isq]] | rct (n=64) | 간접 경치조골 상악동거상 후 6개월 ISQ: i-PRF 70.1/74.8, NovaBone 75.9/76.4 vs 무이식 54.8/55.8, 정맥혈 56.8/61.5 — i-PRF ≡ NovaBone (NS), 두 군 모두 ISQ ≥70 달성; **정맥혈은 무이식과 동등**, 증대재 선택이 상악동 ISQ 회복 속도를 결정 |
 | [[implants/isq/brizuela-velasco-2015-insertion-torque-isq-micromobility]] | in-vitro (n=19, cow ribs, 100 N load) | ISQ vs 미세동요(micromobility) r=0.91 — IT보다 강한 선형 예측인자; **IT ~34 Ncm 임계 이하에서 미세동요 급격히 증가** — 즉시부하 프로토콜의 최소 토크 가이드라인에 대한 생역학 근거 |
 | [[implants/isq/rosasdiaz-2024-insertion-compression-primary-stability]] | in-vitro (n=120, 4 diameters × 5 lengths × 3 compression) | 적극적 언더밀링 → IT 25→63 Ncm (p<.001) 이지만 **ISQ 유의차 없음 (p=0.166)**; 골밀도 36%·직경 27%·길이 12% 설명 — **압박 프로토콜에서 IT가 높아도 ISQ 동반 상승 없음; 즉시부하 결정은 IT 아닌 ISQ 기준** |
-| [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]] | rct (n=100, 5군 병렬 RCT, 20개/군, 하악 후방부) | **중등속 300 rpm이 T4(3개월) ISQ 최고**(Bonferroni p<0.05); 고속 800 rpm은 피질골에서 식립 직후 IT 최고이나 종적 ISQ 우위 없음; 골밀도화(Osseodensification, OD) 군은 중간 시점에만 일시적 ISQ 이득 — **지속 우위 없음**; 골 응축(bone condensation) 군은 점진적 ISQ 저하로 전 군 중 최악의 결과 — 술식 선택이 ISQ 궤적을 결정함을 5군 직접 비교로 최초 정량화 |
+| [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]] | rct (n=100, 5군 병렬 RCT, 20개/군, 하악 후방부) | **중등속 300 rpm이 T4(3개월) ISQ 최고**(Bonferroni p<0.05); 고속 800 rpm은 피질골에서 식립 직후 IT 최고이나 종적 ISQ 우위 없음; 골밀도화(Osseodensification, OD) 군은 중간 시점에만 일시적 ISQ 이득 — **지속 우위 없음**; 골 응축(bone condensation) 군은 점진적 ISQ 저하 |
 | [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] | rct (n=85 임플란트, Straumann BLX vs BL SLActive, 전치~대구치) | 식립 시 IT: BLX 42.35 vs BL 30.63 N·cm (p<0.001); **그러나 6주 ISQ: BL 75.21 vs BLX 72.23 (p=0.02, BL 우세)** — tapered(BLX) 초기 IT 우위는 6주 ISQ로 역전; **높은 식립 IT가 장기 ISQ를 보장하지 않는다** — tapered-cylindrical 선택은 IT가 아닌 ISQ 궤적 기준으로 판단 |
 
 **임상 함의**:
@@ -291,7 +291,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 - [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] — SR+MA (48편, 20편 정량분석): ISQ–IT r=0.44(95% CI 0.32–0.55, I²>90%, 낮은 일관성); 생존 vs 실패 임플란트의 초기 ISQ 차이는 유의하지 않음(MD 10.22, 95% CI −2.14–22.58); MBL과의 관계는 연구가 이질적이라 풀링 불가 — **ISQ는 생존 예측보다 부하 결정 시점 평가 도구로 사용해야 함을 대규모 SR+MA로 재확인**.
 
 **골 형성 술식 × ISQ 궤적 (osteotomy protocol comparison)**
-- [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]] — 5군 병렬 RCT (n=100, 20개/군, 하악 후방부, 터키): conventional drilling·300 rpm·800 rpm·OD·bone condensation 직접 비교; **중등속 300 rpm → T4(3개월) ISQ 최고**(p<0.05); OD는 일시적 이득만; bone condensation 프로토콜은 점진적 ISQ 저하 — 최악의 술식. 축 3 테이블 추가.
+- [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]] — 5군 병렬 RCT (n=100, 20개/군, 하악 후방부, 터키): conventional drilling·300 rpm·800 rpm·OD·bone condensation 직접 비교; **중등속 300 rpm → T4(3개월) ISQ 최고**(p<0.05); OD는 일시적 이득만; bone condensation 프로토콜은 점진적 ISQ 저하. 축 3 테이블 추가.
 
 **임플란트 디자인(Tapered vs Cylindrical) × IT/ISQ 궤적**
 - [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] — 병렬 RCT (n=85 임플란트, Straumann BLX vs BL SLActive, 서울 2025): 식립 시 BLX IT 42.35 vs BL 30.63 N·cm (p<0.001); **6주 ISQ는 BL 75.21 vs BLX 72.23 (p=0.02)로 역전** — 초기 IT 우위가 6주 ISQ로 이어지지 않음; tapered-cylindrical 선택 기준을 IT 아닌 ISQ 궤적으로 재정립. 축 3 테이블 추가.

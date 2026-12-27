@@ -16,42 +16,44 @@ tags: [implant-failure, implant-retrieval, removal-technique, counter-torque, tr
 
 ## Three-line Summary
 
-Scoping review (Frontiers in Oral Health 2025; PRISMA-ScR; Manipal University group) covering the full spectrum of dental implant failure — definition, classification (early/late, peri-implantitis/fracture/infection), and mechanisms — integrated with an updated overview of retrieval techniques.
+Scoping review (Front Oral Health 2025; PRISMA-ScR) mapping definitions, causes and retrieval methods for failed dental implants; only 14 studies address retrieval.
 
-Major removal approaches compared: counter-torque/reverse-torque devices, trephine bur, piezo-surgery, and combined techniques; modern minimally invasive approaches (piezo, reverse-torque) are preferred for crestal bone preservation and to enable earlier subsequent replacement.
+Trephine burs were the most reported method (7 studies; described as a well-validated option with 94% success), followed by reverse torque (3; 87.7% in 284 implants), piezoelectric (2), laser (1) and electrosurgery (1); retrieval success ranged from 70% to 100%.
 
-Technique selection should be guided by failure type, implant location (anterior esthetic vs posterior functional), bone quality, and crestal architecture — evidence base is predominantly case-series level with heterogeneous outcome reporting.
+No study compared retrieval methods and study quality was not appraised, so the review does not establish a preferred technique or selection criteria.
 
 ## 세줄요약
 
-Scoping review (Frontiers in Oral Health 2025; PRISMA-ScR; Manipal University) — 치과 임플란트 실패(Dental Implant Failure) 정의·분류(조기/만기, 임플란트주위염/골절/감염)·기전과 실패 임플란트 제거(Retrieval) 기술을 통합적으로 정리.
+주제범위 고찰 (Front Oral Health 2025; PRISMA-ScR): 실패한 임플란트의 정의·원인·제거법을 정리; 제거법을 다룬 연구는 14편뿐.
 
-주요 제거 기술 비교: 역토크(Counter-torque/Reverse-torque) 장치, 트레핀 버(Trephine Bur), 압전술(Piezo-surgery), 복합 기법; 최소침습(Minimally Invasive) 기법(piezo, 역토크)이 치조정 골 보존·조기 재식립 가능성에서 선호됨.
+가장 많이 보고된 방법은 트레핀 버 (7편; 성공률 94%의 검증된 방법으로 서술)이고 역토크 (3편; 284개 중 87.7%), 압전 기구 (2편), 레이저 (1편), 전기수술 (1편) 순; 제거 성공률은 70–100%.
 
-기술 선택 기준: 실패 유형·임플란트 위치(전치부 심미 vs 구치부 기능)·골질·치조정 형태 — 주 근거는 증례시리즈 수준, 결과 보고 이질성 높음.
+제거법끼리 비교한 연구가 없고 질 평가도 하지 않아, 선호할 방법이나 선택 기준은 제시하지 못함.
 
 ## Summary
-Scoping review covering the implant failure spectrum (definition, classification, mechanism) and — more practically — the retrieval techniques for failed implants. Compares the major removal approaches: counter-torque/reverse-torque devices, trephine bur, piezo-surgery, and combined techniques. Modern preference: minimally invasive techniques (piezo, reverse-torque) preserve crestal bone better, enabling earlier subsequent replacement in many cases.
 
-## Key Contributions
-- Bridges failure classification and retrieval techniques in one review.
-- Updates retrieval technique landscape with piezo-surgery and modern counter-torque devices.
-- Bone-preservation-oriented protocol framing.
+Peri-implantitis was the most frequently reported cause of failure (about 150 studies). Early failures were linked to smoking, uncontrolled diabetes, poor bone quality and surgical errors; late failures to overload, peri-implantitis and malpositioning.
 
 ## Methodology
-Scoping review per PRISMA-ScR; broad inclusion across failure and retrieval literature.
+
+Scoping review per PRISMA-ScR; English-language studies from 1983 to 2025; descriptive synthesis without critical appraisal.
 
 ## Results
-[확인] Technique selection by:
-- Failure type (early vs late, peri-implantitis vs fracture vs infection)
-- Implant location (anterior aesthetic vs posterior functional)
-- Bone quality and crestal architecture
-Modern minimally invasive techniques preferred for bone preservation.
+
+| Retrieval method | Studies | Notes |
+|---|---|---|
+| Trephine bur | 7 | 94% success; removes peri-implant bone |
+| Reverse torque | 3 | 87.7% success in 284 implants |
+| Piezoelectric/ultrasonic | 2 | Technique-sensitive; limited clinical data |
+| Laser | 1 | Limited data |
+| Electrosurgery | 1 | Limited data |
+
+No comparative trials between methods were found.
 
 ## Limitations
-- Scoping not systematic
-- Case series dominant evidence base
-- Outcome reporting heterogeneity
+
+- No formal quality appraisal
+- Small samples, short follow-up and no control groups in retrieval studies
 
 ## Related Papers
 - [[implants/survival/moy-2005-dental-implant-failure-rates-risk]] — risk factors.

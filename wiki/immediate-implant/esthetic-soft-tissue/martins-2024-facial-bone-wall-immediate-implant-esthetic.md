@@ -15,38 +15,37 @@ tags: ['facial bone wall', 'BBT', 'esthetic risk', 'immediate restoration', 'ant
 
 ## Three-line Summary
 
-Systematic review (12 studies, ≥12-month follow-up, PRISMA; ROBINS-I / Modified Cochrane RoB assessment) of immediate implant placement plus immediate restoration in the anterior maxilla, focusing on the role of facial bone wall thickness (BBT).
+Systematic review (12 clinical studies, at least 12 months of follow-up) of immediate implant placement with immediate restoration in the anterior maxilla where the facial bone wall may be thin or deficient.
 
-A thin or deficient facial bone plate was consistently associated with greater alveolar resorption and higher esthetic/recession risk; bone graft and soft-tissue augmentation partially mitigated but did not eliminate this risk.
+A thinner buccal plate carried a higher risk of recession or resorption, yet good esthetic results and higher final Pink Esthetic Scores were obtained even with buccal wall defects or recession, regardless of their extent.
 
-Pre-surgical CBCT measurement of BBT is essential before esthetic-zone immediate implant planning — a BBT <1 mm signals high dehiscence/recession risk and warrants either combined bone+soft-tissue grafting or a staged approach.
+The authors find no absolute contraindication but advise extreme attention to treatment planning; combining gap filling with soft-tissue augmentation seemed most predictable although not mandatory. The review sets no bone-thickness cut-off.
 
 ## 세줄요약
 
-SR(12편, ≥12개월 추적, PRISMA; ROBINS-I/Modified Cochrane RoB 평가) — 상악 전치부 즉시식립+즉시수복에서 협측골벽 두께(BBT)의 역할 분석.
+협측골이 얇거나 결손될 수 있는 상악 전치부에서 즉시식립과 즉시수복을 함께 한 임상 연구 12편(추적 12개월 이상)의 체계적 문헌고찰 (Systematic Review, SR).
 
-얇거나 결손된 협측골판은 치조골 흡수·심미위험·치은퇴축 증가와 일관되게 관련; 골이식재+연조직 증대로 부분 보완되나 위험을 완전히 제거하지 못함.
+협측골판이 얇을수록 퇴축과 흡수 위험이 컸지만, 협측골 결손이나 퇴축이 있어도 그 범위와 관계없이 좋은 심미 결과와 핑크 심미 점수 (Pink Esthetic Score, PES) 상승을 얻을 수 있었다.
 
-심미부 즉시식립 계획 전 CBCT로 BBT 측정 필수 — BBT <1 mm는 열개/퇴축 고위험 신호로 골+연조직 병합 이식 또는 단계적 접근 검토 필요.
+절대 금기는 없으나 치료 계획에 극히 주의해야 한다는 결론이다. 간격 충전과 연조직 증대의 병용은 필수는 아니지만 가장 예측 가능해 보였고, 협측골 두께의 기준값은 제시하지 않았다.
 
 ## Summary
-To evaluate esthetic risk associated with IIP + IR in anterior maxilla where facial bone plate may be absent or deficient. PubMed/Embase/Cochrane/Lilacs/Scopus/Scielo/GS search. Clinical and observational studies 2012-Jul 2023, ≥12 mo follow-up. Excluded: heavy smokers, systemic disease, no IR, no facial defect. RoB by ROBINS-I and Modified Cochrane RoB.
 
-## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+Systematic review (12 clinical studies, at least 12 months of follow-up) of immediate implant placement with immediate restoration in the anterior maxilla where the facial bone wall may be thin or deficient. A thinner buccal plate carried a higher risk of recession or resorption, yet good esthetic results and higher final Pink Esthetic Scores were obtained even with buccal wall defects or recession, regardless of their extent.
 
 ## Methodology
 PRISMA. 12 included. ROBINS-I/Modified Cochrane RoB assessment. Qualitative synthesis (PES, MBL, BBT, recession).
 
 ## Results
-- 12 studies included.
-- Thinner facial plate → higher alveolus resorption and recession risk.
-- Bone graft + soft-tissue augmentation strategies mitigate but not eliminate risk.
-- Heterogeneous protocols (graft material, immediate provisional, abutment design).
 
-## Clinical Relevance
-전치부 즉시식립 + 즉시수복 결정 시 CBCT로 BBT 측정 필수. <1 mm이면 dehiscence/recession 위험 → bone graft + connective tissue graft 병행 또는 staged approach 고려.
+- The thinner the buccal plate, the higher the risk of gingival recession or alveolar shrinkage
+- Esthetic outcome was delivered regardless of the initial phenotype; final PES and patient satisfaction increased even with buccal wall defects or recession, regardless of extent
+- Gap filling plus soft-tissue augmentation: not mandatory for satisfactory esthetics, but seemed the most predictable approach
+- One retrospective series reported residual recession of 1–2 mm in around 20% of cases
+
+## Limitations
+
+- 12 studies, qualitative synthesis only; 4 of 12 had moderate or high risk of bias; only one study had long-term results (about 58 months).
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma]] — ITI consensus Type 1A selection — facial gap dimension 정량화

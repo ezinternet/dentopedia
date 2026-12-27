@@ -15,42 +15,43 @@ tags: [odds-ratio, relative-risk, absolute-risk, nnt, biostatistics, ebm-tutoria
 
 ## Three-line Summary
 
-Tutorial (Int J Environ Res Public Health 2021) framing OR, RR, absolute risk (AR), and NNT (=1/ARR) as four lenses on the same 2×2 contingency table, each answering a distinct clinical question, with algebraic derivations and urology/medicine worked examples.
+Tutorial (Int J Environ Res Public Health 2021;18:5669) explaining odds ratio (OR), relative risk (RR), absolute risk and number needed to treat (NNT) from 2×2 tables with worked medical examples.
 
-The OR-RR divergence rule is the central clinical message: as baseline outcome risk grows above ~10%, OR increasingly overestimates RR in the same direction — a smoking-peri-implantitis case-control OR of 3.0 at ~15% baseline prevalence corresponds to RR ≈ 2.0–2.3, not 3.0.
+The OR always overstates the size of an effect compared with the RR (smaller than RR when RR is below 1, larger when RR is above 1), and the gap widens as the event becomes more common; RR cannot be calculated directly from a case-control study.
 
-For dental SR+MAs reporting OR (e.g., smoking and implant failure), clinicians should verify whether outcomes are rare enough for OR≈RR before re-quoting, and pair NNT (1/ARR) with risk communication for concrete patient-level benefit framing.
+The authors advise reporting absolute alongside relative measures and being cautious with studies that report only relative ones; the paper gives no numeric cut-off for a "rare" outcome.
 
 ## 세줄요약
 
-튜토리얼 (IJERPH 2021): OR·RR·절대위험(AR)·NNT(=1/ARR) 4종 효과측정치를 같은 2×2 표의 네 렌즈로 정리하고, 각 지표가 다른 임상 질문에 답함을 대수 유도 + 비뇨기/의학 예시로 시연.
+튜토리얼 (IJERPH 2021;18:5669): 2×2 표와 의학 예시로 오즈비 (Odds Ratio, OR)·상대위험 (Relative Risk, RR)·절대위험 (Absolute Risk)·치료필요수 (Number Needed to Treat, NNT)를 설명.
 
-핵심 임상 메시지는 OR-RR 발산 법칙: 기저 결과 위험이 ~10% 초과 시 OR이 RR보다 더 극단적으로 추정 — 치주염 기저 유병률 ~15%에서 흡연 OR=3.0은 RR ≈ 2.0–2.3에 해당.
+OR은 항상 RR보다 효과를 크게 보이게 하고(RR이 1보다 작으면 더 작게, 크면 더 크게) 사건이 흔할수록 차이가 커지며, 환자대조군 연구에서는 RR을 직접 구할 수 없음.
 
-OR을 보고한 치과 SR+MA(흡연·임플란트 실패 등)에서 결과가 희귀한지 확인 후 OR≈RR 가정 적용하고, NNT(=1/ARR)로 환자 수준 혜택을 구체화하여 위험 소통에 사용 권장.
+상대 지표와 절대 지표를 함께 보고하고 상대 지표만 제시한 연구는 조심해서 읽으라고 권고; 몇 % 이하를 '드문 결과'로 볼지의 기준은 원문에 없음.
 
 ## Summary
-The clearest single-paper treatment of why "OR ≈ RR" is a lie whenever the baseline outcome is common (>10%). Dental implant complication rates (peri-implantitis 5y prevalence ~10–20%, dry socket 2–5%) sit right in the zone where OR-RR divergence starts to matter — so this paper is directly relevant to how we read our own SR+MAs.
 
-## Key Contributions
-- Reframes OR/RR/AR/NNT as four lenses on the same 2×2 table that answer four different clinical questions.
-- States the OR-RR divergence rule: as baseline risk grows, OR moves away from RR (in the same direction but more extreme).
-- NNT = 1/ARR — makes the "how many patients must I treat" question explicit.
+A teaching paper with no original data. It derives each measure from a 2×2 table, separates absolute risk (the probability of the event in one group) from risk difference (exposed minus unexposed), and defines NNT as the reciprocal of the absolute risk reduction.
 
 ## Methodology
-- Tutorial. Multiple urology/medicine worked examples; 2×2 tables; algebraic derivations.
+
+Tutorial with 2×2 tables and worked examples from medicine.
 
 ## Results
-No original results.
+
+- OR overstates the effect relative to RR in either direction; the discrepancy grows with event frequency
+- In case-control studies incidence is not known, so OR is used; it can approximate RR when the outcome is exceedingly uncommon, a technique the authors call controversial
+- Absolute risk is not the same as absolute risk reduction or risk difference
+- NNT = 1 / absolute risk reduction
 
 ## Clinical Applicability
-- When reading a dental case-control study reporting OR for, e.g., smoking and peri-implantitis: if baseline peri-implantitis prevalence is ~15%, an OR of 3.0 corresponds to RR ≈ 2.0–2.3, not 3.0. Communicate the RR/AR/NNT version to patients.
-- For RCTs of bone augmentation, prefer ARR/NNT over RR when discussing with patients — concrete and actionable.
-- In our smoking-and-implants SR+MAs (Fan 2024, Mustapha 2022, Naseri 2020), the reported metrics include OR; check whether outcomes are rare enough for OR ≈ RR before re-quoting.
 
-## Caveats
-- Does not cover HR (use Barraclough 2011).
-- Frequentist only.
+When a dental study reports only an OR for a common outcome, do not restate it as "times the risk"; look for the event rates and report the absolute difference too. (Reading guidance for this wiki; the paper's own examples are medical.)
+
+## Limitations
+
+- Teaching paper; no original results
+- Hazard ratios are not covered
 
 ## Related Papers
 - [[evidence-appraisal/flechner-2011-pvalues-confidence-intervals-number-needed]] — p-value/CI/NNT.

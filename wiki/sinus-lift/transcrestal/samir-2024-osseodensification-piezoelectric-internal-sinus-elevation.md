@@ -14,32 +14,45 @@ tags: [sinus-lift, transcrestal, osseodensification, piezoelectric, rct]
 ---
 
 ## Three-line Summary
-RCT (NCT06055127) comparing osseodensification (OD) versus piezoelectric internal sinus elevation (PISE) for transcrestal sinus floor elevation prior to delayed implant placement in the posterior maxilla, with sticky bone and i-PRF as adjuncts.
 
-OD outperformed PISE on bone gain, bone density, surgery time, healing speed, and patient satisfaction; PISE yielded superior implant primary stability on the day of surgery.
+Small randomized trial (NCT06055127; n = 16, 8 per group) of transcrestal sinus elevation with simultaneous implant placement: osseodensification (OD) versus piezoelectric internal sinus elevation (PISE), with sticky bone and i-PRF.
 
-Both techniques are effective for transcrestal sinus elevation; clinician choice should be driven by whether bone gain/density or immediate primary stability is the prioritized outcome.
+OD gave more bone gain (4.64 ± 1.27 versus 2.63 ± 0.69 mm, p = .008) but not higher postoperative bone density (562.5 versus 604.9, p = .424); PISE had higher insertion torque (41.88 versus 30.63 Ncm) and ISQ (77.00 versus 71.25, p = .001).
+
+Baseline residual height was lower in the OD group (7.01 versus 8.50 mm) and implant beds were under-prepared in the PISE group, so neither the bone-gain nor the stability difference can be attributed to the technique alone.
 
 ## 세줄요약
-RCT (NCT06055127) — 지연 임플란트 식립 전 경치조골 상악동거상술(Transcrestal Sinus Floor Elevation)에서 골밀도화(Osseodensification, OD) vs 피에조 내부 상악동거상술(Piezoelectric Internal Sinus Elevation, PISE) 비교; sticky bone·i-PRF 보조 사용.
 
-OD군이 골증량·골밀도·수술 시간·치유 속도·환자 만족도에서 우수; PISE군은 수술 당일 임플란트 1차 안정성이 우수.
+소규모 무작위 임상시험 (NCT06055127; 16명, 군당 8명): 임플란트를 동시에 식립하는 경치조정 상악동거상술에서 골밀도화 (Osseodensification, OD)와 압전 내부 거상술 (Piezoelectric Internal Sinus Elevation, PISE) 비교; sticky bone·i-PRF 병용.
 
-두 기법 모두 경치조골 상악동거상에 유효 — 골증량·골밀도 우선 시 OD, 즉각 1차 안정성 우선 시 PISE 선택.
+골 증가는 OD가 더 컸지만 (4.64 ± 1.27 대 2.63 ± 0.69 mm, p = .008) 술후 골밀도는 차이가 없음 (562.5 대 604.9, p = .424); 삽입 토크 (41.88 대 30.63 Ncm)와 임플란트 안정성 지수 (Implant Stability Quotient, ISQ; 77.00 대 71.25, p = .001)는 PISE가 높음.
+
+기저 잔존골이 OD군에서 더 낮았고 (7.01 대 8.50 mm) PISE군은 식립와를 작게 형성했으므로, 골 증가나 안정성 차이를 술식만의 효과로 볼 수 없음.
 
 ## Summary
-Randomized controlled clinical trial comparing osseodensification vs piezoelectric internal sinus elevation (PISE) for transcrestal sinus floor elevation with delayed implant placement in the posterior maxilla.
 
-## Key Contributions
-Adds the OD-vs-piezoelectric axis to transcrestal technique selection: the two minimally invasive approaches trade off differently — OD for bone gain/density/morbidity, PISE for immediate primary stability.
+Implants were placed at the same visit; "delayed" refers to placement four months or more after extraction. Both techniques achieved elevation. The groups differed in bone gain and primary stability but not in postoperative bone density.
 
 ## Methodology
-RCT, posterior maxilla, transalveolar sinus elevation prior to delayed implant placement. Adjuncts: sticky bone, i-PRF. (Specific n / follow-up to confirm in full text.)
+
+RCT; posterior maxilla; 8 patients per group; simultaneous implant placement in sites healed for at least 4 months after extraction; sticky bone and i-PRF as adjuncts.
 
 ## Results
-- OD: greater bone gain, improved bone density, shorter surgery, faster healing, higher patient satisfaction.
-- PISE: superior implant primary stability on day of surgery.
-- Both effective; choice depends on whether bone gain/density or immediate primary stability is prioritized.
+
+| Outcome | OD (n = 8) | PISE (n = 8) | p |
+|---|---|---|---|
+| Baseline residual height (mm) | 7.01 ± 1.46 | 8.50 ± 0.47 | .096 |
+| Bone gain (mm) | 4.64 ± 1.27 | 2.63 ± 0.69 | .008 |
+| Postoperative bone density, median | 562.5 | 604.9 | .424 |
+| Insertion torque (Ncm) | 30.63 ± 5.63 | 41.88 ± 4.58 | .001 |
+| ISQ | 71.25 | 77.00 | .001 |
+
+Pain was lower with OD from the first time point; satisfaction was almost the same.
+
+## Limitations
+
+- 16 patients; baseline height imbalance; under-preparation only in the PISE group
+- Operating time and speed of healing were not measured
 
 ## Related Papers
 - [[sinus-lift/transcrestal/el-ghobashy-osseodensification-vs-osteotome-transcrestal-sinus]] — OD vs osteotome RCT

@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-측창 상악동 거상술 종합 내러티브 리뷰: 전신질환(흡연·당뇨·골다공증
+Narrative review of lateral-window sinus floor elevation covering systemic conditions, difficulty scoring, digital planning, instruments and postoperative care.
 
-등) 영향, DSP(디지털 수술 계획) 프로토콜, 수술
+Smoking is linked to lower implant survival (RR 1.87, 95% CI 1.35–2.58); osteoporosis is not a contraindication; radiotherapy advice depends on dose; preoperative chronic sinusitis adds a point to the difficulty score, while acute rhinosinusitis is a temporary contraindication with ENT referral.
 
-기법, 이식재, 합병증 관리, 술후 처치까지 현 state-of-the-art 총정리.
+CBCT is described as the standard for planning any sinus elevation; there are no precise guidelines for postoperative medication, so drug choice is empirical.
 
 ## 세줄요약
 
-측창 상악동 거상술 종합 내러티브 리뷰: 전신질환(흡연·당뇨·골다공증
+서술적 고찰: 측방창 상악동거상술의 전신 상태, 난이도 평가, 디지털 계획, 기구, 술후 관리를 정리.
 
-등) 영향, DSP(디지털 수술 계획) 프로토콜, 수술
+흡연은 임플란트 생존 저하와 연관 (RR 1.87, 95% CI 1.35–2.58); 골다공증은 금기가 아니며 방사선 치료는 선량별로 다름; 만성 부비동염은 난이도 점수 1점, 급성 비부비동염은 일시적 금기로 이비인후과 의뢰.
 
-기법, 이식재, 합병증 관리, 술후 처치까지 현 state-of-the-art 총정리.
+콘빔 전산화단층촬영 (Cone-Beam CT, CBCT)은 모든 상악동거상 계획의 표준으로 서술; 술후 약물은 정확한 지침이 없어 경험적으로 결정.
 
 ## 1. Document Information
 - **Journal**: Clinical Implant Dentistry and Related Research 2025;27:e70007
@@ -32,27 +32,26 @@ source_collection: external
 - **Type**: 내러티브 리뷰
 - **Topic**: 측창 상악동 거상술 현황 종합
 
-## 2. Key Contributions
-- 전신 상태별 상악동 거상 위험도 및 임상 대응 체계화
-- **DSP(Digital Surgical Planning)** 프로토콜: CBCT + 구강 스캔 + 가상 왁스업 + 가이드 식립
-- 측창 크기·위치·osteotomy 기법(피에조 vs 회전기) 비교
-- 흡연이 합병증 및 MBL에 유의한 영향; 단, 금기는 아님
-
-## 3. 전신질환별 임상 고려사항
-
-| 전신 상태 | 위험도 | 임상 대응 |
-|---|---|---|
-| 흡연 (heavy) | ↑합병증, ↑MBL | 주의 권고, 금기 아님 |
-| 당뇨 | ↑감염·골대사 이상 | 혈당 조절 후 시행 |
-| 골다공증/항흡수제 | ↑MRONJ 위험 | 전문의 협진 필수 |
-| 방사선 치료 병력 | ↑골괴사 | 고압산소 고려 |
-| 만성 상악동염 | 수술 금기 | 이비인후과 선처치 |
-
 ## 4. Key Points
-- 측창법 40년 이상 검증된 술식 — 진화하며 유지되는 표준
-- 더 작은 창, 최소 침습화 트렌드
-- Piezo: 연조직(막) 손상 최소화, 천공 위험 감소
-- 술후 처치: 항생제 + 스테로이드 + 비충혈제거제
+
+| Condition | What the review says |
+|---|---|
+| Smoking | RR 1.87 (1.35–2.58) for effect on implant survival; more marginal bone loss |
+| Osteoporosis | Not a contraindication; allow longer healing and careful preparation |
+| Antiresorptive or antiangiogenic drugs | MRONJ risk; follow AAOMS guidance |
+| Radiotherapy < 50 Gy | Standard precautions |
+| Radiotherapy 65–74 Gy | Implants advised against unless hyperbaric oxygen is used |
+| Radiotherapy 75–120 Gy | Implants not recommended |
+| Chronic sinusitis | One point in the difficulty score |
+| Acute rhinosinusitis | Temporary contraindication; ENT consultation |
+
+## Limitations
+
+- Narrative review; postoperative drug advice is empirical by the authors' own account
+
+## Clinical Relevance
+
+Digital planning starts from CBCT, intraoral scan and virtual wax-up. Osteoconductive grafts are considered preferable. Piezoelectric instruments are described as gentler on the membrane.
 
 ## 5. Related Work
 - Sirinirund 2025 (this wiki): 최소 침습 상악동 거상 체계적 고찰

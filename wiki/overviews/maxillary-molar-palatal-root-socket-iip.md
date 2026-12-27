@@ -35,7 +35,7 @@ relations:
 > - **왜 구개 치근인가**: 세 치근 중 구개 치근이 가장 굵고 깊어 1차 안정성(primary stability) 확보에 유리하고, 식립축이 자연스럽게 협측 치조정에서 ≥2 mm 구개측으로 향해 협측 골판 보존 원칙과 일치한다.
 > - **빈도 근거**: CBCT상 직경 ≥5 mm 임플란트를 완전히 담을 격벽은 상악 1대구치 61.7%·2대구치 34%뿐(Deporter 2021) — 즉 다수 증례에서 격벽 단독 정착이 불가해 구개 치근와가 현실적 해법.
 > - **생역학적 근거**: 쥐 구개치근와 모델에서 **저변형률(low strain) + 치주인대(Periodontal Ligament, PDL) 유래 Wnt 반응세포**가 골유착을 구동하고, 고변형률은 골세포사·섬유성 캡슐화를 유발(Yuan 2018) — 구개 치근와의 안정적 정착이 골유착에 유리한 이유.
-> - **생존율**: 대구치 즉시식립 전반의 통합 생존율은 ~97%로 지연식립과 동등(Ragucci 2020 SR+MA); 즉시 vs 지연 식립 생존 차이 없음(Patel 2023 SR+MA, RR 0.99).
+> - **생존율**: 대구치 즉시식립 전반의 1년 통합 생존율은 96.6%로 치유된 부위와 유의차 없음(Ragucci 2020 SR+MA; 골소실은 0.31 mm 더 큼); 즉시 vs 지연 식립 생존 차이 없음(Patel 2023 SR+MA, RR 0.99).
 > - **안정성 거동**: 가이드 즉시 대구치 임플란트는 상·하악 모두 1차 ISQ >73이나, **상악은 2–4주에 stability dip**이 있고 24주 ISQ가 하악보다 낮다(78.2 vs 81.5, Witoonkitvanich 2025) → 상악 구치 조기부하는 보수적으로.
 > - **최대 제약 = 상악동**: 구개 치근 첨부가 세 치근 중 **상악동에 가장 깊이 침범**(−2.2 mm, Matsuda 2016; 1대구치 구개근 동 침범률 28.85%, Deporter 2021) → 경치조골 상악동거상술(transcrestal sinus elevation) 동반이 흔히 필요.
 > - **연조직/개방창**: 대구치 발치와는 임플란트 주위 잔존 gap이 커 개방창 치유가 되며, 반응성 연조직(Reactive Soft Tissue, RST)과 흡수성 콜라겐 스폰지(Absorbable Collagen Sponge, ACS)가 ~6개월 치유에 동등(Deng 2024).
@@ -83,7 +83,7 @@ Yuan 2018 (murine first-molar palatal-root-socket model) is the mechanistic anch
 
 ## 3. Stability behavior & survival
 
-- **Survival**: molar IIP pooled survival ~97–98 %, delayed-equivalent, provided primary stability is achieved (Ragucci 2020 SR+MA). Immediate vs delayed placement overall: no survival difference (Patel 2023 SR+MA, RR 0.99, I²=0 %).
+- **Survival**: molar IIP pooled one-year survival 96.6 %, not significantly different from healed sites, with 0.31 mm greater bone loss (Ragucci 2020 SR+MA). Immediate vs delayed placement overall: no survival difference (Patel 2023 SR+MA, RR 0.99, I²=0 %).
 - **ISQ trajectory**: guided immediate molar implants reach primary ISQ >73 in both arches, but the **maxilla shows a 2–4 week stability dip** and a lower 24-week ISQ than the mandible (78.2 vs 81.5, P=0.018; Witoonkitvanich 2025). → counsel conservative loading for maxillary molars.
 - Insertion torque ≥35 Ncm remains the better immediate-loading gate than ISQ alone in fresh sockets (see [[implants/isq/bavetta-2019-insertion-torque-isq-immediate-loading-extraction-socket]]).
 

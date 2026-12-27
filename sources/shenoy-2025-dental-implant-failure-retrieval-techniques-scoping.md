@@ -12,34 +12,40 @@ source_collection: external
 
 ## Three-line Summary
 
-Scoping review (Front Oral Health 2025, Manipal): 임플란트
+Scoping review (Front Oral Health 2025; PRISMA-ScR) mapping definitions, causes and retrieval methods for failed dental implants; only 14 studies address retrieval.
 
-실패 정의·분류 + 실패 임플란트 retrieval (제거) 기술
+Trephine burs were the most reported method (7 studies; described as a well-validated option with 94% success), followed by reverse torque (3; 87.7% in 284 implants), piezoelectric (2), laser (1) and electrosurgery (1); retrieval success ranged from 70% to 100%.
 
-종합 — early/late failure, retrievability, removal protocols (counter-torque, trephine, piezo).
+No study compared retrieval methods and study quality was not appraised, so the review does not establish a preferred technique or selection criteria.
 
 ## 세줄요약
 
-Scoping review (Front Oral Health 2025, Manipal): 임플란트
+주제범위 고찰 (Front Oral Health 2025; PRISMA-ScR): 실패한 임플란트의 정의·원인·제거법을 정리; 제거법을 다룬 연구는 14편뿐.
 
-실패 정의·분류 + 실패 임플란트 retrieval (제거) 기술
+가장 많이 보고된 방법은 트레핀 버 (7편; 성공률 94%의 검증된 방법으로 서술)이고 역토크 (3편; 284개 중 87.7%), 압전 기구 (2편), 레이저 (1편), 전기수술 (1편) 순; 제거 성공률은 70–100%.
 
-종합 — early/late failure, retrievability, removal protocols (counter-torque, trephine, piezo).
-
-## 2. Key Contributions
-- Failure 정의·분류 + 실제 제거 술기 통합 review.
-- Counter-torque vs trephine vs piezo 비교.
-- Bone preservation oriented protocols.
+제거법끼리 비교한 연구가 없고 질 평가도 하지 않아, 선호할 방법이나 선택 기준은 제시하지 못함.
 
 ## 3. Methodology
-Scoping review per PRISMA-ScR; encompassing failure definitions, classifications, retrieval techniques.
+
+Scoping review per PRISMA-ScR; English-language studies from 1983 to 2025; descriptive synthesis without critical appraisal.
 
 ## 4. Key Results
-[확인] Retrieval technique selection by failure type, implant location, bone quality. Modern minimally invasive techniques (piezo, reverse-torque) preserve bone better than aggressive trephine in many cases.
+
+| Retrieval method | Studies | Notes |
+|---|---|---|
+| Trephine bur | 7 | 94% success; removes peri-implant bone |
+| Reverse torque | 3 | 87.7% success in 284 implants |
+| Piezoelectric/ultrasonic | 2 | Technique-sensitive; limited clinical data |
+| Laser | 1 | Limited data |
+| Electrosurgery | 1 | Limited data |
+
+No comparative trials between methods were found.
 
 ## 5. Limitations
-- Scoping not systematic
-- Case-series-level evidence dominant in this domain
+
+- No formal quality appraisal
+- Small samples, short follow-up and no control groups in retrieval studies
 
 ## 6. Related Work
 - [[implants/moy-2005-dental-implant-failure-rates-risk]] — classic risk factor cohort.

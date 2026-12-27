@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Book chapter (IntechOpen, "Human Teeth – From Function to Esthetics"): narrative review of immediate placement and immediate loading
+Narrative book chapter (IntechOpen 2023) describing one author's approach to immediate placement and loading of single implants in the esthetic zone.
 
-in the anterior esthetic zone — when done correctly and in selected cases, immediate placement helps preserve buccal
+It recommends high initial stability (above 35 Ncm), an implant head 3–4 mm deep, care with drilling through the palatal bone, and an immediate screw-retained temporary crown kept free of functional load to support the gingiva.
 
-bone and gingival architecture, with provisional crown shaping the emergence profile; conditions, contraindications, and surgical/prosthetic protocols are detailed.
+Any gingival type can give good results with careful management, although a thick biotype is easier to control; sites lacking bone may need a staged approach. The chapter reports no success percentage or recession figure.
 
 ## 세줄요약
 
-Book chapter (IntechOpen, "Human Teeth – From Function to Esthetics"): narrative review of immediate placement and immediate loading
+서술적 단행본 챕터 (IntechOpen 2023): 심미 부위 단일치 즉시식립·즉시부하에 대한 저자의 술식 설명.
 
-in the anterior esthetic zone — when done correctly and in selected cases, immediate placement helps preserve buccal
+35 Ncm를 넘는 높은 초기 안정성, 3–4 mm 깊이의 임플란트 위치, 구개측 골에서의 드릴링 주의, 기능 하중을 받지 않는 나사유지형 임시치관으로 치은을 지지할 것을 권함.
 
-bone and gingival architecture, with provisional crown shaping the emergence profile; conditions, contraindications, and 외과적 (Surgical)/prosthetic protocols are detailed.
+두꺼운 치은이 관리하기 쉽지만 세심하게 하면 어떤 치은형에서도 좋은 결과가 가능하다고 봄; 골이 부족한 부위는 단계적 접근이 필요할 수 있음. 성공률이나 퇴축량 수치는 제시하지 않음.
 
 ## 1. Document Information
 - **Type**: Book chapter (IntechOpen, "Human Teeth – From Function to Esthetics")
@@ -32,27 +32,22 @@ bone and gingival architecture, with provisional crown shaping the emergence pro
 - **Pages**: 13
 - **Study type**: Narrative review / clinical guide
 
-## 2. Key Contributions
-- Connects biology (post-extraction bone remodeling) with practice (case selection, surgical sequence, provisional design) in the anterior esthetic zone.
-- Reviews the **socket-shield** technique briefly and explains why it remains case-dependent.
-- Frames immediate placement as a bone- and soft-tissue-**preserving** option — not a shortcut.
-
 ## 3. Methodology and Architecture
-- Narrative review structure: rationale → diagnosis → surgical sequence → provisional → final restoration → references.
-- Cites foundational papers on post-extraction ridge alterations (Araújo & Lindhe), immediate placement esthetic outcomes (Evans & Chen; Khzam et al; De Rouck et al), and inter-implant papilla biology (Tarnow et al).
+
+Narrative review and clinical guide illustrated with cases; no systematic search or pooling.
 
 ## 4. Key Results and Benchmarks (Clinical Take-aways)
-- **Indication**: intact buccal plate, thick biotype, no apical pathology, sufficient apical bone for primary stability.
-- **Contraindications / caution**: thin / fenestrated buccal wall, active infection, severe biotype thinness.
-- **Surgical sequence**: atraumatic extraction → socket inspection → palatal axis preparation → primary stability via apical + palatal bone → bone graft into peri-implant gap → connective-tissue graft when indicated.
-- **Provisional restoration**: immediate ovate pontic-shaped provisional ideal for emergence-profile development; out-of-occlusion.
-- **Risks**: midfacial recession (~0.5–1 mm typical), papilla loss, color mismatch — all reduced by case selection and immediate provisionalization.
-- **Outcome reference**: immediate implant placement with immediate provisionalization yields good esthetic outcomes in ~80–90% of well-selected cases.
+
+- Initial stability above 35 Ncm supports an immediate temporary restoration that is not exposed to functional load
+- Implant head placed about 3–4 mm deep in the ideal three-dimensional position
+- Screw-retained temporary crown shapes the soft tissue
+- Biting, smoking, parafunction or nail-biting forces on the temporary crown during healing may cause implant failure
+- Deficient sites may need staged bone and/or gingival augmentation before implant placement
 
 ## 5. Limitations and Future Work
-- Narrative review — no quantitative pooling; relies on cited primary evidence.
-- Esthetic outcome metrics (PES, recession) vary across cited studies.
-- Long-term (≥10 yr) data on immediate placement + immediate loading remain limited.
+
+- Expert narrative; no quantitative outcomes
+- Gap grafting and connective tissue grafting are not part of the described protocol
 
 ## 6. Related Work
 - Araújo & Lindhe 2005, Chappuis 2013/2017, Evans & Chen 2008 — ridge-alteration biology.

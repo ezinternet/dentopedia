@@ -27,7 +27,7 @@ relations:
 > - **그러나 89편 규모의 SR+MA가 이 낙관을 한정한다** (알-안사리 Al-Ansari 2022, 89편): 당뇨 임플란트 실패 교차비(Odds Ratio, OR) **1.777(p<0.001)**, 그리고 이 실패 신호는 **상악에서만 유의·하악은 비유의**. MBL은 +0.776mm이며 **시간이 갈수록 벌어진다**.
 > - **핵심 충돌**: 두 SR+MA는 단기·하악 생존에서는 일치하지만, **상악·장기 위험에서 충돌**한다. Andrade는 부위·기간이 얕고(pooled당 ≤3편, 대개 ≤24개월, 조절불량군 I²=70%), Al-Ansari는 89편으로 두껍다 → **상악·장기 관점에선 Al-Ansari에 무게**.
 > - **당뇨 유형**: 제1형(T1DM)이 제2형(T2DM)보다 훨씬 위험(OR 4.477). 대부분의 성인 케이스는 T2DM이라 상대적으로 저위험 쪽.
-> - **즉시식립 술식 자체는 안전**: 구치부 IIP 생존율 ~97–98%로 지연식립과 동등 (라구치 Ragucci 2020, SR+MA). 단 **격중격(inter-radicular septum) 앵커·1차 안정성 확보가 전제**.
+> - **즉시식립 술식 자체는 안전**: 구치부 IIP 1년 생존율 96.6%, 치유된 부위와 유의차 없음(동등 입증은 아님) (라구치 Ragucci 2020, SR+MA). 단 골소실은 0.31 mm 더 컸고, 즉시부하 생존율은 84.1%로 지연부하 97.7%보다 낮았다.
 > - **부위가 이 결정의 진짜 리스크 축**: 상악 구치부(#16·#26 등) IIP는 (a) 당뇨 실패 신호가 몰린 상악 + (b) 저골질·상악동 인접이라 이중으로 취약 → 가장 방어적 조합은 **혈당 최적화 → 즉시식립 + 지연부하 + 강화 SPT**.
 > - **하악 구치부**라면 당뇨 실패 신호가 비유의하므로 문턱이 낮아짐 — 8–9% gray-zone에서도 상대적으로 관대하게 진행 가능.
 > - **임상 프로토콜**: 술전 HbA1c 확인 → 8–9%면 아목시실린(Amoxicillin) 2g 술전 + 클로르헥시딘(Chlorhexidine, CHX) 0.12% 2주 + osseointegration 시간 연장 + 지연부하; 매 리콜 MBL 추적(장기적으로 gap 확대); 주위염 지표(BOP/PD) 집중 관리.
@@ -42,7 +42,7 @@ Cross-paper synthesis (4 contributing papers: Wagner 2022 SR, Al-Ansari 2022 SR+
 
 The two governing SR+MAs conflict: Andrade 2021 finds no survival penalty for immediately loaded implants even in uncontrolled T2DM (RR 1.08, NS) but covers mostly ≤24-month follow-up; Al-Ansari 2022 (89 studies, 68,290 implants) shows a real DM failure signal localized to the maxilla and a marginal bone loss divergence that widens over time (+0.776 mm, +0.032 mm/month) — weight Al-Ansari for maxillary/long-term decisions.
 
-Immediate placement technique itself achieves ~97–98% molar-socket survival equal to delayed placement provided inter-radicular septum anchorage is achieved (Ragucci 2020), so the risk axes are the host (HbA1c) and site (maxilla vs mandible), not immediacy per se; in the 8–9% gray zone at a maxillary posterior site the safest combination is glycemic optimization → immediate placement + delayed loading + intensified SPT with MBL tracking.
+Immediate placement technique itself achieved 96.6% one-year molar-socket survival, not significantly different from healed sites (Ragucci 2020; equivalence not shown, bone loss 0.31 mm greater, and 84.1% survival with immediate vs 97.7% with delayed loading), so the risk axes are the host (HbA1c) and site (maxilla vs mandible), not immediacy per se; in the 8–9% gray zone at a maxillary posterior site the safest combination is glycemic optimization → immediate placement + delayed loading + intensified SPT with MBL tracking.
 
 A fifth paper, Li 2026 (SR+MA, 10 studies, 1,623 implants), narrows the question specifically to IIP (rather than implants generally): survival is statistically equal regardless of glycemic control (RR 1.00 well-controlled / 0.96 poorly-controlled, both NS), but MBL and bleeding-on-probing rise significantly with poorer control (poorly-controlled MBL MD=0.39mm, BOP MD=0.24, both P<0.00001) — reconfirming, within the IIP-specific literature, the same "survival holds, peri-implant health degrades" pattern Al-Ansari established for implants broadly.
 
@@ -64,7 +64,7 @@ A diabetic patient presenting for immediate implant placement is not a single de
 
 **The HbA1c bands.** Wagner 2022 (SR) supplies the operational thresholds that neither SR+MA states as a rule: **<8%** proceed as normal, **8–9%** proceed with enhanced precautions (perioperative amoxicillin + CHX, delayed loading, extended osseointegration), **≥9%** defer until control improves. HbA1c correlates with peri-implant pathology (MBL/BOP/PD) more than with outright survival — so the risk shows up as bone loss and peri-implantitis over years, not as early failure.
 
-**The technique is not the problem.** Ragucci 2020 (SR+MA) shows molar-socket IIP survives ~97–98%, equal to delayed placement, provided inter-radicular septum anchorage and primary stability are achieved. So the diabetic-patient decision is driven by the *host* (HbA1c) and the *site* (maxilla vs mandible), not by immediacy per se.
+**The technique is not the problem.** Ragucci 2020 (SR+MA) shows 96.6% one-year survival for molar-socket IIP, not significantly different from healed sites (OR 0.41, 0.13–1.30), with 0.31 mm more bone loss and lower survival under immediate (84.1%) than delayed loading (97.7%). So the diabetic-patient decision is driven by the *host* (HbA1c) and the *site* (maxilla vs mandible), not by immediacy per se.
 
 ## Decision Ladder
 
@@ -107,7 +107,7 @@ Diabetic patient, considering immediate implant
 | Is DM a contraindication? / HbA1c bands | [[implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] | sr | <8% normal / 8–9% precautions / ≥9% defer |
 | Overall DM failure risk & site | [[implants/survival/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] | sr+ma | OR 1.777; maxilla only; MBL +0.776 mm |
 | Immediate *loading* in DM2 | [[implants/survival/andrade-2021-survival-rate-peri-implant-evaluation]] | sr+ma | RR 1.00 (uncontrolled 1.08); MBL MD −0.08 mm |
-| Immediate *placement* technique (molar) | [[immediate-implant/molar-septum/ragucci-2020-immediate-implant-molar-extraction-sockets]] | sr+ma | survival ~97–98%; septum anchorage key |
+| Immediate *placement* technique (molar) | [[immediate-implant/molar-septum/ragucci-2020-immediate-implant-molar-extraction-sockets]] | sr+ma | 1-year survival 96.6%, no significant difference vs healed sites; immediate loading 84.1% vs delayed 97.7% |
 | IIP-specific DM outcomes, glycemic-control gradient | [[immediate-implant/li-2026-safety-feasibility-immediate-implant-diabetic]] | sr+ma | survival RR 1.00/0.96 (NS); MBL/BOP worsen with poor control |
 | DM implant survival evidence base (SR of SRs) | [[implants/survival/james-2024-success-rates-of-dental-implants]] | sr of sr | HbA1c <8% → 96.1–97.3% at 1 yr / 87.3–96.1% at 5 yr; Andrade RR 1.00 (CI 0.96–1.04); HbA1c >8% worsens MBL/PD dose-response; DM not a contraindication when controlled |
 | Carbon nanomaterials for diabetic implants | [[implants/surface/vijay-2021-carbon-nanomaterials-diabetic-implants]] | narrative review | graphene/CNT/nanodiamonds: insulin delivery via π-π stacking (10 U topical safe), mechanobactericidal, anti-inflammatory; preclinical/in-vitro only — no clinical data |

@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of clinical endodontic irrigation and dressing protocols for apical periodontitis:
+Systematic review and meta-analysis (Rossi-Fedele & Rödig, Int Endod J 2023; Scopus, PubMed, Embase) of irrigants and intracanal dressings in apical periodontitis; tooth survival was the critical outcome.
 
-single-visit treatment achieves higher healing rates (RR 1.10) than multi-visit with
+Single-visit treatment gave more teeth with a normal periodontal ligament space than multi-visit treatment with calcium hydroxide (RR 1.10, 95% CI 1.03–1.19, p = .007), but this rests on three trials in asymptomatic teeth, one of which carries 77.2% of the weight; without it the result is not significant (GRADE moderate).
 
-Ca(OH)2; NaOCl concentration and CHX vs NaOCl are not significant for 7-day pain.
+Sodium hypochlorite concentration and chlorhexidine versus hypochlorite did not differ, each based on a single trial or on 7-day pain only, so equivalence is not shown.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) of 임상적 (Clinical) endodontic irrigation and dressing protocols for apical periodontitis:
+체계적 고찰·메타분석 (Rossi-Fedele & Rödig, Int Endod J 2023; Scopus·PubMed·Embase): 근첨치주염 (Apical Periodontitis, AP)의 근관 세척제와 근관내 약제; 핵심 결과변수는 치아 생존.
 
-single-visit treatment achieves higher healing rates (RR 1.10) than multi-visit with
+1회 치료가 수산화칼슘 다회 치료보다 정상 치주인대강 회복이 많았음 (RR 1.10, 95% CI 1.03–1.19, p = .007); 그러나 무증상 치아 대상 3편뿐이고 한 편이 가중치 77.2%를 차지하며 그 편을 빼면 유의하지 않음 (GRADE moderate).
 
-Ca(OH)2; NaOCl concentration and CHX vs NaOCl are not significant for 7-day pain.
+차아염소산나트륨 (NaOCl) 농도 간, 클로르헥시딘 (Chlorhexidine, CHX) 대 NaOCl 비교는 차이가 없었지만 각 1편 또는 7일 통증 자료뿐이라 동등성을 보인 것은 아님.
 
 ## 1. Document Information
 - **Journal**: International Endodontic Journal 56(S3):422–435, 2023
@@ -31,38 +31,25 @@ Ca(OH)2; NaOCl concentration and CHX vs NaOCl are not significant for 7-day pain
 - **Study type**: Systematic review + meta-analysis (clinical RCTs)
 - **Special issue**: IEJ Supplement 3
 
-## 2. Key Contributions
-- Single-visit RCT superiority vs. multi-visit + Ca(OH)2 dressing: **RR 1.10 (95% CI 1.03–1.19)** for radiographic healing of apical periodontitis
-- No significant difference between high vs. low NaOCl concentrations for healing or pain
-- No significant difference between CHX and NaOCl for 7-day postoperative pain
-- Ca(OH)2 as intracanal dressing: no additional healing benefit over single-visit in pooled RCTs
-
 ## 3. Methodology
-- **Databases**: PubMed, Cochrane, Embase (date range per protocol)
-- **Inclusion**: RCTs in patients with radiographically confirmed apical periodontitis; reporting healing or pain outcomes; ≥12 months follow-up for healing outcomes
-- **Primary outcomes**: Radiographic healing, postoperative pain
-- **Statistical**: Random-effects meta-analysis; relative risk (RR) for healing, mean difference for pain scores
+
+- Scopus, PubMed, Embase (searched 19 July 2021)
+- Clinical trials in teeth with apical periodontitis
+- Fixed-effect meta-analysis; GRADE
 
 ## 4. Key Results
 
-### Healing (radiographic)
-| Comparison | RR | 95% CI | Interpretation |
-|---|---|---|---|
-| Single-visit vs. multi-visit + Ca(OH)2 | 1.10 | 1.03–1.19 | Single-visit superior |
-| High vs. low NaOCl concentration | NS | — | No difference |
-
-### Postoperative pain (7-day)
-| Comparison | Result |
-|---|---|
-| CHX vs. NaOCl | NS (no significant difference) |
-| High vs. low NaOCl concentration | NS |
+| Comparison | Outcome | Result |
+|---|---|---|
+| Single-visit vs multi-visit with Ca(OH)₂ | Normal periodontal ligament space (strict criteria) | RR 1.10 (1.03–1.19), 3 trials, I² 0%; one trial weighs 77.2% |
+| High vs low NaOCl concentration | Healing | No significant difference (single trial) |
+| CHX vs NaOCl; NaOCl concentrations | Pain at 7 days | No significant difference |
 
 ## 5. Limitations
-- Heterogeneity in study protocols (NaOCl concentrations, activation methods, follow-up intervals)
-- "Single-visit" protocols varied considerably across included RCTs
-- Radiographic healing criteria varied (periapical index, CBCT, PA radiograph)
-- Limited data on CBCT-confirmed healing; most based on 2D periapical radiographs
-- No data on patient-reported outcomes beyond pain (e.g., QoL, missed work)
+
+- The single-visit result loses significance when the dominant trial is removed
+- Asymptomatic apical periodontitis only for that comparison
+- One trial per irrigant comparison
 
 ## 6. Related Work
 - Zhou et al. 2021 (XPF vs. PUI for medicament removal SR+MA)

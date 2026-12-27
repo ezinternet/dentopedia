@@ -15,34 +15,44 @@ tags: []
 
 ## Three-line Summary
 
-Systematic review and meta-analysis of immediate implant placement (IIP) in molar extraction sockets, providing the first major quantitative pooling of molar-IIP survival rates and identifying key surgical predictors.
+Systematic review and meta-analysis of immediate implants in molar extraction sockets, updating an earlier review by Atieh and colleagues.
 
-Pooled implant survival was ~97–98%, comparable to delayed placement; primary stability failures — not late biological complications — dominated the complication profile, and inter-radicular septum anchorage was identified as the key technique variable.
+One-year survival was 96.6% (95% CI 93.5–99.7), success 93.3% and marginal bone loss 1.29 ± 0.24 mm; versus healed sites, survival did not differ significantly (OR 0.41, 0.13–1.30, p = .131; four studies) but bone loss was 0.31 mm greater (p < .001).
 
-Molar IIP achieves survival rates equivalent to delayed protocols when adequate inter-radicular bone and primary stability are secured; heterogeneity across implant systems and limited long-term (>5 yr) data remain the primary evidence gap.
+Survival was 84.1% with immediate loading and 97.7% with delayed loading (p = .007), and bone loss was larger where buccal bone was absent (1.56 versus 0.56 mm); the lack of a significant survival difference does not establish equivalence.
 
 ## 세줄요약
 
-구치 발치와 즉시식립(IIP) 결과를 처음으로 대규모로 정량화한 SR+MA — 생존율 통합 추정치 및 핵심 외과적 예측인자를 도출.
+체계적 고찰·메타분석: 대구치 발치와 즉시식립 결과 (Atieh 등의 이전 고찰을 갱신).
 
-통합 임플란트 생존율 약 97–98%로 지연 식립과 동등; 합병증은 초기 안정성 실패가 지배적이며, 격중격(Inter-Radicular Septum, IRS) 고정이 핵심 술기 변수로 확인.
+1년 생존율 96.6% (95% CI 93.5–99.7), 성공률 93.3%, 변연골 소실 1.29 ± 0.24 mm; 치유된 부위와 비교해 생존은 유의차가 없었지만 (OR 0.41, 0.13–1.30, p = .131; 4편) 골소실은 0.31 mm 더 큼 (p < .001).
 
-충분한 IRS 고정 및 초기 안정성 확보 시 구치 즉시식립은 지연 프로토콜과 동등한 생존율 달성 가능; 임플란트 시스템 간 이질성과 5년 이상 장기 데이터 부족이 주요 근거 공백이다.
+즉시부하 생존율은 84.1%, 지연부하는 97.7% (p = .007)이고 협측골이 없으면 골소실이 더 큼 (1.56 대 0.56 mm); 유의차가 없다는 것이 동등하다는 뜻은 아님.
 
 ## Summary
-Systematic review + meta-analysis of immediate implant placement in molar extraction sockets. Pooled survival rates are comparable to delayed placement when primary stability and septum-driven positioning are achieved.
 
-## Key Contributions
-First major SR+MA quantifying molar-IIP outcomes; establishes survival benchmarks (~97%) and identifies inter-radicular septum anchorage as a key technique variable.
+Molar immediate placement showed high one-year survival in selected cases, with slightly more marginal bone loss than healed sites and clearly lower survival under immediate loading.
 
 ## Methodology
-Systematic literature search; pooled survival and complication rates; subgroup analyses by site (maxillary vs mandibular) and protocol.
+
+Systematic search with random-effects meta-analysis; subgroup analyses included loading protocol, number of surgical stages and presence of buccal bone.
 
 ## Results
-Pooled implant survival ~97–98%, comparable to delayed protocols. Heterogeneity moderate; complication rates dominated by primary stability failures rather than late biology.
+
+| Outcome | Result |
+|---|---|
+| 1-year survival | 96.6% (93.5–99.7) |
+| Success | 93.3% |
+| Marginal bone loss | 1.29 ± 0.24 mm |
+| Survival vs healed sites | OR 0.41 (0.13–1.30), p = .131 |
+| Bone loss vs healed sites | 0.31 mm greater (0.15–0.46), p < .001, I² 15.2% |
+| Survival, immediate vs delayed loading | 84.1% vs 97.7%, p = .007 |
+| Bone loss, buccal bone absent vs present | 1.56 vs 0.56 mm |
 
 ## Limitations
-Heterogeneity in implant systems and surgical protocols. Limited long-term (>5 yr) data.
+
+- Only four studies compare with healed sites; the survival confidence interval is wide
+- The authors' conclusion is limited to selected scenarios
 
 ## Related Papers
 - [[immediate-implant/molar-septum/smith-2013-classification-molar-extraction-immediate-implant]]

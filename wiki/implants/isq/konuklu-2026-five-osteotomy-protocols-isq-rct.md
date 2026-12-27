@@ -10,47 +10,49 @@ evidence_level: rct
 pdf_path: /Users/oracleneo/llm-wiki/papers/konuklu-2026-five-osteotomy-protocols-isq-rct.pdf
 pdf_filename: konuklu-2026-five-osteotomy-protocols-isq-rct.pdf
 source_collection: external
+full_text: false
 tags: [ISQ, osteotomy, osseodensification, bone-condensation, drilling-speed, primary-stability, RCT]
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-Five-group parallel RCT (n=100, 20/group) comparing high-speed (800 rpm), moderate-speed (300 rpm), ultra-low-speed (50 rpm), osseodensification, and bone condensation osteotomy protocols with ISQ measured at five time points over 3 months.
+Randomized controlled trial (100 healthy adults, one implant each, 20 per group) comparing five osteotomy techniques: 800, 300 and 50 rpm drilling, osseodensification and bone condensation, with ISQ followed for 3 months.
 
-Moderate-speed 300 rpm achieved the highest ISQ at T4 (Bonferroni p<0.05); 800 rpm gave the highest initial insertion torque in dense bone; osseodensification showed only transient mid-healing ISQ gains without sustained advantage; bone condensation produced progressive ISQ decline and was the least favorable protocol.
+300 rpm gave the most consistent ISQ rise and the highest ISQ at 3 months (adjusted p<0.05); 800 rpm gave the highest initial insertion torque, particularly in high-density bone; osseodensification gains were transient and bone condensation showed a progressive ISQ decline.
 
-Moderate-speed 300 rpm drilling is the optimal protocol for long-term implant stability; bone condensation should be used with caution due to its progressive stability decline over 3 months.
+The authors call 300 rpm the most balanced stability profile within 3 months and advise individualizing the technique; no data beyond 3 months are reported.
 
 ## 세줄요약
 
-5개 병렬군 무작위대조시험 (n=100, 군당 20명): 고속(800rpm), 중속(300rpm), 초저속(50rpm), 골밀도화(osseodensification, OD), 골농축(bone condensation) 오스테오토미 프로토콜을 3개월간 임플란트 안정성 지수(Implant Stability Quotient, ISQ)로 비교하였다.
+건강한 성인 100명(1인 1개, 군당 20명)에서 다섯 가지 골삭제 술식(800·300·50 rpm 드릴링, 골밀도화 (Osseodensification, OD), 골응축 (Bone Condensation))을 비교하고 임플란트 안정성 지수 (Implant Stability Quotient, ISQ)를 3개월 추적한 무작위 대조시험 (Randomized Controlled Trial, RCT).
 
-중속 300rpm이 T4에서 최고 ISQ(Bonferroni p<0.05); 고속 800rpm은 고밀도골에서 최고 삽입 토크(insertion torque, IT); 골밀도화(OD)는 치유 중반 일시적 ISQ 상승 후 유지 안됨; 골농축은 ISQ 점진적 하락으로 가장 불리한 프로필을 보였다.
+300 rpm이 가장 일관되게 상승해 3개월 ISQ가 가장 높았고(보정 p<0.05), 800 rpm은 초기 삽입토크 (Insertion Torque, IT)가 특히 고밀도골에서 가장 높았다. OD의 상승은 일시적이었고 골응축은 점진적으로 하락했다.
 
-장기 임플란트 안정성을 위해서는 중속 드릴링(300rpm)이 최적 프로토콜이며, 골농축 방식은 3개월 이내 안정성 저하 위험이 있어 신중히 사용해야 한다.
+저자들은 300 rpm을 '3개월 추적 내에서 가장 균형 잡힌' 술식으로 보고 골밀도와 환자 요인에 따라 개별화하라고 했다. 3개월 이후 자료는 없다.
 
 ## Summary
-Five-group parallel RCT (n=20/group, 100 total) comparing high-speed (800 rpm), moderate-speed (300 rpm), ultra-low-speed (50 rpm), osseodensification, and bone condensation osteotomy protocols on ISQ trajectory over 3 months. All patients received identical macrodesign implants. IT recorded at placement; ISQ measured at T0–T4 (placement through 3 months). Moderate-speed 300rpm demonstrated the highest ISQ at T4 (Bonferroni p<0.05). High-speed 800rpm yielded highest initial IT especially in dense bone, but not best long-term ISQ. Osseodensification showed transient mid-healing ISQ gains without sustained advantage. Bone condensation showed progressive ISQ decline. All groups: mean IT>30 Ncm, baseline ISQ>80. Postoperative anxiety (VAS): osseodensification = highest residual anxiety; bone condensation = greatest anxiety reduction.
 
-## Key Contributions
-- First RCT comparing all 5 major osteotomy protocols in a single trial with longitudinal ISQ trajectory
-- 300 rpm moderate-speed: optimal protocol for long-term stability
-- Osseodensification: initial/mid-healing benefit is transient — sustained advantage not confirmed at T4
-- Bone condensation: progressive ISQ decline is concerning — least favorable long-term profile
-- High-speed 800 rpm: good initial IT in dense bone but not superior at 3 months
-- Postoperative anxiety differs by protocol — novel secondary outcome
+Randomized controlled trial (100 healthy adults, one implant each, 20 per group) comparing five osteotomy techniques: 800, 300 and 50 rpm drilling, osseodensification and bone condensation, with ISQ followed for 3 months. 300 rpm gave the most consistent ISQ rise and the highest ISQ at 3 months (adjusted p<0.05); 800 rpm gave the highest initial insertion torque, particularly in high-density bone; osseodensification gains were transient and bone condensation showed a progressive ISQ decline.
 
 ## Methodology
-5-group parallel RCT. n=100, single implant per patient, identical macrodesign. Groups (n=20 each): 800rpm, 300rpm, 50rpm, osseodensification, bone condensation. IT at placement. ISQ at T0/T1(1wk)/T2(1mo)/T3(2mo)/T4(3mo). Exclusion: IT<25 Ncm at placement. Primary: ISQ change T0→T4. Bonferroni correction for pairwise comparisons.
+
+Random allocation to five protocols (n=20 each), identical macrodesign. IT at placement; ISQ at placement, 1 week, 1, 2 and 3 months; postoperative anxiety on a 10-cm VAS. Sites with IT <25 Ncm (4 additional implants) were excluded from the ISQ analysis. Primary endpoint: ISQ change from placement to 3 months, Bonferroni-adjusted.
 
 ## Results
-| Protocol | Initial IT | ISQ at T4 | Trend | VAS Anxiety |
-|---|---|---|---|---|
-| 800 rpm | Highest (dense bone) | Mid-range | Stable | Moderate |
-| 300 rpm | High | **Best** (p<0.05) | ↑ Progressive | Moderate |
-| 50 rpm | Moderate | Mid-range | Stable | Low |
-| Osseodensification | Moderate | Mid-range | Transient ↑ then plateau | Highest |
-| Bone condensation | Moderate | Lowest | Progressive ↓ | Lowest |
+
+- All groups: mean IT >30 Ncm, baseline ISQ >80
+- 300 rpm: most consistent ISQ increase, highest ISQ at 3 months (adjusted p<0.05)
+- 800 rpm: highest initial IT, particularly in high-density bone
+- Osseodensification: transient mid-healing ISQ gain; higher residual anxiety
+- Bone condensation: progressive ISQ decline; greatest anxiety reduction (adjusted p<0.05)
+- 50 rpm: no separate result in the abstract
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- The abstract gives no ISQ or IT values per group and ranks only the results listed above.
 
 ## Related Papers
 - [[implants/isq/althobaiti-2023-osseodensification-conventional-drilling-isq-sr]] — SR: OD shows higher ISQ vs conventional in most studies; RCT quality poor

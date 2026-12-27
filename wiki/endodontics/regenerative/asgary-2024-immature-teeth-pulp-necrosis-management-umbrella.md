@@ -65,7 +65,7 @@ The review's most sobering contribution is the AMSTAR-2 quality layer: despite t
 
 ## Related Papers
 
-- [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — one of the 31 pooled SR/MAs directly comparing RET vs apexification; this umbrella review cites its finding of comparable survival/success but RET-superior root length/dentin thickness.
+- [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — one of the 31 pooled SR/MAs directly comparing RET vs apexification; it found comparable survival/success, with a non-significant root-length difference and no pooled wall-thickness comparison.
 - [[endodontics/regenerative/torabinejad-2017-ret-mta-apical-plug-sr-ma]] — pooled SR/MA comparing RET vs MTA apical plug specifically; contributes the survival/success equivalence finding this umbrella review reinforces.
 - [[endodontics/regenerative/stefanidou-2024-revitalization-apexification-immature-sr-ma]] — pooled SR/MA whose root-length/dentinal-wall-thickness superiority finding for RET is echoed as a consistent pattern across the umbrella review's RET-vs-apexification table.
 - [[endodontics/regenerative/meschi-2023-revitalization-apical-periodontitis-sr-ma]] — pooled SR/MA on revitalization efficacy specifically in the presence of apical periodontitis; informs this umbrella review's discussion of RET applicability across disease presentations.

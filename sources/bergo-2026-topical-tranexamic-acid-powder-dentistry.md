@@ -19,7 +19,7 @@ text_filename: bergo-2026-topical-tranexamic-acid-powder-dentistry.txt
 
 ## Three-line Summary
 
-PRISMA-ScR scoping review (search October 2024, six databases, 1,127 records screened) of topical tranexamic acid (TXA) powder prepared from crushed tablets — not commercial mouthwash — applied at the surgical site during minor oral surgery.
+PRISMA-ScR scoping review (search October 2024, six databases, 1,127 records identified and 1,105 screened) of topical tranexamic acid (TXA) powder prepared from crushed tablets — not commercial mouthwash — applied at the surgical site during minor oral surgery.
 
 Ten studies were included (3 retrospective, 2 clinical trials, 2 prospective cohorts, 1 case-control, 1 case report, 1 letter to the editor); TXA doses ranged 250–500 mg per application (six studies used 250-mg tablets, three used 500-mg), most commonly crushed and mixed with saline into a paste used to soak a resorbable sponge placed in the alveolar socket, and all ten studies reported successful bleeding control in patients on anticoagulant/antiplatelet therapy or with hemophilia, Glanzmann thrombasthenia, or liver disease.
 
@@ -27,7 +27,7 @@ The clinically actionable protocol — a crushed 250-mg TXA tablet in saline soa
 
 ## 세줄요약
 
-PRISMA-ScR scoping review(2024년 10월 검색, 6개 데이터베이스, 1,127건 스크리닝) — 상용 양치액이 아닌 **정제를 분쇄한 트라넥삼산 (Tranexamic Acid, TXA) 분말**을 소수술 술부에 직접 적용한 근거를 처음으로 종합.
+PRISMA-ScR scoping review(2024년 10월 검색, 6개 데이터베이스, 1,127건 검색·1,105건 스크리닝) — 상용 양치액이 아닌 **정제를 분쇄한 트라넥삼산 (Tranexamic Acid, TXA) 분말**을 소수술 술부에 직접 적용한 근거를 처음으로 종합.
 
 10편 포함(후향 3, 임상시험 2, 전향 코호트 2, 환자-대조 1, 증례보고 1, 편집자 서한 1); 용량은 회당 250–500 mg(250 mg 정제 6편, 500 mg 정제 3편), 가장 흔한 술식은 **분쇄 정제 + 생리식염수 페이스트로 흡수성 스폰지를 적셔 발치와에 충전**하는 방법이며, 항응고·항혈소판 치료 중이거나 혈우병·글란츠만 혈소판무력증·간질환이 있는 고위험 환자 전 10편에서 지혈 성공을 보고.
 
@@ -91,7 +91,7 @@ PRISMA-ScR scoping review(2024년 10월 검색, 6개 데이터베이스, 1,127�
 
 **Procedures**: 8 of 10 studies exclusively dental extraction; 1 also periodontal therapy (tartar removal/curettage); 1 also oral biopsy.
 
-**Outcome**: **all ten studies reported successful bleeding control** with topical TXA combined with adjunctive local measures, and none required interruption of anticoagulant or antiplatelet therapy. Souza 2022 additionally reported reduced hospitalization and transfusion requirements in liver-disease patients. Blinder 1999 noted severe periodontitis as an independent bleeding-risk amplifier.
+**Outcome**: **all ten studies reported successful bleeding control** with topical TXA combined with adjunctive local measures; treatment without interrupting anticoagulant or antiplatelet therapy is described for Bernardoni-Socorro, Buhatem, Rocha and Lu, not for all ten. Souza 2022 additionally reported reduced hospitalization and transfusion requirements in liver-disease patients. Blinder 1999 noted severe periodontitis as an independent bleeding-risk amplifier.
 
 **Contextual figures cited in discussion** (not this review's own data): systemic TXA reduced transfusion likelihood by ~one third across 129 RCTs; a separate topical-TXA review pooled 28 trials across orthopedics, cardiology, otolaryngology, and dentistry; an SR of 430 anticoagulated patients found local TXA significantly reduced postoperative bleeding risk. Tablet-derived rinse solutions remain stable up to **31 days** at 23°C or 5°C.
 

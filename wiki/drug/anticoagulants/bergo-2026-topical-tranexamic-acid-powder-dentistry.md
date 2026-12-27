@@ -28,7 +28,7 @@ relations:
 
 ## Three-line Summary
 
-PRISMA-ScR scoping review (search October 2024, six databases, 1,127 records screened) of topical tranexamic acid (TXA) powder prepared from crushed tablets — not commercial mouthwash — applied at the surgical site during minor oral surgery.
+PRISMA-ScR scoping review (search October 2024, six databases, 1,127 records identified and 1,105 screened) of topical tranexamic acid (TXA) powder prepared from crushed tablets — not commercial mouthwash — applied at the surgical site during minor oral surgery.
 
 Ten studies were included (3 retrospective, 2 clinical trials, 2 prospective cohorts, 1 case-control, 1 case report, 1 letter to the editor); TXA doses ranged 250–500 mg per application (six studies used 250-mg tablets, three used 500-mg), most commonly crushed and mixed with saline into a paste used to soak a resorbable sponge placed in the alveolar socket, and all ten studies reported successful bleeding control in patients on anticoagulant/antiplatelet therapy or with hemophilia, Glanzmann thrombasthenia, or liver disease.
 
@@ -36,7 +36,7 @@ The clinically actionable protocol — a crushed 250-mg TXA tablet in saline soa
 
 ## 세줄요약
 
-PRISMA-ScR scoping review(2024년 10월 검색, 6개 데이터베이스, 1,127건 스크리닝) — 상용 양치액이 아닌 **정제를 분쇄한 트라넥삼산 (Tranexamic Acid, TXA) 분말**을 소수술 술부에 직접 적용한 근거를 처음으로 종합.
+PRISMA-ScR scoping review(2024년 10월 검색, 6개 데이터베이스, 1,127건 검색·1,105건 스크리닝) — 상용 양치액이 아닌 **정제를 분쇄한 트라넥삼산 (Tranexamic Acid, TXA) 분말**을 소수술 술부에 직접 적용한 근거를 처음으로 종합.
 
 10편 포함(후향 3, 임상시험 2, 전향 코호트 2, 환자-대조 1, 증례보고 1, 편집자 서한 1); 용량은 회당 250–500 mg(250 mg 정제 6편, 500 mg 정제 3편), 가장 흔한 술식은 **분쇄 정제 + 생리식염수 페이스트로 흡수성 스폰지를 적셔 발치와에 충전**하는 방법이며, 항응고·항혈소판 치료 중이거나 혈우병·글란츠만 혈소판무력증·간질환이 있는 고위험 환자 전 10편에서 지혈 성공을 보고.
 
@@ -46,11 +46,11 @@ PRISMA-ScR scoping review(2024년 10월 검색, 6개 데이터베이스, 1,127�
 
 Tranexamic acid (TXA) is well established in dentistry as a ready-to-use 5% mouthwash for postoperative bleeding control in anticoagulated patients. This scoping review from Universidade Federal de Minas Gerais deliberately steps below that formulation and asks a narrower question: what evidence exists for **TXA powder made by crushing oral tablets** and applying it directly at the surgical site? Ready-to-use mouthwash, injectable, and systemic TXA were all exclusion criteria, as were major (cardiovascular, orthopedic) surgeries.
 
-Searching six databases in October 2024 with no language, date, or geographic restriction, the authors screened 1,127 records and included 10 studies published 1998–2022. Every included population had a coagulation disorder: antiplatelet therapy, vitamin K antagonists (VKA), direct oral anticoagulants (DOACs), hemophilia, Glanzmann thrombasthenia, or liver disease. Eight studies concerned dental extraction exclusively; one added periodontal therapy and one added oral biopsy.
+Searching six databases in October 2024 with no language, date, or geographic restriction, the authors identified 1,127 records, screened 1,105 and included 10 studies published 1998–2022. Every included population had a coagulation disorder: antiplatelet therapy, vitamin K antagonists (VKA), direct oral anticoagulants (DOACs), hemophilia, Glanzmann thrombasthenia, or liver disease. Eight studies concerned dental extraction exclusively; one added periodontal therapy and one added oral biopsy.
 
 The dominant technique is a crushed 250-mg tablet mixed with saline into a paste used to soak a resorbable sponge that fills the alveolar socket, followed by a homemade rinse (one tablet in 100 mL cold saline, four times daily for seven days). Variants include Gelfoam impregnated with TXA powder, paste placed directly in the alveolus without a carrier, and — the simplest, developed for hemophilia in a resource-limited setting — crushed 500-mg tablets on wet cotton wool with 30 minutes of biting pressure.
 
-All ten studies reported successful bleeding control, and none required interruption of antithrombotic therapy. The review's own central caveat is that TXA was almost always bundled with sutures, sponges, and mechanical compression, so its independent contribution cannot be isolated. Being a scoping review, it maps protocols rather than pooling outcomes: there is no effect estimate, no comparative bleeding incidence, and no meta-analytic weight behind the "promising" verdict.
+All ten studies reported successful bleeding control. Treatment without interrupting antithrombotic therapy was described for the anticoagulant and antiplatelet studies (Bernardoni-Socorro, Buhatem, Rocha, Lu), not for all ten, since some enrolled hemophilia, Glanzmann thrombasthenia or liver-disease patients. The review's own central caveat is that TXA was almost always bundled with sutures, sponges, and mechanical compression, so its independent contribution cannot be isolated. Being a scoping review, it maps protocols rather than pooling outcomes: there is no effect estimate, no comparative bleeding incidence, and no meta-analytic weight behind the "promising" verdict.
 
 The practical value is access. Tablets are far cheaper than intravenous preparations and are stocked where a commercial 4.8–5% TXA mouthwash is not, and the pharmacokinetic argument supports the route — plasma TXA after topical application is less than one tenth of intravenous levels, and a 1-g oral dose leaves no detectable TXA in saliva while a 10 mL rinse of 5% solution inhibits salivary fibrinolysis for hours.
 
@@ -80,7 +80,7 @@ The practical value is access. Tablets are far cheaper than intravenous preparat
 - **Postoperative rinse regimens described**: one tablet in **100 mL cold saline, 4×/day × 7 days** (3 studies); 500 mg for 2 minutes, 4×/day × 4 days (Blinder 1999); 3 minutes every 6 hours × 7 days (Bernardoni-Socorro 1998); 500 mg in 10 mL water (5%), 6×/day × 2 days preoperatively (Bhavyaa 2021).
 - **Populations**: all had coagulopathy — antiplatelet, VKA, or DOAC therapy; plus hemophilia (n=30), Glanzmann thrombasthenia (n=1, age 7), liver disease (n=47).
 - **Procedures**: 8/10 extraction only; 1 also periodontal therapy (scaling/curettage); 1 also oral biopsy.
-- **Outcome**: **all 10 studies reported successful bleeding control**, with no interruption of anticoagulant or antiplatelet therapy required. Souza 2022 also reported fewer hospitalizations and transfusions in liver-disease patients. Blinder 1999 flagged severe periodontitis as an added bleeding risk.
+- **Outcome**: **all 10 studies reported successful bleeding control**; no interruption of antithrombotic therapy is described for the anticoagulant/antiplatelet studies (Bernardoni-Socorro, Buhatem, Rocha, Lu), not for all ten. Souza 2022 also reported fewer hospitalizations and transfusions in liver-disease patients. Blinder 1999 flagged severe periodontitis as an added bleeding risk.
 - **Limitations**: TXA was co-administered with sponges, sutures, and compression in nearly every study, so its isolated effect is unquantified; no pooled estimate or comparative bleeding incidence is reported; the evidence base includes a case report and a letter to the editor with only 2 clinical trials; one study omitted concentration and vehicle volumes vary (10 mL vs 100 mL, saline vs water). Authors call for studies of the isolated efficacy of powder TXA.
 
 ## Related Papers

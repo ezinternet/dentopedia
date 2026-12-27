@@ -60,7 +60,7 @@ The clinical question is not "is the robot more accurate?" but "*which* componen
 | Wei 2025 | RCT | 40 | AR vs DN, same tracker | 1.01° vs 1.78° (p<0.01) | coronal & apical NS |
 | Chen 2025 | retrospective | 57 | sa-RASS vs DNS | 3.07° vs 3.71° (NS) | platform 0.91 vs 1.26; apex 1.06 vs 1.51 mm (p<0.001) |
 | Wu 2024 | prospective single-arm | 86 | robot only | 2.56° (no comparator) | coronal 0.61; apical 0.79 mm |
-| Schiavon 2025 | SR+NMA | 338 | static/dynamic CAIS vs freehand | CAIS ≫ freehand | accuracy ranked, immediate placement |
+| Schiavon 2025 | SR+NMA | 338 | static/dynamic CAIS vs freehand | CAIS > freehand on angle; cervical: dynamic only | no significant difference between CAIS types, immediate placement |
 | **Nava 2026** | **SR+NMA (IIP-specific)** | **780 (IIP)** | **FH/HG/FG-sCAIS/dCAIS/rCAIS** | rCAIS −3.36°, dCAIS −2.66° vs FH | rCAIS −1.43mm apex; rCAIS vs dCAIS platform/apex NS; CINeMA LOW certainty |
 
 ## Clinical Decision Points
@@ -79,7 +79,7 @@ The clinical question is not "is the robot more accurate?" but "*which* componen
 - rCAIS vs dCAIS: 플랫폼·첨부 편차 통계적 유의차 없음 → robotic 우위는 IIP에서도 잠정적
 - RCT-only 민감도분석에서 guided 간 차이 불명확, rCAIS 제외 → CINeMA LOW certainty
 
-[미검증]: Healed-ridge NMA(Schiavon 2025)와 IIP NMA(Nava 2026)가 같은 결론 — "guided가 FH보다 낫다, robotic이 dynamic보다 낫다는 결론은 잠정적". IIP에서 freehand를 피해야 하는 추가 근거가 Nava 2026으로 생겼다.
+[미검증]: 둘 다 즉시식립 NMA인 Schiavon 2025와 Nava 2026은 guided가 FH보다 각도 편차가 작다는 데 일치한다. 로봇은 Nava 2026만 다루므로 robotic이 dynamic보다 낫다는 결론은 잠정적이다. IIP에서 freehand를 피해야 하는 추가 근거가 Nava 2026으로 생겼다.
 
 ## Added Evidence (2026-12-23)
 

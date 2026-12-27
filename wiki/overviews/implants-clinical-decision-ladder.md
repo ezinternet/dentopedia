@@ -23,7 +23,7 @@ source_wiki:
 > [!summary] 한국어 핵심요약
 > - 임플란트 일반 임상 의사결정을 6축 — 환자 위험인자 · 디자인 · 드릴 열손상 (drill thermal) · 연조직 · 임플란트주위염 (peri-implantitis) · 보철 형식 — ladder로 통합한 페이지로, ISQ·표면처리·골밀도화 (OD) 깊이는 별도 overview로 위임한다.
 > - 위험 stratification: 임플란트주위 점막염 43–46% / 임플란트주위염 21–22% 유병률, 치주염력과 흡연이 두 질환 모두의 강한 위험인자 (Galarraga-Vinueza 2025 SR-MA, n=13,030). [확인]
-> - 흡연은 조기 실패 교차비 (OR) 2.59로 용량 의존적이고, Type IV 골 (특히 상악 구치부) 은 실패율 1.5–1.9배 (Rosa 2024 SR-MA). [확인]
+> - 흡연은 조기 실패 교차비 (OR) 2.59(임플란트 단위; 환자 단위 코호트 2.00)이고, Type IV 골은 다른 골질보다 실패 위험 1.5–1.9배 (Rosa 2024 SR-MA). [확인]
 > - 위험 tier: Low (비흡연·당화혈색소 HbA1c<7·협측골두께 BBT≥1mm·Type I–III) = 표준, Moderate = 강화 유지치료 (SPT) + 적응 case 술전 amox 2g, High (흡연+치주염+불량 위생) = 연기 권고.
 > - 디자인 — 짧은 임플란트 (short, ≤6mm) 는 5–8년 장기 RCT (Sivolella 2025, Barausse 2024) 에서 골증대+긴 임플란트 대비 비열등~우세하며 합병증 68% 적음 → 골증대 회피 가능하면 우선. [확인]
 > - 플랫폼 스위칭 (platform switching) 은 변연골소실 (MBL) 을 0.255–0.49mm 유의하게 줄이고 5년 RCT에서도 유지 (Messias 2019). [확인]
@@ -56,7 +56,7 @@ Peri-implantitis management follows a stepwise ladder: mucositis (BoP+, no bone 
 
 핵심 명제 8개 (이전 6개 + 2개 갱신):
 1. **Peri-implant mucositis 43–46% / peri-implantitis 21–22% prevalence — 치주염력과 흡연이 두 질환 모두의 강한 위험인자** — Galarraga-Vinueza 2025 SR-MA (102편 n=13,030), Derks 2015 SR-MA, Carra 2023 EFP/AAP. [확인]
-2. **Type IV 골에서 실패율 1.5–1.9배. 상악 구치부 최고 위험** — Rosa 2024 SR-MA (49편, 29,905 implants). [확인]
+2. **Type IV 골에서 실패 위험 1.5–1.9배** — Rosa 2024 SR-MA (49편, 29,905 implants). [확인]
 3. **흡연은 임플란트 조기 실패 OR 2.59. dose-dependent** — Fan 2024 SR-MA (32편, 59,246 implants), Naseri 2020 SR-MA. [확인]
 4. **Short implants (≤6mm) — 5–8y 장기 RCT에서 augmentation+long과 비열등 또는 우세. 합병증 68% 적음.** — Yu 2021 SR-MA (21 RCT), Saenz-Ravello 2023 umbrella, **Sivolella 2025 5y RCT (n=비열등)**, **Barausse 2024 8y RCT**. [확인]
 5. **Platform switching이 변연골소실 0.255–0.49mm 유의하게 감소. 5y RCT에서도 유지.** — Strietzel 2015 SR-MA (22편), **Messias 2019 5y RCT**. [확인]
@@ -72,8 +72,8 @@ Peri-implantitis management follows a stepwise ladder: mucositis (BoP+, no bone 
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[implants/rosa-2024-do-dental-implants-bone-types]] | sr-ma (49편) | Type IV 실패 RR 1.5–1.9. 상악 구치부 최고 |
-| [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] | sr-ma (n=59,246) | 흡연 → 조기 실패 OR 2.59. Dose-dependent |
+| [[implants/rosa-2024-do-dental-implants-bone-types]] | sr-ma (49편) | Type IV 실패 RR 1.92(대 I)·1.89(대 II)·1.50(대 III) |
+| [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] | sr-ma (n=59,246) | 흡연 → 조기 실패 OR 2.59 (임플란트 단위); 환자 단위 코호트 OR 2.00 |
 | [[implants/survival/mustapha-2022-smoking-dental-implants-sr-ma]] | sr-ma | 흡연자 실패·MBL 유의 |
 | [[implants/survival/naseri-2020-smoking-levels-implant-failure-sr-ma]] | sr-ma (23편) | Cigarettes/day dose-dependent |
 | [[periodontics/apatzidou-2022-cigarette-smoking-periodontal-implant-review]] | narrative-review | 기전 — neutrophil·MMP·미생물군 |
@@ -94,7 +94,7 @@ DM 위험은 [[drug-systemic-disease-dental-management-overview]] 2절(Al-Ansari
 
 ### 1-C. 환자 부위·인구통계학 (Korea-specific)
 
-[확인] [[implants/park-2024-dental-implant-utilization-nhis-korea]] — 한국 NHIS 임플란트 활용 분석. 인구·세대별 분포·실패 양상 baseline 데이터. 한국 환자 컨설팅 시 reference.
+[확인] [[implants/park-2024-dental-implant-utilization-nhis-korea]] — 한국 NHIS 임플란트 활용 분석. 인구·세대별 이용 현황 데이터(실패 자료는 없음). 한국 환자 컨설팅 시 reference.
 
 [확인] [[implants/survival/shenoy-2025-dental-implant-failure-retrieval-techniques-scoping]] — 실패 임플란트 제거 기술 scoping review. 위험 stratification에서 실패 시 reversibility를 환자 설명에 포함.
 
@@ -209,7 +209,7 @@ Risk Tier 결정
 |---|---|---|
 | [[implants/osteotomy-thermal/bento-2023-steel-versus-zirconia-drills-heat]] | sr-ma (10편 in vitro) | 지르코니아 drill이 0.5 °C 낮음(4편 통합; 개별 연구 엇갈림) |
 | [[implants/osteotomy-thermal/sorgato-2025-drill-bit-wear-temperature]] | in vitro | Drill wear 누적이 temperature 상승 — 사용 횟수 제한 근거 |
-| [[implants/osteotomy-thermal/saxena-2024-guided-implant-drilling-bone-temperature]] | in vitro | Guided drilling 시 sleeve가 heat dispersion 방해 가능 |
+| [[implants/osteotomy-thermal/saxena-2024-guided-implant-drilling-bone-temperature]] | sr (시험관·동물뼈 11편) | 대부분 연구에서 가이드 드릴링 발열↑(일부 비유의); full-guided 금속 슬리브는 냉각 saline + 400–800 rpm 제안 |
 | [[implants/osteotomy-thermal/jain-2024-heat-generation-pain-piezosurgery-drilling]] | clinical | Piezo vs conventional 통증·heat 비교 |
 | [[implants/osteotomy-thermal/jung-2021-heat-development-medical-drilling-influencing]] | narrative | drilling heat 영향 변수 종합 |
 | [[implants/osteotomy-thermal/bernabeu-mira-2020-bone-heating-drilling-implant]] | review | bone heating 기전 |
@@ -251,7 +251,7 @@ Risk Tier 결정
 
 ```
 □ Drill 누적 사용횟수 추적 (Sorgato 2025) — 제조사 권고 회수 초과 시 교체
-□ Guided drilling 시 sleeve가 irrigation 방해 — 추가 external irrigation (Saxena 2024)
+□ Guided drilling 시 sleeve가 irrigation 방해 — 냉각 식염수 + 400–800 rpm (Saxena 2024 저자 제안)
 □ Hard cortical bone (Type I·II 전방 하악) — drill speed 800–1200 rpm + abundant irrigation
 □ Type IV bone (상악 후방) — OD or under-preparation으로 thermal stress 우회
 □ Sequential drill skip 금지 — 한 단계 건너 뛰면 thermal spike (Rugova 2024)
@@ -522,7 +522,7 @@ ISQ 기반 loading 결정은 [[overviews/isq-loading-threshold]] · [[overviews/
 
 **Q2.** 흡연자(15 갑년)이고 구강 위생이 불량한 환자에게 임플란트를 계획합니다. 이 오버뷰의 위험 계층화(risk stratification)에서 해당 환자의 티어와 프로토콜을 설명하세요. *(근거: 축 1 — 위험 티어 Low/Moderate/High)*
 
-> **모범답안**: **High risk tier** — 흡연(조기 실패 OR 2.59, dose-dependent; Fan 2024 SR+MA)+불량 위생 병합. 이 오버뷰는 High risk 환자에서 **수술 연기 권고**를 명시한다: 금연 지도(금연 후 실패율 부분 회복) + 구강 위생 개선 + 필요 시 치주 치료 선행. Moderate risk(흡연 단독 또는 치주염력 단독 등)는 강화 SPT + 적응 case 술전 amoxicillin 2g으로 진행. Low risk(비흡연·HbA1c<7·BBT≥1mm·Type I–III)는 표준 프로토콜.
+> **모범답안**: **High risk tier** — 흡연(조기 실패 OR 2.59; Fan 2024 SR+MA, 하루 흡연량이 많을수록 위험 증가; Naseri 2020)+불량 위생 병합. 이 오버뷰는 High risk 환자에서 **수술 연기 권고**를 명시한다: 금연 지도(금연 후 실패율 부분 회복) + 구강 위생 개선 + 필요 시 치주 치료 선행. Moderate risk(흡연 단독 또는 치주염력 단독 등)는 강화 SPT + 적응 case 술전 amoxicillin 2g으로 진행. Low risk(비흡연·HbA1c<7·BBT≥1mm·Type I–III)는 표준 프로토콜.
 
 **Q3.** 임플란트 식립 시 드릴 열손상(drill thermal injury)을 예방하는 임계값과 임상 조치를 이 오버뷰에 근거해 설명하세요. *(근거: 신규 축 7 — Sorgato 2025 · Saxena 2024)*
 

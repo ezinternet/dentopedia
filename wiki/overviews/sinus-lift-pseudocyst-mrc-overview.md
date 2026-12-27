@@ -171,7 +171,7 @@ AP/MRC는 임플란트 절대 금기가 아님(Anitua 2021 SR: 유의 위험 미
 - Transcrestal 접근의 드문 datapoint
 - Lateral 중심 결정 트리와 별도 분기
 
-[미검증] Transcrestal 접근은 RBH 충분 (>5mm) + 작은 AP에서 가능 — [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] (VSA threshold ≥5mm) 와 결합 결정.
+[미검증] Transcrestal 접근은 RBH 충분 (>5mm) + 작은 AP에서 가능 — [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] (최소침습 VSA 술식 리뷰; 5mm 기준을 검증하지 않음) 참고.
 
 ---
 

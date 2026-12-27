@@ -15,35 +15,36 @@ tags: [uv-photofunctionalization, hydrocarbon, soft-tissue, biofilm, VUV, osseoi
 
 ## Three-line Summary
 
-Comprehensive narrative review of UV photofunctionalization (UV-PF) of titanium implants synthesizing evidence across three biological interfaces: bone (osseointegration), soft tissue (epithelial sealing), and bacteria (biofilm inhibition).
+Narrative review (J Prosthodont Res 2025) of ultraviolet (UV) photofunctionalization of titanium covering bone, soft tissue and bacteria.
 
-UV-PF removes hydrocarbon pellicles from aged titanium to restore superhydrophilicity (contact angle ≈0°) and electropositivity, improving cell responses at all three interfaces; VUV (185+254 nm, 1 minute) introduced as a next-generation alternative to conventional 15-minute UV.
+UV removes hydrocarbon from aged titanium and restores hydrophilicity; earlier UV sources need 12 minutes to 48 hours, while 1 minute of 172 nm vacuum UV (VUV) removed more organic material (3-, 3- and 8-fold more methylene blue than the three comparators).
 
-The tri-interface framework positions UV-PF as applicable to both implant body and abutment/crown surfaces; as a narrative review the evidence hierarchy is lower than systematic reviews in this domain.
+The 98.2% versus below 53% bone-to-implant contact is from a 4-week rat study, bacterial data are not from clinical trials, soft-tissue data are cell and ex vivo, and the cited clinical success was 97.6% versus 96.3%.
 
 ## 세줄요약
 
-서술적 고찰 (J Prosthodont Res 2025) — UV 광기능화 (UV Photofunctionalization, UV-PF)를 골유착·연조직·세균 3개 생물학적 계면에 걸쳐 종합한 최초의 삼중계면 리뷰.
+서술적 고찰 (J Prosthodont Res 2025): 티타늄 자외선 광기능화 (UV Photofunctionalization)를 골·연조직·세균 측면에서 정리.
 
-UV-PF는 노화된 티타늄 표면의 탄화수소 오염막을 제거해 초친수성 (접촉각 ≈0°)과 전기양성 상태를 회복시켜 3개 계면 모두에서 세포 반응 개선; VUV(185+254 nm, 1분)를 기존 15분 UV의 차세대 대안으로 소개.
+자외선은 노화된 티타늄의 탄화수소를 제거해 친수성을 회복; 기존 광원은 12분–48시간이 필요하지만 172 nm 진공자외선 (Vacuum UV, VUV)은 1분에 유기물을 더 많이 분해 (메틸렌블루 기준 비교 광원의 3·3·8배).
 
-삼중계면 프레임워크는 UV-PF를 임플란트 본체·어버트먼트·크라운 모두에 적용 가능하게 위치시킴; 서술적 고찰로 같은 영역의 체계적 고찰보다 근거 수준이 낮음.
+골-임플란트 접촉률 (Bone-to-Implant Contact, BIC) 98.2% 대 53% 미만은 쥐 4주 결과이고, 세균 억제는 임상시험이 없으며 연조직은 세포·생체외 자료, 인용된 임상 성공률은 97.6% 대 96.3%.
 
 ## Summary
-Comprehensive narrative review of UV photofunctionalization (UV-PF) of titanium implants covering three biological interfaces: bone (osseointegration), soft tissue (epithelial sealing), and bacteria (biofilm inhibition). UV-PF removes hydrocarbon pellicles from aged titanium surfaces, restoring superhydrophilicity (contact angle ≈0°) and electropositivity. VUV (vacuum UV, 185+254 nm, 1 minute) introduced as clinical advancement over conventional 15-min UV. Reviews both implant body and abutment/crown applications.
 
-## Key Contributions
-- Tri-interface synthesis: osseointegration + soft tissue + anti-biofilm in one framework
-- VUV (1-min): achieves equivalent surface transformation vs 15-min UV — removes time barrier
-- Hydrocarbon pellicle as universal adversary across all three interfaces
-- No significant advance in commercial implant surface technology for 30 years — UV-PF as breakthrough
+Narrative synthesis of laboratory, animal and limited clinical data. The review argues that VUV shortens treatment to 1 minute and outperforms earlier sources in decomposing organic material.
 
 ## Results Summary
-| Interface | UV-PF effect |
-|-----------|-------------|
-| Bone (BIC) | Restores toward ~100%; removes C contamination |
-| Soft tissue | Enhances epithelial cell attachment on abutments |
-| Bacteria | Reduces attachment and biofilm formation |
+
+- Bone: 98.2% versus below 53% BIC in rats at 4 weeks
+- Clinical success cited: 97.6% photofunctionalized versus 96.3% untreated implants
+- Soft tissue: better attachment in cell and ex vivo experiments
+- Bacteria: reduced attachment in laboratory studies; no clinical trial
+- VUV: 172 nm, 1 minute; methylene blue decomposition 3-, 3- and 8-fold greater than HUVC, PUV and UVC
+
+## Limitations
+
+- Narrative review; no systematic search or pooling
+- Clinical evidence is limited, and none concerns bacterial inhibition
 
 ## Related Papers
 - [[implants/surface/ogawa-2025-3d-theory-osseointegration-material-topography]] — D3 aging theory framework

@@ -11,52 +11,47 @@ evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/naseri-2020-smoking-levels-implant-failure-sr-ma.pdf
 pdf_filename: naseri-2020-smoking-levels-implant-failure-sr-ma.pdf
 source_collection: external
+full_text: false
 tags: [smoking, implant-failure, dose-response, SR-MA, JCP, cigarettes-per-day, risk-factor]
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-SR+MA (J Clin Periodontol 2020, 23 studies with quantitative smoking data) specifically examining whether the amount of smoking — cigarettes per day — modulates dental implant failure risk.
+Systematic review and meta-analysis (J Clin Periodontol 2020; 23 articles, search to January 2019) on whether implant failure risk rises with the number of cigarettes smoked per day; studies that did not report quantity were excluded.
 
-Implant failure risk rose dose-dependently with cigarettes/day; heavy smokers had significantly higher failure risk than non-smokers; studies without quantitative smoking data were excluded, making this methodologically stricter than binary smoker/non-smoker reviews.
+Compared with non-smokers, people smoking more than 20 cigarettes a day had a higher relative risk of implant failure (implant-based RR 2.45, 95% CI 1.42–4.22; patient-based RR 4.0, 95% CI 2.72–5.89).
 
-Smoking amount is an independent dose-response risk modifier for implant failure — even partial smoking reduction may meaningfully lower risk, informing targeted cessation counseling.
+The authors conclude that failure risk rises with daily cigarette number; the abstract reports no data on cutting down or quitting.
 
 ## 세줄요약
 
-SR+MA (J Clin Periodontol 2020, 흡연량 정량 데이터 보유 23편) — 흡연량(cigarettes/day)이 임플란트 실패 위험에 미치는 용량-반응 (Dose-Response) 관계 특이적 분석.
+하루 흡연 개비 수가 늘수록 임플란트 실패 위험이 커지는지 본 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA) (2020, 23편, 2019년 1월까지 검색). 흡연량을 보고하지 않은 연구는 제외했다.
 
-하루 흡연량 증가 → 임플란트 실패 위험 용량 의존적 증가; 다량 흡연자가 비흡연자 대비 유의하게 높은 위험; 흡연량 미보고 연구 제외 — 기존 이분법적 흡연/비흡연 비교보다 방법론적으로 엄격.
+하루 20개비 초과 흡연자는 비흡연자보다 실패 상대위험 (Relative Risk, RR)이 높았다(임플란트 기준 2.45, 95% CI 1.42–4.22; 환자 기준 4.0, 95% CI 2.72–5.89).
 
-흡연량 자체가 임플란트 실패의 독립적 용량-반응 위험 조절인자 — 부분적 금연도 실패 위험을 의미 있게 낮출 수 있어 단계적 금연 상담의 근거 제공.
+저자들은 흡연량이 늘수록 실패 위험이 커진다고 결론지었다. 감연이나 금연의 효과는 초록에 자료가 없다.
 
 ## Summary
-Systematic review and meta-analysis specifically addressing whether the *amount* of smoking (cigarettes per day) affects implant failure risk. Studies that did not report smoking quantity were excluded, leaving 23 articles for analysis. Pooled RR shows a dose-dependent relationship — more cigarettes per day = higher implant failure risk.
 
-This builds beyond binary smoker/non-smoker analyses (which obscure dose-response) and informs patient counseling: even partial smoking reduction may meaningfully lower implant failure risk.
-
-## Key Contributions
-- Quantifies the smoking dose-implant failure dose-response curve.
-- Excludes studies without quantitative smoking data (methodologically stricter than prior reviews).
+Systematic review and meta-analysis (J Clin Periodontol 2020; 23 articles, search to January 2019) on whether implant failure risk rises with the number of cigarettes smoked per day; studies that did not report quantity were excluded. Compared with non-smokers, people smoking more than 20 cigarettes a day had a higher relative risk of implant failure (implant-based RR 2.45, 95% CI 1.42–4.22; patient-based RR 4.0, 95% CI 2.72–5.89).
 
 ## Methodology
 4 databases (PubMed, Embase, WoS, Scopus) through Jan 2019; required cigarettes/day reporting; fixed/random effects MA.
 
 ## Results
-Implant failure RR rises with cigarettes/day.
 
 | >20 cigarettes/day vs non-smokers | RR (95% CI) | p |
 |---|---|---|
 | Implant-based | 2.45 (1.42–4.22) | .001 |
 | Patient-based | 4.0 (2.72–5.89) | <.001 |
 
-The held file is the publisher's abstract page; estimates for lower consumption bands are not in it.
+Conclusion: failure risk was elevated with an increase in the number of cigarettes per day. Estimates for lower consumption bands are not in the abstract.
 
 ## Limitations
-- Held text is abstract-level; band-by-band estimates not retrieved
-- Observational base
-- Smoking quantification heterogeneity
-- Cannot distinguish current vs lifetime cumulative exposure
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
 
 ## Related Papers
 - [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] — early failure OR 2.59 (32 studies).

@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review and meta-analysis of 49 studies (29,905 implants) confirms that implants in
+Systematic review and meta-analysis (49 studies, 12,056 patients, 29,905 implants) of implant failure by Lekholm–Zarb bone type.
 
-bone type IV fail significantly more than in types I, II, and III,
+Type IV bone had more failures than type I (RR 1.92, 95% CI 1.52–2.43), type II (RR 1.89, 1.59–2.24) and type III (RR 1.50, 1.27–1.76); the RR is the failure risk in type IV relative to the other type.
 
-with type I and II showing equivalent survival rates and both superior to type III.
+The authors recommend adapting the drilling protocol to bone density and strongly discourage thread and cortical drills in type IV bone; the paper gives no ISQ threshold for delaying loading.
 
 ## 세줄요약
 
-체계적 고찰 (SR) and 메타분석 (MA) of 49 studies (29,905 임플란트) confirms that 임플란트 in
+체계적 고찰·메타분석 (49편, 12,056명, 임플란트 29,905개): Lekholm–Zarb 골질별 임플란트 실패.
 
-bone type IV fail 유의미한ly more than in types I, II, and III,
+IV형 골은 I형 (RR 1.92, 95% CI 1.52–2.43), II형 (RR 1.89, 1.59–2.24), III형 (RR 1.50, 1.27–1.76)보다 실패가 많음; RR은 상대 골질 대비 IV형의 실패 위험이다.
 
-with type I and II showing equivalent 생존율s and both superior to type III.
+저자들은 골밀도에 맞춘 드릴링을 권하고 IV형에서 thread drill과 cortical drill 사용을 강하게 만류; 부하를 늦추는 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 기준은 원문에 없음.
 
 ## 1. Document Information
 - **Type**: Systematic review and meta-analysis (PRISMA / PROSPERO CRD42021229775)
@@ -35,12 +35,6 @@ with type I and II showing equivalent 생존율s and both superior to type III.
 - **Studies included**: 49 (from 9,429 screened)
 - **Patients**: 12,056 (mean age 41.56 years)
 - **Implants**: 29,905 total
-
-## 2. Key Contributions
-- Confirms bone type IV significantly lowers implant survival vs. types I, II, and III using meta-analysis (not just narrative review)
-- Establishes statistical equivalence of type I and type II bone for implant outcomes
-- Adds ISQ (primary stability) data by bone type, linking bone quality to measurable stability values
-- Highlights role of surface treatment in partially compensating for poor bone quality
 
 ## 3. Methodology and Architecture
 - **Classification used**: Lekholm-Zarb (1985/1995)
@@ -56,40 +50,22 @@ with type I and II showing equivalent 생존율s and both superior to type III.
 
 ## 4. Key Results and Benchmarks
 
-### Meta-analysis — Implant Failure Rate (RR vs. Type IV)
-| Comparison | RR | 95% CI | p-value |
+| Comparison (type IV vs) | RR of failure | 95% CI | p |
 |---|---|---|---|
-| Type I vs. Type IV | 1.92 | 1.52–2.43 | <0.00001 |
-| Type II vs. Type IV | 1.89 | 1.59–2.24 | <0.00001 |
-| Type III vs. Type IV | 1.50 | 1.27–1.76 | <0.00001 |
-| Type I vs. Type II | Not significant | — | NS |
+| Type I | 1.92 | 1.52–2.43 | <0.00001 |
+| Type II | 1.89 | 1.59–2.24 | <0.00001 |
+| Type III | 1.50 | 1.27–1.76 | <0.00001 |
 
-### Implant counts by bone type
-| Bone type | Implants placed |
-|---|---|
-| Type I | 2,570 |
-| Type II | 12,434 |
-| Type III | 12,240 |
-| Type IV | 2,661 |
-
-### ISQ (primary stability) values by bone type (from included studies)
-| Bone type | ISQ range |
-|---|---|
-| Type I | 72–80 |
-| Type II | 72–75 |
-| Type III | 70–75 |
-| Type IV | 58–65 |
-
-- Follow-up range across studies: 1–19 years
-- Surface-treated implants (SLA, oxidized) outperform machined implants especially in type IV bone
-- Type IV bone predominantly found in posterior maxilla (sinus pneumatization + resorption)
+Implants placed: type I 2,570; type II 12,434; type III 12,240; type IV 2,661.
 
 ## 5. Limitations and Future Work
-- Search limited to July 2021; newer technologies (e.g., short implants, bone condensation) not fully captured
-- Heterogeneity in implant systems, surface treatments, and follow-up duration across 49 studies
-- Bone type was often clinically assessed (tactile/visual), not always CT-based — measurement variability
-- Only one RCT included; most evidence from prospective/retrospective studies
-- Future: standardized CT-based bone classification and larger RCTs in type IV bone
+
+- Implant length, diameter and connection were not reported consistently and could not be analyzed
+- Comparisons among types I, II and III are stated in the abstract only
+
+## Clinical Relevance
+
+Adapt drilling to bone density. In type IV bone the authors advise against additional thread or cortical drills because they may compromise the treatment.
 
 ## 6. Related Work
 - Goiato et al. (2014) — earlier systematic review on bone type IV, lower survival (no meta-analysis); current paper extends this

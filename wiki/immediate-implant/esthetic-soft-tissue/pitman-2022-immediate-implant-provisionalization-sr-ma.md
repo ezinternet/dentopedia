@@ -10,11 +10,14 @@ evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/pitman-2022-immediate-implant-provisionalization-sr-ma.pdf
 pdf_filename: pitman-2022-immediate-implant-provisionalization-sr-ma.pdf
 source_collection: external
+full_text: false
 tags: []
 ---
 
 > [!warning] Correction (2026-12-22)
 > Re-read against the published abstract (the held PDF contains only the abstract and references). Earlier versions claimed better papilla preservation, ~97% 5-year survival in both groups, and that jumping-gap grafting predicts hard-tissue outcome better than IP. The abstract says papillae were not affected and reports neither of the other two claims.
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
@@ -33,11 +36,11 @@ IP may contribute to midfacial soft-tissue stability, but certainty is low by GR
 순측 중앙 연조직 안정에 도움이 될 수 있으나 GRADE 확실성은 낮고, 수평적 연조직 변화와 핑크 심미 점수 (Pink Esthetic Score, PES)는 자료가 부족해 통합하지 못했다.
 
 ## Summary
-Pitman et al. (Cosyn group, J Clin Periodontol 2022;49:1012–1023) isolated the effect of an immediate provisional on single immediate implants. The only significant benefit is vertical and midfacial. Papilla height, bone level and survival did not change. The authors rate the strength of the conclusion as low and ask for high-quality RCTs.
+Pitman et al. (Cosyn group, J Clin Periodontol 2022;49:1012–1023) isolated the effect of an immediate provisional on single immediate implants. The only significant benefit is vertical and midfacial. Papillary changes, bone level and survival were not significantly affected. The authors rate the strength of the conclusion as low and ask for high-quality RCTs.
 
 ## Key Contributions
 - RCT-only quantification of the midfacial benefit of IP: 0.87 mm less recession
-- Shows that the benefit does not extend to the papillae, bone level or survival
+- No significant effect was found on the papillae, bone level or survival
 - Flags missing data for horizontal soft-tissue change and PES
 
 ## Methodology
