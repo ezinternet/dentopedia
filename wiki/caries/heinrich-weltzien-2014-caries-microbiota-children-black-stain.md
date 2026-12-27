@@ -23,19 +23,19 @@ relations:
 
 ## Three-line Summary
 
-Cross-sectional real-time PCR comparison of 46 children with black stain (BS) and 47 with non-discoloured plaque, aged 7.9 ± 1.3 years (abstract only).
+Real-time PCR comparison of 46 children with black stain (BS) and 47 with non-discoloured plaque, aged 7.9 ± 1.3 years (abstract only).
 
 BS plaque held more *Actinomyces naeslundii* (p = 0.005) and fewer *Fusobacterium nucleatum* (p = 0.001) and *Lactobacillus* sp. (p = 0.001); DMFT was lower with BS (p = 0.013), while lower caries prevalence was only a tendency (p = 0.061).
 
-The abstract gives no bacterial counts or effect sizes, and the design cannot tell whether *A. naeslundii* causes the stain or the lower caries experience.
+The authors suggest that the different microbial composition might be associated with the lower caries experience; the abstract gives no bacterial counts.
 
 ## 세줄요약
 
-흑색착색 (Black Stain, BS) 아동 46명과 비착색 치태 아동 47명(7.9 ± 1.3세)을 실시간 PCR로 비교한 단면연구 (초록만 확보).
+흑색착색 (Black Stain, BS) 아동 46명과 비착색 치태 아동 47명(7.9 ± 1.3세)을 실시간 PCR로 비교한 연구 (초록만 확보).
 
 BS 치태에서 방선균 (*Actinomyces naeslundii*) 증가(p = 0.005), *Fusobacterium nucleatum*(p = 0.001)·*Lactobacillus* sp.(p = 0.001) 감소; DMFT는 BS군이 낮았으나(p = 0.013) 우식 유병률 차이는 경향에 그침(p = 0.061).
 
-초록에 균 수·효과크기가 없고, *A. naeslundii*가 착색이나 낮은 우식의 원인인지는 이 설계로 알 수 없음.
+저자는 다른 세균 구성이 낮은 우식경험과 관련될 수 있다고 제안; 초록에 균 수 없음.
 
 ## Summary
 
@@ -48,10 +48,6 @@ Real-time PCR for total bacteria and eight named taxa in children with and witho
 - *F. nucleatum* lower in BS plaque: p = 0.001; lower in caries-affected BS children: p = 0.007
 - *Lactobacillus* sp. lower in BS plaque: p = 0.001
 - *S. mutans*, *S. sobrinus*, *A. actinomycetemcomitans*, *P. gingivalis* and *P. intermedia* were also assayed; no result for them is reported in the abstract
-
-## Wiki Inference
-
-This is the clearest species-level support for *A. naeslundii* in this wiki, but [[caries/zhang-2022-epidemiology-microbiome-black-tooth-stain-preschool]] found the same species enriched in stain-free controls, so the species-level link is contested. [inference]
 
 ## Related Papers
 

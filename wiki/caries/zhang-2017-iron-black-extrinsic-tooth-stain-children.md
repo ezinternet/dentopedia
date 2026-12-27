@@ -27,7 +27,7 @@ Laboratory comparison of 10 black stain and 10 plaque samples from children, col
 
 Iron was present in both, from 76.12 to 1116.88 μg/g, and was significantly higher in black stain; 56 of 253 predicted bacterial pathways differed between groups.
 
-It shows iron enrichment in 10 samples per group, not that an iron compound is the pigment, and the pathway data are predictions from 16S sequences.
+The authors state that iron in black stain was confirmed and call the findings clues to its aetiology; they describe the ferric-pigment proposal as controversial.
 
 ## 세줄요약
 
@@ -35,7 +35,7 @@ It shows iron enrichment in 10 samples per group, not that an iron compound is t
 
 철은 양쪽 모두에 있었고(76.12~1116.88 μg/g) 착색에서 유의하게 높음; 예측 세균 경로 253개 중 56개가 군간 차이.
 
-군당 10개 시료에서 철이 더 많다는 것이지 철 화합물이 색소임을 증명한 것은 아니며, 경로 자료는 16S로부터의 예측치.
+저자는 착색에 철이 있음을 확인했고 원인 연구의 단서라고 서술; 철 화합물 색소설은 논란 중이라고 적음.
 
 ## Summary
 
@@ -46,10 +46,6 @@ The authors asked whether iron exists in black stain at all. Iron was measured b
 - Iron range over all samples: 76.12 to 1116.88 μg/g
 - Iron higher in stain than in plaque (group means not in the abstract)
 - 56 of 253 KEGG pathways differed in abundance
-
-## Wiki Inference
-
-Titanium instruments remove the main objection raised by Parnas 2013 ([[caries/parnas-2013-metallic-traces-black-extrinsic-dental-stain]]). Iron in ordinary plaque as well means that iron alone does not explain the colour. [inference]
 
 ## Related Papers
 

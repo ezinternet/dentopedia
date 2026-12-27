@@ -14,7 +14,7 @@ text_filename: asokan-2020-black-stains-early-childhood-caries-sr.txt
 
 ## Why Ingested
 
-User-approved black stain surveillance. It is the dissenting review: same question, narrower age group, undecided answer. → [[caries/mousa-2022-black-stain-caries-children-sr-ma]]
+User-approved black stain surveillance. It reviews black stain and early childhood caries. → [[caries/mousa-2022-black-stain-caries-children-sr-ma]]
 
 > abstract-only — full text not retrieved
 
@@ -50,7 +50,6 @@ The authors call the evidence ambiguous and ask for longitudinal studies; no poo
 
 - Included: 5 cross-sectional studies, all rated low risk of bias
 - Significant negative association: 2 studies; significant positive association: 1 study
-- Remaining 2 studies: no significant association implied [calc]
 
 ## 5. Limitations and Future Work
 

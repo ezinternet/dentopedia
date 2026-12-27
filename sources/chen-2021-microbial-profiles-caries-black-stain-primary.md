@@ -24,7 +24,7 @@ User-requested surveillance on Actinomyces and black stain. It places black stai
 
 *Pseudopropionibacterium*, Actinomyces, *Rothia* and *Cardiobacterium* fell in the order black stain, caries-free, severe caries, while *Porphyromonas* rose in that order.
 
-The gradient is an association in small groups; the abstract gives no abundances or p-values, and no group had both stain and caries.
+The authors hold that these bacterial changes alter symbiotic function and affect the balance of the oral microflora; the abstract gives no abundances or p-values.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ The gradient is an association in small groups; the abstract gives no abundances
 
 *Pseudopropionibacterium*·방선균 (Actinomyces)·*Rothia*·*Cardiobacterium*은 BS → 무우식 → S-ECC 순으로 감소, *Porphyromonas*는 같은 순서로 증가.
 
-소규모 군의 연관일 뿐이며, 초록에 풍부도·p값이 없고 착색과 우식을 함께 가진 군이 없음.
+저자는 이러한 세균 변화가 공생 기능을 바꾸어 구강 세균총의 균형에 영향을 준다고 봄; 초록에 풍부도·p값 없음.
 
 ## Key Quotes
 
@@ -56,5 +56,4 @@ The gradient is an association in small groups; the abstract gives no abundances
 ## 5. Limitations and Future Work
 
 - Abstract only: abundances and test values missing
-- Small groups; no stained group with caries
 - PICRUSt functions are predictions from 16S data

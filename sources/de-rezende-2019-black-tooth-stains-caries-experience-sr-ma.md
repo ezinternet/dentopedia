@@ -24,7 +24,7 @@ PRISMA systematic review with meta-analysis, searched to September 2018; 18 arti
 
 Black stain went with less caries experience in primary teeth (MD −0.78, 95% interval −1.09 to −0.48, I² 44%) and in permanent teeth (MD −0.50, −0.93 to −0.08, I² 86%).
 
-The difference is under one tooth, comes from cross-sectional studies, and is very heterogeneous in permanent teeth.
+The authors conclude that patients with black stains have a lower caries experience in cross-sectional studies.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ The difference is under one tooth, comes from cross-sectional studies, and is ve
 
 흑색착색 (Black Stain, BS)이 있으면 우식경험이 적음: 유치 평균차 (Mean Difference, MD) −0.78(−1.09~−0.48, I² 44%), 영구치 −0.50(−0.93~−0.08, I² 86%).
 
-차이는 치아 1개 미만이고 단면연구에서 나왔으며, 영구치는 이질성이 매우 큼.
+저자 결론은 단면연구에서 흑색착색 환자의 우식경험이 더 적다는 것.
 
 ## Key Quotes
 
@@ -55,4 +55,3 @@ The difference is under one tooth, comes from cross-sectional studies, and is ve
 ## 5. Limitations and Future Work
 
 - Abstract only: study-level data and quality ratings are not available
-- The abstract labels the measure 'median, MD', which leaves the unit slightly unclear

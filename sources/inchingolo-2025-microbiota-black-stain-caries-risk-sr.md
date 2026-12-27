@@ -24,7 +24,7 @@ Systematic review (PRISMA; PubMed, Scopus, Web of Science; to January 2024) of t
 
 The review selected 14 publications; the abstract names no taxa, reports no pooled estimate and gives no risk-of-bias result.
 
-The abstract therefore cannot say whether Actinomyces was a consistent finding across the included studies.
+The authors call for further research on the relationship between black stain, oral microbiota and caries.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ The abstract therefore cannot say whether Actinomyces was a consistent finding a
 
 14편을 선정했으나 초록에는 균 이름·통합 추정치·비뚤림 위험 결과가 모두 없음.
 
-따라서 방선균 (Actinomyces)이 포함 연구 전반에서 일관된 소견인지는 초록으로 알 수 없음.
+저자는 흑색착색·구강 미생물총·우식의 관계에 대한 추가 연구가 필요하다고 봄.
 
 ## Key Quotes
 

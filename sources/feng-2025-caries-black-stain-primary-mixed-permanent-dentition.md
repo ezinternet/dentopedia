@@ -24,7 +24,7 @@ Cross-sectional survey of children aged 5, 9 and 12 with random sampling and thr
 
 Caries affected 83.7% and black stain 4.7%; stain was more likely in caries-free children (OR 4.42, 95% CI 2.97 to 6.58) and in children without vitamin intake (OR 1.59, 95% CI 1.07 to 2.36).
 
-Black stain became more common and caries less common across the three stages, so age may confound the link [inference]; the abstract does not give the sample size.
+Black stain became more common and caries less common across the three dentitions, and the authors conclude that the risk and protective factors were not significantly aligned; the abstract does not give the sample size.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ Black stain became more common and caries less common across the three stages, s
 
 우식 83.7%, 흑색착색 (Black Stain, BS) 4.7%; BS는 무우식 아동(OR 4.42, 95% CI 2.97~6.58)과 비타민 비섭취 아동(OR 1.59, 95% CI 1.07~2.36)에서 더 많음.
 
-세 치열기에 걸쳐 BS는 늘고 우식은 줄어 연령이 교란할 수 있음 [추론]; 표본 수는 초록에 없음.
+세 치열기에 걸쳐 BS는 늘고 우식은 줄었으며, 저자 결론은 두 질환의 위험·보호 요인이 유의하게 일치하지 않는다는 것; 표본 수는 초록에 없음.
 
 ## Key Quotes
 
@@ -55,4 +55,3 @@ Black stain became more common and caries less common across the three stages, s
 ## 5. Limitations and Future Work
 
 - Abstract only: sample size, setting and adjustment set are not stated
-- Cross-sectional, so the direction of the link is unknown

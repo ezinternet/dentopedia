@@ -45,11 +45,6 @@ Seven databases were searched for English articles from 1947 to January 2020. On
 
 - Included: 5 cross-sectional studies, all rated low risk of bias
 - Significant negative association: 2 studies; significant positive association: 1 study
-- Remaining 2 studies: no significant association implied [calc]
-
-## Wiki Inference
-
-With so few studies, vote counting hides effect size; the pooled reviews remain the better estimate, but this one shows that the direction is not uniform in preschool children. [inference]
 
 ## Related Papers
 

@@ -27,7 +27,7 @@ In vitro planktonic growth-inhibition test of cell-free broth from *Streptococcu
 
 Both probiotics reduced growth in a dose-dependent way, M18 more strongly; *A. naeslundii* was less susceptible than *A. actinomycetemcomitans* to both.
 
-The abstract gives no inhibition values, and planktonic culture does not show an effect on stain biofilm or on patients.
+The authors conclude that these strains could be evaluated for therapeutic use against dental pigmentations; the abstract gives no inhibition values.
 
 ## 세줄요약
 
@@ -35,7 +35,7 @@ The abstract gives no inhibition values, and planktonic culture does not show an
 
 두 프로바이오틱스 모두 용량의존적으로 성장을 억제했고 M18이 더 강했으며, *A. naeslundii*는 *A. actinomycetemcomitans*보다 덜 감수성.
 
-초록에 억제 수치가 없고, 부유균 실험이라 착색 생물막이나 환자에서의 효과는 알 수 없음.
+저자 결론은 이 균주들을 치아 착색 치료용으로 평가해 볼 수 있다는 것; 초록에 억제 수치 없음.
 
 ## Summary
 
@@ -47,10 +47,6 @@ Cell-free fermentative broths of two commercial probiotics were tested against t
 - Stronger agent: *S. salivarius* M18
 - Less susceptible target: *A. naeslundii*
 - Inhibition percentages and p-values: not reported in the abstract
-
-## Wiki Inference
-
-[[caries/wahba-2025-probiotics-black-stain-bacteria-in-vitro-in-vivo]] later saw the same order of susceptibility, so the Actinomyces side looks like the harder target for probiotics. [inference]
 
 ## Related Papers
 

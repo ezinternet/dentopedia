@@ -27,7 +27,7 @@ PCR and agarose-gel comparison of 100 subjects with black stain and 100 stain-fr
 
 *Porphyromonas gingivalis* and *Prevotella melaninogenica* were not involved in either group, whereas Actinomyces "could be involved in the pigmentation process".
 
-The abstract reports no detection rates, odds ratios or p-values, so the strength of the Actinomyces link cannot be judged from it.
+The abstract reports no detection rates, odds ratios or p-values.
 
 ## 세줄요약
 
@@ -35,7 +35,7 @@ The abstract reports no detection rates, odds ratios or p-values, so the strengt
 
 *Porphyromonas gingivalis*와 *Prevotella melaninogenica*는 두 군 모두에서 관여하지 않았고, 방선균 (Actinomyces)은 "착색 과정에 관여할 수 있다"고 보고.
 
-초록에 검출률·교차비·p값이 없어 방선균 연관의 강도는 초록만으로 판단할 수 없음.
+초록에 검출률·교차비·p값 없음.
 
 ## Summary
 
@@ -47,12 +47,8 @@ A PCR study of the bacteria in black stains on the cervical third of teeth in th
 - *P. gingivalis*, *P. melaninogenica*: not involved in either group
 - Actinomyces: possible involvement in pigmentation; frequency and p-value not reported in the abstract
 
-## Wiki Inference
-
-The four-fold higher probability often credited to this study appears in the introduction of [[caries/chen-2019-plaque-microbiome-extrinsic-black-stain-miseq]], not in this abstract; it is unverified here. [inference]
-
 ## Related Papers
 
-- [[caries/costa-2012-biofilms-black-tooth-stains-pcr]] — PCR study that did not reproduce the Actinomyces signal
+- [[caries/costa-2012-biofilms-black-tooth-stains-pcr]] — PCR study with Actinomyces among the least detected taxa
 - [[caries/zyla-2015-black-stain-dental-caries-review]] — review of the classic Actinomyces account
 - [[caries/li-2015-microbiota-black-stain-primary-dentition]] — later 16S support for Actinomyces

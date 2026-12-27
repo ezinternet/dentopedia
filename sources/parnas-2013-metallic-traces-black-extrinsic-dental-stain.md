@@ -24,7 +24,7 @@ Chemical analysis of plaque from 17 children with black stain and 15 without, ta
 
 Metallic ions were absent in the graphite samples and present in the metal-curette samples; only calcium and phosphorus differed between stain and plaque.
 
-The authors blame instrument contamination for earlier iron findings, but the abstract gives no detection limit, so a low iron content cannot be excluded.
+The authors conclude that metallic ions do not seem to be the origin of the stain and that earlier reports were probably due to contamination by the collection method.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ The authors blame instrument contamination for earlier iron findings, but the ab
 
 흑연 큐렛 시료에서는 금속 이온이 없고 금속 큐렛 시료에서만 검출; 착색과 치태의 차이는 칼슘·인뿐.
 
-저자는 과거의 철 검출을 기구 오염으로 해석하지만, 초록에 검출한계가 없어 낮은 농도의 철까지 배제하지는 못함.
+저자 결론은 금속 이온이 착색의 원인이 아닌 것으로 보이며, 과거의 검출 보고는 채취 방법에 의한 오염 때문일 가능성이 높다는 것.
 
 ## Key Quotes
 
@@ -55,5 +55,4 @@ The authors blame instrument contamination for earlier iron findings, but the ab
 ## 5. Limitations and Future Work
 
 - Abstract only
-- Only four children in the metal-curette group
 - Detection limit of the method is not reported in the abstract

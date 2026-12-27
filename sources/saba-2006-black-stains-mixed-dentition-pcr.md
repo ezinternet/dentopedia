@@ -14,7 +14,7 @@ text_filename: saba-2006-black-stains-mixed-dentition-pcr.txt
 
 ## Why Ingested
 
-User-requested surveillance on Actinomyces and black stain. This is the PCR study most later papers cite for shifting suspicion from black-pigmented anaerobes to Actinomyces. → [[caries/zyla-2015-black-stain-dental-caries-review]]
+User-requested surveillance on Actinomyces and black stain. This PCR study points to Actinomyces. → [[caries/zyla-2015-black-stain-dental-caries-review]]
 
 > abstract-only — full text not retrieved
 
@@ -24,7 +24,7 @@ PCR and agarose-gel comparison of 100 subjects with black stain and 100 stain-fr
 
 *Porphyromonas gingivalis* and *Prevotella melaninogenica* were not involved in either group, whereas Actinomyces "could be involved in the pigmentation process".
 
-The abstract reports no detection rates, odds ratios or p-values, so the strength of the Actinomyces link cannot be judged from it.
+The abstract reports no detection rates, odds ratios or p-values.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ The abstract reports no detection rates, odds ratios or p-values, so the strengt
 
 *Porphyromonas gingivalis*와 *Prevotella melaninogenica*는 두 군 모두에서 관여하지 않았고, 방선균 (Actinomyces)은 "착색 과정에 관여할 수 있다"고 보고.
 
-초록에 검출률·교차비·p값이 없어 방선균 연관의 강도는 초록만으로 판단할 수 없음.
+초록에 검출률·교차비·p값 없음.
 
 ## Key Quotes
 
@@ -54,5 +54,4 @@ The abstract reports no detection rates, odds ratios or p-values, so the strengt
 ## 5. Limitations and Future Work
 
 - Abstract only: no detection rates or effect sizes
-- PCR presence/absence for a few chosen taxa
 - Species of Actinomyces not named in the abstract
