@@ -50,12 +50,8 @@ Duplex PCR targeted *P. nigrescens*, *P. intermedia*, Actinomyces spp (16S rRNA 
 - Least frequent: *P. intermedia*, Actinomyces spp
 - Detection percentages and p-values: not reported in the abstract
 
-## Wiki Inference
-
-Stained teeth can still carry *S. mutans*, which fits reading black stain as a lower average caries risk and not as protection for the individual child. [inference] [[caries/chen-2019-plaque-microbiome-extrinsic-black-stain-miseq]] cites this study for Actinomyces in 19.2% vs 11.5% of the stain and no-stain groups; that figure is second-hand here.
-
 ## Related Papers
 
-- [[caries/saba-2006-black-stains-mixed-dentition-pcr]] — earlier PCR study pointing to Actinomyces; opposite reading
-- [[caries/mousa-2022-black-stain-caries-children-sr-ma]] — pooled inverse caries association that this finding qualifies
+- [[caries/saba-2006-black-stains-mixed-dentition-pcr]] — earlier PCR study pointing to Actinomyces
+- [[caries/mousa-2022-black-stain-caries-children-sr-ma]] — pooled inverse caries association
 - [[caries/dong-2024-microbial-profiles-black-tooth-stain-review]] — review covering the shift from single species to core microbiome

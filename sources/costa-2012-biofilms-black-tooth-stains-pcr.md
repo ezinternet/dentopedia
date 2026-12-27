@@ -15,7 +15,7 @@ text_filename: costa-2012-biofilms-black-tooth-stains-pcr.txt
 
 ## Why Ingested
 
-User-requested surveillance on Actinomyces and black stain. This is the main dissenting PCR study: Actinomyces was among the least detected taxa and *S. mutans* was common in stained plaque. → [[caries/mousa-2022-black-stain-caries-children-sr-ma]]
+User-requested surveillance on Actinomyces and black stain. In this PCR study Actinomyces was among the least detected taxa and *S. mutans* among the most detected. → [[caries/mousa-2022-black-stain-caries-children-sr-ma]]
 
 > abstract-only — full text not retrieved
 
@@ -56,5 +56,4 @@ The authors conclude that black stains "are not free of cariogenic bacteria"; th
 ## 5. Limitations and Future Work
 
 - Abstract only
-- Small groups; presence/absence PCR of four taxa
 - Age range not reported in the abstract

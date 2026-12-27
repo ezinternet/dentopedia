@@ -78,5 +78,5 @@ Eight calibrated dentists examined children at home, and mothers were interviewe
 - [[caries/mousa-2022-black-stain-caries-children-sr-ma]] — pooled OR 0.67
 - [[caries/de-rezende-2019-black-tooth-stains-caries-experience-sr-ma]] — pooled mean differences
 - [[caries/ortiz-lopez-2018-risk-factors-dental-black-plaque]] — tap or osmosis water as a risk factor in Spain
-- [[caries/feng-2025-caries-black-stain-primary-mixed-permanent-dentition]] — larger age range in China
+- [[caries/feng-2025-caries-black-stain-primary-mixed-permanent-dentition]] — ages 5, 9 and 12
 - [[caries/asokan-2020-black-stains-early-childhood-caries-sr]] — undecided review in the same age group

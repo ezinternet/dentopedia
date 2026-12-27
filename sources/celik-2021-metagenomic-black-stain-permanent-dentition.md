@@ -23,7 +23,7 @@ Cross-sectional next-generation sequencing (NGS) metagenomic study (n=52 adults,
 
 Black stain plaque was dominated by Capnocytophaga (4.8%), Neisseria (5.4%), and Corynebacterium (3.9%); the number of caries-free teeth was higher in BS+ patients (p=0.007); and the BS+/caries-free plaque contained Capnocytophaga (10.8%), Cardiobacterium (3.6%), and Rothia (1.72%).
 
-The authors noted a lower caries burden with black stain, but patients were enrolled by caries status in small groups (n=13), so the size of the association cannot be read from this study; abstract only. [inference]
+The authors noted a lower caries burden with black stain, n=13 per group; abstract only.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ The authors noted a lower caries burden with black stain, but patients were enro
 
 흑색 치태에서 Capnocytophaga(4.8%)·Neisseria(5.4%)·Corynebacterium(3.9%) 우점; 무우식 치아 수는 BS+ 환자에서 유의하게 많음(p=0.007); BS+/우식 없는 군의 치태에서 Capnocytophaga(10.8%)·Cardiobacterium(3.6%)·Rothia(1.72%) 검출.
 
-저자는 착색군의 우식 부담이 낮았다고 보고; 다만 우식 유무로 군을 나눠 모집했고 군당 n=13으로 작아 연관의 크기는 알 수 없음; 초록만 확보. [추론]
+저자는 착색군의 우식 부담이 낮았다고 보고; 군당 n=13; 초록만 확보.
 
 ## Key Quotes
 
@@ -92,11 +92,8 @@ The authors noted a lower caries burden with black stain, but patients were enro
 
 ## 5. Limitations and Future Work
 
-- Small sample per group (n=13); limits statistical power and generalizability
-- Cross-sectional design: cannot determine if BS microbiome causes reduced caries or vice versa
 - Abstract only: sequencing method details beyond "next generation sequencing" could not be checked
-- No salivary chemistry data in the abstract — cannot correlate microbial findings with salivary iron/pH changes documented elsewhere
-- Adult permanent dentition only; cannot be extrapolated directly to primary dentition (most prior literature)
+- No salivary chemistry data in the abstract
 
 ## 6. Related Work
 

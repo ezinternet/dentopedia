@@ -59,10 +59,6 @@ Prevalence is 2.4–20%, with equal gender distribution and occurrence across al
 | First-line treatment | Repeated ultrasonic professional cleaning |
 | Alternatives | PDT, virgin coconut oil, peroxide therapy, lactoferrin, probiotics |
 
-## Wiki Inference
-
-Higher salivary pH and calcium/phosphate could help explain the low caries incidence, but the abstract does not make that link. [inference]
-
 ## Related Papers
 
 - [[caries/zyla-2015-black-stain-dental-caries-review]] — foundational earlier review this extends (pre-2020 evidence base)

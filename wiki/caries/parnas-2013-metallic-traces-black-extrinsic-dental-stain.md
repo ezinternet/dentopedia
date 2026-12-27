@@ -24,7 +24,7 @@ Chemical analysis of plaque from 17 children with black stain and 15 without, ta
 
 Metallic ions were absent in the graphite samples and present in the metal-curette samples; only calcium and phosphorus differed between stain and plaque.
 
-The authors blame instrument contamination for earlier iron findings, but the abstract gives no detection limit, so a low iron content cannot be excluded.
+The authors conclude that metallic ions do not seem to be the origin of the stain and that earlier reports were probably due to contamination by the collection method.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ The authors blame instrument contamination for earlier iron findings, but the ab
 
 흑연 큐렛 시료에서는 금속 이온이 없고 금속 큐렛 시료에서만 검출; 착색과 치태의 차이는 칼슘·인뿐.
 
-저자는 과거의 철 검출을 기구 오염으로 해석하지만, 초록에 검출한계가 없어 낮은 농도의 철까지 배제하지는 못함.
+저자 결론은 금속 이온이 착색의 원인이 아닌 것으로 보이며, 과거의 검출 보고는 채취 방법에 의한 오염 때문일 가능성이 높다는 것.
 
 ## Summary
 
@@ -43,10 +43,6 @@ The study tested whether black stain really contains metal. Samples were viewed 
 - Graphite curette, 17 stained and 15 control children: no metallic ions in the stain samples
 - Metal curette, 4 stained children: metallic ions detected
 - Calcium and phosphorus differed between stain and plaque (direction not stated in the abstract)
-
-## Wiki Inference
-
-Zhang 2017 used titanium curettes and mass spectrometry and still found more iron in stain ([[caries/zhang-2017-iron-black-extrinsic-tooth-stain-children]]). Energy dispersive spectrometry is far less sensitive than mass spectrometry, so the two results may both be correct: iron is present at trace level. That would leave open whether so little iron can make the black colour. [inference] The review by Żyła also cites a study of extracted teeth, free of sampling bias, that found iron and copper together with sulfur ([[caries/zyla-2015-black-stain-dental-caries-review]]).
 
 ## Related Papers
 

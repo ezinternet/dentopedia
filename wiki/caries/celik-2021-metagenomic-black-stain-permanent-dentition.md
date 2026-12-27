@@ -28,7 +28,7 @@ Cross-sectional NGS study (n=52 adults, 4 groups: BS+/caries-free, BS+/carious, 
 
 BS+ patients had significantly more caries-free teeth than BS− patients (p=0.007); dominant BS+ genera were Neisseria (5.4%), Capnocytophaga (4.8%), and Corynebacterium (3.9%), with Capnocytophaga reaching 10.8% in the BS+/caries-free subgroup.
 
-This is among the first NGS metagenomic studies in adult permanent dentition; only the abstract was available, and patients were enrolled by caries status (n=13 per group).
+This is among the first NGS metagenomic studies in adult permanent dentition; only the abstract was available.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ This is among the first NGS metagenomic studies in adult permanent dentition; on
 
 BS+ 군이 BS− 군보다 유의하게 더 많은 무우식 치아 보유(p=0.007); 흑색 치태 우점 속 — Neisseria(5.4%)·Capnocytophaga(4.8%)·Corynebacterium(3.9%), BS+/무우식 세부군에서 Capnocytophaga 10.8%.
 
-영구치열 성인 흑색 치태 최초 NGS 연구 중 하나; 초록만 확보했고, 우식 유무로 군을 나눠 모집(군당 n=13).
+영구치열 성인 흑색 치태 최초 NGS 연구 중 하나; 초록만 확보.
 
 ## Summary
 
@@ -74,10 +74,6 @@ This study is among the first to apply metagenomic sequencing to black stain in 
 | Cardiobacterium | 3.6% |
 | Rothia | 1.72% |
 
-
-## Wiki Inference
-
-Half of each stain group was recruited as caries-free and half as carious, so the caries comparison counts teeth within a sample fixed by design. It is weak support for the inverse association in the adult population. [inference]
 
 ## Related Papers
 
