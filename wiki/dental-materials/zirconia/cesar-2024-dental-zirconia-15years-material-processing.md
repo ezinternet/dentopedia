@@ -89,4 +89,4 @@ Cesar et al. (2024) provide a landmark synthesis of 15 years of dental zirconia 
 - [[dental-materials/zirconia/kwon-2024-strength-limiting-defects-zirconia-cad-cam]] — CAD/CAM milling defects and their role in fracture
 - [[dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review]] — complementary types review
 - [[dental-materials/ceramic/warreth-2020-all-ceramic-restorations-narrative-review]] — broader all-ceramic context
-- [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — clinical SR+MA comparing zirconia vs lithium disilicate crowns
+- [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — clinical SR+MA comparing CAD/CAM zirconia and lithium disilicate restorations with conventional ones

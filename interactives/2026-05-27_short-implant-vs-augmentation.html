@@ -277,7 +277,7 @@ function calculate(e){
         'ISQ ≥70 확보 안 되면 즉시 augmentation으로 전환',
         '대합치 occlusion 조절, cantilever 회피'
       ];
-      refs = ['Barausse 2024 8y RCT', 'Sivolella 2025 5y prospective', 'implants-clinical-decision-ladder 축 2-A'];
+      refs = ['Barausse 2024 8y RCT', 'Sivolella 2025 5y 후향 코호트', 'implants-clinical-decision-ladder 축 2-A'];
     } else {
       decision = 'either';
       headline = '경계선 — Short 또는 Augmentation, 환자·술자 조건 의존';
@@ -291,14 +291,14 @@ function calculate(e){
   } else if (rbh >= 6 && rbh < 8) {
     decision = 'short';
     headline = 'Short implant 1차 권고 (≤8mm)';
-    rationale = `RBH ${rbh}mm — Yu 2021 SR-MA·Sivolella 2025 5y RCT·Barausse 2024 8y RCT 모두 5–8mm short가 augment+long과 비열등 또는 우세 (위축 후방부).`;
+    rationale = `RBH ${rbh}mm — Yu 2021 SR-MA: short(≤6mm)와 augment+long의 1–3년 생존 유의차 없음, 생물학적 합병증은 적음(5년 비유의). 5년 생존은 임플란트 단위에서 long이 높음(RR 0.970). Barausse 2024 8y RCT 참고.`;
     protocol = [
       `${Math.min(safeLength, 8).toFixed(1)}mm short + Ø ≥4.5mm wide diameter`,
-      isMaxPost ? '상악 후방 — Zhang 2024 NMA: short 4–8mm가 단순 protocol (LSA 우회)' : '하악 후방 — Saenz-Ravello 2023 umbrella: 합병증 ↓, MBL ↓, 실패 ↓',
+      isMaxPost ? '상악 후방 — Zhang 2024 NMA: short 4–8mm가 단순 protocol (LSA 우회)' : '하악 후방 — Saenz-Ravello 2023 umbrella: 합병증 ↓, MBL ↓, 실패는 1년만 ↓ (3·5·8년 차이 없음, 근거 낮음)',
       '대합치 occlusion 조정, cantilever 회피',
       'Hockova 2025: free flap 재건부에서도 short implant 적응 확장'
     ];
-    refs = ['Yu 2021 SR-MA (21 RCT)', 'Sivolella 2025 5y', 'Barausse 2024 8y', 'Zhang 2024 SR-NMA', 'Saenz-Ravello 2023 umbrella'];
+    refs = ['Yu 2021 SR-MA (21 RCT)', 'Barausse 2024 8y', 'Zhang 2024 SR-NMA', 'Saenz-Ravello 2023 umbrella'];
   } else if (rbh >= 8 && rbh < 10) {
     decision = 'short';
     headline = 'Short 또는 표준 모두 가능 — Short 1차 권고';

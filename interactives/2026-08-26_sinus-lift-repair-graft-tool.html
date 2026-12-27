@@ -358,7 +358,7 @@ function update() {
   } else {
     rCard.classList.add('card-red');
     rVal.textContent = 'Tack 고정 콜라겐 + 동시 이식';
-    rSub.textContent = `>10 mm 대형 천공 → 기계적 봉합 필수. Tian 2026 기법: 콜라겐을 mesial·lateral sinus wall에 tack 고정 후 동시 이식. RRH 충분 시 동시 식립 가능.${rrh === 'low' ? ' ⚠ RRH ≤5mm — 동시 식립 어려움, 단계적 접근 고려.' : ''}`;
+    rSub.textContent = `>10 mm 대형 천공 → 기계적 봉합 필수. Tian 2026 기법: 콜라겐 막을 mesial·lateral 벽에 tack으로 고정하고 이식을 함께 함(기법 소개, 초록에 증례 수·결과 없음). 임플란트 동시 식립은 이 논문에서 다루지 않음.${rrh === 'low' ? ' ⚠ RRH ≤5mm — 동시 식립 어려움, 단계적 접근 고려.' : ''}`;
     rRef.textContent = 'Tian 2026 기법노트 · Sala 2024 (대형 천공 하위그룹: 실패율↑ 경향)';
   }
 
@@ -399,7 +399,7 @@ function update() {
   } else {
     iBox.classList.add('implant-warn');
     document.getElementById('implantTitle').textContent = '⚠ 대형 천공 — 수리 후 임상 판단으로 식립 여부 결정';
-    document.getElementById('implantBody').textContent = `>10 mm 하위그룹은 손실율 높은 경향 (Sala 2024 subgroup; 메타분석 불가). Tian 2026 기법으로 수리 후 RRH·안정성 재평가.`;
+    document.getElementById('implantBody').textContent = `>10 mm 하위그룹은 손실율 높은 경향 (Sala 2024 subgroup; 메타분석 불가). Tian 2026은 기법 소개이며 결과 자료가 없음. 수리 후 RRH·안정성을 다시 평가.`;
   }
 
   // ── Graft table ──

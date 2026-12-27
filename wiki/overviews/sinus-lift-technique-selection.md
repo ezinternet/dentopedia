@@ -116,7 +116,7 @@ source: synthesis
 > - **[2026-09-14 신규] CBCT RBH 과소산정 ~1.86 mm**: Ragher 2026(전향 n=50): CBCT 측정 RBH 평균 4.66 mm vs 수술 중 실측 6.50 mm (p<0.001) — CBCT가 체계적으로 ~1.86 mm 과소산정. CBCT상 "경계선(4–5mm)"인 케이스가 실제로는 TSFE 적용 가능 영역(5–7mm)일 수 있음; CBCT 단독으로 TSFE 제외 결정 금지.
 > - **[2026-09-14 신규] 무이식 TSFE = 무이식 측방창, ISQ 동등 (RBH 4–6 mm)**: Fettouh 2026(RCT n=26, 지연식립, 12개월): 무이식 측방창 vs 무이식 경치조골 — 12개월 ISQ 동등(80.92 vs 80.19); 측방창은 동굴 내 수직골 더 많으나(+1.4 mm, p<0.001) 합병증·불편감 증가. RBH 4–6 mm 구간에서 경치조골이 동등 안정성에 낮은 이환율을 달성.
 > - **[2026-09-14 신규] 격벽 위치(위치)가 존재 이상으로 중요 — 7등급 CBCT 분류**: Turker 2026(CBCT 후향 n=300): 격벽(Septa) 존재 자체보다 위치가 슈나이더막 (Schneiderian Membrane) 천공의 유의한 예측인자(p<0.001); 7등급 방사선학적 위험 분류 제안. 여성 = 중등도 위험 유의 높음. 기존 "격벽 OR >2" 위험 신호에 위치 세분화 추가 필요.
-> - **[2026-09-14 신규] 대천공(>10 mm) 봉합 구출 옵션**: Tian 2026(테크니컬 노트): 고정핀(Tack)으로 고정한 콜라겐 차폐막이 >10 mm 천공을 즉시 봉합 → 1단계로 술식 완료; 기존 "2단계 전환 권장" 알고리듬에 대천공 구출 옵션 추가(이전에는 없던 선택지). 케이스 수준 근거이나 술식 변화에 직접 영향.
+> - **[2026-09-14 신규] 대천공(>10 mm) 봉합 구출 옵션**: Tian 2026(테크니컬 노트): 고정핀(Tack)으로 고정한 콜라겐 차폐막이 >10 mm 천공을 막고 동시 이식을 가능하게 한다고 소개; 기존 "2단계 전환 권장" 알고리듬에 대천공 구출 옵션 추가(이전에는 없던 선택지). 초록에 증례 수·결과가 없어 기법 제안 수준이다.
 > - **[2026-09-14 신규] 혈소판 생물학적 보조재(PRF/PRGF) 이식재 전환 개선, ISQ·생존율 무영향**: Zhang 2025(SR+MA 16편): PRF/PRGF+DBBM = 신생골+5.92%, 잔류이식재−1.93%(모두 유의); 그러나 즉시 ISQ(RFA)·생존율 무차이(p=0.252). 하위군 분석: PRP 단독은 잔류이식재 감소 효과 없음(PRF/PRGF에 특이적). Almutairi 2025(L-PRF SR+MA 5편)·Motimath 2026(A-PRF RCT) 동일 방향 재확인. 조직학적 개선이 임플란트 부하 결정 변경으로 직결되지 않음.
 > - **[2026-09-14 신규] OMC 배액 해부학 — CBCT 체크리스트 신규 항목**: Gulbey 2026(CBCT 후향 n=1957동): 54% 동에서 점막 비후; 구개돌기 상부 부착(Uncinate Process Superior Attachment, UPSA) 유형 3·4·6 → 폴립성 비후·골공 폐쇄 유의 관련 → 이비인후과(ENT) 협진 고려 기준. 상악동거상술 전 CBCT 평가를 동저 높이·격벽에서 OMC 배액 해부학까지 확장 필요.
 > - **[2026-11-22] 측창 처리 3방식 동등, 막 피개는 조직 구성만 바꾼다**: 장기 코호트(Park 2024, 131상동, CBCT 4.3년)에서 콜라겐 막·골편 재위치·무처치의 창 치유·골높이 변화(1.3–1.4 mm)·변연골 변화가 모두 같았다. 동종골 RCT(Jabbari 2024, 30명)에서 막 피개는 신생골 면적은 늘리고 결합조직은 줄였지만 잔존 자연골은 오히려 적었다. "루틴 막 피개 근거 없음" 원칙은 유지된다. 단, 동종골을 쓸 때는 선택적으로 고려할 수 있다. [확인]
@@ -241,7 +241,7 @@ CBCT RBH 측정
 | **sr+ma** | [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] | 격벽 존재 → 천공 OR >2; **측벽 두께 >2mm → 천공 위험 증가** |
 | **sr+ma (2025)** | [[sinus-lift/lateral/ye-2025-rrh-sinus-membrane-perforation-sr-ma]] | **RRH <4mm 독립 천공 위험인자 첫 SR+MA** — 10편/1,601명/1,809술; 통합 천공률 19.2%; RRH <4mm OR 2.47(NS, 전체) → **OR 4.68(p<0.05, 이상값 제거)**; I²=88–90% 높은 이질성 |
 | **animal** | [[sinus-lift/lateral/lim-2026-reentry-sinus-elevation-membrane-perforation]] | 대천공(≥10mm) 후 8주 재시도 시 신생골 면적 유의 감소 (5.8 vs 10.5 mm², p<0.05) |
-| **technical note / case** | [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] | **대천공(>10mm) "구출" 옵션**: 고정핀(Tack)으로 고정한 콜라겐 차폐막으로 즉시 대천공 봉합 → 1단계 거상 완료 — "2단계 전환" 기본 권고에 구출 대안 추가 |
+| **technical note / case** | [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] | **대천공(>10mm) "구출" 옵션**: 고정핀(Tack)으로 고정한 콜라겐 차폐막으로 대천공을 막고 동시 이식하는 기법 소개 (결과 자료 없음) — "2단계 전환" 기본 권고는 유지 |
 | **case-report** | [[sinus-lift/lateral/kim-2026-collagen-membrane-fibrin-sinus-perforation]] | 콜라겐막+피브린 글루 "핸들" 기법으로 골다공증 환자(데노수맙 투여 중) 5–7mm 천공 처리 — 면역억제·골취약 환자에서의 봉합 가능성 사례 |
 | **retrospective(n=430)** | [[sinus-lift/transcrestal/stacchi-2022-transcrestal-sinus-complications-low-rbh]] | **협구개 상악동 폭 >12mm가 천공·조기실패 양쪽의 독립 위험인자** (천공 좁은 동 1.1% vs 넓은 동 16.1%, OR 15.5; 조기실패 OR 8.5) |
 | **narrative-review** | [[sinus-lift/lateral/park-2025-maxillary-sinus-hypoplasia-implant-review]] | 상악동 저형성 (MSH) 3가지 변형 — CBCT 3D 진단 필수 |
@@ -251,7 +251,7 @@ CBCT RBH 측정
 - 격벽·측벽 두께 >2mm는 사전 CBCT로 식별 필요한 핵심 위험 신호.
 - **협구개 상악동 폭 >12mm (넓은 동)**도 핵심 위험 신호 — TSFE RBH≤5mm에서 천공률 16.1% vs 좁은 동 1.1%, 조기실패까지 독립 예측 (Stacchi 2022 retrospective n=430). 넓은 동은 골벽-임플란트 거리 증가로 골형성 잠재력 자체가 낮음. [확인]
 - **잔존치조골 높이 (RRH) <4mm**가 SR+MA 수준 독립 천공 위험인자로 확인됨 (Ye 2025, 10편/1,601명): 측방창 천공 통합률 19.2%; RRH OR 2.47(NS) → OR 4.68(p<0.05, 이상값 제거); 이질성 높음(I²=88%) — 이상값 1편이 결과를 좌우하나 방향은 일관됨. 술전 CBCT에서 RRH <4mm 식별 시 **피에조 전환 + 봉합재 준비 권장**. [확인]
-- 대천공 (≥10mm) 후 즉시 재시도는 동물실험상 골형성 50% 감소 — **2단계로 전환 권장** [미검증]. 단, **[2026-09-14 신규] Tian 2026(테크니컬 노트)이 고정핀 고정 콜라겐 차폐막으로 >10mm 천공을 1단계에서 구출하는 옵션을 제시** — 기본 알고리듬의 "2단계 전환" 지침에 더해, 경험 있는 술자에서 고정핀 봉합 구출을 먼저 시도한 뒤 실패 시 2단계 전환하는 판단이 가능해짐 (케이스 수준 근거).
+- 대천공 (≥10mm) 후 즉시 재시도는 동물실험상 골형성 50% 감소 — **2단계로 전환 권장** [미검증]. 단, **[2026-09-14 신규] Tian 2026(테크니컬 노트)이 고정핀 고정 콜라겐 차폐막으로 >10mm 천공을 막고 동시 이식하는 기법을 소개** — 기본 알고리듬의 "2단계 전환" 지침에 더해, 선택지로 알아 둘 수 있으나 성공률 자료가 없어 기본은 2단계 전환이다.
 - MSH 의심 시 CBCT 3D 재구성 필수.
 
 ### 3.2 사전 CBCT 체크리스트 [확인]
@@ -462,7 +462,7 @@ Papers that cite this overview but were not yet covered above.
 
 - [[sinus-lift/lateral/aleman-2025-short-vs-long-implants-sinus-lift-5yr-sr-ma]] — SR+MA (7 RCT, ≥5yr): 단임플란트 ≤6mm vs 거상+표준 ≥5년 — RR 2.37(NS); toledano-2022 연장; 5/7편 높은 비뚤림위험. (sr+ma, 2025)
 - [[sinus-lift/lateral/turker-2026-maxillary-sinus-septa-perforation-risk]] — CBCT 후향 (n=300): 격벽 위치가 존재 이상으로 유의한 천공 예측인자(p<0.001); 7등급 분류 제안; 여성 중등도 위험 높음. (cross-sectional, 2026)
-- [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] — 테크니컬 노트: 고정핀 콜라겐 차폐막으로 >10mm 천공 1단계 구출 — "2단계 전환" 기본 알고리듬에 구출 옵션 추가. (technical-note, 2026)
+- [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] — 테크니컬 노트: 고정핀 콜라겐 차폐막으로 >10mm 천공을 막고 동시 이식하는 기법 소개, 결과 자료 없음. (technical-note, 2026)
 - [[sinus-lift/lateral/kim-2026-collagen-membrane-fibrin-sinus-perforation]] — 케이스: 콜라겐+피브린 핸들 기법으로 골다공증·데노수맙 환자 5–7mm 천공 처리. (case-report, 2026)
 - [[sinus-lift/lateral/gulbey-2026-osteomeatal-complex-variations-maxillary]] — CBCT 후향 (n=1957동): OMC UPSA 3·4·6 = 폴립성 비후·골공 폐쇄 유의 관련; 54% 점막 비후; 상악동거상술 전 OMC 평가 필요. (cross-sectional, 2026)
 - [[sinus-lift/lateral/gulec-2025-psaa-cbct-maxillary-sinus-anatomy]] — CBCT 후향 (n=510): PSAA 직경 >1mm 시 동저·치조정 거리 감소; 치조정 평균 ~16mm(SD 약 3.5mm); 창 높이는 환자별 CBCT로 결정. (cross-sectional, 2025)

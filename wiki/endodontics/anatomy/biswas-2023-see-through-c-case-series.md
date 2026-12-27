@@ -57,6 +57,6 @@ Two-case clinical series. IOPA radiograph (single conical root) + microscope con
 ## Related Papers
 
 - [[fernandes-2014-cshaped-root-canal-configuration-review]] — applies-to: this series operationalizes the classification (Melton/Fan) and management workflow reviewed there.
-- [[song-2008-cross-sectional-morphology-and-minimum-canal]] — applies-to: thin C-shaped walls (cf. 0.26 mm minimum) underlie the strip-perforation caution and the MTA-plug rescue here.
+- [[song-2008-cross-sectional-morphology-and-minimum-canal]] — applies-to: thin C-shaped walls (smallest tabulated value 0.133 mm) underlie the strip-perforation caution and the MTA-plug rescue here.
 - [[shemesh-2017-cshaped-canals-cbct-mandibular-molars]] — population-level CBCT prevalence context for these mandibular second molar cases.
 - [[abdalrahman-2022-cshaped-canal-second-molars-iraqi-cbct]] — CBCT prevalence of C-shaped second molars in another population.

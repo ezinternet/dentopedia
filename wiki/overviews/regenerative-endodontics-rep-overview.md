@@ -78,11 +78,11 @@ Evidence level: LOW (predominantly case series/retrospective). [확인 for the f
 
 ## Root Development: REP > MAP
 
-Panda 2022 and Stefanidou 2024 agree on survival but not on root measurements:
+Panda 2022 and Stefanidou 2024 differ on root measurements; Stefanidou 2024 did not analyse survival or success:
 
 - **Root length increase**: revitalization significantly > apexification in Stefanidou 2024; not significant in Panda 2022 (MD 1.98, 95% CI −0.36 to 4.32; I² 98%)
 - **Dentin wall thickness increase**: revitalization significantly > apexification in Stefanidou 2024; Panda 2022 did not pool it for this comparison
-- Survival/success rates: no significant difference
+- Survival/success rates: no significant difference (Panda 2022)
 
 Clinical implication: for a child with an immature traumatized or carious necrotic permanent tooth, REP can be considered when the primary goal is further root development, but the pooled evidence for that advantage is inconsistent (Panda 2022 vs Stefanidou 2024). [확인]
 

@@ -74,7 +74,7 @@ Epidemiology and risk papers (myofascial prevalence 20.6%, masseter stiffness g 
 | [[tmj/patil-2026-role-electrolytes-muscle-pain-syndromes]] | SR+MA, 13 trials, non-TMD | full | 0 TMD trials; adult cramps oral Mg MD −0.42/wk (−1.15 to 0.31, NS); pregnancy RR 1.35 (direction unstated) | Negative signal for systemic Mg |
 | [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]] | SR, 10 RCT, to Dec 2025 | full | No consistent superiority vs saline; refractory ~50% ↓; 8–24 wk; 40–100 U no dose-response; mild AEs | **Refines/conflicts** with older positive SR+MAs; reinforces last-line |
 | [[botulinum-toxin/ramos-herrada-2022-botulinum-toxin-myofascial-pain-temporomandibular]] | SR, 8 RCT, n=314, to Feb 2021 | abstract | Low-dose effective in refractory pain; RoB 7/8 some concerns; GRADE medium–low | Same direction as Zhu 2020 (published 2024), not Saini 2024 (null); trial overlap likely |
-| [[tmj/zielinski-2026-global-prevalence-orofacial-pain-myofascial-tmj]] | SR+MA, observational | abstract | Myofascial 20.60% (9.71–38.50; 5 studies); myofascial+TMJ 11.95% (31 studies, 522,056 obs.); TMJ 9.51% | Epidemiology; consistent with Valesan 2021 |
+| [[tmj/zielinski-2026-global-prevalence-orofacial-pain-myofascial-tmj]] | SR+MA, observational | abstract | Myofascial 20.60% (9.71–38.50; 5 studies); myofascial+TMJ 11.95% (31 studies, 522,056 obs.); TMJ 9.51% | Epidemiology |
 | [[tmj/naralan-2026-masseter-muscle-stiffness-bruxism-myofascial]] | SR+MA, 7 obs. studies | abstract | Hedges g 1.485 (0.763–2.207); MD 6.16 kPa (3.67–8.65); I² ~84%; very low | Diagnostic adjunct; no thresholds |
 | [[tmj/alshahrani-2024-association-genetic-factors-temporomandibular-disorders]] | SR+MA, 19 studies | abstract | Polymorphism–TMD OR 2.46 (1.93–3.14) | Aetiology layer; no testing |
 | [[tmj/saini-2024-evaluating-influence-sports-induced-trauma]] | SR+MA, observational | abstract | Athlete vs non-athlete NS; mouthguard use associated with fewer symptoms (no numbers) | Risk layer; association only |
@@ -143,7 +143,7 @@ Epidemiology and risk papers (myofascial prevalence 20.6%, masseter stiffness g 
 
 - **How common:**
   - Myofascial orofacial pain is 20.60% (CI 9.71–38.50), but rests on only 5 studies.
-  - The better-supported figure is myofascial + TMJ pain at 11.95% (31 studies, 522,056 observations), consistent with Valesan 2021's painful-TMD estimate of about 11–13% (Zieliński 2026).
+  - The better-supported figure is myofascial + TMJ pain at 11.95% (31 studies, 522,056 observations) (Zieliński 2026); Valesan 2021's held abstract gives no painful-TMD estimate to compare.
   - Practical meaning: roughly one in ten adults in a general practice has painful TMD, and muscle pain is the main share. Routine brief screening is justified. This matches the master ladder's axis 1.
 - **Objective muscle marker:**
   - Masseter shear-wave stiffness is higher in bruxism and myofascial TMD (g 1.485; +6.16 kPa; Naralan 2026).

@@ -263,7 +263,7 @@ function calculate(e){
   else if (rpm === 'low') score -= 3;
 
   // Irrigation
-  if (!extIrr && !intIrr) { score += 20; flags.push('<span class="flag">Irrigation 없음 — 임상 금기</span>'); refs.push('Woods 2022 SR: irrigation의 heat reduction 효과'); }
+  if (!extIrr && !intIrr) { score += 20; flags.push('<span class="flag">Irrigation 없음 — 임상 금기</span>'); refs.push('Sener 2009 (in vitro): 관주가 골 온도를 낮춤 (Woods 2022 개 모델에서는 유의차 없음)'); }
   else if (extIrr && !intIrr) score += 2;
   else if (extIrr && intIrr) score -= 5;
   if (preCool) score -= 5;

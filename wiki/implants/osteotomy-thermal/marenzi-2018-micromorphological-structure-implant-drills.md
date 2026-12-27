@@ -54,5 +54,5 @@ In vitro study of implant drills from five named manufacturers (Straumann, Nobel
 ## Related Papers
 - [[implants/osteotomy-thermal/chakraborty-2024-implant-drill-materials-heat-osteotomy]] — SR concluding drill wear predicts heat more reliably than material
 - [[implants/osteotomy-thermal/bernabeu-mira-2020-bone-heating-drilling-implant]] — direct drilling heat by material (SS vs DLC) and design
-- [[implants/osteotomy-thermal/sorgato-2025-drill-bit-wear-temperature]] — wear evolution via SEM and temperature rise over 150 holes
+- [[implants/osteotomy-thermal/sorgato-2025-drill-bit-wear-temperature]] — wear by SEM to 150 holes and temperature to 50 holes
 - [[implants/osteotomy-thermal/heuzeroth-2021-thermal-exposure-osteotomy-osseointegration]] — improved drill surface treatment → lower temperature and higher BIC in vivo

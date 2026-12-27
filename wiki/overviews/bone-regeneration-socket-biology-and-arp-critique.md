@@ -32,8 +32,8 @@ relations:
 > - **과잉치료 비판은 socket 상태 의존적이다** — Mardas 2023의 overtreatment 논증은 intact socket 전제이고, 치주적으로 손상된(감염) 발치와에서는 ARP의 실익이 분명하다: Lee 2021(후향, 418부위/287명)에서 ARP는 임플란트 식립 불가율을 4.7%→0.8%로 낮추고 식립 시 골이식 필요·범위도 감소시켰다.
 > - 보조 재료: 빠르게 흡수되는 황산칼슘(calcium sulphate, CalMatrix) 50:50 혼합은 4개월 시점 신생골 62.5% vs 31.25%로 quality 개선 (Signoriello 2025); PRF는 narrative 근거만 있어 SR 수준 효과는 미입증.
 > - ISQ는 ARP 영역에서 신생골 quality proxy로 작동하지 않는다 — ARP 후 ISQ 60+여도 장기 골 quality를 보장하지 않음 (Jung 2025 동물, ISQ↔신생골 NS).
-> - 5–13년 후 **만기 이종골 실패**(만성 섬유 포함·peri-implantitis 양상)는 보고되나 SR에서 빠진다 (Adams 2022) → 장기 follow-up·환자 사전 고지 필요.
-> - ARP만으로 부족한 경우: 이미 수평 ≤ 4 mm ridge는 치조골 분리술(ridge split, Ayoub 2018) 또는 block graft; peri-implantitis 동반 발치는 CAD/CAM Ti mesh GBR + 재식립 (Tallarico 2025).
+> - ARP 이식재의 **만기 실패** 증례(수복 12개월 뒤 누공 1례, ARP 10년 이상 뒤 임플란트주위염 1례)와 13년까지의 이종골 합병증 보고가 있다 (Adams 2022) → 장기 follow-up·환자 사전 고지 필요.
+> - ARP만으로 부족한 경우: 이미 수평 ≤ 4 mm ridge는 치조골 분리술(ridge split; Ayoub 2018은 1명 증례) 또는 block graft; peri-implantitis 동반 발치는 CAD/CAM Ti mesh GBR + 재식립 (Tallarico 2025).
 > - **자연 치유(Spontaneous Healing, SH) 직접 비교 (3년 RCT)**: 조기 식립(early implant, 8주) 전 DBBM-C/CM·DBBM-C·SH 3군 모두 3년 외형 감소가 통계적으로 유의하나 임상적으로 미미(−0.23·−0.21·−0.33 mm), **군 간 차이 비유의** — 변연골 소실(MBL)·임상지표도 NS (Müller 2025, 탐색적 RCT n=35). ARP가 SH 대비 통계적 우위를 못 보인 직접 근거로 "과잉치료" 비판의 intact-socket 축을 보강(단 검정력 부족).
 > - **노화(aging)가 socket 치유능을 저하**: 쥐 모델(2M·10M·18M)에서 고령(18M) 군은 골용적·골소주 두께 감소·빈 소켓+염증세포로 치유 실패; 역설적으로 10M(중년)이 최적 골재생(ALP 최대) — 노화가 발치와 골재생을 생물학적으로 손상시키는 baseline 근거(Shin 2026, 동물). 고령 환자 ARP 적응증·치유기간 연장의 기전적 정당화.
 > - **손상된(damaged) socket의 생물학적 보강**: rhBMP-2는 즉시 적용이 2주 지연보다 신생골 우위(10.8 vs 6.3 mm², p=0.043; Kim 2020, 비글견) — 단 초기 염증은 즉시군에서 더 강함. PRF sticky bone(i-PRF+DPBM)은 2벽 결손에서 GBR(DPBM+콜라겐막)과 신생골 형성 동등(non-inferior)이며 PRF는 1주차 osteocalcin·VEGF·IL-6만 소폭 상향(Park 2022, 비글견) — 축 4 adjunct 신호 보강(PRF는 SR 우위 미입증과 일관).
@@ -64,7 +64,7 @@ ARP는 차원 보존이지 골 질 향상이 아님 — 6개월 신생골 16%·�
 2. **자연 치유 1년 — 협설폭 ~50% 감소, 그 중 2/3 는 첫 3개월** — Schropp 2003 인간 prospective. ARP·즉시식립 결정의 timing 임계값. [확인]
 3. **ARP 는 보편적 권고 아닌 scenario-dependent intervention. 후방부 두꺼운 골벽·즉시식립 예정 부위는 과잉치료** — Mardas 2023 Periodontology 2000. [확인]
 4. **ARP 후 임플란트 실패 단일 유의 예측인자 — Pristine Bone Engagement (PBE) < 1.1 mm → HR 2.50** — Kang 2025 retrospective (n=528, 3.5y). 외과 술식 시 implant 길이로 graft zone 보다 ≥1.1 mm 보 native bone 확보 prerequisite. [확인]
-5. **Late xenograft failure (5-13y 만성 섬유 포함·peri-implantitis 양상) 은 보고되지만 SR 에서 빠짐** — Adams 2022 BDJ. Atieh 2021 Cochrane "very low certainty" 와 결이 맞음. [미검증]
+5. **ARP 후 늦은 이식재 실패 증례가 보고됨** (자체 2례: 수복 12개월 뒤 누공, 10년 이상 뒤 peri-implantitis; 인용한 이종골 증례군은 13년까지) — Adams 2022 BDJ. Atieh 2021 Cochrane "very low certainty" 와 결이 맞음. [미검증]
 
 ## Key Contributions
 
@@ -109,7 +109,7 @@ ARP는 차원 보존이지 골 질 향상이 아님 — 6개월 신생골 16%·�
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[bone-regeneration/ridge-preservation/mardas-2023-alveolar-ridge-preservation-overtreatment]] | narrative-review (Perio 2000) | **ARP 4 목표별 evidence grading**. 차원 변화 제한 ✓, 신생골 형성 ✗ (잔류 입자 지속), 연조직 윤곽 ~ (sealing 기법만), 추가 증대 없이 식립 가능 ~. **과잉치료 시나리오 명시** |
-| [[bone-regeneration/ridge-preservation/adams-2022-clinical-evidence-alveolar-ridge-preservation]] | narrative-review + case (BDJ) | **수정주의 counterpoint**. 5-13y 후 xenograft 만성 섬유 포함·peri-implantitis 양상 case. "통계적 dimensional preservation" ≠ "long-term patient benefit". 상업적 압력 (BSM 시장 ARP 29%) 환기 |
+| [[bone-regeneration/ridge-preservation/adams-2022-clinical-evidence-alveolar-ridge-preservation]] | narrative-review + case (BDJ) | **수정주의 counterpoint**. 증례 2건(수복 12개월 뒤 누공, ARP 10년 이상 뒤 peri-implantitis). ARP의 뚜렷한 임상 이득은 보이지 않는다고 결론. 상업적 압력 (BSM 시장 ARP 29%) 환기 |
 | [[bone-regeneration/ridge-preservation/che-2024-alveolar-ridge-preservation-review]] | narrative-review (KDA J 2024) | granulation 제거 → 적절 이식재 → socket sealing ideal protocol. 그러나 이식재·식립 timing 명확 가이드라인 부재 |
 | [[bone-regeneration/ridge-preservation/jung-2018-alveolar-ridge-preservation-esthetic-zone]] | narrative-review (Perio 2000) | **심미부위 3-window framework**: 6-8주 (연조직만) / 4-6mo (경+연조직) / 6mo+ (경조직만). 협측 골판 integrity · 치은 phenotype 이 선택 driver. ITI Type 1/2/3/4 와 매칭 |
 | [[bone-regeneration/ridge-preservation/lee-2021-alveolar-ridge-preservation-periodontally-compromised]] | retrospective (인간 n=418 부위, 287명, SNU) | **감염 socket subgroup 에서 ARP 실익 입증** — 치주적으로 손상된 발치와에서 ARP 가 임플란트 식립 불가율 4.7%→0.8% 로 유의 감소. 식립 시 수평·수직·총 골이식 필요를 다변량 회귀에서 "no-ARP" 가 독립 예측 (location · sex 와 함께). overtreatment 비판의 socket-condition-dependent 반례 |
@@ -147,7 +147,7 @@ ARP는 차원 보존이지 골 질 향상이 아님 — 6개월 신생골 16%·�
 |---|---|---|
 | [[bone-regeneration/ridge-preservation/kang-2025-implant-failure-predictors-ridge-preservation]] | retrospective (n=528 임플란트, 412 환자, 3.5y, JPIS 2025) | **PBE < 1.1 mm → HR 2.50 (95% CI 1.34-4.67, P=0.004)**. 누적 성공률 89.0%. 다른 demographic/clinical/radiographic 변수 NS. Cox model 단일 유의 예측인자 |
 | [[bone-regeneration/ridge-preservation/jung-2025-arp-peri-implantitis-isq-preclinical]] | animal (beagle n=6) | **ARP vs 자연치유 — ISQ·peri-implantitis 진행 차이 NS**. 신생골 quantity ↔ ISQ 상관 NS (all p > 0.05). ARP 가 1차 안정성·peri-implantitis 저항성을 향상시키지 않음 |
-| [[bone-regeneration/ridge-preservation/adams-2022-clinical-evidence-alveolar-ridge-preservation]] | narrative + case | **Late xenograft failure 5-13y 후**: 섬유 포함, 비통합 입자, 만성 염증, peri-implantitis 양상. SR 에 거의 잡히지 않음 (long-term follow-up 부족) |
+| [[bone-regeneration/ridge-preservation/adams-2022-clinical-evidence-alveolar-ridge-preservation]] | narrative + case | **늦은 이식재 실패 2례**: 수복 12개월 뒤 누공, ARP 10년 이상 뒤 peri-implantitis; 비통합 입자 제거. 인용한 이종골 증례군은 13년까지 합병증 |
 
 **임상 ladder — ARP 후 implant 계획 SOP**:
 1. CBCT 로 graft zone vertical extent 측정 (보통 socket 깊이 ~10-12 mm).
@@ -190,11 +190,11 @@ ARP 가 부족한 시나리오 — 이미 흡수된 ridge 재건 (수평 부족)
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[bone-regeneration/ayoub-2018-ridge-splitting-horizontal-augmentation-case]] | case-report (split-mouth) | 위축 상악 수평골 부족 — **변형 치조골 분리술 (ridge splitting)**. 피에조서저리 + 스티키본 + 알부민 동종골. 동시 임플란트 식립 성공 |
+| [[bone-regeneration/ayoub-2018-ridge-splitting-horizontal-augmentation-case]] | case-report (1명, 좌우 다른 방식) | 위축 상악 수평골 부족 — **변형 치조골 분리술 (ridge splitting)**. 피에조서저리 + 스티키본 + 알부민 동종골. 우측(3.04 mm)은 동시 식립하다 인접 순측골 파절, 좌측(2.7 mm)은 식립을 미룸. 저자는 심한 결손에 2단계 선호 |
 | [[bone-regeneration/tallarico-2025-peri-implantitis-guided-bone-regeneration-case]] | case-report (n=1, 44 F) | 치주염 + peri-implantitis → 임플란트 + 치아 발거 → **CAD/CAM Ti mesh GBR 9mo** → 완전 가이드 임플란트 재식립 (친수성 SOI) → monolithic ZrO₂ 보철. 완전 디지털 workflow |
 
 **임상 ladder — ARP 만으로 불충분한 경우**:
-1. **이미 수평 ≤ 4 mm ridge** → ARP 무효. Ridge split (Ayoub 2018) 또는 block graft + 단계 식립. [[bone-regeneration-protocol-ladder]] Phase 2 stub: `gbr-vertical-horizontal-ridge-augmentation`.
+1. **이미 수평 ≤ 4 mm ridge** → ARP 무효. Ridge split (Ayoub 2018, 1명 증례; 심하게 좁으면 2단계 선호) 또는 block graft + 단계 식립. [[bone-regeneration-protocol-ladder]] Phase 2 stub: `gbr-vertical-horizontal-ridge-augmentation`.
 2. **Peri-implantitis 와 함께 발치 시점** → 임플란트 + 인접 치아 함께 발거 → GBR + 재식립 (Tallarico 2025 workflow). CAD/CAM Ti mesh + monolithic ZrO₂ 디지털.
 3. **다중 발치 + 인접 영향** → flap GBR. [[bone-regeneration-protocol-ladder]] 축 4 위임.
 
@@ -284,7 +284,7 @@ Papers that cite this overview but were not yet covered above.
 - [ ] PBE 1.1 mm rule 을 surgical planning checklist 에 추가 — CBCT 단계에서 graft zone + 1.1 mm native bone 확보 확인.
 - [ ] 후방부 thick wall 케이스 — ARP "default" 회피, 자연 치유 + 6mo 후 식립 옵션 환자 고지.
 - [ ] CalMatrix · PRF 도입 검토 — 비용·evidence weight 비교 후 결정.
-- [ ] 5-13y follow-up plan — peri-apical / CBCT 정기 점검. Late xenograft failure (Adams 2022) 양상 documentation.
+- [ ] 장기 follow-up plan — peri-apical / CBCT 정기 점검. Late xenograft failure (Adams 2022) 양상 documentation.
 - [ ] Existing protocol-ladder 의 broken wikilink (`couso-queiruga-...-systemati`) 수정 필요 (별도 작업).
 
 확신도 등급 글로벌:

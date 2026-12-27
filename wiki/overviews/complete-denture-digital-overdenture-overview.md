@@ -48,7 +48,7 @@ tags: [complete-denture, overdenture, CAD-CAM, digital-denture, attachment-syste
 > - **디지털 vs 전통 제작**: 밀링(Milling) CAD/CAM 의치는 굴곡강도·표면조도에서 우수하고, 유지력도 전통보다 높다(p=0.015). 3D 프린팅은 적합 정밀도에서 우수하지만 유지력이 전통보다 낮을 수 있다(Avelino 2024). 환자 만족도·OHRQoL은 세 방법 모두 동등. 디지털 워크플로우는 의자 시간 205–233분 절감, 비용도 낮으나 보더 몰딩 인상(Border-Molded Impression)과 시적 의치 단계 생략 시 유지력 상실(37.5%)·재제작(31.3%) 위험 증가.
 > - **간소화 vs 전통 제작**: 간소화 기법(2–4회 내원)은 전통 기법(5–6회) 대비 임상 시간 77분·비용 $86 절감, 6개월 이내 환자 만족도 동등(Sanjeevan 2021). 10년 장기 추적에서도 만족도 차이 없음.
 > - **고정성 vs 가철성 임플란트 보철**: 임플란트 지지 고정성 완전의치(Implant-supported Fixed Complete Denture, IFCD, g=1.68)와 임플란트 피개의치(Implant-Supported Overdenture, IOD, g=1.26)는 모두 큰 치료 효과를 보이며 전체 환자보고결과(dPRO)에서 유의한 차이 없음(p=.165). 의치 안정성만 IFCD가 유의하게 우수(ES 차이 2.37, p=.032) (Abou-Ayash 2023). 장기 데이터(≥5년, 상악 4임플란트): IFCD가 임플란트(98.5%)·보철물(99.9%) 생존율 높으나 변연골 흡수(Marginal Bone Loss, MBL)는 더 많음(−1.20 vs −0.27 mm) (Lan 2025).
-> - **임플란트 수**: 하악 단일 임플란트 IOD 5년 생존율 91.93%·10년 84.62% — 저비용 최소침습 옵션으로 유효(Padmanabhan 2020). **단일(1-IOD) vs 2개(2-IOD) 직접 비교 17편 RCT SR+MA: 임플란트 생존율은 5년까지 유의한 차이가 없으나, 의치 파절·재제작·메탈하우징 재부착 같은 보철 합병증은 1-IOD에서 약 2배 잦음(5Y RR 2.10/2.57/2.31); 리라이닝·O-ring 교체는 차이 없음 → 구조강도 부족이 원인이므로 1-IOD 의치상에 금속 보강 권고(FEA: 하우징 인장응력 −61.8%) (Koyama 2025).** 하악 2임플란트 IOD는 단일보다 dPRO가 유의하게 높음(ES 차이 0.73, p<.001). 상악은 최소 4임플란트 필요; 상악 4임플란트 + 금속 보강 + 전체 구개 피개가 보철 실패 최저(8.33%) (Tayari 2024). **상악 4개 vs 6개 직접비교 10년 무작위대조시험 (Randomized Controlled Trial, RCT): 4개군 임플란트 생존율 100%(6개군 96.7%), 변연골 소실 (Marginal Bone Loss, MBL) 0.41 vs 0.70mm(유의차 없음), 만족도 동등 — 오히려 마모로 인한 의치 재제작이 6개군에서 더 많았다(12 vs 7). 즉 임플란트를 더 심어도 보철 유지관리 부담은 줄지 않는다. 단 전 증례가 장골능 골이식 (Iliac Crest Graft) 후 상악이고 제조사(Straumann) 지원·30% 탈락이므로, 자연골 위축 상악에 그대로 옮기지 말 것 (Slot 2022).**
+> - **임플란트 수**: 하악 단일 임플란트 IOD 5년 생존율 91.93%·10년 84.62% — 저비용 최소침습 옵션으로 유효(Padmanabhan 2020). **단일(1-IOD) vs 2개(2-IOD) 직접 비교 17편 RCT SR+MA: 임플란트 생존율은 5년까지 유의한 차이가 없으나, 의치 파절·재제작·메탈하우징 재부착 같은 보철 합병증은 1-IOD에서 약 2배 잦음(5Y RR 2.10/2.57/2.31); 리라이닝·O-ring 교체는 차이 없음 → 구조강도 부족이 원인이므로 1-IOD 의치상에 금속 보강 권고(FEA: 하우징 인장응력 −61.8%) (Koyama 2025).** 하악 2임플란트 IOD는 단일보다 dPRO가 유의하게 높음(ES 차이 0.73, p<.001). 상악은 최소 4임플란트 필요; Tayari 2024 고찰이 인용한 한 연구에서 상악 금속 보강 + 전체 구개 피개의 보철 실패가 8.33%로 가장 낮았으나, 같은 연구의 임플란트 실패는 18.9%. **상악 4개 vs 6개 직접비교 10년 무작위대조시험 (Randomized Controlled Trial, RCT): 4개군 임플란트 생존율 100%(6개군 96.7%), 변연골 소실 (Marginal Bone Loss, MBL) 0.41 vs 0.70mm(유의차 없음), 만족도 동등 — 오히려 마모로 인한 의치 재제작이 6개군에서 더 많았다(12 vs 7). 즉 임플란트를 더 심어도 보철 유지관리 부담은 줄지 않는다. 단 전 증례가 장골능 골이식 (Iliac Crest Graft) 후 상악이고 제조사(Straumann) 지원·30% 탈락이므로, 자연골 위축 상악에 그대로 옮기지 말 것 (Slot 2022).**
 > - **어태치먼트 시스템**: 바(Bar)·텔레스코픽(Telescopic) vs 볼(Ball)·LOCATOR — 스플린트 여부는 MBL·합병증·생존율에 유의한 차이 없음(Leao 2018, Prasad 2024). **단 이 동등성은 표준직경 임플란트 근거이며 미니임플란트 (Mini-implant)에는 성립하지 않는다 — 비스플린트 시 최대 골응력이 2배(유한요소분석 (Finite Element Analysis, FEA) −118 vs −56.8 MPa), 24개월 MBL은 1.43 vs 0.92mm로 경향만 보였고, 수직(각형) 골흡수는 유의하게 더 많음 → 미니임플란트에서는 바 스플린팅 (Bar Splinting)이 생물학적 기본값 (Jofre 2010).** 보철 합병증 순위(적은 순): LOCATOR < Telescopic < Bar < Ball < 마그넷(Magnet); 마그넷은 7.4배 높은 보철 합병증 → 일상 사용 비권고. 4임플란트 바·텔레스코픽만 2임플란트 LOCATOR보다 MBL 유의하게 낮음(Bi 2022). **바(splinted) 선택 시 재료도 결정 변수 — CAD-CAM 밀링 티타늄 bar가 가장 근거가 탄탄(임플란트 생존 ~100%, bar 합병증 7.4%, MBL 0.324 mm, OHIP/만족도 최상); PEEK/BioHPP 폴리머 bar는 임플란트주위염 신호 → 회피 또는 감시 (Chappuis-Chocano 2023).**
 > - **의치 접착제**: 크림(Cream)·파우더(Powder) 접착제는 유지력(Kapur 지수), 교합력(Bite Force)을 유의하게 향상(중등도 근거); 그 밖의 결과는 유의하지 않음(Koay 2024). 전체적으로 접착제는 유지력 SMD 1.34, 교합력 SMD 0.98, 저작 기능 SMD 0.72 향상(Shu 2021).
 > - **유지관리**: 기계적(칫솔)+화학적(알칼리 과산화물) 병용 세정이 단독 방법보다 생물막 제거에 우수(Schmutzler 2021). 마이크로웨이브 소독은 nystatin 국소 항진균 치료와 동등한 의치성 구내염(Denture Stomatitis, DS) 치료 효과(저확실성 근거)(Sousa 2021).
@@ -178,7 +178,7 @@ The strongest direct comparison cleanly dissociates survival from maintenance bu
 
 - 4-implant overdentures: implant survival rate near 100% in delayed loading (Bi 2022)
 - 4-bar and 4-telescopic overdentures show significantly less MBL than 2-locator overdentures — the only significant peri-implant difference across attachment combinations
-- Maxillary arch requires minimum 4 implants for IOD; 2-implant maxillary IOD carries high implant failure (Tayari 2024)
+- At least 4 implants are usually advised for maxillary IOD; Tayari 2024 takes this threshold from an outside meta-analysis rather than from its own included studies
 - 6-implant maxillary IOD: lowest implant failure, but adding implants beyond 4 does not reduce — and in the one long-term RCT actually increased — the prosthetic maintenance burden (Slot 2022, below)
 
 **Maxillary 4 vs 6 implants head-to-head (Slot 2022, 10-year RCT, n = 66 enrolled / 46 completed):**
@@ -200,15 +200,15 @@ The longest randomized comparison of maxillary bar-overdenture implant number tu
 
 ### Failure Risk Factors (Tayari 2024, 20 studies, 2018–2023)
 
-Independent risk factors for implant-supported overdenture failure:
+Factors the review associates with implant-supported overdenture failure (narrative summary, no pooled independent-effect analysis):
 
 | Risk Factor | Impact |
 |---|---|
 | Maxillary arch | Avg failure ~5% vs mandibular ~3.3%; Type III/IV bone |
 | Insufficient implant number | Fewer implants → higher per-implant load |
-| Immediate loading | All failures in one trial occurred within first 12 weeks |
-| Poor systemic health (diabetes, smoking, bisphosphonates, head/neck irradiation) | Elevated implant failure |
-| Absence of metal framework | Maxillary partial coverage without metal: 60%–70% prosthetic failure; with metal + total palatal: 8.33% |
+| Immediate loading | Evidence conflicting; in one trial all failures occurred within the first 12 weeks |
+| Poor systemic health (diabetes, smoking) | Elevated implant failure |
+| Absence of metal framework | Maxillary partial coverage without metal: 60%–70% prosthetic failure; with metal + total palatal: 8.33% (one study, implant failure 18.9%) |
 | Locator attachment (maxillary) | Higher peri-implantitis incidence than bar in some studies |
 | Natural dentition antagonist (maxillary IOD only) | Elevates maxillary IOD failure risk |
 
@@ -376,7 +376,7 @@ Maxillary dentures consistently outlast mandibular due to less severe residual r
 |---|---|---|---|
 | Short (<8 mm) implants under IOD (arch/number mixed; Pachiou 2026) | 97.2% (95% CI 93.1–98.9%) | Not reported as survival; 45.7% of patients ≥1 maintenance event, overdenture fracture 3.1% | 1 year |
 | Mandibular 1-implant IOD | 91.93% | ~64–72% (base fracture issue) | 5 years |
-| Mandibular 2-implant IOD (bar) | ~97.5–100% | ~87.3% | Per study range |
+| Mandibular 2-implant IOD (bar) | ~97.5–100% | 51.9% (bar) vs 87.3% (locator) free of prosthetic failure in ELsyad 2022, per Tayari 2024 Table 3 (its text assigns the 12.7% failure to the bar) | Per study range |
 | Maxillary 4-implant IOD | 94.5% | 85.0% | ≥5 years |
 | Maxillary 4-implant IFR | **98.5%** | **99.9%** | ≥5 years |
 

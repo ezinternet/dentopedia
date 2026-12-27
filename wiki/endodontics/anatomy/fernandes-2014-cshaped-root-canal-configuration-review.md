@@ -58,7 +58,7 @@ Narrative review. Manual + electronic PubMed search 1979–2012 (keywords: C-sha
 
 ## Related Papers
 
-- [[song-2008-cross-sectional-morphology-and-minimum-canal]] — extends: provides the cross-sectional morphology and minimum canal-wall thickness data this review summarizes (0.26 mm thin lingual wall).
+- [[song-2008-cross-sectional-morphology-and-minimum-canal]] — extends: provides the cross-sectional morphology and minimum canal-wall thickness data this review summarizes (lingual wall thinner, not significantly; smallest tabulated value 0.133 mm).
 - [[shemesh-2017-cshaped-canals-cbct-mandibular-molars]] — CBCT prevalence study quantifying the incidence reviewed here.
 - [[abdalrahman-2022-cshaped-canal-second-molars-iraqi-cbct]] — CBCT prevalence in an Iraqi population.
 - [[armenta-2024-cshaped-canal-radix-mandibular-molars-mexican-cbct]] — CBCT prevalence in a Mexican population.

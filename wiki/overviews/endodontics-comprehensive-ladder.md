@@ -20,8 +20,8 @@ tags: [endodontics, vital-pulp-therapy, regenerative-endodontics, dpc, pulpotomy
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 근관 의사결정을 4축(생활치수요법(Vital Pulp Therapy, VPT)·재생근관치료(Regenerative Endodontic Procedure, REP)·균열치·유치 치수치료)으로 묶은 21편 결정 사다리, 술기 깊이는 하위 카테고리로 위임.
 > - VPT 1차 재료는 Biodentine 또는 MTA, Ca(OH)₂는 대안적으로만 — Hatipoglu 2025 Bayesian NMR(21 RCT 1733명): Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂. [확인]
-> - "Ca(OH)₂가 표준 1차 약"은 오판 — ESE 2019·AAPD 2025·Hatipoglu 2025 모두 Biodentine·MTA 1차(영구치). 유치는 AAPD 2024가 치수절단술에서 MTA·Biodentine을 강하게 권고하나, DPC에서는 재료 간 차이가 없다고 봄.
-> - AAPD 2025(영구치 VPT 최초 가이드라인): 비가역 치수염도 case 신중 선택 시 VPT(full pulpotomy) 고려 가능.
+> - "Ca(OH)₂가 표준 1차 약"은 오판 — ESE 2019·AAPD 2025·Hatipoglu 2025 모두 규산칼슘 시멘트(MTA·Biodentine 등) 우선(영구치; AAPD는 제품 순위 없음). 유치는 AAPD 2024가 치수절단술에서 MTA·Biodentine을 강하게 권고하나, DPC에서는 재료 간 차이가 없다고 봄.
+> - AAPD 2025(영구치 VPT 최초 가이드라인): 비가역 치수염도 case 신중 선택 시 VPT(pulpotomy) 고려 가능 — 지혈되고 치근단 병변이 없을 때.
 > - 유치: MTA pulpotomy 1차 권고(성공 약 93%, Smail-Faugeron 2018 Cochrane), Formocresol(85–92%) 대안 허용.
 > - VPT 사다리: 노출 없는 가역 치수염→IPC, 기계적 노출<1mm+출혈통제→DPC, 우식노출+출혈통제 곤란→partial pulpotomy(Cvek), 성숙치 깊은 노출→full pulpotomy, 실패→통상 근관치료 전환.
 > - REP: 미성숙 비활력 영구치+치근단 치주염에서 apexification보다 1차 — 생존·성공 동등하면서 치근 발육 이득 기대(Stefanidou·Meschi SR+MA; 단 Panda 2022는 치근 길이 유의차 없음). [확인]
@@ -79,11 +79,11 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 1. **가역 치수염 + 우식 인접 (no exposure)** → IPC (Indirect Pulp Capping) + Biodentine 또는 MTA + 적정 보철 봉쇄.
 2. **우연한 노출 (mechanical exposure < 1mm) + 출혈 통제 OK** → DPC (Direct Pulp Capping) + Biodentine 또는 MTA (Ca(OH)₂는 차순위).
 3. **우식 노출 (carious exposure) + 출혈 통제 어렵거나 deep** → Partial pulpotomy (Cvek) + MTA/Biodentine + 적정 봉쇄.
-4. **성숙 영구치 + 우식 노출 + 출혈 통제 어려움** → Full pulpotomy + MTA. AAPD 2025가 비가역 치수염에도 가능성 시사.
+4. **성숙 영구치 + 우식 노출 + 부분 치수절단으로 지혈이 안 되나 치수실에서 지혈됨** → Full pulpotomy + MTA. 단 AAPD 2025는 지혈이 되지 않거나 치근단 병변이 있으면 치수절단술을 권하지 않음 → 그때는 근관치료.
 5. **유치 (primary)** → MTA pulpotomy 1차. Formocresol 대안. Ca(OH)₂ IPC.
 6. **실패·증상 지속** → 통상 근관치료로 전환.
 
-**오판 패턴**: "Ca(OH)₂가 표준 1차 약" — Hatipoglu 2025 NMR + ESE 2019 + AAPD 2025 모두 Biodentine·MTA 1차(영구치). Ca(OH)₂는 대안. [확인]
+**오판 패턴**: "Ca(OH)₂가 표준 1차 약" — Hatipoglu 2025 NMR + ESE 2019 + AAPD 2025 모두 규산칼슘 시멘트 우선(영구치). Ca(OH)₂는 대안. [확인]
 
 ### 축 2 — Regenerative Endodontics (REP / Revitalization)
 
@@ -107,7 +107,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 6. **성숙치 + 비활력** → 통상 근관치료가 1차. REP는 제한적 적응 (Meschi 2023).
 7. **외상 미성숙 영구치** → REP 또는 MTA 근단 폐쇄 (case-by-case, Zhou 2022).
 
-**오판 패턴**: "REP 성공률 낮다" — Stefanidou 2024 + Panda 2022 + Meschi 2023 SR+MA에서 생존·성공이 apexification과 유사. 치근 형태 우위는 Panda 2022에서 비유의. [확인]
+**오판 패턴**: "REP 성공률 낮다" — Panda 2022 + Meschi 2023 SR+MA에서 생존·성공이 apexification과 유사. 치근 형태 우위는 Panda 2022에서 비유의. [확인]
 
 ### 축 3 — Cracked Tooth Management
 

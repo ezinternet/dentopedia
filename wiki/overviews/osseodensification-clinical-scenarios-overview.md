@@ -12,7 +12,7 @@ relations:
     target: osseodensification-clinical-applications
   - type: extends
     target: stability-dip-fixture-treatment-decision-overview
-    note: "OD is assigned as first-line dip-directed treatment in D3/D4 + simultaneous transcrestal sinus elevation, but its survival-equivalence limit (Mello-Machado 2021) is carried into that matrix"
+    note: "OD is assigned as first-line dip-directed treatment in D3/D4 + simultaneous transcrestal sinus elevation, but its no-survival-difference limit (Mello-Machado 2021) is carried into that matrix"
 ---
 
 # 골밀도화 (Osseodensification, OD) — 4개 적용 시나리오 종합 (Sub-antral, Narrow Ridge, Low-Density Bone, Immediate Placement)
@@ -137,7 +137,7 @@ graph LR
 - [[implants/osseodensification/marzorati-2026-osseodensification-standard-osteotomy-torque-isq-sr-ma|Marzorati et al. 2026 SR+MA (PRISMA 2020, 검색 2025년 9월, 인체 only, 555명/685개)]] [확인, 인체 SR+MA] — **CCW Densah bur만 포함(오스테오톰·MM 제외)한 최초 인체 SR+MA.** IT 45.75 vs 38.00 N·cm(P<0.001); **ISQ MD 3.24(95% CI 0.72–5.95, P=0.024) 통계적 유의** — 인체 SR+MA 최초. 이전 SR+MA(mohammadi·shilpi)의 ISQ NS가 기법 혼입으로 설명될 가능성 제기; ISQ 효과 크기가 오스테오톰 혼입 이전 SR보다 작아 **진짜 OD-only 효과는 더 작다**는 신호. 단 생존율·MBL 미보고.
 - [[implants/osseodensification/mercier-2022-osseodensification-primary-stability-cadavers|Mercier et al. 2022 (사람 하악 사체 21개·58 osteotomy)]] [in-vitro] — OD가 SD 대비 IT 유의↑(34.9 vs 23.6 Ncm, +48%, p=0.036)·CBCT 골밀도↑(p=0.026), IT–ISQ 상관 OD에서만(ρ=0.527). Rittipakorn 2025 CW-OD의 IT(34.0 Ncm)와 거의 일치 — 골원·OD 변형 무관하게 OD IT 일관됨.
 - [[implants/isq/arpudaswamy-2025-osseodensification-conventional-implant-stability-rabbit|Arpudaswamy 2025 (토끼 D4 split-body RCT)]] [animal] — 식립 시점 ISQ는 차이 없으나 **3개월 ISQ·IT 유의 ↑ → 이득은 2차 안정성**.
-- [[implants/osseodensification/neiva-2018-effects-osseodensification-astra-tx-ev|Neiva 2018 (sheep e-poster)]] [animal] — IT/RFA OD 압도적 우위, EV 시스템에서 BIC/BAFO도 ↑.
+- [[implants/osseodensification/neiva-2018-effects-osseodensification-astra-tx-ev|Neiva 2018 (sheep e-poster)]] [animal] — IT/RFA가 OD에서 높음(초록), EV 시스템에서 BIC/BAFO도 ↑.
 - [[implants/osseodensification/barbera-millan-2021-primary-stability-low-density-osseodensification|Barberá-Millán et al. 2021 (in vitro, 돼지경골 Type IV, n=55/group)]] [확인, in-vitro] — **대조군이 plain drilling이 아닌 conventional under-drilling(UD)**이라는 점에서 가장 엄격한 D4 비교: OD가 UD 대비 IT 21.72 vs 8.87 Ncm (≈2.4배, p=0.000)·ISQ 69.75 vs 65.16 (p=0.001) 모두 유의 우위. torque–ISQ는 sigmoid 관계로 ISQ가 ~75.6에서 plateau (그 이상의 torque는 추가 안정성 없음). 즉 **이미 under-sizing한 soft-bone 프로토콜조차 OD가 능가** — D4에서 OD의 1차 안정성 이득을 보강.
 - [[implants/osseodensification/tao-2025-optimizing-osseodensification-drilling-implant|Tao et al. 2025 (in vitro CNC, Type IV foam 0.160 g/cm³)]] [확인, in-vitro] — **드릴링 파라미터 최적화** 관점을 추가: OD vs CD(BLT tapered)에서 IT 11.73 vs 7.77 N·m·RT 9.28 vs 6.65 N·m (모두 p<0.001)로 torque 우위·골벽 결함 적음·발열 낮음이나 **ISQ는 동등(47.1 vs 46.7, p=0.86)** — torque↑/ISQ NS divergence를 CNC 통제 환경에서 깔끔하게 재현. 권장 OD 셋팅 **1500 rpm·0.04 mm·z⁻¹·관수 동반**(Type IV).
 - [[interactives/2026-05-18_d4-bone-densah-protocol|d4-bone-densah-protocol]] — **D4 전용 chairside 인터랙티브**.

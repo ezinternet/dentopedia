@@ -64,4 +64,4 @@ In-silico CFD simulation (Flow-3D) of a 10-mm implant osteotomy prepared with a 
 ## Related Papers
 
 - [[implants/osteotomy-thermal/aquilanti-2023-heat-generation-initial-osteotomy]] — experimentally shows irrigation volume/temperature reduces osteotomy heat generation; this CFD study supplies the fluid-mechanical rationale (fluid distribution plateau at ≥60 mL/min) behind that effect.
-- [[implants/osteotomy-thermal/woods-2022-does-irrigating-while-drilling-decrease]] — in vivo (orthopedic model) evidence that saline irrigation while drilling reduces thermal/bone injury; this paper models the physical mechanism (fluid coverage) that would explain such a benefit.
+- [[implants/osteotomy-thermal/woods-2022-does-irrigating-while-drilling-decrease]] — in vivo orthopaedic model in which irrigation did not change temperature significantly and only trended toward less bone damage; this paper models fluid coverage, not injury.

@@ -120,7 +120,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 |---|---|---|
 | [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] | sr+ma | CAD/CAM 수복물 추정 생존율 5년 85.55–100%, 10년 71–100% (Lampl 2023, 초록). 실패 유형·두께별 자료 없음 |
 | [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] | retrospective (5y, 루마니아) | Zr 단관·FPD 모두 5y >90% 생존. **FPD 의 베니어 칩핑 > 단관** (stress distribution 차이) |
-| [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] | sr+ma (13편 1,598 수복물) | 심미 합병증 OR 16.88 (Zr+LDS > PFM). 생존율 대등. 두께 prerequisite 강조 |
+| [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] | sr+ma (13편 1,598 수복물) | 심미 합병증이 CAD/CAM에서 더 많음 (OR 16.88, 주로 변연 변색). 생물학적·기술적 합병증 유의차 없음. 생존율 통합 비교 없음 |
 | [[dental-materials/ceramic/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] | sr+ma | Zr FDP 프레임 파절 드묾. **베니어 칩핑이 주 합병증** — monolithic 으로 회피 가능 |
 | [[dental-materials/ceramic/almashaan-2023-lithium-disilicate-survival-sr]] | sr | LDS 단관 PFM 대등. 장경간 FPD 는 LDS 한계 — Zr 가 필요 |
 

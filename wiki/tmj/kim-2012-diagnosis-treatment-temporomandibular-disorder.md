@@ -94,7 +94,7 @@ Where this paper is most useful today: the *bedside exam protocol* (end-feel, op
 
 ## Related Papers
 
-- [[tmj/valesan-2021-tmd-prevalence-sr-ma]] — TMD prevalence ~31%, painful TMD 11–13%; updates the 75%/33% sign/symptom figures cited here.
+- [[tmj/valesan-2021-tmd-prevalence-sr-ma]] — TMJ-disorder prevalence 31.1% in adults by diagnostic criteria; a different measure from the 75%/33% sign/symptom figures cited here.
 - [[tmj/zhang-2020-occlusal-splint-tmd-rct-sr]] — quantifies splint vs no treatment / vs placebo.
 - [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]] — current Cochrane position on occlusal interventions.
 - [[tmj/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma]] — arthrocentesis +1.12 mm MMO; supports the arthrocentesis-as-outpatient-treatment position in this paper.

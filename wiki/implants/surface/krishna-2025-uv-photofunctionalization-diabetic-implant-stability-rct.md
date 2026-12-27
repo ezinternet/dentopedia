@@ -71,7 +71,7 @@ UVP yielded greater secondary stability gain, higher OSI, and ~45% less distal c
 
 ## Related Papers
 
-- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — UVP ISQ early-loading case reports (no stability dip); this RCT extends to diabetics
+- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — UVP ISQ early-loading case reports (uncontrolled; mixed early ISQ courses); this RCT extends to diabetics
 - [[implants/surface/hirota-2020-uv-photofunctionalization-dental-implant-7year]] — 7-yr prospective UVP; overcomes anatomical (not pathophysiological) compromise
 - [[implants/surface/park-2025-uv-photofunctionalization-osseointegration-soft-tissue]] — comprehensive UVP review
 - [[implants/surface/plasma/pesce-2020-photo-plasma-activation-titanium-sr-ma]] — photo/plasma activation SR+MA

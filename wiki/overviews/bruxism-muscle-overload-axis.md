@@ -35,9 +35,9 @@ relations:
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 이갈이(Bruxism)는 공통 상류 인자다. 과도한 저작근 힘이 충분한 완충(치주인대 PDL·임플란트 주위)을 못 만나면 가장 약한 구조로 방전된다.
 > - 분기 3갈래: 하류 ① 턱관절·근육(TMJ, 통증·내장애·두통), 하류 ② 치아·보철(교모·균열치·보철 파절), 하류 ③ 임플란트(픽스처·스크류 파절, 변연골소실 MBL, decementation).
-> - 턱관절·근육장애(Temporomandibular Disorder, TMD) 유병률 pooled ~31% (Valesan 2021 SR+MA). 1차 치료는 보존(운동·스플린트), 운동요법 ≈ 스플린트(Zhang 2021).
+> - 턱관절 장애(Temporomandibular Joint Disorder, TMJD) 유병률 pooled 성인·노인 31.1%, 소아·청소년 11.3% (Valesan 2021 SR+MA 초록). 1차 치료는 보존(운동·스플린트), 운동요법 ≈ 스플린트(Zhang 2021).
 > - 보툴리눔 독소 A형(Botulinum toxin A, BoNT-A)은 placebo보다 우위이나 표준치료와 동등(de-la-torre-canales 2024 umbrella); SR은 많으나 13/14가 AMSTAR-2 critically low(Coelho 2025) — SR 개수 ≠ 근거 질.
-> - 임플란트 합병증은 골유착(초기)이 아니라 late failure(과부하)다 (Song 2021). 임플란트 파절률 ~0.5%; PDL이 없어 충격흡수·고유감각이 결여됨(Stilwell 2024).
+> - 임플란트 합병증은 골유착(초기)이 아니라 late failure(과부하)다 (Song 2021). 임플란트 파절률 ~0.5%(전체 보고치, 이갈이 환자 값 아님); PDL이 없어 충격흡수·고유감각이 결여됨(Stilwell 2024).
 > - 세 중재의 작용 지점이 다르다: 스플린트=하류 완충/분산, 교합조정(occlusal adjustment)=접촉 재형성(비가역), BoNT-A=상류 근육 힘 생성 차단.
 > - 교합조정이 TMD에 이롭다는 근거는 없음(Singh 2024 Cochrane: 교합 중재 전체 매우 낮은 확실성, 교합조정 단독 추정치 없음) — 비가역 치료를 1차로 쓰지 말 것.
 > - 핵심 역설: BoNT-A는 과부하 힘을 줄이지만 동시에 바로 그 골유착을 손상시킨다(Deng 2023, 동물: BV/TV↓·골-임플란트 접촉률 BIC↓). 사람 데이터는 미검증.
@@ -51,7 +51,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis positioning bruxism as a shared upstream driver across three downstream pathways: excess masticatory-muscle force, when PDL/peri-implant shock absorption is insufficient, discharges into TMJ (pain/derangement; pooled TMD prevalence ~31%, Valesan 2021 SR+MA), tooth-restoration (wear, cracked tooth, prosthesis fracture), or implant hardware (late failure — PDL absent, Song 2021).
+Synthesis positioning bruxism as a shared upstream driver across three downstream pathways: excess masticatory-muscle force, when PDL/peri-implant shock absorption is insufficient, discharges into TMJ (pain/derangement; pooled TMJ-disorder prevalence 31.1% in adults, Valesan 2021 SR+MA), tooth-restoration (wear, cracked tooth, prosthesis fracture), or implant hardware (late failure — PDL absent, Song 2021).
 
 Three interventions act at different points in the causal chain: splint buffers force downstream; occlusal adjustment reshapes contact points (irreversible; no supporting evidence for TMD, with very low certainty for all occlusal interventions; Singh 2024 Cochrane); BoNT-A cuts force at the muscle source (beats placebo but equals standard care; de-la-torre-canales 2024 umbrella) — yet BoNT-A simultaneously impairs osseointegration in animal data (BV/TV↓, BIC↓; Deng 2023), making it a double-edged tool.
 
@@ -59,7 +59,7 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 
 ## 세줄요약
 
-이갈이를 공통 상류 인자로 묶은 종합: 과도한 저작근 힘이 치주인대(PDL)·임플란트 주위 완충을 초과하면 가장 약한 구조로 방전된다 — 턱관절장애(TMD, 유병률 ~31%; Valesan 2021 SR+MA)·치아-보철(마모·균열·파절)·임플란트 하드웨어 (late failure; PDL 부재, Song 2021).
+이갈이를 공통 상류 인자로 묶은 종합: 과도한 저작근 힘이 치주인대(PDL)·임플란트 주위 완충을 초과하면 가장 약한 구조로 방전된다 — 턱관절 장애(TMJD, 성인 유병률 31.1%; Valesan 2021 SR+MA)·치아-보철(마모·균열·파절)·임플란트 하드웨어 (late failure; PDL 부재, Song 2021).
 
 세 중재의 작용 지점이 다르다: 스플린트 = 하류 완충·분산; 교합조정(occlusal adjustment) = 접촉 재형성(비가역·TMD에 이롭다는 근거 없음; Singh 2024 Cochrane); 보툴리눔독소 A(BoNT-A) = 근육 단계에서 힘 자체 차단(위약 우위·표준치료 동등) — 그러나 동물에서 골유착 손상(BV/TV↓·골-임플란트 접촉률(BIC)↓; Deng 2023), 양날의 검.
 
@@ -71,11 +71,11 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 
 핵심 명제 7개:
 
-1. **이갈이는 흔하고, 그 핵심 병리는 "근육이 만든 힘 vs 그 힘을 받는 구조의 내성"의 불균형이다.** TMD 어떤 sign/symptom pooled 유병률 ~31% — Valesan 2021 SR+MA. [확인]
+1. **이갈이는 흔하고, 그 핵심 병리는 "근육이 만든 힘 vs 그 힘을 받는 구조의 내성"의 불균형이다.** 턱관절 장애(TMJD) pooled 유병률 성인·노인 31.1% — Valesan 2021 SR+MA. [확인]
 2. **힘은 가장 약한 구조로 방전된다 — 동일 상류, 다른 하류.** 같은 이갈이가 환자에 따라 TMJ 통증, 치아 균열, 또는 임플란트 파절로 나타난다. 이건 인과 모형이지 통계 명제가 아니다. [미검증]
 3. **하류 ① 관절·근육 — 보존(운동·스플린트)이 1차, BTX는 placebo 우위이나 표준치료 대비 동등.** Zhang 2021(운동≈스플린트), de-la-torre-canales 2024 umbrella(BoNT-A>placebo, ≈standard). [확인]
 4. **하류 ② 치아·보철 — 이갈이는 cracked tooth 병인 인자이며, 보철 재료 선택·마모를 좌우한다.** Li 2021(병인), Ferracane 2023(registry), Alfrisany 2019(zirconia 마모). [확인]
-5. **하류 ③ 임플란트 — 이갈이는 골유착(초기)이 아니라 late failure(픽스처·스크류·보철 파절, MBL)를 구동한다.** 임플란트엔 치주인대가 없어 충격흡수·고유감각이 없다. Song 2021, Stilwell 2024(파절률 ~0.5%, no PDL). [확인]
+5. **하류 ③ 임플란트 — 이갈이는 골유착(초기)이 아니라 late failure(픽스처·스크류·보철 파절, MBL)를 구동한다.** 임플란트엔 치주인대가 없어 충격흡수·고유감각이 없다. Song 2021, Stilwell 2024(전체 파절률 ~0.5%, no PDL; 과부하가 MBL을 일으킨다는 근거는 부족하다고 봄). [확인]
 6. **세 중재는 사슬의 다른 지점에 작용한다.** 스플린트=하류 완충/분산, 교합조정=접촉 재형성(TMD에 이롭다는 근거 없음 — Singh 2024 Cochrane, 결론 유보), BoNT-A=상류(근육) 힘 생성 차단. [확인]
 7. **핵심 역설 — BoNT-A는 과부하 힘을 줄이지만 바로 그 골을 약화시킨다.** Deng 2023(동물): BTX 마비 → BV/TV↓·BIC↓. 과부하 보호가 가장 필요한 임플란트 bruxer에서 BoNT-A는 양날의 검. [확인 (동물 데이터), 사람 적용은 미검증]
 
@@ -134,7 +134,7 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[implants/survival/song-2021-implant-complications-bruxism-patients]] | narrative-review (JKAOMS editorial) | early/late 프레임: 이갈이는 골유착(early)이 아니라 late failure(픽스처·스크류·보철 파절, 심한 MBL, decementation) 구동; 식립 전 EMG·PSG 스크리닝 + 스플린트/BTX 권고 |
-| [[implants/stilwell-2024-occlusal-considerations-implant-maintenance]] | narrative-review (BDJ) | 임플란트 파절률 ~0.5%; **치주인대 없음 → 충격흡수·고유감각 결여**; 4단계 연간 교합 점검; 이갈이 보호장치 필수 |
+| [[implants/stilwell-2024-occlusal-considerations-implant-maintenance]] | narrative-review (BDJ) | 임플란트 파절률 ~0.5%(전체); **치주인대 없음 → 충격흡수·고유감각 결여**; 4단계 연간 교합 점검; 이갈이 환자의 보호장치는 신중히 고려 |
 | [[implants/lee-2018-unilateral-mastication-bone-density-alveolus]] | (관찰) | 편측 저작·교합 부하가 치조골 밀도에 미치는 영향 |
 | [[implants/survival/vidal-2025-bruxism-mechanical-complications-implant-srma]] | sr+ma (20편, 13 MA) | 이갈이 → 기계적 합병증 OR 6.10; 임플란트 파절 OR 16.14, 스크류 파절 OR 7.07, 어버트먼트 파절 OR 13.88, 세라믹 파절 OR 4.36, 스크류 이완 OR 3.40 |
 | [[implants/survival/shafiee-2025-bruxism-in-implant-supported-rehabilitations]] | narrative-review | 이갈이 환자 임플란트 실패 2.2–4.7배↑; 스플린트 응력 감소 33–73%; 중증 이갈이 관리전략 종합 |
@@ -212,4 +212,4 @@ Papers that cite this overview but were not yet covered above.
 
 **Q3.** 이갈이 고위험 환자에게 임플란트를 계획합니다. 이 오버뷰가 권장하는 식립 전 스크리닝 항목 4가지 이상을 설명하고, 임플란트에서 이갈이가 초기 골유착이 아니라 late failure를 일으키는 이유를 설명하세요. *(근거: Song 2021 + Stilwell 2024)*
 
-> **모범답안**: **식립 전 스크리닝** (Song 2021): ① 반복 보철 파절력(환자 기왕력) ② 교근비대(masseter hypertrophy) ③ 교합면 교모 면(wear facets) ④ linea alba(협점막 백색선) ⑤ 근전도(EMG) 또는 수면다원검사(PSG). 이 오버뷰는 이를 "표준 임플란트 계획 단계"로 포함시킬 것을 권장한다(Song 2021). **Late failure의 이유**: 임플란트에는 치주인대(PDL)가 없어 충격 흡수·고유감각(proprioception) 기능이 결여됐다(Stilwell 2024). 초기 골유착 자체는 완료되지만 이후 지속적 과부하가 골-임플란트 계면·픽스처·스크류·보철에 집중되어 파절률 ~0.5%·변연골소실(MBL)·나사 풀림·de-cementation이 나타난다 — 과부하 합병증은 식립 직후가 아니라 기능 하중 후에 발생한다는 의미다.
+> **모범답안**: **식립 전 스크리닝** (Song 2021): ① 반복 보철 파절력(환자 기왕력) ② 교근비대(masseter hypertrophy) ③ 교합면 교모 면(wear facets) ④ linea alba(협점막 백색선) ⑤ 근전도(EMG) 또는 수면다원검사(PSG). 이 오버뷰는 이를 "표준 임플란트 계획 단계"로 포함시킬 것을 권장한다(Song 2021). **Late failure의 이유**: 임플란트에는 치주인대(PDL)가 없어 충격 흡수·고유감각(proprioception) 기능이 결여됐다(Stilwell 2024). 초기 골유착 자체는 완료되지만 이후 지속적 과부하가 골-임플란트 계면·픽스처·스크류·보철에 집중되어 파절(전체 보고치 ~0.5%)·나사 풀림·de-cementation이 나타날 수 있다. 변연골소실(MBL)을 과부하가 일으킨다는 임상 근거는 부족하다(Stilwell 2024) — 과부하 합병증은 식립 직후가 아니라 기능 하중 후에 발생한다는 의미다.

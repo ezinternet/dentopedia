@@ -220,7 +220,7 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 2. **각화치은 부족 + 진행성 퇴축** → FGG (공여 두께 1~1.5 mm). 임플란트/가철성 의치 주위 각화점막 확보에도 적용.
 3. **노출 치근 + 심미 요구** → CTG + CAF 또는 tunnel. Miller I·II / Cairo RT1·RT2 적응. Gold standard.
 4. **비심미 KT 증대 only** → FGG; 심미부위 KT 증대 → CTG (또는 de-epithelialized FGG).
-5. **공여부 이환 줄이려면** → 의도노출 d-PTFE 막(graft-free KT 증대 +6.6~7.1 mm, Barboza 2014) 또는 ADM; 자가 CTG가 여전히 기준점.
+5. **공여부 이환 줄이려면** → 의도노출 d-PTFE 막(발치와에서 협측+설측 합 KT +6.6~7.1 mm, 90일, Barboza 2014; 연조직 이식과 비교한 자료 아님) 또는 ADM; 자가 CTG가 여전히 기준점.
 
 | Paper | Evidence | Key finding |
 |---|---|---|

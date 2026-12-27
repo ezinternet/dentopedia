@@ -61,7 +61,7 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 본 페이지는 wiki/digital-workflow/ + wiki/inlay/ 47편의 4-axis + 교합 축 spine. IOS는 단관·인레이에 임상 표준, 전악·무치악은 여전히 정확도 한계. AI는 진단 보조 단계, LLM은 환자 instruction 보조로 신중 적용.
 
 핵심 명제 5개:
-1. **IOS 단관·소악궁 임상 표준. 전악·무치악은 trueness 50-200 μm + 후방 연장 시 오차 누적. 무치악은 기공실 스캐너 우위** — Vitai 2023 NMA, Vankos 2026 SR+MA (34 in-vitro), Singh 2025 umbrella (10 SR), Achmadi 2025 scoping. [확인]
+1. **IOS 단관·소악궁 임상 표준. 전악·무치악은 trueness 50-200 μm + 후방 연장 시 오차 누적. 무치악은 기공실 스캐너 우위** — Vitai 2023 NMA(악궁 유형별로 정확한 스캐너가 다름, 임플란트가 있는 부분 무치악은 모두 기준과 유의차), Vankos 2026 SR+MA (34 in-vitro), Singh 2025 umbrella (10 SR), Achmadi 2025 scoping. [확인]
 2. **즉시식립 CAIS (dynamic 또는 full-static) > freehand (각도). 경부 위치는 dynamic만 유의, CAIS 간 유의차 없음** — Schiavon 2025 SR+NMA (7 RCT 338 implant). [확인]
 3. **AI 우식 검출 95% 정확도. 임플란트 종류 인식 93.8-98%. 임상 검증 부족 단계** — Najeeb 2025 SR (63편), Revilla-Leon 2021 SR (17편), Park 2023 retrospective. [확인]
 4. **LLM 치과 환자 응답 정확도 82%, 임상 수용 가능 응답 70%. 모델 차이 큼, 사용자 검토 필수** — Zhang 2025 SR+MA (25편). [확인]

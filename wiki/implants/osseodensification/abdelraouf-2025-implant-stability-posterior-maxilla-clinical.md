@@ -77,7 +77,7 @@ Key observations: OD ISQ did not change significantly from insertion through 3 m
 
 ## Related Papers
 
-- [[implants/osseodensification/mello-machado-2021-osseodensification-low-quality-bone-rct]] — RCT in D3/D4 bone reporting OD IT benefit but ISQ-equivalence; this page's significant early ISQ advantage conflicts with that equivalence (contradicts).
+- [[implants/osseodensification/mello-machado-2021-osseodensification-low-quality-bone-rct]] — RCT in D3/D4 bone reporting OD IT benefit but no significant ISQ difference; this page's significant early ISQ advantage differs from that result (contradicts).
 - [[implants/osseodensification/moghaddas-2025-osseodensification-standard-drilling-isq-itv]] — prospective posterior-maxilla trial with torque↑ but ISQ NS; conflicts with this RCT's significant early ISQ gain (contradicts), though both agree IT stayed ≤ ~50 Ncm in these low-density sites.
 - [[implants/osseodensification/mohammadi-2025-osseodensification-conventional-low-density-bone-sr-ma]] — low-density-bone SR+MA with NS primary/secondary ISQ pooled differences; this RCT's early ISQ superiority contradicts that pooled conclusion (contradicts), and is itself a small single-cohort counterexample rather than a reversal.
 - [[implants/osseodensification/marzorati-2026-osseodensification-standard-osteotomy-torque-isq-sr-ma]] — SR+MA pooling ISQ MD 3.24 favoring OD; this RCT independently confirms the direction and supplies the longitudinal through-loading trajectory that SR flagged as unpoolable (reinforces).
