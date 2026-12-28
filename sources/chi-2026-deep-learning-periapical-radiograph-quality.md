@@ -11,29 +11,27 @@ source_collection: external
 
 ## Three-line Summary
 
-Sci Rep 2026 AI development study training 7 ResNet50-based deep learning models (1 multi-class + 6 binary) on 3594 periapical radiographs classified into 10 tooth-position classes and 6 quality defects (vertical angle, horizontal angle, crown coverage, apical coverage, cone cut, scratch) for automated periapical radiograph quality assessment.
+Retrospective deep-learning study (3,594 expert-annotated periapical radiographs from one centre) training seven ResNet50 models: one for tooth position and six for image defects (vertical angle, horizontal angle, crown coverage, apical coverage, cone cut, scratch).
 
-The models achieved AUC 0.997 for tooth-position classification and AUC 0.924–1.000 for each of the 6 defect categories, demonstrating excellent discriminative performance across all defect types.
+On a 360-image test set, AUC was 0.997 for tooth position and 0.924–1.000 for defects (highest for horizontal angle and crown coverage, lowest for scratch).
 
-Automated AI quality control could reduce retake rates and minimize patient radiation exposure, but independent multicenter validation is required before clinical deployment.
+All images came from one centre with the same equipment and only permanent teeth. Fewer retakes or lower dose were not tested; the authors call for multicentre external validation before clinical use.
 
 ## 세줄요약
 
-Sci Rep 2026 AI 개발 연구: 3594개 치근단 방사선사진을 치아 위치 10클래스 × 불량 유형 6종(수직 각도·수평 각도·치관 포함·근첨 포함·콘 컷·스크래치)으로 분류하는 ResNet50 기반 딥러닝 모델 7개(다중분류 1+이진 6) 훈련.
+단일 기관 치근단 방사선 사진 3,594장(전문가 판독)으로 ResNet50 모형 7개를 학습한 후향적 딥러닝 연구: 치아 위치 1개, 영상 결함 6개(수직각, 수평각, 치관 포함, 치근단 포함, 콘컷, 긁힘).
 
-치아 위치 분류 AUC 0.997; 6가지 불량 유형 AUC 0.924–1.000 — 전체 불량 유형에서 우수한 판별력.
+검사용 360장에서 AUC는 치아 위치 0.997, 결함 0.924–1.000(수평각과 치관 포함이 가장 높고 긁힘이 가장 낮음).
 
-AI 자동 품질관리로 재촬영률 감소·방사선 피폭 최소화 가능성 있으나, 임상 적용 전 독립적 다기관 검증 필요.
+한 기관, 같은 장비, 영구치만 사용. 재촬영이나 선량 감소는 시험하지 않았고, 저자들은 임상 적용 전에 다기관 외부 검증이 필요하다고 했다.
 
 ## 1. Key Results
-- 3594 periapical radiographs; 10 tooth-position classes; 6 quality defects
-- 6 defects: vertical angle, horizontal angle, crown coverage, apical coverage, cone cut, scratch
-- 7 ResNet50 models (1 multi-class + 6 binary); data augmentation + oversampling
-- AUC: tooth position 0.997; defects 0.924–1.000; excellent overall performance
-- Potential to reduce retake rates and minimize patient radiation exposure
 
-## 2. Clinical Implications
-- AI can objectively grade periapical radiograph quality at point-of-care
-- Real-time feedback during radiograph acquisition can reduce retakes
-- Standardizes quality assessment across clinical settings
-- Independent multicenter validation required before deployment
+- Tooth position (10 classes): AUC 0.997.
+- Defects: AUC 0.924 (scratch) to 1.000 (horizontal angle, crown coverage).
+
+## Limitations
+
+- One centre and one device, with a risk of domain shift.
+- 360-image test set; permanent teeth only.
+- No comparison with human performance in a clinical workflow; effects on retakes and dose were not measured.

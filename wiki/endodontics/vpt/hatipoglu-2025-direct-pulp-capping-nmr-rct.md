@@ -10,42 +10,51 @@ evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/hatipoglu-2025-direct-pulp-capping-nmr-rct.pdf
 pdf_filename: hatipoglu-2025-direct-pulp-capping-nmr-rct.pdf
 source_collection: external
+full_text: false
 tags: [DPC, pulp-capping, Biodentine, MTA, calcium-hydroxide, NMR, Bayesian]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-Bayesian network meta-regression of 6 DPC materials across 21 RCTs (1,733 patients, J Dent 2025), the first NMR to incorporate follow-up duration as a covariate — addressing the major confound of heterogeneous observation periods across prior meta-analyses.
 
-Biodentine was the highest-ranked material (OR 4.41, 95% CrI 1.40–17.66 vs Ca(OH)₂; SUCRA rank #1), followed by MTA (OR 3.02, 95% CrI 1.19–8.30); longer follow-up consistently reduced success across all materials.
+Systematic review (21 randomized trials) with network meta-regression (19 trials, 1,733 patients) of direct pulp capping materials in mature permanent teeth, adjusting for follow-up time. Only the abstract page is held.
 
-Biodentine and MTA are the preferred capping agents; follow-up duration must be accounted for when comparing DPC success rates across studies.
+Versus calcium hydroxide, odds of success were higher with Biodentine (OR 4.41, 95% CrI 1.40–17.66; SUCRA 83.1%) and MTA (OR 3.02, 1.19–8.30; SUCRA 66.6%); calcium hydroxide ranked lowest (18.2%).
+
+Because of heterogeneity, wide intervals and low to very low certainty, the authors draw no definitive conclusion on the superiority of any material.
 
 ## 세줄요약
-DPC 6종 재료를 21개 RCT(1,733명)로 비교한 Bayesian 네트워크 메타회귀(Network Meta-Regression, NMR)(J Dent 2025): 추적 기간을 공변량으로 통합한 최초 분석.
 
-Biodentine이 가장 높은 성공 순위(OR 4.41, 95% CrI 1.40–17.66 vs Ca(OH)₂; SUCRA 1위), MTA 2위(OR 3.02); 추적 기간이 길수록 전 재료에서 성공률 감소.
+성숙 영구치 직접치수복조(Direct Pulp Capping, DPC) 재료의 체계적 문헌고찰(무작위 시험 21편)과 추적 기간을 보정한 네트워크 메타회귀(19편, 1,733명). 초록 페이지만 보유.
 
-추적 기간을 보정한 후에도 Biodentine과 MTA의 우위가 일관되므로, 두 재료가 DPC 1차 선택이며 연구 간 기간 차이를 반드시 보정해야 한다.
+수산화칼슘 대비 성공 오즈비는 Biodentine 4.41(95% CrI 1.40–17.66, SUCRA 83.1%), MTA 3.02(1.19–8.30, SUCRA 66.6%). 수산화칼슘이 최하위(18.2%).
+
+이질성, 넓은 구간, 낮음에서 매우 낮음인 근거 확실성 때문에 저자들은 어떤 재료가 우월하다고 확정할 수 없다고 했다.
 
 ## Summary
-J Dent 2025 NMR. DPC 재료(Biodentine, MTA, TheraCal, resin-based, Ca(OH)₂, 기타) 6종을 Bayesian NMR로 비교. 추적 기간을 공변량으로 통합한 첫 NMR. 21 RCTs, 1733명.
 
-## Key Contributions
-- Biodentine: OR 4.41 [95% CrI 1.40–17.66] vs Ca(OH)₂ — 최고 순위
-- MTA: OR 3.02 [95% CrI 1.19–8.30] vs Ca(OH)₂
-- 추적 기간 증가 → 성공률 감소 (전 재료 공통)
-- SUCRA: Biodentine > MTA > TheraCal > 기타
+Systematic review (21 randomized trials) with network meta-regression (19 trials, 1,733 patients) of direct pulp capping materials in mature permanent teeth, adjusting for follow-up time. Only the abstract page is held. Versus calcium hydroxide, odds of success were higher with Biodentine (OR 4.41, 95% CrI 1.40–17.66; SUCRA 83.1%) and MTA (OR 3.02, 1.19–8.30; SUCRA 66.6%); calcium hydroxide ranked lowest (18.2%).
 
 ## Methodology
-PubMed, Cochrane, Scopus, WoS; RCT only; ≥3개월 추적; Bayesian NMR; OR + 95% CrI + PI; 추적 기간 공변량
+
+Randomized trials with at least 3 months of follow-up; Bayesian network meta-regression with follow-up duration as covariate.
 
 ## Results
-| Material | OR vs Ca(OH)₂ | 95% CrI |
+
+| Material | OR vs calcium hydroxide (95% CrI) | SUCRA |
 |---|---|---|
-| Biodentine | 4.41 | 1.40–17.66 |
-| MTA | 3.02 | 1.19–8.30 |
-| TheraCal | 중간 | 포함 |
-| Ca(OH)₂ | 1.00 (ref) | — |
+| Biodentine | 4.41 (1.40–17.66) | 83.1% |
+| MTA | 3.02 (1.19–8.30) | 66.6% |
+| Calcium hydroxide | reference | 18.2% |
+
+TheraCal LC, CEM cement and light-cured calcium hydroxide were also in the network; no estimate for them is available here.
+
+## Limitations
+
+- Low to very low certainty, substantial heterogeneity and wide credible intervals.
+- Abstract page only; the direction of the follow-up effect is not stated.
 
 ## Related Papers
 - [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — DPC/pulpotomy SR+MA

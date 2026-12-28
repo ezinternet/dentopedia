@@ -75,6 +75,6 @@ Soft tissue results are rarely reported alongside bone in PS studies. The 2.4mm 
 - [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]] — 5yr EH PM 0.9mm at 1yr (smaller cohort, non-randomized)
 - [[implants/mbl/pinto-2025-external-hex-morse-taper-ps-pm-3year-rct]] — 4-arm split-mouth RCT; MT+PS lost less vertical bone than EH+PS and MT+PM at 3yr
 - [[implants/mbl/hurzeler-2007-peri-implant-bone-level-platform-switched]] — 0.45mm/side offset threshold, early PS prospective
-- [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]] — 3yr multicenter RCT PS benefit maintained
+- [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]] — 3-year within-patient RCT (25 patients): 0.69 vs 0.74 mm, p=0.363, no significant PS benefit
 - [[implants/mbl/kim-2022-abutment-connection-mbl-survival]] — EH 1.23mm at 1yr retrospective
 - [[overviews/platform-switching-marginal-bone-preservation-synthesis]] — synthesis page

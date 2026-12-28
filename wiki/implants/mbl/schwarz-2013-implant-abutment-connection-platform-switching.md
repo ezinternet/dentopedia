@@ -71,7 +71,7 @@ Structured consensus-development process: two independently authored systematic 
 
 - [[implants/mbl/juan-montesinos-2022-platform-switching-conventional-sr-ma]] — 2022 SR+MA (9 studies, 475 PS vs 462 conventional): MD 0.255mm less MBL with PS, p<0.05 — quantifies the "trend favoring PS" this 2013 consensus first articulated qualitatively.
 - [[implants/mbl/strietzel-2015-platform-switching-mbl-sr-ma]] — later SR+MA led by the same author (Strietzel) who authored the PS systematic review synthesized in this consensus report: PS 0.49mm vs PM 1.01mm — a direct quantitative successor.
-- [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR+MA of 15 RCTs confirming the PS bone-preservation benefit anticipated here.
+- [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR of 15 RCT publications (1,439 implants): less bone loss with PS in 11 of 15; no pooled effect size reported.
 - [[implants/mbl/rocha-2016-platform-switching-crestal-bone-3year-rct]] and [[implants/mbl/messias-2019-platform-switching-mbl-5year-rct]] — 3-year and 5-year RCTs supplying the longer-term human clinical follow-up data this 2013 report notes was still limited.
 
 ## Glossary

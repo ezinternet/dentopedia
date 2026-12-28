@@ -15,37 +15,41 @@ tags: [3D-printing, hybrid-ceramic, NTAP, plasma, sandblasting, microshear, Ther
 
 ## Three-line Summary
 
-In vitro study (Sci Rep 2026) on micro-shear bond strength (µSBS) of TheraCem dual-cure self-adhesive resin cement to 3D-printed hybrid ceramic (Saremc Print Crowntec) across five surface treatment groups: untreated, NTAP alone, SB50, SB110, and the combination SP50 (50 µm sandblasting + NTAP).
+In-vitro study (Sci Rep 2026) of micro-shear bond strength (µSBS) of a dual-cure self-adhesive resin cement (TheraCem) to a 3D-printed hybrid ceramic after five surface treatments: plasma (NTAP), 50 or 110 µm sandblasting, and each sandblasting plus plasma.
 
-The combined SP50 treatment achieved the highest µSBS at 2.70 ± 0.49 MPa, followed by SP110 (2.37), NTAP alone (2.35), SB110 (2.18), and SB50 (2.12 MPa); all absolute bond values were relatively low across all groups.
+Descriptive means were 8.35 MPa for 50 µm sandblasting plus plasma (SP50), 6.40 for plasma alone, 6.29 for 110 µm plus plasma, 5.50 for 50 µm and 5.28 for 110 µm. SP50 was significantly higher than sandblasting alone but not than plasma alone or 110 µm plus plasma.
 
-3D-printed hybrid ceramics are a challenging adhesion substrate; the combination of 50 µm sandblasting + NTAP plasma provides synergistic mechanical + chemical activation, though current bond values may be insufficient for high-stress clinical applications.
+The abstract's 2.12–2.70 values are square-root transformed, although labelled MPa. There were only three discs per group (five cylinders each, analysed as 15) and no untreated control.
 
 ## 세줄요약
 
-In vitro(Sci Rep 2026): 3D 프린팅 하이브리드 세라믹(Saremc Print Crowntec)에 대한 TheraCem 이중경화 자가접착 레진 시멘트의 미소전단결합강도(µSBS) — 5개 표면처리군(미처리·NTAP 단독·SB50·SB110·SP50) 비교.
+3D 프린팅 하이브리드 세라믹에 자가접착 이중중합 레진 시멘트(TheraCem)를 붙인 미세전단결합강도(Micro-shear Bond Strength, µSBS) 시험관 연구(Sci Rep 2026): 플라즈마(NTAP), 50·110 µm 샌드블라스팅, 각각에 플라즈마 병용, 5개 군.
 
-SP50(50µm 샌드블라스팅+NTAP 비열 대기압 플라즈마(Non-thermal Atmospheric Plasma, NTAP)) 최고 2.70±0.49 MPa; SP110 2.37, NTAP 단독 2.35, SB110 2.18, SB50 2.12 MPa — 모든 군에서 절대 결합강도 낮음.
+평균은 50 µm+플라즈마(SP50) 8.35 MPa, 플라즈마 단독 6.40, 110 µm+플라즈마 6.29, 50 µm 5.50, 110 µm 5.28. SP50은 샌드블라스팅 단독보다 유의하게 높았지만 플라즈마 단독이나 110 µm+플라즈마와는 유의차가 없었다.
 
-3D 프린팅 하이브리드 세라믹은 도전적 접착 기질; 50µm SB+NTAP 병용이 기계적·화학적 활성 시너지를 제공하나 현재 수치는 고응력 임상 적용에 불충분할 수 있음.
+초록의 2.12–2.70은 MPa로 적혀 있지만 제곱근 변환값이다. 군당 원판 3개(각 5개 기둥을 15개로 분석)이고 무처리 대조군이 없다.
 
 ## Summary
-In vitro study on micro-shear bond strength of TheraCem (dual-cure self-adhesive resin cement) to 3D-printed hybrid ceramic (Saremc Print Crowntec) after non-thermal atmospheric plasma (NTAP) ± sandblasting surface treatment. All bond strength values relatively low (2.12–2.70 MPa), suggesting 3D-printed hybrid ceramics present challenges for resin adhesion compared to milled materials.
 
-## Key Contributions
-- NTAP plasma: alternative to sandblasting for 3D-printed hybrid ceramics
-- Combination SP50 (50µm SB + NTAP): highest µSBS — synergistic mechanical + chemical activation
-- Low absolute bond values: 3D-printed polymers/hybrids bond differently from ceramics
-- Clinical implication: surface treatment protocol for 3D-printed ceramics still evolving; current values may be insufficient for high-stress applications
+In-vitro study (Sci Rep 2026) of micro-shear bond strength (µSBS) of a dual-cure self-adhesive resin cement (TheraCem) to a 3D-printed hybrid ceramic after five surface treatments: plasma (NTAP), 50 or 110 µm sandblasting, and each sandblasting plus plasma. Descriptive means were 8.35 MPa for 50 µm sandblasting plus plasma (SP50), 6.40 for plasma alone, 6.29 for 110 µm plus plasma, 5.50 for 50 µm and 5.28 for 110 µm. SP50 was significantly higher than sandblasting alone but not than plasma alone or 110 µm plus plasma.
 
 ## Results
-| Group | µSBS (MPa) |
-|-------|-----------|
-| SP50 (SB50+NTAP) | 2.70 ± 0.49 |
-| SP110 (SB110+NTAP) | 2.37 ± 0.38 |
-| NTAP alone | 2.35 ± 0.57 |
-| SB110 | 2.18 ± 0.31 |
-| SB50 | 2.12 ± 0.75 |
+
+| Group | µSBS, MPa (Table 2) | Transformed value (Table 3, abstract) |
+|---|---|---|
+| 50 µm + plasma (SP50) | 8.35 ± 3.12 | 2.70 |
+| Plasma alone | 6.40 ± 3.01 | 2.35 |
+| 110 µm + plasma (SP110) | 6.29 ± 2.06 | 2.37 |
+| 50 µm | 5.50 ± 3.96 | 2.12 |
+| 110 µm | 5.28 ± 1.57 | 2.18 |
+
+Only SP50 vs 50 µm and SP50 vs 110 µm were significant. The authors place the values within the range reported for resin–ceramic bonding.
+
+## Limitations
+
+- Cylinders from the same disc were treated as independent.
+- No untreated control, milled ceramic or zirconia comparator; one material, one cement, one device.
+- Synergy between sandblasting and plasma was not tested.
 
 ## Related Papers
 - [[dental-materials/turker-2020-surface-treatments-cad-cam-resin]] — CAD/CAM material surface treatments

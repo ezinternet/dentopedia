@@ -687,4 +687,4 @@ Papers that cite this overview but were not yet covered above.
 
 **Q3.** 항혈소판제 2제 병용(Dual Antiplatelet Therapy, DAPT) 환자에게 발치 후 출혈이 지속됩니다. 이 오버뷰에 근거해 가장 효과적인 국소 지혈 접근을 설명하세요. *(근거: 국소 지혈제 — tranexamic acid)*
 
-> **모범답안**: 이 오버뷰는 DAPT 환자에서 키토산(chitosan) + 셀룰로스 혼합 드레싱이 유의한 지혈 효과를 보인 RCT(Guardieiro 2023)와 함께, 트라넥삼산(Tranexamic acid, TA) 국소 적용(거즈·분말·젤)이 출혈 감소에 유효함을 제시한다. 1차 지혈은 **압박 봉합 + 흡수성 지혈제(Gelfoam, Surgicel)** 병용이며, TA는 섬유소 용해를 억제해 효과를 보조한다. DAPT 중단 없이 국소 조치만으로 대부분 지혈 가능 — 약물 중단은 혈전 위험이 훨씬 크다.
+> **모범답안**: 이 오버뷰는 DAPT 환자에서 키토산(chitosan) 드레싱이 산화재생셀룰로오스 거즈보다 출혈 시간을 줄인 RCT(Guardieiro 2023, 중앙값 2분 vs 5분)와 함께, 트라넥삼산(Tranexamic acid, TA) 국소 적용(거즈·분말·젤)이 출혈 감소에 유효함을 제시한다. 1차 지혈은 **압박 봉합 + 흡수성 지혈제(Gelfoam, Surgicel)** 병용이며, TA는 섬유소 용해를 억제해 효과를 보조한다. DAPT 중단 없이 국소 조치만으로 대부분 지혈 가능 — 약물 중단은 혈전 위험이 훨씬 크다.

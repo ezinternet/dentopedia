@@ -23,7 +23,7 @@ source: synthesis
 > - Step 2 처치(subtype·size 기반): Type 1 PsC → untreated/흡인/제거 옵션, Type 2 MRC <20mm → 흡인 + 즉시 거상, Type 3 MRC >20mm → enucleation(Croco Eye) + 즉시 거상(Lee 2024).
 > - 3-arm 정량 비교(Fu 2025, n=107): 제거·흡인·미처치 모두 implant 생존 100%; 미처치 시 골이식재 −4%p 더 흡수(제거 −14% > 흡인 −16% > 미처치 −18%).
 > - Timing: one-stage(제거 + 즉시 거상) vs two-stage(3개월 지연) — 신생골·생존·합병증·통증 모두 차이 없어 즉시 접근 타당(Yu 2023 RCT, 분야 유일 RCT).
-> - Step 3 장기 anchor: 1년(Berberi) → 6년 + 조직학(Silva, vital bone) → 15년 untreated 안전(Grün) — 환자 설명에 직접 인용 가능(단 모두 case report).
+> - Step 3 장기 anchor: 1년(Berberi) → 6년 + 조직학(Silva, vital bone) → 15년(Grün: 임플란트는 기능했으나 낭이 커지고 상악동저 경화·부분 골 침식, 제거 권고). 모두 증례 보고라 안전하다는 근거로 쓰지 않는다.
 > - ENT 협진 trigger: lesion >20mm + ostium 근접, 부비동 전체 침범 의심, 침습성·일측성 만성 sinusitis 동반.
 > - 한계: 20mm cut-off는 가설적(RCT validation 없음), transcrestal + AP/MRC RCT 없음, 한국 cohort·10년+ 대규모 cohort 부족.
 
@@ -41,7 +41,7 @@ Treatment decision by subtype/size: Type 1 pseudocyst → aspiration/removal opt
 
 AP/MRC는 임플란트 절대 금기가 아님(Anitua 2021 SR: 유의 위험 미입증); Fu 2025 3군(n=107) 제거·흡인·미처치 모두 임플란트 생존율 100%, 미처치 시 이식재 흡수 4%p 더 많을 뿐; 1단계(즉시거상)와 2단계(3개월 지연)는 신생골·생존·합병증·통증 모두 동등(Yu 2023 분야 유일 RCT).
 
-처치 결정: Type 1 가성낭종 → 흡인/제거 선택, Type 2 MRC <20 mm → 흡인+즉시거상, Type 3 MRC >20 mm → 적출(enucleation)+즉시거상(Lee 2024); ENT 협진 trigger: 크기 >20 mm·자연공 근접·일측성 만성부비동염 의심; 20 mm 절단값은 가설적(RCT 미검증), 1년(Berberi)·6년(Silva)·15년(Grün) datapoint가 장기 trajectory anchor.
+처치 결정: Type 1 가성낭종 → 흡인/제거 선택, Type 2 MRC <20 mm → 흡인+즉시거상, Type 3 MRC >20 mm → 적출(enucleation)+즉시거상(Lee 2024); ENT 협진 trigger: 크기 >20 mm·자연공 근접·일측성 만성부비동염 의심; 20 mm 절단값은 가설적(RCT 미검증), 1년(Berberi)·6년(Silva)·15년(Grün: 임플란트는 기능했으나 낭이 커지고 상악동저 경화·부분 골 침식, 제거 권고) 증례가 장기 경과 자료.
 
 ## Scope
 2026-05-27 ingest로 신설된 [[sinus-lift/pseudocyst/]] 카테고리 15편 + 교차 SR 1편(Sirinirund 2025) 통합. SR + RCT + 후향 cohort (n=26·107) + 6 case series + 2 review로 evidence pyramid의 전 layer를 포괄. 분야 핵심 question은 **"낭종 있는데 sinus lift + implant 해도 되는가, 어떻게 처치할 것인가"** — 본 overview는 한국 임상의 결정 트리 step-by-step.
@@ -185,15 +185,15 @@ AP/MRC는 임플란트 절대 금기가 아님(Anitua 2021 SR: 유의 위험 미
 |---|---|---|---|
 | [[sinus-lift/pseudocyst/berberi-2023-mucous-retention-cyst-sinus-lift]] (Beirut) | **1년** | MRC + lateral sinus lift + 즉시 implant | 합병증 없이 정착, implant 생존 |
 | [[sinus-lift/pseudocyst/silva-2025-sinus-lift-mrc-drainage-6year]] (USP-ARDEC) | **6년 + 조직학** | MRC drainage + lateral SFE → guided implant | Implant·grafted bone·sinus health 모두 안정, vital bone 형성 확인 |
-| [[sinus-lift/pseudocyst/grun-2023-antral-pseudocyst-15year-sinus-implant-case]] (Austria) | **15년** | AP **잔존(untreated)** + sinus augmentation + implant | 15년 implant 정착·기능, AP radiographic 동적 변화 (size 증·감), major 합병증 없음 |
+| [[sinus-lift/pseudocyst/grun-2023-antral-pseudocyst-15year-sinus-implant-case]] (Austria) | **15년** | AP **잔존(untreated)** + sinus augmentation + implant | 15년 임플란트 2개 기능. 그러나 AP가 커지고 불투과성 증가, 상악동저 경화·임플란트 사이 부분 골 침식, 2.6 cm 낭성 구조. 내시경 제거를 권했으나 환자 거부, 조직검사 악성 없음 |
 
 **Synthesis [미검증]:**
 - 1년 (Berberi) → 단기 안정성 확인
 - 6년 (Silva) → 중기 trajectory + 조직학 (vital bone)
-- 15년 (Grün) → **untreated 옵션의 장기 anchor** — 처치 안 해도 implant 자체 안전 가능
+- 15년 (Grün) → 임플란트는 기능했지만 병소와 주변 골이 변했다. 처치하지 않아도 안전하다는 근거가 아니며 저자들은 면밀한 추적을 권함
 - 단 모두 case report (n=1) — 대규모 cohort의 5년+ 데이터는 분야 gap
 
-→ 환자 설명에 직접 인용 가능 — "유사 case가 6년·15년까지 정상 추적된 보고 있음"
+→ 환자 설명 시: "장기 증례는 몇 건뿐이고, 15년 증례에서는 임플란트는 유지됐지만 낭이 커지고 골 변화가 생겨 제거를 권했다"
 
 ---
 
@@ -230,7 +230,7 @@ AP/MRC는 임플란트 절대 금기가 아님(Anitua 2021 SR: 유의 위험 미
 [Step 3] 장기 trajectory 모니터링
   ├─ 1년 (Berberi) → 단기 안정성
   ├─ 6년 (Silva) → 중기 + 조직학 ✓
-  └─ 15년 (Grün, untreated) → 장기 anchor
+  └─ 15년 (Grün, untreated) → 임플란트 기능, 병소 증대·골 변화
 ```
 
 ---
@@ -276,7 +276,7 @@ AP/MRC는 임플란트 절대 금기가 아님(Anitua 2021 SR: 유의 위험 미
 - [확인] Anitua 2021 SR — 결정 1단계 anchor
 - [확인] Yu 2023 RCT (timing) + Fu 2025 cohort (n=107, 3-arm) — strong evidence for option selection
 - [확인] Subtype framework (Lee 2024 type 1/2/3) + Croco Eye (Jadach 2024) — surgical playbook
-- [확인] Grün 2023 15년 case — 분야 최장 untreated trajectory anchor
+- [확인] Grün 2023 15년 case — 보유 논문 중 가장 긴 미처치 경과(증례 1건, 병소 증대·골 변화로 제거 권고)
 
 ### 약점·gap
 - [미검증] 20mm cut-off (Lee 2024 type 2/3 경계)는 가설적 — RCT validation 없음
@@ -338,7 +338,7 @@ AP/MRC는 임플란트 절대 금기가 아님(Anitua 2021 SR: 유의 위험 미
 
 [확인] Subtype framework (Type 1 PsC / Type 2 MRC <20mm / Type 3 MRC >20mm) + 차등 술식 (drainage·aspiration·enucleation). One-stage (즉시 augmentation)이 two-stage와 동등 — Yu 2023 RCT.
 
-[미검증] 한국 임상 default: **Type 1 → Untreated/Aspiration 옵션 환자에게 제시, Type 2 → Aspiration + 즉시 augmentation, Type 3 → Enucleation + 즉시 augmentation**. 장기 trajectory는 15년 untreated case (Grün 2023)까지 안전 datapoint — 환자 설명에 직접 인용 가능. ENT 협진 trigger (>20mm + ostium 근접, 부비동 전체 침범, 침습성)는 명확히 설정해두고 의심 시 즉시 의뢰.
+[미검증] 한국 임상 default: **Type 1 → Untreated/Aspiration 옵션 환자에게 제시, Type 2 → Aspiration + 즉시 augmentation, Type 3 → Enucleation + 즉시 augmentation**. 미처치를 택하면 정기 영상 추적이 필요하다. 15년 미처치 증례(Grün 2023)에서 임플란트는 기능했지만 낭 증대와 골 변화로 제거를 권했다. ENT 협진 trigger (>20mm + ostium 근접, 부비동 전체 침범, 침습성)는 명확히 설정해두고 의심 시 즉시 의뢰.
 
 [미검증] 20mm cut-off는 본 framework의 가설적 기준 — RCT validation 없음. 실제 임상에서는 size + ostium 근접도 + 동반 증상 + 술자 시야 확보 가능성을 종합 판단.
 

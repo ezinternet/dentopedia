@@ -13,53 +13,55 @@ source_collection: external
 
 ## Three-line Summary
 
-PRISMA-ScR scoping review (3,697 records, 10 studies included) comparing conservative access cavity designs (ConsAC — ninja, truss, contracted) vs traditional/guided access (TradAC) on two outcomes: canal orifice localization accuracy and residual debris presence.
+PRISMA-ScR scoping review (10 studies from 3,697 records) on how access cavity design affects canal orifice localization and debris.
 
-Conservative access cavities showed a potential trend toward more residual debris; traditional and guided access designs demonstrated superior precision in canal orifice localization; high heterogeneity and only 10 included studies limit the strength of conclusions.
+With an operating microscope, orifice detection did not differ significantly between traditional (TradAC) and conservative (ConsAC) access; the disadvantage was mainly with ultraconservative designs. Guided techniques located canal openings most precisely.
 
-The finding that conservative access risks more missed canals and more debris is clinically relevant for complex canal systems (e.g., MB2, C-shaped), but the evidence base is insufficient for definitive recommendations — prospective comparative studies with standardized outcome measures are needed.
+Debris rests on four studies: two found no significant difference and more remnants were linked to truss or ninja designs, not to ConsAC. The authors consider the data insufficient for firm conclusions.
 
 ## 세줄요약
 
-PRISMA-ScR scoping review(3,697편 선별, 10편 포함) — 보존적 근관 와동 형성(ConsAC: ninja·truss·contracted)과 전통적/가이드 접근(TradAC)을 근관공 위치 확인 정확도와 잔존 이물(debris) 발생에 대해 비교.
+근관와동 형태가 근관구 탐색과 잔사에 미치는 영향을 본 PRISMA-ScR 주제범위 고찰(3,697건 중 10편).
 
-보존적 접근은 잔존 debris 증가 경향; 전통적·가이드 접근은 근관공 위치 확인 정확도 우월; 포함 연구 10편·높은 이질성으로 결론 강도 제한.
+수술현미경을 쓰면 전통적 와동(TradAC)과 보존적 와동(Conservative Access Cavity, ConsAC)의 근관구 탐색에 유의차가 없었다. 불리한 쪽은 주로 초보존적 와동이고, 가이드 술식이 근관구 위치를 가장 정확히 찾았다.
 
-보존적 와동이 근관 누락·잔존 이물 위험을 높일 수 있다는 점은 복잡 근관계(예: MB2, C형 근관)에서 임상적으로 중요하나, 표준화된 결과지표로 한 전향적 비교 연구 부족.
+잔사 근거는 4편뿐이다. 2편은 유의차가 없었고, 잔사가 많다는 결과는 ConsAC가 아니라 트러스(Truss)·닌자(Ninja) 와동에서 나왔다. 저자들은 결론을 내리기에 자료가 부족하다고 했다.
 
 ## Why Ingested
 
-[역소급 작성 2026-07-05 — 원 인제스트(2026-05-18) 당시 동기 기록 없음. [[overviews/endodontic-access-cavity-decision-tree]]에서 확인되는 현재 역할을 백필.] [[overviews/endodontic-access-cavity-decision-tree]] Related Work에서 kapetanaki-2021(narrative)·ribeiro-2022(가이드 근관치료)와 함께 ConsAC vs TradAC 논쟁의 scoping-review 근거 — 보존적 접근의 debris 잔존 위험을 정량화해 MB2 탐지 전략([[overviews/mb2-detection-strategy]])과 맞물리는 근거 축.
+[역소급 작성 2026-07-05 — 원 인제스트(2026-05-18) 당시 동기 기록 없음. [[overviews/endodontic-access-cavity-decision-tree]]에서 확인되는 현재 역할을 백필.] [[overviews/endodontic-access-cavity-decision-tree]] Related Work에서 kapetanaki-2021(narrative)·ribeiro-2022(가이드 근관치료)와 함께 ConsAC vs TradAC 논쟁의 scoping-review 근거 — MB2 탐지 전략([[overviews/mb2-detection-strategy]])과 함께 참고.
 
 ## 1. Document Information
 University of Foggia group. PRISMA-ScR scoping review on access cavity design effect on canal orifice localization and debris presence.
-
-## 2. Key Contributions
-- First scoping review directly comparing ConsAC vs TradAC on canal orifice localization accuracy and debris
-- Conservative techniques: potential trend toward more residual debris
-- Guided/traditional techniques: superior precision in canal orifice identification
 
 ## 3. Methodology
 - PRISMA-ScR scoping review
 - 3697 records → 10 studies included
 - Outcomes: canal orifice localization accuracy, debris/residue presence
-- Designs: ConsAC (conservative/ninja/truss/contracted) vs TradAC (traditional/guided)
+- Designs kept separate: traditional, conservative, ultraconservative (ninja), truss, guided or navigated
 
 ## 4. Key Results
-- Conservative access → potential for more debris remaining
-- Traditional/guided access → more reliable canal orifice localization
-- 10 studies only — heterogeneous methods limit conclusions
+
+### Canal orifice localization
+- MB2 and TradAC vs ConsAC: no significant difference with the microscope; without it, uncertain. One summary sentence says TradAC found more MB2 canals, which the study-level results do not support when a microscope is used.
+- Ultraconservative (ninja) access: lower detection than TradAC in Saygili; no difference for middle mesial canals in Mendes.
+- Guided or navigated access: superior precision, including calcified canals. Comparators were freehand or traditional access, not ConsAC.
+
+### Debris (4 studies)
+- Rover 2017 and 2020: no significant difference.
+- Neelakantan 2018: more pulp remnants with truss access, only in the pulp chamber.
 
 ## 5. Limitations
-- Only 10 studies included (small evidence base)
-- High heterogeneity
-- Scoping review — no statistical pooling
+
+- Ten studies, mostly in vitro or ex vivo.
+- The review makes no recommendation by tooth type.
 
 ## 6. Related Work
+Wiki cross-links (not cited in the paper):
 - Mohammadi 2016 — strategies for missed canal prevention
 - Sujith 2014 / Camacho-Aparicio 2022 — magnification for canal detection
 
 ## 7. Glossary
-- **ConsAC**: Conservative Access Cavity (ninja, truss, contracted)
+- **ConsAC**: Conservative Access Cavity
 - **TradAC**: Traditional Access Cavity
 - **PRISMA-ScR**: PRISMA extension for Scoping Reviews

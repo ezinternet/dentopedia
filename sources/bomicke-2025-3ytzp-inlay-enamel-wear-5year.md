@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Prospective 5-year clinical study (n=6 patients) evaluating enamel wear of teeth opposing polished monolithic 3Y-TZP resin-bonded FPDs (inlay- or wing-retained) compared to contralateral enamel-enamel controls, using annual polyvinylsiloxane impressions and digitized models for indirect wear measurement.
+Exploratory secondary analysis of a randomized trial (6 patients, 5 years) measuring wear of enamel opposing polished monolithic 3Y-TZP resin-bonded fixed partial dentures (RBFPDs), with enamel–enamel contacts as controls.
 
-Mean enamel wear depth opposing 3Y-TZP was 77 µm vs 54 µm for enamel-enamel controls at 5 years; the difference became statistically significant after 2 years; wear remained within clinically acceptable limits throughout follow-up.
+Mean wear depth at 5 years was 77 ± 38 µm opposite zirconia (8 teeth) vs 54 ± 30 µm in controls (16 teeth). The difference was significant at year 1 (p = 0.008), not at year 2 (p = 0.051), and again at years 3–5. No measurable wear occurred on the zirconia.
 
-Polished 3Y-TZP causes greater enamel wear than natural enamel antagonists, but the magnitude is clinically acceptable at 5 years; the small sample (n=6) limits statistical power and generalizability.
+The authors consider the wear within the range of other indirect materials. No acceptability threshold was tested, bruxers were excluded, and fracture or debonding was not reported in this paper.
 
 ## 세줄요약
 
-전향적 5년 임상 연구 (n=6명): 연마된 모놀리식 3Y-TZP 레진 접착 고정성 국소의치(인레이형/윙형) 대합치 법랑질 마모를 매년 PVS 인상 및 석고 모형 디지털화로 간접 측정, 대측 법랑-법랑 대조군과 비교.
+무작위 임상시험의 탐색적 이차 분석(6명, 5년): 연마한 단일구조 3Y-TZP 접착성 고정성 보철(RBFPD)에 맞닿는 법랑질 마모를 법랑질끼리 닿는 대조 부위와 비교.
 
-5년 후 3Y-TZP 대합치 법랑질 평균 마모 깊이 77 µm vs 대조군 54 µm; 2년 시점부터 유의차 발생; 마모는 임상적 허용 범위 이내.
+5년 평균 마모 깊이는 지르코니아 대합치 77 ± 38 µm(8개), 대조 54 ± 30 µm(16개). 1년에 이미 유의했고(p = 0.008) 2년은 비유의(p = 0.051), 3–5년은 다시 유의. 지르코니아 자체 마모는 측정되지 않았다.
 
-연마된 3Y-TZP는 천연 법랑질보다 대합 법랑질 마모를 더 야기하나 5년 기준으로 임상적으로 허용 가능 — 소표본(n=6)으로 통계 검정력·일반화 제한.
+저자들은 다른 간접수복 재료의 범위 안이라고 평가. 허용 한계값을 검정하지 않았고 이갈이 환자는 제외했으며, 파절·탈락은 이 논문에서 보고하지 않았다.
 
 ## 1. Document Information
 - **Title**: Enamel wear of teeth opposing polished 3Y-TZP resin-bonded fixed partial dentures over 5 years
@@ -34,25 +34,25 @@ Polished 3Y-TZP causes greater enamel wear than natural enamel antagonists, but 
 - **Study type**: prospective
 - **Category**: inlay
 
-## 2. Key Contributions
-- 3Y-TZP opponents: 77 μm wear depth vs enamel-enamel 54 μm at 5 years
-- Significant difference emerged after 2 years
-- Wear remained within clinically acceptable limits
-- Study design: indirect measurement via annual PVS impressions → digitized models
-- Small sample (n=6): limits statistical power and generalizability
-
 ## 3. Methodology and Architecture
-Prospective 5-year study (n=6 patients) evaluating enamel wear of teeth opposing polished monolithic 3Y-TZP resin-bonded FPDs (inlay- or wing-retained) vs contralateral enamel-enamel controls. Indirect wear measurement via annual polyvinylsiloxane impressions and digitized gypsum models. After 5 years: mean enamel wear depth opposing 3Y-TZP = 77 μm vs 54 μm (enamel control). Difference significant after 2 years. Wear remained within clinically acceptable limits. Small sample size limits generalizability.
+
+Secondary analysis of a randomized trial (6 patients). Inlay- or wing-retained RBFPDs in polished monolithic 3Y-TZP; contralateral enamel–enamel contacts as controls. Annual polyvinylsiloxane impressions, digitized gypsum casts and 3D superimposition.
 
 ## 4. Key Results and Benchmarks
-- 3Y-TZP opponents: 77 μm wear depth vs enamel-enamel 54 μm at 5 years
-- Significant difference emerged after 2 years
-- Wear remained within clinically acceptable limits
-- Study design: indirect measurement via annual PVS impressions → digitized models
-- Small sample (n=6): limits statistical power and generalizability
+
+| | Enamel vs 3Y-TZP (8 teeth) | Enamel vs enamel (16 teeth) |
+|---|---|---|
+| Mean wear depth, 5 years | 77 ± 38 µm | 54 ± 30 µm |
+| Maximum depth | 229 µm | 135 µm |
+| Area | 9 mm² | 5 mm² |
+
+Mean-depth p-values: year 1, 0.008; year 2, 0.051; year 3, <0.001; year 4, 0.031; year 5, 0.045. The abstract says differences emerged after 2 years, which does not match the table. No measurable wear on zirconia.
 
 ## 5. Limitations and Future Work
-See wiki page for detailed analysis.
+
+- Six patients; exploratory secondary endpoint.
+- Patients with bruxism or marked attrition were excluded.
+- Complications of the RBFPDs are reported elsewhere.
 
 ## 6. Related Work
 See wiki/inlay/bomicke-2025-3ytzp-inlay-enamel-wear-5year.md for wikilinks.

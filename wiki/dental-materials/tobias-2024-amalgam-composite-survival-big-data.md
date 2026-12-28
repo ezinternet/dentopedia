@@ -75,4 +75,4 @@ This real-world cohort compared the survival of first amalgam and composite rest
 ## Related Papers
 
 - [[dental-materials/al-sulimman-2025-composite-amalgam-failure-risk-sr-ma]] — SR+MA with no significant difference (RR 0.96); this cohort instead favors composite
-- [[dental-materials/bhagwat-2025-amalgam-composite-posterior-longevity-sr]] — qualitative SR reporting longer historical survival for amalgam; opposite direction to this cohort
+- [[dental-materials/bhagwat-2025-amalgam-composite-posterior-longevity-sr]] — SR+MA (8 studies): no significant pooled difference in secondary caries or fracture; longevity results mixed across studies.

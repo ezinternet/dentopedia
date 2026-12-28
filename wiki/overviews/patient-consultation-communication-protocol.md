@@ -92,7 +92,7 @@ Anxiety is not a phase of the consult; it is a precondition for every other phas
 - In children, anxiety varies by age group (significant) but not sex (NS) — Al Homoud 2023 cross-sectional, n=150 — so screen and stage age-appropriately. [확인]
 - For high-anxiety patients, allocate communication time *before* any instrumentation, and flag the known stress peaks (anaesthesia, drilling) for tell-show-do / distraction. [미검증]
 
-If the gate flags high anxiety, the consult slows down — do not push to Phase 4 (decision) in the same visit. See [[behavioral-dentistry/dental-anxiety/jkda-2021-60-1-003]] for the staged adult-phobia framework and [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]] for pediatric non-pharmacological management.
+If the gate flags high anxiety, the consult slows down — do not push to Phase 4 (decision) in the same visit. See [[behavioral-dentistry/dental-anxiety/jkda-2021-60-1-003]] for adult phobia (graded exposure first; sedation when outpatient care is refused or fails) and [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]] for pediatric non-pharmacological management.
 
 ### Phase 1 — Open (rapport + patient-centered premise)
 
@@ -108,7 +108,7 @@ These map to Khalifah 2019's **generic skills** (active listening, empathy, rapp
 Khalifah 2019's **time-specific** skills name "information gathering" as a distinct competency. The technique that carries this phase is the **MI skill set** — open-ended questions, affirmations, reflective listening, summaries — which Ho 2025 lists as core trainable communication skills and which the MI axis backs with effect data.
 
 - MI works across medical care generally (OR 1.55, 95% CI 1.40–1.71; effective even in brief consults) — Lundahl 2013 SR+MA (48 RCT, n=9,618). [확인]
-- But calibrate expectations by population: ECC prevention in infants/caregivers has SR+MA support (Jahanshahi 2022, 6 RCT, n=2,776; quality > session count, ≥3y follow-up), whereas adult oral outcomes are weaker (Cartes-Velasquez 2024 SR+MA, adult periodontal; only BoP −6.41pp significant, plaque/gingival index NS). So gather motivation with MI, but do not promise rapid plaque change in adults. [확인]
+- But calibrate expectations by population: ECC prevention in infants/caregivers has SR+MA support (Jahanshahi 2022, 6 RCT, n=2,776; dmfs −0.93, 95% CI −1.33 to −0.52), whereas adult oral outcomes are weaker (Cartes-Velasquez 2024 SR+MA, adult periodontal; only BoP −6.41pp significant, plaque/gingival index NS). So gather motivation with MI, but do not promise rapid plaque change in adults. [확인]
 
 This is also the phase where the **barriers** Ho 2025 names bite hardest: time constraints, rapport difficulty, and patient oral-health illiteracy. The output of Phase 2 is a shared understanding of the problem *and* the patient's goals — not just a chart of findings.
 

@@ -60,6 +60,6 @@ Umbrella review (PRISMA 2020) of meta-analyses of AP vs placebo/no-treatment RCT
 ## Related Papers
 
 - [[drug/antibiotics/lodi-2021-antibiotics-tooth-extraction-cochrane-sr]] — Cochrane SR concluding routine AP is unnecessary in healthy patients undergoing tooth extraction; consistent with this umbrella review's broader finding that low-certainty AP benefit in many scenarios does not justify routine use.
-- [[drug/antibiotics/de-angelis-2025-antibiotic-third-molar-extraction-prevention-sr]] — third-molar extraction AP benefit limited to impacted/surgical extractions, mirroring this review's pattern of AP benefit concentrating in higher-risk procedure subtypes rather than applying uniformly.
+- [[drug/antibiotics/de-angelis-2025-antibiotic-third-molar-extraction-prevention-sr]] — overview of 16 systematic reviews on third-molar extraction: antibiotics tended to reduce infection and alveolar osteitis, with conflicting results; simple and surgical extractions were not compared.
 - [[drug/antibiotics/mohammadpour-2025-antibiotic-prophylaxis-oral-surgery-sr]] — oral surgery AP evidence synthesis, a dental-specific counterpart to this non-dental evidence map.
 - [[drug/antibiotics/mendez-romero-2025-antibiotic-stewardship-dentistry-sr]] — dental antibiotic stewardship SR; this umbrella review's cross-specialty evidence-grading framework supports stewardship arguments against reflexive AP use.

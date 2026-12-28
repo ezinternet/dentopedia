@@ -259,7 +259,7 @@ tags: [zirconia, inlay, bonding, sop, interactive, quiz]
   <div class="options">
     <button class="opt" data-next="2" data-label="3Y-TZP (표준 강도 우선)">
       3Y-TZP — 가장 흔한 인레이 재료
-      <div class="opt-note">강도 ~1200 MPa, 불투명, 인레이·RBFPD 표준. 1년 임상 OK <cite>[behera-2021]</cite>, 5년 대합 마모 77μm <cite>[bomicke-2025]</cite></div>
+      <div class="opt-note">강도 ~1200 MPa, 불투명, 인레이·RBFPD 표준. 1년 생존 93%(15개 중 1개 탈락, LD 100%와 유의차 없음)·색 일치 26.7% <cite>[behera-2021]</cite>, RBFPD 5년 대합 마모 77μm(법랑질끼리 54μm) <cite>[bomicke-2025]</cite></div>
     </button>
     <button class="opt" data-next="2" data-label="5Y-PSZ / 큐빅 (심미·전치부 인접)">
       5Y-PSZ 또는 6Y/UHTZ — 투명도 우선
@@ -346,7 +346,7 @@ tags: [zirconia, inlay, bonding, sop, interactive, quiz]
     <span class="action-label">핵심 경고 <span class="conf strong">근거강함</span></span>
     <ul>
       <li>타액 오염 후 단순 물세척·인산 처리·알코올 wipe는 전부 비효과적 <cite>[silva-2022 SR+MA, genc-2025]</cite></li>
-      <li>이소프로필알코올은 무처리보다도 SBS 낮음 — <strong>금기</strong> <cite>[genc-2025: 3.04 MPa vs 무처리 3.65 MPa]</cite></li>
+      <li>이소프로필알코올 단독은 결합강도를 회복시키지 못함 — <strong>단독 사용하지 말 것</strong> <cite>[genc-2025: 3.04 MPa, 대조군 3.65 MPa와 유의차 없음, in vitro]</cite></li>
       <li>Katana Cleaner도 SFE 저하로 장기 내구성 악화 — 사용 금지 <cite>[al-akhali-2025]</cite></li>
     </ul>
   </div>
@@ -532,7 +532,7 @@ tags: [zirconia, inlay, bonding, sop, interactive, quiz]
   <div class="action">
     <span class="action-label">원장 마무리</span>
     <ul>
-      <li>교합 점검 (articulating paper) — 지르코니아 폴리싱 상태에서 대합 법랑질 마모 ~77μm/5y <cite>[bomicke-2025]</cite>: 임상 허용 범위지만 polish 잘 안 된 표면은 마모 가속</li>
+      <li>교합 점검 (articulating paper) — 지르코니아 폴리싱 상태에서 대합 법랑질 마모 5년 77μm로 법랑질끼리 닿는 부위(54μm)보다 많음 <cite>[bomicke-2025, n=6]</cite>. 조정한 면은 반드시 재연마</li>
       <li>X-ray 시멘트 잔존·변연 적합 확인</li>
       <li>환자 안내: 첫 24h hard food 회피, 1주일 후 follow-up</li>
     </ul>
@@ -541,7 +541,7 @@ tags: [zirconia, inlay, bonding, sop, interactive, quiz]
     <span class="action-label">장기 follow-up 주의</span>
     <ul>
       <li><span class="conf strong">근거강함</span> 12개월 후 in vitro bond strength ~65% 감소 <cite>[lopes-2023]</cite> — 임상 추적 관찰 중요</li>
-      <li>5년 시점 zirconia inlay 임상 데이터는 RCT 부재. 1년 prospective는 안전 <cite>[behera-2021]</cite>, RBFPD 5년 데이터로 보강 <cite>[bomicke-2025]</cite></li>
+      <li>보유 논문에 단일 인레이의 5년 임상 자료는 없음. 1년 RCT는 군당 15명이고 1개가 탈락 <cite>[behera-2021]</cite>. 5년 자료는 RBFPD 환자 6명의 마모 분석뿐 <cite>[bomicke-2025]</cite></li>
     </ul>
   </div>
   <div class="summary" id="sop-summary">
@@ -688,7 +688,7 @@ const QUESTIONS = [
     q: "지르코니아 세정에서 '절대 하지 말 것'에 해당하는 것은?",
     opts: ["Ivoclean 사용","재샌드블라스팅","37% 인산으로 세정 (인 잔류물이 MDP 결합 방해)","완전 건조"],
     ans: 2,
-    rat: "인산 세정은 인(P) 잔류물을 남겨 10-MDP 결합을 화학적으로 방해한다(takagaki 2018). 이소프로필 알코올 단독도 무처리보다 낮은 결합강도(3.04 MPa)를 보여 금기.",
+    rat: "인산 세정은 인(P) 잔류물을 남겨 10-MDP 결합을 화학적으로 방해한다(takagaki 2018). 이소프로필 알코올 단독은 결합강도를 회복시키지 못했으므로(3.04 MPa, 대조군 3.65 MPa와 유의차 없음; genc 2025) 단독으로 쓰지 않는다.",
     cite: "dental-materials/zirconia/takagaki-2018-saliva-zirconia-cleaning-agent"
   },
   {

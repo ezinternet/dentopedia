@@ -11,45 +11,50 @@ evidence_level: rct
 pdf_path: /Users/oracleneo/llm-wiki/papers/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct.pdf
 pdf_filename: guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct.pdf
 source_collection: external
+full_text: false
 tags: [chitosan, cellulose, hemostasis, DAPT, dental-extraction, within-person-RCT, local-hemostatic, antiplatelet]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-Within-person single-blind RCT comparing chitosan-based hemostat vs oxidized cellulose gauze in DAPT patients undergoing contralateral dental extractions; each patient served as their own control.
 
-Chitosan significantly reduced post-extraction bleeding time and improved wound healing compared with oxidized cellulose gauze.
+Within-person, single-blind randomized trial (60 patients on dual antiplatelet therapy, DAPT; 120 extractions) comparing a chitosan dressing (HemCon Dental Dressing, HDD) with oxidized regenerated cellulose gauze. Only the abstract page is held.
 
-For DAPT patients where antiplatelet therapy is continued through extraction, chitosan-based hemostats (e.g., HemCon) are a defensible upgrade over standard Surgicel.
+Intra-oral bleeding time was shorter with HDD: median 2 (2–5) vs 5 (2–8) minutes, p = 0.001. More HDD sites showed better healing at 7 days (36.8% vs 8.8%, p = 0.03). Prolonged bleeding occurred in 7 cases (11.6%), all controlled with gauze pressure.
+
+The authors say HDD also seems to improve healing, at the cost of longer operating time. This is one trial of one dressing.
 
 ## 세줄요약
-DAPT 환자 발치 시 chitosan 지혈제와 oxidized cellulose gauze를 비교한 within-person 단일맹검 RCT; 각 환자가 대조군 역할(대측 발치).
 
-Chitosan군이 cellulose군 대비 발치 후 출혈시간 유의하게 단축, 창상 치유도 개선.
+이중 항혈소판요법(Dual Antiplatelet Therapy, DAPT) 환자 60명, 발치 120건의 환자 내 단일눈가림 무작위 시험: 키토산 드레싱(HemCon Dental Dressing, HDD) 대 산화 재생 셀룰로스 거즈. 초록 페이지만 보유.
 
-DAPT 지속 발치에서 chitosan 기반 지혈제가 Surgicel 대비 우위이며, 현대적 비중단 원칙을 보완하는 일선 선택지.
+구강 내 출혈 시간은 HDD가 짧았다: 중앙값 2분(2–5) 대 5분(2–8), p = 0.001. 7일째 치유가 더 좋은 부위도 HDD가 많았다(36.8% 대 8.8%, p = 0.03). 지연 출혈은 7건(11.6%)이고 모두 거즈 압박으로 조절됐다.
+
+저자들은 치유도 개선되는 듯하다고 썼고, 수술 시간은 더 길었다. 드레싱 1종을 본 시험 1편이다.
 
 ## Summary
-Within-person, single-blind randomized study comparing **chitosan-based local hemostatic** vs **oxidized cellulose gauze** for dental extractions in patients on dual antiplatelet therapy (DAPT). Each patient served as their own control (contralateral extractions). Chitosan reduced post-extraction bleeding time and improved wound healing.
 
-## Key Contributions
-- First within-person RCT directly comparing chitosan vs cellulose hemostatic in DAPT patients.
-- Establishes chitosan as a superior option for the higher-bleeding-risk DAPT cohort, where local hemostasis is the critical control after the modern non-interruption approach.
+Within-person, single-blind randomized trial (60 patients on dual antiplatelet therapy, DAPT; 120 extractions) comparing a chitosan dressing (HemCon Dental Dressing, HDD) with oxidized regenerated cellulose gauze. Only the abstract page is held. Intra-oral bleeding time was shorter with HDD: median 2 (2–5) vs 5 (2–8) minutes, p = 0.001. More HDD sites showed better healing at 7 days (36.8% vs 8.8%, p = 0.03). Prolonged bleeding occurred in 7 cases (11.6%), all controlled with gauze pressure.
 
 ## Methodology
-Single-blind, within-person randomized; DAPT patients undergoing dental extractions; primary outcome bleeding time, secondary outcome healing.
+
+Split-mouth randomization by site. Primary outcome: intra-oral bleeding time. Secondary: prolonged bleeding, platelet reactivity (Multiplate), healing at 7 days.
 
 ## Results
-[확인] Chitosan superior to cellulose oxidized gauze in:
-- Bleeding time (significantly shorter)
-- Healing quality
+
+| | HDD | Oxidized cellulose gauze | p |
+|---|---|---|---|
+| Intra-oral bleeding time, minutes | 2 [2–5] | 5 [2–8] | 0.001 |
+| Better healing at 7 days | 21 (36.8%) | 5 (8.8%) | 0.03 |
+
+Prolonged bleeding: 7 cases (11.6%). Platelet reactivity correlated poorly with bleeding time.
 
 ## Limitations
-- Single-blind (operator not blinded); patient blinded
-- Within-person design constrains sample size
-- Single center
 
-## Clinical Implication
-For DAPT patients undergoing extraction without antiplatelet interruption, chitosan-based hemostats (e.g., HemCon, ChitoFlex) are a defensible upgrade over standard Surgicel where available — particularly when DAPT has been kept on board per current SR-level consensus (see related).
+- Paired teeth were not always identical in size or number of roots.
+- Abstract page only; blinding details and secondary outcome definitions are not available here.
 
 ## Related Papers
 - [[drug/anticoagulants/lu-2018-warfarin-antiplatelet-dental-extraction-management]] — Taiwan DAPT cohort.

@@ -25,7 +25,7 @@ relations:
 > - 신규 sub-theme — 인공지능 (AI/deep-learning): 파노라마 합성곱신경망 (CNN) 이 수직치근파절 (VRF) 발치 적응증을 AUC 0.82로 예측 (Mun 2024) 하나 특이도 낮아 (53–61%) screening/triage·"CBCT 권고" 등급.
 > - 일반 개원가 실측 (Renner 2025): 균열치의 55% 무증상·55% 수복물 제거 후에야 가시·52% 교합검사 (bite test) 음성 — 전문진료 (symptomatic) vs 개원가 (incidental) 모집단 차이를 실증, Kwak 보수적 입장 강화. 발치 의심치의 20% 는 상아질 침범 crack 없음 (Kindaro 2025, 과진단 정량 증거).
 > - 진단 sequence: 병력 (씹다 풀릴 때 짧고 날카로운 통증) → 시진+투조 → cusp별 순차 교합검사 → CBCT (deep crack/치근 침범 의심 시) → 잠정 진단 → 근관 진입 후 최종 확인.
-> - 치료 결정의 핵심 tension: Kaur 2026 우산고찰 (umbrella review) + Ferracane 2023 코호트는 "근관치료 (endo) + 교두피개 (full cuspal coverage) 가 최고 예후" 적극 권장 vs Kwak 2024 (JKDA)는 "불필요한 endo 회피" 보수적 입장.
+> - 치료 결정의 핵심 tension: Kaur 2026 우산고찰 (umbrella review)은 근관치료 (endo) + 교두피개 (full cuspal coverage) 쪽, Kwak 2024 (JKDA)는 "불필요한 endo 회피" 쪽. Ferracane 2023 코호트(3년 파절 3%·균열 진행 12%·치아 생존 98%)도 보존적 접근이 타당할 수 있다고 하며, 치료한다면 피개 수복이 치관 내 수복보다 성공률이 높았다.
 > - 양 입장 모두 교두피개 (full crown 또는 onlay) 는 endo 여부와 무관하게 standard로 동의 — 진짜 갈리는 질문은 "근관치료를 할 것인가"이다. [확인]
 > - 입장 차이는 sample population으로 부분 설명: Kaur/Ferracane은 전문진료·academic 환경 (deep crack·증상성 위주), Kwak은 일반 개원 (early/mild 비율 높음).
 > - 통합 결정: 자발통 또는 치근단 병변 (periapical pathology) → endo + crown (양측 일치); bite-only pain + 생활치수 (vital pulp) + 얕은 crack → 갈라짐 (환자 선호·임시 처치 후 재평가, Kwak 입장 우위).
@@ -56,7 +56,7 @@ relations:
 
 Synthesis of 40 papers building a classification, diagnosis, and treatment-decision map for Cracked Tooth Syndrome: CTS is the incomplete-fracture entry within the 5-type longitudinal-fracture spectrum (craze line → fractured cusp → cracked tooth → split tooth → vertical root fracture), now anchored by the ESE consensus statement (Patel 2025) which recommends retiring the "CTS" label; diagnosis requires a multi-modal framework with now-quantified accuracies — transillumination sensitive but specificity only 53.6%, microscope/macrophotography specificity ~93%, QLF kappa 0.66–0.74, AI panoramic CNN AUC 0.82 for VRF screening.
 
-The central clinical tension is the endo decision: Kaur 2026 umbrella review + Ferracane 2023 PBRN cohort favor endo + full cuspal coverage for best prognosis; Korean JKDA (Kwak 2024) and Renner 2025 (55% asymptomatic in general practice) favor avoiding unnecessary endo — a split partly explained by patient population (academic/specialist vs primary care); both sides agree cuspal coverage is standard, and newer restoration evidence shifts the design toward conservative onlay/inlay over full crown (Wang 2025 RCT, Gavriil 2025).
+The central clinical tension is the endo decision: Kaur 2026 umbrella review favors endo + full cuspal coverage for best prognosis; Korean JKDA (Kwak 2024), the Ferracane 2023 PBRN cohort (3% fracture, 98% survival at 3 years) and Renner 2025 (55% asymptomatic in general practice) support avoiding unnecessary treatment — a split partly explained by patient population (academic/specialist vs primary care); when a restoration is needed, cuspal coverage outperforms intracoronal restoration, and newer restoration evidence shifts the design toward conservative onlay/inlay over full crown (Wang 2025 RCT, Gavriil 2025).
 
 Clinical bottom line: apply a Kwak-default with trigger-escalation (spontaneous pain + periapical pathology + cuspal mobility → convert to endo + crown/onlay); cuspal coverage without endo is the default in vital bite-only-pain cases with shallow cracks; general-practice prevalence data (55% asymptomatic, 52% bite-test negative at presentation, 20% no dentin crack on extraction biopsy) supports restraint; CTS primary RCTs are nearly absent — all SR evidence rests on the same limited base. For endodontically treated cracked teeth, prognosis is time-dependent (pooled 4–5-yr survival 82.2%, very low certainty; 55% at 15 yr in a single cohort) and probing depth ≥5 mm with radicular extension is the converging high-risk profile (Ruan 2026, Wongkornchaowalit 2026, Chan 2025).
 
@@ -64,7 +64,7 @@ Clinical bottom line: apply a Kwak-default with trigger-escalation (spontaneous 
 
 40편 종합: CTS는 종방향 파절 5-type(craze line → fractured cusp → cracked tooth → split tooth → VRF) 중 incomplete fracture 항목 — ESE Patel 2025 합의문이 표준 용어 확정 및 "CTS" 라벨 폐기 권고; 진단은 multi-modal framework 필수(정량 정확도: 투조 특이도 53.6%, 현미경 특이도 93%, QLF κ 0.66–0.74, AI AUC 0.82).
 
-핵심 tension: Kaur 2026 umbrella + Ferracane 2023 PBRN 코호트 → "endo + 교두피개 최고 예후" 적극; Kwak 2024 JKDA + Renner 2025(개원가 55% 무증상) → "불필요한 endo 회피" 보수적; 양측 모두 교두피개(crown/onlay)는 표준으로 동의 — 수복 디자인은 최근 full crown → 보존적 onlay/inlay로 이동(Wang 2025 RCT, Gavriil 2025).
+핵심 tension: Kaur 2026 umbrella → "endo + 교두피개 최고 예후"; Kwak 2024 JKDA + Ferracane 2023 PBRN 코호트(3년 파절 3%, 생존 98%) + Renner 2025(개원가 55% 무증상) → 불필요한 치료 회피; 수복이 필요하면 교두피개(crown/onlay)가 치관 내 수복보다 유리 — 수복 디자인은 최근 full crown → 보존적 onlay/inlay로 이동(Wang 2025 RCT, Gavriil 2025).
 
 임상 결론: Kwak 보수적 default + 결정 trigger(자발통·치근단 병변·교두 동요) 시 endo 전환; 생활치수·bite-only 통증·얕은 균열은 교두피개 단독이 기본값; 개원가 실측(55% 무증상·52% bite test 음성·20% 발치 후 상아질 균열 없음)이 자제 근거; CTS 1차 RCT 거의 없음. 근관치료 균열치 예후는 시간 의존적(4–5년 통합 82.2%, 확실성 very low; 단일 코호트 15년 55%)이며, PD ≥5 mm + 치근 연장이 수렴하는 고위험 프로필.
 
@@ -178,11 +178,11 @@ CTS overview의 가장 임상적으로 중요한 부분 — **endo 진입 여부
 [[cracked-tooth/ferracane-2023-cracked-tooth-registry-3year-network]] (National Dental PBRN, 8 articles 2017-2022 lessons learned, OHSU):
 - 후방 cracked teeth 3년 multi-site cohort
 - 3 핵심 임상 질문 답:
-  - **Q1: Which cracked teeth will get worse?** Deep crack into dentin/pulp, symptomatic, pulp involvement
-  - **Q2: When should practitioners intervene?** Spontaneous pain, periapical pathology, deep crack with pulp risk, cuspal mobility
-  - **Q3: What is the best treatment?** **Cuspal coverage (full crown / onlay) 강력 권장** — Kaur 2026 umbrella와 일관
+  - **Q1: Which cracked teeth will get worse?** 파절(3%)은 상악 치아, 법랑질을 넘은 마모면, 탐침에 걸리거나 협측·수평인 균열과 관련. 균열 진행(12%)은 남성, 다발 균열과 관련
+  - **Q2: When should practitioners intervene?** 실제 개입 이유는 활성 우식, 저작통, 외부 균열 소견(착색·탐침에 걸림·수복물과 연결·투과광 차단). 경과관찰을 권한 치아의 92%는 끝까지 치료하지 않음
+  - **Q3: What is the best treatment?** 전체·부분 피개 수복이 치관 내 수복보다 성공률이 높음. 근관치료한 18개는 실패 없음. 저자들은 보존적 접근이 타당할 수 있다고 함
 
-[확인] 두 연구는 분야 highest evidence와 largest real-world cohort — **국제 표준은 endo + crown 적극**
+[확인] Ferracane 코호트는 endo + crown을 적극 권하는 근거가 아니다. 등록 시 생활치만 포함했고 대부분의 경과가 양호했다.
 
 ### 입장 B: 보수적 — unnecessary endo 회피
 
@@ -378,7 +378,7 @@ Papers that cite this overview but were not yet covered above.
 ## Strengths and Gaps
 
 ### 강점
-- [확인] Kaur 2026 umbrella + Ferracane 2023 cohort는 분야 best evidence
+- [확인] Kaur 2026 umbrella와 Ferracane 2023 cohort가 보유 논문 중 규모가 가장 큰 근거
 - [확인] Cuspal coverage 권고는 양 입장 모두 동의
 - [확인] Raj 2025의 longitudinal fracture 5-type 분류 standard
 
@@ -489,6 +489,6 @@ Papers that cite this overview but were not yet covered above.
 
 [확인] CTS = longitudinal fracture 5 type 중 incomplete fracture. Multi-modal 진단이 standard (single tool 불가). 치료의 핵심 question = **endo 여부**이고 cuspal coverage는 모든 입장에서 standard.
 
-[확인] **국제 SR (Kaur 2026·Ferracane 2023)은 endo + crown 적극 권장**, **한국 JKDA (Kwak 2024)은 unnecessary endo 회피 보수적 입장** — sample population 차이로 부분 설명 가능. 임상 권장은 한국 일차 임상에서 Kwak default + 결정 trigger 발생 시 Kaur/Ferracane 입장 전환.
+[확인] **Kaur 2026 우산고찰은 endo + crown 쪽**, **한국 JKDA (Kwak 2024)와 Ferracane 2023 코호트는 불필요한 치료를 피하는 쪽** — sample population 차이로 부분 설명 가능. 임상 권장은 한국 일차 임상에서 Kwak default + 결정 trigger 발생 시 Kaur 입장 전환.
 
 [미검증] 환자 입장에서는 "교두 덮음은 필수, 신경치료는 case-by-case 결정" framework이 가장 정확한 설명. CTS 분야는 RCT가 빈약해서 임상의의 judgment가 중요 — 결정 trigger를 명확히 (자발통·periapical pathology·cuspal mobility) 정해두고 정기 추적이 best practice.

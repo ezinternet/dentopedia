@@ -59,4 +59,4 @@ Part 2 of the German S3 (AWMF 083-028) clinical practice guideline on direct com
 ## Related Papers
 
 - [[resin/wolff-2024-direct-composite-restorations-permanent-teeth]] — Part 1 (indications) of the same German S3 guideline; this Part 2 extends it with the processing protocol.
-- [[resin/boaro-2019-bulk-fill-composites-clinical-properties-sr-ma]] — reinforces the guideline statement that bulk-fill composites can be safely polymerized to 4 mm with appropriate-power curing units.
+- [[resin/boaro-2019-bulk-fill-composites-clinical-properties-sr-ma]] — SR+MA (abstract page held): less shrinkage and stress, higher conversion of flowable bulk-fills above 2 mm, similar clinical performance in RCTs.

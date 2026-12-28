@@ -119,7 +119,7 @@ Hand-tightening SmartPegs with gauze produces systematically lower ISQ values th
 
 - [[implants/isq/kastel-2019-smartpeg-torque-isq-rfa]] — concluded hand tightening (2–11 Ncm) has no effect on ISQ; this study found a significant difference (contradicts)
 - [[implants/isq/lee-2024-primary-implant-stability-isq-devices-invitro]] — Osstell vs Anycheck; SmartPeg torque variability as operator-sensitivity source
-- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — ICC=0.97; one measurement sufficient; SmartPeg I vs II equivalent
+- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — Osstell ISQ intra-examiner ICC 0.97 (one examiner, buccal side); one measurement may be enough, SmartPeg I and II similar.
 - [[implants/isq/parmar-2024-dependability-osstell-isq-measuring]] — ICC=0.96; <3 ISQ variability in 46–59% of cases
 
 ## Related Papers

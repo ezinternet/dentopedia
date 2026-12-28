@@ -15,40 +15,43 @@ tags: []
 
 ## Three-line Summary
 
-Systematic review (database search through September 2019; 20 qualitative, 17 quantitative studies; 1161 patients; 2933 implants — 1427 tissue-level vs 1506 bone-level) evaluating radiological marginal bone loss outcomes by implant connection level.
+Systematic review (search to September 2019; 20 studies in the qualitative and 17 in the quantitative synthesis) of radiographic marginal bone loss around bone-level (BL) and tissue-level (TL) implants.
 
-Survival (>90%) and success rates (>90%) were equivalent for tissue-level and bone-level implants; no statistically significant between-group difference was found in radiological marginal bone loss across quantitative analyses.
+Most studies found no significant difference, but three favoured BL and one favoured TL. A crude weighted comparison gave opposite directions over time: BL 0.33 vs TL 0.42 mm at 6 months, 0.25 vs 0.18 mm at 12 months and 0.29 vs 0.38 mm at 60 months, all significant. Survival and success were above 90% in most studies.
 
-The review provides a 2019 baseline summary confirming radiological equivalence; English-language restriction and heterogeneous follow-up durations across included studies limit the pooled conclusions.
+The authors attribute the reversal to possible confounders and conclude that evidence for a difference is lacking. This is not proof of equivalence.
 
 ## 세줄요약
 
-체계적 고찰 (검색 ~2019-09; 질적 20편, 정량 17편; 환자 1161명; 임플란트 2933개 — 조직수준 1427개 vs 골수준 1506개): 연결 수준별 방사선학적 변연골 소실 결과 평가.
+골 수준(Bone-Level, BL)과 연조직 수준(Tissue-Level, TL) 임플란트의 방사선 변연골 소실을 비교한 체계적 문헌고찰(2019년 9월까지, 질적 20편·정량 17편).
 
-생존율 >90%, 성공율 >90% 로 조직수준 (Tissue-Level, TL) 임플란트와 골수준 (Bone-Level, BL) 임플란트 동등; 방사선학적 변연골 소실 (Marginal Bone Loss, MBL)에서 유의한 군 간 차이 없음.
+대부분의 연구는 유의차가 없었지만 3편은 BL, 1편은 TL이 유리했다. 단순 가중 비교는 시점마다 방향이 달랐다: 6개월 BL 0.33 대 TL 0.42, 12개월 0.25 대 0.18, 60개월 0.29 대 0.38 mm(모두 유의). 생존율과 성공률은 대부분 90% 초과.
 
-영어 문헌만 포함·추적기간 이질성이 한계; 2019년까지 기준선 요약으로 이후 발표된 임플란트주위염 비교 연구 (예: 2025 SR+MA)가 보완.
+저자들은 방향이 바뀐 이유로 교란 요인을 들고, 차이의 근거가 없다고 결론. 동등함을 입증한 것은 아니다.
 
 ## Summary
-Systematic review of radiological MBL outcomes comparing bone-level (BL) vs tissue-level (TL) dental implants. PubMed, Embase, others searched to September 2019. 20 articles qualitative, 17 quantitative: 1161 patients, 2933 implants (1427 TL, 1506 BL). Survival and success rates >90% in both groups. No significant radiological differences between BL and TL implants.
 
-## Key Contributions
-- 20 qualitative / 17 quantitative studies included
-- 1161 patients, 2933 implants (1427 TL vs 1506 BL)
-- Survival rate >90% and success rate >90% for both implant types
-- No statistically significant differences in radiological MBL between BL and TL
-- Comprehensive search to September 2019
+Systematic review (search to September 2019; 20 studies in the qualitative and 17 in the quantitative synthesis) of radiographic marginal bone loss around bone-level (BL) and tissue-level (TL) implants. Most studies found no significant difference, but three favoured BL and one favoured TL. A crude weighted comparison gave opposite directions over time: BL 0.33 vs TL 0.42 mm at 6 months, 0.25 vs 0.18 mm at 12 months and 0.29 vs 0.38 mm at 60 months, all significant. Survival and success were above 90% in most studies.
 
 ## Methodology
-Systematic review. MEDLINE, Embase, additional databases searched through September 2019. Two independent authors. English articles only. Inclusion: clinical studies comparing BL vs TL dental implants with radiographic outcome data. Qualitative and quantitative analyses performed.
+
+MEDLINE, Embase and other sources to September 2019; English only. Quantitative part: t-test weighted by implant number, descriptive only.
 
 ## Results
-- 1028 records → 20 qualitative, 17 quantitative studies
-- 1161 patients, 2933 implants (1427 TL, 1506 BL)
-- Survival rate: >90% for both BL and TL
-- Success rate: >90% (2 studies: 88% and 86.2%)
-- No significant group differences in radiological MBL
-- No between-group survival differences reported
+
+| Time | BL (mm) | TL (mm) | p |
+|---|---|---|---|
+| 6 months | 0.33 | 0.42 | 0.0169 |
+| 12 months | 0.25 | 0.18 | <0.0001 |
+| 60 months | 0.29 | 0.38 | 0.0050 |
+
+- 20 studies: 1161 patients, 2933 implants (1427 TL, 1506 BL). The quantitative set is given as 980 patients and 2260 implants in the results; the abstract attaches the larger numbers to it.
+- Survival and success above 90%, except two studies with success of 88% and 86.2%.
+
+## Limitations
+
+- Few comparable studies, variable data quality, surgical protocols and prostheses not standardized, mostly mandibular implants.
+- Screening authors were not calibrated; pooling is descriptive only.
 
 ## Related Papers
 - [[implants/peri-implantitis/atieh-2025-tissue-vs-bone-level-peri-implantitis-sr-ma]] — SR+MA (2025): TL vs BL peri-implantitis RR 0.59 (NS)

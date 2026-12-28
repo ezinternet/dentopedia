@@ -57,7 +57,7 @@ This SR+MA (PROSPERO CRD420251173044) evaluated 9 RCTs involving 632 restoration
 | Postoperative sensitivity | — | NS | Comparable |
 
 ## Related Papers
-- [[resin/boaro-2019-bulk-fill-composites-clinical-properties-sr-ma]] — earlier SR+MA with lab + clinical data (1–10 yr follow-up); same conclusion
-- [[resin/chaple-gil-2026-bulk-fill-incremental-class-ii-sr-nma]] — NMA approach specifically for Class II restorations; confirms equivalence
+- [[resin/boaro-2019-bulk-fill-composites-clinical-properties-sr-ma]] — earlier SR+MA with lab and clinical data (1–10 yr follow-up); similar clinical performance
+- [[resin/chaple-gil-2026-bulk-fill-incremental-class-ii-sr-nma]] — NMA for Class II restorations; no significant difference at 6–24 months
 - [[resin/silva-2023-bulk-fill-vs-conventional-resins-umbrella]] — umbrella review; same overall direction
 - [[resin/kruly-2018-low-shrinkage-vs-methacrylate-resin-ma]] — broader comparison including silorane and ormocer

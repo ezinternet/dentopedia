@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review (Med Sci Monit 2025) surveying AI and deep learning applications across six major dental specialties: endodontics, periodontics, implantology, orthodontics, prosthodontics, and oral/maxillofacial surgery.
+Narrative review (Med Sci Monit 2025;31:e946676) of artificial intelligence (AI) in six dental specialties, from prevention to prognosis.
 
-Applications span prevention, early screening, diagnostic imaging (caries, periapical/periodontal lesions, implant identification, cephalometric landmarks), treatment planning, execution, and prognosis assessment.
+It gives study-by-study examples in endodontics, periodontics, implantology, orthodontics, prosthodontics and oral and maxillofacial surgery, and does not rank applications or architectures.
 
-Review identifies critical limitations including inaccurate data annotation, institutional dataset bias, and legal/privacy risks that constrain current clinical deployment.
+The authors call AI integration nascent: precise in experiments, with open problems in clinical reliability, annotation quality, generalizability, bias, liability and privacy.
 
 ## 세줄요약
 
-6개 주요 치과 전공(근관, 치주, 임플란트, 교정, 보철, 구강악안면외과)에서의 AI·딥러닝 응용을 정리한 내러티브 리뷰(Med Sci Monit 2025).
+치과 6개 전문 분야의 인공지능(Artificial Intelligence, AI)을 예방부터 예후까지 정리한 서술적 고찰(Med Sci Monit 2025;31:e946676).
 
-예방부터 진단, 치료계획, 실행, 예후 평가까지 아우름.
+근관, 치주, 임플란트, 교정, 보철, 구강악안면외과의 개별 연구를 소개하며, 어떤 응용이나 모형이 가장 앞섰는지는 비교하지 않았다.
 
-현재 가장 많은 구현은 영상기반 딥러닝(방사선 우식 감지, 근첨·치주 병소, 임플란트 식별, 두개 계측 표지점). 데이터 주석 부정확, 기관별 편향, 법적·개인정보 위험 등 임상 도입을 제한하는 핵심 한계 지적.
+저자들은 치과 AI가 아직 초기 단계라고 평가. 실험에서는 정확하지만 임상 신뢰성, 자료 표시 품질, 일반화, 편향, 책임, 개인정보 문제가 남아 있다.
 
 ## 1. Document Information
 
@@ -34,19 +34,18 @@ Review identifies critical limitations including inaccurate data annotation, ins
 - Type: Narrative review (no PRISMA, no quality grading)
 
 ## 2. Key Contributions
-- Maps AI applications across the major dental specialties
-- Distinguishes ML, ANN, deep learning subdomains and their dental use cases
-- Synthesises both opportunities and emerging legal/ethical challenges in oral healthcare AI
+
+- Covers endodontics, periodontics, implantology, orthodontics, prosthodontics and oral and maxillofacial surgery.
+- Follows the sequence of prevention, screening, diagnosis, treatment planning, treatment, follow-up and prognosis.
 
 ## 3. Methodology and Architecture
-- Narrative literature review; no systematic search protocol disclosed
-- Scope: imaging diagnosis, treatment planning, treatment execution, follow-up, prognosis
-- Specialties covered: endodontic disease, periodontal disease, implantology, orthodontics, prosthodontics, oral/maxillofacial surgery
+
+Narrative review, specialty by specialty. No search method, PRISMA flow or quality grading is reported.
 
 ## 4. Key Results and Benchmarks
-- AI deployment areas: prevention, early screening, accurate diagnosis, treatment plan design assistance, treatment execution, follow-up monitoring, prognosis assessment
-- Imaging-based deep learning dominates current implementations (radiograph caries detection, periapical/periodontal lesion detection, implant identification, cephalometric landmarks)
-- Reports ANN and CNN architectures as most common for dental image analysis
+
+- Examples use convolutional neural networks, artificial neural networks, support vector machines and U-Net; no architecture or application is ranked.
+- Limitations named: inaccurate annotation, limited fine-grained feature extraction, no universally applicable model, algorithmic bias, liability and privacy.
 
 ## 5. Limitations and Future Work
 - Inaccurate data annotation across institutions
@@ -58,7 +57,7 @@ Review identifies critical limitations including inaccurate data annotation, ins
 
 ## 6. Related Work
 - Foundational AI history: McCarthy (1956 Dartmouth conference)
-- LeCun, Bengio, Hinton (2015) deep learning Nature paper cited as theoretical anchor
+- CNN origin attributed to Yann LeCun (1998)
 
 ## 7. Glossary
 - AI: 인공지능 (Artificial Intelligence)

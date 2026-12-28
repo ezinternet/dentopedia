@@ -3,8 +3,8 @@ title: "Lessons Learned from the Cracked Tooth Registry – a Three-year Clinica
 authors: Jack L. Ferracane, Thomas J. Hilton, Ellen Funkhouser, National Dental PBRN Collaborative Group
 year: 2023
 date: 2023-01-01
-doi: PMC-NIHMS-1946110
-journal: National Dental PBRN publication (PMC archive NIHMS-1946110)
+doi: 10.1016/j.adaj.2022.11.020
+journal: J Am Dent Assoc 2023;154(3):235-244
 source: ferracane-2023-cracked-tooth-registry-3year-network.md
 evidence_level: prospective
 category: [cracked-tooth]
@@ -16,58 +16,46 @@ tags: [cracked-tooth, cracked-tooth-registry, PBRN, 3-year-cohort, multi-site, O
 
 ## Three-line Summary
 
-Multi-site prospective cohort (National Dental PBRN, 8 published articles 2017–2022, OHSU-led) tracking posterior cracked teeth in real-world practices — synthesising 3 years of registry evidence into lessons learned for clinical decision-making.
+Summary of eight articles from one prospective cohort (National Dental PBRN Cracked Tooth Registry): 2,858 patients, each with a vital posterior tooth with a visible crack, 209 practitioners, 3 years.
 
-Cracked teeth that progress have deep cracks into dentin/pulp, spontaneous/prolonged symptoms, or pulp involvement; cuspal coverage (full crown/onlay) is strongly recommended, with endo + crown for pulp-involved teeth; conservative restoration alone is appropriate only for shallow craze lines.
+Outcomes were mild: 3% fractured, 12% showed crack progression and tooth survival was 98%. Dentists mostly intervened for active caries, biting pain and external crack signs. Of teeth first recommended for monitoring, 92% were never treated.
 
-The largest real-world CTS cohort to date; observational rather than RCT and PBRN practitioners may be a motivated subset, but the 3-year multisite data provide the best available representativeness for actual clinical practice.
+Full or partial coverage was more successful than intracoronal restoration. The authors suggest that a conservative approach to cracked teeth may be warranted.
 
 ## 세줄요약
 
-National Dental PBRN 다기관 전향적 코호트(8편 발표 2017–2022, OHSU 주도) — 실제 진료 환경 후방 균열치를 3년 추적한 레지스트리의 lessons learned 종합.
+National Dental PBRN 균열치 등록 코호트 하나에서 나온 논문 8편의 요약: 눈에 보이는 균열이 있는 생활 구치 환자 2,858명, 치과의사 209명, 3년 전향 추적.
 
-심층 균열·자발통/지속 반응·치수 침범 시 악화 위험; 교두 피개(전장관/온레이)를 강력 권장, 치수 관련 시 근관치료+크라운; 얕은 균열선에는 보존적 수복만으로 충분.
+경과는 양호했다: 파절 3%, 균열 진행 12%, 치아 생존 98%. 개입 이유는 주로 활성 우식, 씹을 때 통증, 외부 균열 소견. 처음에 경과관찰을 권한 치아의 92%는 끝까지 치료하지 않았다.
 
-현존 최대 실제 임상 CTS 코호트; 관찰연구이며 PBRN 참여자 편향 가능성은 있으나 3년 다기관 데이터가 임상 현실을 가장 잘 반영한다.
+전체·부분 피개 수복이 치관 내 수복보다 성공률이 높았다. 저자들은 균열치에 보존적 접근이 타당할 수 있다고 했다.
 
 ## Summary
-CTS 분야 가장 큰 real-world cohort. SR/umbrella가 다루지 못한 actual practice 데이터로, 3가지 임상 질문에 PBRN 데이터로 답함. Kaur 2026 umbrella의 "endo + cuspal coverage" 결론과 일관된 신호.
 
-## 3 Clinical Questions Answered
-
-### Q1: Which cracked teeth will get worse?
-- Deep crack into dentin/pulp
-- Symptomatic (spontaneous, prolonged response)
-- Pulp involvement
-- Vital pulp with crack progression risk
-
-### Q2: When should practitioners intervene?
-- Spontaneous pain
-- Periapical pathology
-- Deep crack with imminent pulp risk
-- Cuspal mobility
-
-### Q3: What is the best treatment?
-- **Cuspal coverage (full crown / onlay)** 강력 권장
-- Endo + crown when pulp involvement
-- Conservative restoration only for shallow craze line
+The authors answer three practical questions from the registry: which cracked teeth get worse, when to intervene and which treatment works best.
 
 ## Methodology
-- Multi-site observational study (National Dental PBRN)
-- 8 published articles (2017-2022)
-- 후방 cracked teeth 한정
-- 3-year follow-up
 
-## Clinical Relevance
-- 한국 임상의도 본 framework 직접 활용 가능 (분야 일반적 적용)
-- Cuspal coverage 강조는 Kaur 2026 umbrella·국제 표준과 일관
-- [[endodontics/diagnosis/kwak-2024-endodontic-treatment-cracked-tooth-management]] (Kwak 한국 보수적 입장)과 비교 — Ferracane은 cuspal coverage early intervention, Kwak은 unnecessary endo 회피
+Prospective cohort, 209 practitioners, 2,858 patients, vital posterior teeth with a visible external crack, with or without symptoms; 3 years; 8 articles.
 
-## Strengths and Caveats
-[prospective] 가장 큰 real-world cohort — 분야 가치 높음
-[확인] Cuspal coverage 권고는 Kaur 2026 umbrella와 부합
-[미검증] Observational — RCT level 아님. PBRN 참여 임상은 motivated → selection bias 가능
-[확인] 3년 추적 + 다기관 — 실제 임상 representativeness 높음
+## Results
+
+### Which teeth get worse?
+- Fracture 3% (78 of 2,601); associated with maxillary teeth, a wear facet through enamel, and cracks that were explorer-detectable, facial or horizontal.
+- Crack progression 12%; associated with male sex and multiple cracks.
+
+### When did dentists intervene?
+- Active caries, pain on biting, and cracks that were stained, explorer-detectable, connected to a restoration or blocking transilluminated light.
+- 92% of teeth recommended for monitoring were never treated. Pain resolved in 58% of untreated painful teeth.
+
+### Which treatment?
+- Full or partial coverage was more successful than intracoronal restoration; full crowns were the usual choice. 14% of 478 teeth restored as recommended at baseline needed retreatment.
+- None of the 18 teeth that had root canal treatment failed.
+
+## Limitations
+
+- Observational; treatment was chosen by the practitioner.
+- Only teeth that were vital at enrolment; deep pulpal cracks and split teeth are not addressed.
 
 ## Related Papers
 - [[cracked-tooth/kaur-2026-cracked-tooth-syndrome-umbrella-review]] — 치료 umbrella (일관)

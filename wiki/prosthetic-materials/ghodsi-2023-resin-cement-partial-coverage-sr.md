@@ -15,28 +15,23 @@ tags: [resin-cement, partial-coverage, inlay, onlay, laminate-veneer, cementatio
 
 ## Three-line Summary
 
-Narrative systematic review (68 articles, 1991–2023) evaluating resin cement selection criteria for partial coverage restorations — inlay, onlay, laminate veneer, and endocrown.
+Narrative systematic review (68 articles, 1991–2023) on choosing resin cement for inlays, onlays, laminate veneers and endocrowns.
 
-Self-cure or dual-cure cements are recommended for metallic PCRs and thick/opaque ceramics; light-cure conventional resin cement is preferred for thin/translucent low-strength ceramics; self-etch and self-adhesive dual-cure cements are contraindicated for laminate veneers.
+Self-cure or dual-cure cement suits metallic restorations and thick or opaque ceramics; light-cure conventional cement suits thin, translucent low-strength ceramics. For low-glass ceramics such as lithium disilicate thicker than 1.5 mm, dual-cure is indicated. Self-etch and self-adhesive cements, especially dual-cure types, are not indicated for laminate veneers.
 
-The review provides a practical polymerization-mode and adhesion-strategy framework for PCR cementation decisions but does not perform meta-analysis.
+Conventional etch-and-rinse cements bond best to enamel and self-etch cements bond better to dentin. The authors' main limitation is the small number of long-term clinical studies.
 
 ## 세줄요약
 
-부분피개 수복물(인레이/온레이/라미네이트 베니어/엔도크라운) 레진 시멘트 선택에 관한 내러티브 체계적 문헌고찰 (68편, 1991–2023).
+인레이, 온레이, 라미네이트 비니어, 엔도크라운용 레진 시멘트 선택을 다룬 서술적 체계적 고찰(68편, 1991–2023).
 
-금속 및 두꺼운/불투명 세라믹 PCR엔 self/dual-cure, 얇고 투명한 저강도 세라믹엔 light-cure conventional 레진 시멘트 권장; self-etch 및 self-adhesive dual-cure는 라미네이트 베니어에 금기.
+금속 수복물과 두껍거나 불투명한 세라믹에는 자가중합 또는 이중중합, 얇고 투명한 저강도 세라믹에는 광중합 재래식 시멘트. 리튬디실리케이트처럼 유리질이 적은 세라믹이 1.5 mm를 넘으면 이중중합. 자가부식·자가접착 시멘트, 특히 이중중합형은 라미네이트 비니어에 적응되지 않는다.
 
-중합 모드×접착 전략 결정 프레임워크를 제공하나 메타분석은 수행하지 않았다.
+법랑질에는 재래식(산부식-세척) 시멘트가, 상아질에는 자가부식 시멘트가 더 잘 붙는다. 장기 임상 연구가 적다는 점이 저자들이 든 주된 한계.
 
 ## Summary
-Narrative SR of 68 articles (1991–2023) providing resin cement selection criteria for partial coverage restorations (PCRs). Classifies resin cements by polymerization mode (self/light/dual-cure) and adhesion strategy (conventional EAR / self-etch / self-adhesive). Key conclusions: PCR success depends on appropriate cement selection. Self-cure and dual-cure recommended for metallic PCRs. Thin/translucent low-strength ceramic PCRs should use light-cure conventional resin cement. Self-etching and self-adhesive cements (especially dual-cure types) are NOT indicated for laminate veneers.
 
-## Key Contributions
-- Practical decision framework matching cement to restoration material and thickness
-- Clear contraindication: avoid self-etch / self-adhesive dual-cure for laminate veneers
-- Comprehensive indication/contraindication tables for each cement category
-- Bridges resin cement chemistry to clinical choice without requiring deep materials knowledge
+Narrative systematic review (68 articles, 1991–2023) on choosing resin cement for inlays, onlays, laminate veneers and endocrowns. Self-cure or dual-cure cement suits metallic restorations and thick or opaque ceramics; light-cure conventional cement suits thin, translucent low-strength ceramics. For low-glass ceramics such as lithium disilicate thicker than 1.5 mm, dual-cure is indicated. Self-etch and self-adhesive cements, especially dual-cure types, are not indicated for laminate veneers.
 
 ## Methodology
 - **Design**: Narrative systematic review
@@ -45,23 +40,23 @@ Narrative SR of 68 articles (1991–2023) providing resin cement selection crite
 - **Classification axes**: polymerization mode + adhesion strategy
 
 ## Results / Decision Framework
-**By polymerization mode**:
-| Mode | Indication | Avoid |
+
+**By polymerization mode**
+
+| Mode | Suited to | Disadvantages listed |
 |---|---|---|
-| Self-cure | Metal/PFM, thick (>2mm) ceramic, opaque ceramics | Anterior esthetic, thin restorations (color stability) |
-| Light-cure | Thin (<2mm) translucent metal-free, ceramic veneer <1.5mm | Thick/opaque restorations (insufficient light) |
-| Dual-cure | Most versatile; high bond, esthetic; thick translucent | None major |
+| Self-cure | Metal-based and thick or opaque restorations | Low colour stability, few shades |
+| Light-cure | Thin, translucent, low-strength ceramics; feldspathic and leucite ceramics | Light blocked by thick (above 1.5–2 mm) or opaque ceramics |
+| Dual-cure | Metal-based and thick ceramics; low-glass ceramics >1.5 mm | Difficult handling, restricted working time, low colour stability (tertiary amine) |
 
-**By adhesion strategy**:
-- Conventional (EAR): highest bond, technique-sensitive
-- Self-etch: reduced technique sensitivity; NOT for laminate veneers
-- Self-adhesive: single-step; NOT for laminate veneers (esp. dual-cure)
+**By adhesion strategy**
+- Conventional (etch-and-rinse): highest bond to enamel; technique-sensitive.
+- Self-etch: weaker on enamel, higher on dentin; not indicated for laminate veneers.
+- Self-adhesive: single step; not indicated for laminate veneers.
 
-## Clinical Recommendations
-- **Metallic PCR (PFM, cast metal)**: self-cure or dual-cure
-- **Thin/translucent low-strength ceramic**: light-cure conventional resin cement
-- **Thick (>2mm) ceramic**: self-cure or dual-cure (light penetration insufficient for pure light-cure)
-- **Laminate veneers**: avoid self-etch and self-adhesive dual-cure cements
+## Limitations
+
+- Few clinical studies on long-term bond durability; no meta-analysis.
 
 ## Related Papers
 - [[prosthetic-materials/habibzadeh-2024-full-ceramic-rbfdp-sr]] — adhesive resin cement use in full-ceramic RBFDPs

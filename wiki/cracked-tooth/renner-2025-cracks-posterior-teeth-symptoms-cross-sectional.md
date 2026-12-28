@@ -80,6 +80,6 @@ Logistic-regression analysis identified which features track with symptoms. Cold
 
 ## Related Papers
 
-- [[cracked-tooth/ferracane-2023-cracked-tooth-registry-3year-network]] — extends: same ~55% asymptomatic finding and cold-sensitivity dominance, but captures cracks invisible until restoration removal that the NDPBRN externally-visible-crack inclusion criterion missed.
+- [[cracked-tooth/ferracane-2023-cracked-tooth-registry-3year-network]] — 3-year registry of vital teeth with visible cracks; this study also captures cracks invisible until restoration removal.
 - [[cracked-tooth/raj-2025-cracked-tooth-syndrome-diagnostic-dilemma]] — reinforces: supplies real general-practice data (≈55% asymptomatic, ~half negative bite test) behind the diagnostic dilemma this review describes.
 - [[cracked-tooth/li-2021-cracked-tooth-syndrome-etiology-review]] — observational counterpart to the etiology framework (marginal-ridge integrity, cuspal deflection, amalgam association).

@@ -160,16 +160,18 @@ Follow-up time was not a significant moderator — the KM-related risk is persis
 
 ## Cluster 4 — 위험인자 통제·예방
 
-**Carra 2023 (sr+ma, EFP/AAP Workshop)** — Primordial (식립 전) + primary (식립 후) prevention 효과 입증:
-- 흡연 중단 → 점막염·임플란트 주위염 감소
-- 치주염 사전 관리 → peri-implant 결과 개선
-- 구강위생 강화 → 점막염 예방
+**Carra 2023 (sr+ma, EFP/AAP Workshop)** — 48편, 근거는 모두 간접적:
+- 원초적(식립 전) 예방을 검증한 연구는 없음
+- 정기 유지관리 → 임플란트 주위 질환 감소와 관련 (OR 0.42, 95% CI 0.24–0.75)
+- 양호한 혈당 조절 → 주위염 적음 (OR 0.16, 0.03–0.96)
+- 부족한 각화점막 증대 → 염증과 변연골 변화에 유리할 수 있음
+- 금연·구강위생 행동 → 결론 못 냄
 
 **Caggiano 2022 (sr)** — 포함 7편이 모두 자연치이고 결과가 엇갈렸다. 임플란트 주위 자료는 없다. *식립 ≥6개월 전 금연*은 이 논문의 권고가 아니라 위키 운영 기준이다(2026-12-27 정정).
 
 **Berglundh 2018 (consensus)** — 2017 World Workshop case definition. 임상에서 PSTD 진단과 disease (점막염·임플란트 주위염) 진단을 *명확히 구분*해야 함.
 
-**Herrera 2023 (EFP S3 guideline)** — 13 SR 기반. 식립 전 평가 → 식립 → 유지의 *전주기 표준 프로토콜*. PSTD 예방을 위한 KT 평가·증대를 명시.
+**Herrera 2023 (EFP S3 guideline)** — 13 SR 기반. 식립 전 평가 → 식립 → 유지의 *전주기 표준 프로토콜*. 각화·부착 점막이 부족하고 칫솔질이 불편한 부위에서는 각화점막 증대를 고려할 수 있다고 함(식립 후). PSTD 자체의 예방 권고는 아니다.
 
 ---
 
@@ -245,7 +247,7 @@ Causal chain: Thin facial bone wall → 발치 후 bundle bone 흡수 → 협측
 | 전치부 신규 식립 + thick biotype + intact wall | 표준 IIP + SG (jump space ≥2 mm); CTG optional | 이종 collagen matrix (CTG 대체) | Azadi 2025 (SUCRA) |
 | 흡연 환자 | ≥6mo 금연 권고 후 식립 | 금연 거부 시 식립 보류 또는 강화 SPT | 운영 기준(직접 근거 없음); 현재흡연 HR 1.59·과거흡연 1.16 비유의는 Kim 2026 |
 | 기존 임플란트 PSTD 1–3 mm | CTG (multi-island 또는 SCTG) | Vestibular incision subperiosteal tunnel access (VISTA) | Tavelli 2025 |
-| 기존 임플란트 PSTD ≥3 mm + 협측 결손 | 보철 제거 → GBR → 6mo healing → 재수복 | (보철 유지 case는) free gingival overlay | Herrera 2023 EFP S3 |
+| 기존 임플란트 PSTD ≥3 mm + 협측 결손 | 보철 제거 → GBR → 6mo healing → 재수복 | (보철 유지 case는) free gingival overlay | 이 위키의 운영 순서 (Herrera 2023 지침에는 이 술식 순서가 없음) |
 
 ---
 

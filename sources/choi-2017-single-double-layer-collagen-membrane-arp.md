@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-Open-healing ARP에서 콜라겐 막 적층(단층 vs 이중층)이 치조제 치수 보존에 차이를 주는지 검증. Park 그룹 open-healing 연작 [[bone-regeneration/ridge-preservation/park-2016-hidden-x-suture-ridge-preservation]]·[[bone-regeneration/ridge-preservation/cho-2017-compressive-force-graft-ridge-preservation]]의 변수 분해 — 막 층수는 결과에 영향 없음을 보여 [[bone-regeneration/ridge-preservation/adams-2022-clinical-evidence-alveolar-ridge-preservation]]의 "막 디테일보다 graft·노출관리가 중요" 논지에 부합.
+Open-healing ARP에서 콜라겐 막 적층(단층 vs 이중층)이 치조제 치수 보존에 차이를 주는지 검증. Park 그룹 open-healing 연작 [[bone-regeneration/ridge-preservation/park-2016-hidden-x-suture-ridge-preservation]]·[[bone-regeneration/ridge-preservation/cho-2017-compressive-force-graft-ridge-preservation]]의 변수 분해 — 통계 검정은 없지만 뚜렷한 차이가 관찰되지 않아 [[bone-regeneration/ridge-preservation/adams-2022-clinical-evidence-alveolar-ridge-preservation]]의 "막 디테일보다 graft·노출관리가 중요" 논지와 함께 참고.
 
 ## Three-line Summary
 
-Prospective randomized pilot study (9 patients, 11 posterior molar extraction sockets) comparing single-layer (SL) vs double-layer (DL) collagen membrane coverage in an open-healing alveolar ridge preservation (ARP) protocol with bone graft.
+Prospective randomized pilot (11 extraction sites in 9 patients) comparing single-layer (SL) and double-layer (DL) collagen membrane coverage in open-healing alveolar ridge preservation, with cone-beam CT immediately after surgery and at 4 months.
 
-Horizontal width reduction at 1 mm apical to the crest was −1.7 ± 0.5 mm (SL) vs −1.8 ± 0.4 mm (DL), and other horizontal and vertical changes were similarly comparable; all 11 sites healed without complications and received implants with acceptable initial stability.
+Width loss 1 mm below the crest was 1.7 ± 0.5 mm (SL) and 1.8 ± 0.4 mm (DL). Results are descriptive: the authors made no statistical comparison and report no substantial differences.
 
-Single-layer and double-layer collagen coverage are both suitable for open-healing ARP, with no clinically meaningful difference in ridge dimension preservation; however, the pilot sample (n=11) is underpowered to exclude small effects.
+The pilot cannot show that one layer is enough. Periodontitis severity and suture method were not standardized, and the authors note that a double layer could have potential advantages.
 
 ## 세줄요약
 
-전향적 무작위 파일럿 연구(9명 환자, 구치부 발치와 11개): 골이식을 동반한 개방창(open-healing) 치조제보존술(Alveolar Ridge Preservation, ARP)에서 단층(SL) vs 이중층(DL) 콜라겐 막 적용을 비교.
+개방 치유 치조제 보존술(Alveolar Ridge Preservation, ARP)에서 콜라겐 차단막 1겹(SL)과 2겹(DL)을 비교한 전향적 무작위 예비연구(발치와 11개, 9명), 수술 직후와 4개월 CBCT.
 
-치조정 하방 1 mm에서의 수평적 치조제 폭 감소: SL −1.7 ± 0.5 mm vs DL −1.8 ± 0.4 mm — 기타 수평·수직 변화도 유사; 11개 부위 모두 합병증 없이 치유되고 적절한 초기 안정성으로 임플란트 식립.
+치조정 1 mm 아래 폭 감소는 1겹 1.7 ± 0.5 mm, 2겹 1.8 ± 0.4 mm. 통계 비교를 하지 않은 기술 자료이며, 저자들은 뚜렷한 차이가 없었다고만 적었다.
 
-단층·이중층 콜라겐 막 모두 개방창 ARP에서 적합하며 임상적으로 의미 있는 차이 없음; 단, 파일럿 표본(n=11)은 소규모 효과를 배제할 통계 검력 부족.
+1겹으로 충분하다는 증거는 아니다. 치주염 정도와 봉합 방법이 표준화되지 않았고, 저자들은 2겹의 잠재적 장점도 언급했다.
 
 ## 1. Document Information
 - Journal: J Periodontal Implant Sci 2017 Dec;47(6):372–380
@@ -35,24 +35,20 @@ Single-layer and double-layer collagen coverage are both suitable for open-heali
 - Type: prospective randomized pilot study
 - DOI: 10.5051/jpis.2017.47.6.372
 
-## 2. Key Contributions
-- Tests whether membrane layering (1 vs 2 layers) matters in open-healing ARP
-- Negative/equivalence finding: no substantial dimensional difference
-- All sites received implants with acceptable initial stability
-
 ## 3. Methodology and Architecture
-- Design: prospective randomized pilot; 11 molars, 9 patients; posterior extractions.
-- Groups: single-layer (SL) vs double-layer (DL) collagen membrane, open-healing.
-- Outcomes: CBCT dimensional change, clinical healing.
+
+Prospective randomized pilot, 11 sites in 9 patients. The text says all were molars, but the per-site tables include two premolars (#34, #35). CBCT immediately after surgery and at 4 months.
 
 ## 4. Key Results and Benchmarks
-- All sites healed without complications; implants placed at all sites with acceptable initial stability.
-- Width reduction 1 mm apical to crest: SL −1.7 ± 0.5 mm, DL −1.8 ± 0.4 mm (similar); other horizontal changes similar; height reductions comparable.
-- Conclusion: SL and DL collagen coverage show no substantial difference; both suitable for open-healing ARP.
+
+- Width loss 1 mm below the crest: SL 1.7 ± 0.5 mm, DL 1.8 ± 0.4 mm; other horizontal and vertical changes were similar.
+- No complications; implants were placed at all sites with acceptable initial stability.
 
 ## 5. Limitations and Future Work
-- Small pilot (n=11); short follow-up.
-- Equivalence from a small sample — underpowered to exclude small effects.
+
+- No sample size calculation and no statistical test.
+- Severity of periodontitis was not fully standardized; suture method varied (X or hidden X).
+- 4-month observation.
 
 ## 6. Related Work
 - [[bone-regeneration/ridge-preservation/park-2016-hidden-x-suture-ridge-preservation]] — same group, suture technique

@@ -20,39 +20,37 @@ tags: [platform-switching, marginal-bone-loss, implant, systematic-review, meta-
 
 ## Three-line Summary
 
-SR+MA (15 RCT publications, 1,439 implants, 642 patients) comparing platform switching (PS) vs platform matching (PM) in terms of marginal bone loss (MBL) and implant failure rates.
+Systematic review (15 publications, 1,439 implants, 642 patients as counted by the authors) of randomized trials comparing platform switching (PS) and platform matching (PM).
 
-Most studies showed significantly less MBL around PS implants vs PM implants; no studies showed worse outcomes for PS; implant failure rates were not significantly different between groups.
+Eleven of 15 publications reported significantly less marginal bone loss with PS, and none found a difference in implant failure. No pooled effect size or heterogeneity statistic is reported in the text, although the title says meta-analysis.
 
-Platform switching is an effective technique for limiting crestal bone resorption; however, study heterogeneity requires cautious interpretation of pooled effect sizes.
+Some publications are repeat reports of the same patients (Pozzi 2014a/b; Enkling 2011/2013), so 15 publications are not 15 independent trials. The authors advise caution because of heterogeneity.
 
 ## 세줄요약
 
-SR+MA (RCT 15편, 1,439 임플란트, 642명) — 플랫폼 스위칭(PS) vs 플랫폼 매칭(PM)의 변연골 소실(MBL) 및 임플란트 실패율 비교.
+플랫폼 스위칭(Platform Switching, PS)과 플랫폼 매칭(Platform Matching, PM)을 비교한 무작위 시험의 체계적 문헌고찰(논문 15편, 저자 집계 1,439개 임플란트, 642명).
 
-대부분의 연구에서 PS군의 MBL이 PM 대비 유의하게 낮음; PS가 더 불량한 결과를 보인 연구 없음; 임플란트 실패율은 두 군 간 유의한 차이 없음.
+15편 중 11편이 PS의 변연골 소실이 유의하게 적다고 보고했고, 임플란트 실패율 차이를 보고한 논문은 없다. 제목은 메타분석이지만 본문에 통합 효과 크기나 이질성 통계는 없다.
 
-플랫폼 스위칭은 치조정 골흡수 억제에 효과적이나, 포함 연구의 이질성이 있어 효과 크기 해석 시 주의 필요.
+같은 환자를 되풀이 보고한 논문이 있어(Pozzi 2014a/b, Enkling 2011/2013) 독립된 시험 15개가 아니다. 저자들은 이질성 때문에 조심스러운 해석을 권했다.
 
 ## Summary
-SR+MA comparing platform switching (PS) vs platform matching (PM) implants. 15 publications, 1439 implants, 642 patients eligible. More studies showed significantly less marginal bone loss (MBL) around PS implants. No differences in implant failure rates between groups. Supports platform switching as effective for preventing marginal bone resorption.
 
-## Key Contributions
-- 15 RCTs included; 1439 implants, 642 patients
-- PS implants: consistently lower MBL vs PM across most studies
-- No significant differences in implant survival/failure rates
-- Platform switching effective technique to prevent marginal bone resorption
-- Heterogeneity of included studies requires cautious interpretation
+Systematic review (15 publications, 1,439 implants, 642 patients as counted by the authors) of randomized trials comparing platform switching (PS) and platform matching (PM). Eleven of 15 publications reported significantly less marginal bone loss with PS, and none found a difference in implant failure. No pooled effect size or heterogeneity statistic is reported in the text, although the title says meta-analysis.
 
 ## Methodology
 Systematic review + meta-analysis. English-language RCTs only. Inclusion: ≥1 PS vs PM group, ≥12 months follow-up post-loading, ≥10 implants, quantitative MBL data provided. Outcomes: implant failure rates and marginal bone loss.
 
 ## Results
-- 15 publications met inclusion criteria (1439 implants, 642 patients)
-- Most studies: significantly less MBL around PS implants
-- No studies showed significantly worse outcomes for PS vs PM
-- Implant failure rates: no statistically significant differences
-- Conclusion: PS technique effectively limits crestal bone resorption
+
+- Marginal bone loss: 11 of 15 publications found significantly less loss with PS; none favoured PM.
+- Implant failure: no publication found a difference.
+- No pooled mean difference, confidence interval or heterogeneity statistic is given in the text.
+
+## Limitations
+
+- Heterogeneous studies.
+- Repeat reports of the same samples are counted separately (visible in Table 1), so totals probably include duplicates.
 
 ## Related Papers
 - [[implants/mbl/strietzel-2015-platform-switching-mbl-sr-ma]] — SR+MA: PS 0.49 mm vs PM 1.01 mm MBL (p<0.0001), 22 studies

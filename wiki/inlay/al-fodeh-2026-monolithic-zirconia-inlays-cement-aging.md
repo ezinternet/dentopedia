@@ -112,6 +112,6 @@ The central finding: zirconia material did not significantly affect marginal fit
 ## Related Papers
 
 - [[inlay/behera-2021-lithium-disilicate-vs-zirconia-inlays-1year]] — 1-year clinical comparison of lithium disilicate vs zirconia inlays; this bench study extends the marginal-adaptation question with controlled cement and aging factors.
-- [[inlay/bomicke-2025-3ytzp-inlay-enamel-wear-5year]] — 5-year clinical data on 3Y-TZP inlays; reinforced here at the bench-fit level.
+- [[inlay/bomicke-2025-3ytzp-inlay-enamel-wear-5year]] — 5-year antagonist enamel wear with inlay- or wing-retained 3Y-TZP RBFPDs (6 patients); marginal fit not assessed.
 - [[dental-materials/zirconia/kwon-2026-self-adhesive-resin-cement-zirconia]] — self-adhesive resin cement bonding to zirconia; refines the cement-choice signal (RelyX self-adhesive vs Panavia MDP).
 - [[inlay/lim-2023-milled-vs-3d-printed-inlays-accuracy]] — fabrication-route effect on inlay accuracy; complementary fit-determinant evidence.

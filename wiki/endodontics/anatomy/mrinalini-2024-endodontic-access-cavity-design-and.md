@@ -59,5 +59,5 @@ This PRISMA 2020-guided, OSF-registered systematic review and meta-analysis synt
 
 ## Related Papers
 - [[endodontics/anatomy/kapetanaki-2021-access-cavity-designs-endodontic-review]] — systematic review establishing taxonomy of access cavity designs (traditional, contracted, minimally invasive) and reviewing fracture resistance and iatrogenic risk; Mrinalini 2024 extends with pooled effect sizes.
-- [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]] — scoping review on canal orifice localization accuracy trade-offs with ninja/truss/contracted designs vs. traditional access; addresses diagnostic accuracy dimension Mrinalini does not quantify.
+- [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]] — scoping review of canal orifice localization: lower detection with ninja access in one study, no TradAC–ConsAC difference with the microscope; outcome not covered by Mrinalini.
 - [[endodontics/shaping/rathke-2024-ex-vivo-minimally-invasive-endodontic]] — ex vivo investigation of minimally invasive endodontic treatment on vertical root fracture resistance and crack formation; examines radicular-level fracture as a related but distinct outcome dimension.

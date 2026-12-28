@@ -1,5 +1,5 @@
 ---
-title: "Assessment of the Reliability and Repeatability of the Osstell Mentor Device for ISQ Measurement"
+title: "Assessment of Osstell ISQ's reliability for implant stability measurement: A cross-sectional clinical study"
 authors: Herrero-Climent M et al.
 year: 2013
 date: 2013-11-01
@@ -16,38 +16,39 @@ tags: [ISQ, Osstell, reliability, ICC, repeatability, SmartPeg, measurement]
 
 ## Three-line Summary
 
-Cross-sectional reliability study of the Osstell Mentor ISQ device (85 implants, 23 patients; multiple repeated measurements per implant in different sessions and with SmartPeg types I and II).
+Cross-sectional clinical study (85 implants, 23 patients) of the reliability of the Osstell ISQ device: six consecutive readings per implant, three with each of two SmartPegs, by one experienced dentist.
 
-ICC = 0.97 (excellent reliability; mean ISQ 72.4); SmartPeg types I and II produced equivalent readings; measurement direction variation was clinically non-significant.
+The intraclass correlation coefficient (ICC) was 0.97 and mean values ranged from 72.06 to 72.82 ISQ. Even so, repeated readings with the same SmartPeg differed by more than 3 ISQ in 20–24% of implants, and across all six readings in 34.1%.
 
-A single ISQ measurement is statistically sufficient for clinical decisions; the device is highly reproducible across operators, sessions, and SmartPeg types — suitable for longitudinal monitoring.
+The authors say a single measurement could be sufficient. The probe was always buccal and only one operator measured, so direction, operator and session effects were not tested.
 
 ## 세줄요약
 
-Osstell Mentor ISQ 기기의 신뢰도를 평가한 횡단면 연구(85개 임플란트, 23명; 복수 반복 측정, SmartPeg 유형 I·II 비교).
+임플란트 85개(23명)에서 Osstell ISQ 장비의 신뢰도를 본 단면 임상 연구: 임플란트마다 SmartPeg 2개로 3회씩 연속 6회, 숙련된 치과의사 1명이 측정.
 
-ICC = 0.97(탁월한 신뢰도; 평균 ISQ 72.4); SmartPeg I형과 II형은 동등한 측정값 산출; 측정 방향 변이는 임상적으로 비유의하였다.
+급내상관계수(Intraclass Correlation Coefficient, ICC) 0.97, 평균값 72.06–72.82 ISQ. 그래도 같은 SmartPeg의 반복 측정이 3 ISQ 넘게 벌어진 임플란트가 20–24%, 6회 전체로는 34.1%였다.
 
-단회 ISQ 측정이 통계적으로 충분하며, 기기는 술자·세션·SmartPeg 유형에 걸쳐 매우 재현성이 높아 종단 모니터링에 적합하다.
+저자들은 1회 측정으로 충분할 수 있다고 했다. 탐침은 늘 협측에서 댔고 측정자도 1명이라 방향, 측정자, 시점에 따른 차이는 검증하지 않았다.
 
 ## Summary
-Cross-sectional reliability study of the Osstell Mentor ISQ device in 85 implants across 23 patients. Result: **ICC = 0.97** — excellent reliability. One measurement is statistically sufficient. SmartPeg types I and II produce equivalent readings.
+
+Cross-sectional clinical study (85 implants, 23 patients) of the reliability of the Osstell ISQ device: six consecutive readings per implant, three with each of two SmartPegs, by one experienced dentist. The intraclass correlation coefficient (ICC) was 0.97 and mean values ranged from 72.06 to 72.82 ISQ. Even so, repeated readings with the same SmartPeg differed by more than 3 ISQ in 20–24% of implants, and across all six readings in 34.1%.
 
 ## Results
 
-| Metric | Value |
+| Measure | Value |
 |---|---|
-| ICC (intraclass correlation) | **0.97** (excellent) |
-| Mean ISQ | 72.4 |
-| SmartPeg I vs II | No significant difference |
-| Measurement direction | Clinically non-significant variation |
-| Repeat measurement need | Single measurement sufficient |
+| ICC, each SmartPeg | 0.97 |
+| Reproducibility between the two SmartPegs | 0.97 |
+| Mean ISQ, six readings | 72.06–72.82 |
+| Difference >3 ISQ, SmartPeg I / II | 23.5% / 20.0% |
+| Difference >3 ISQ, all six readings | 34.1% |
+| Difference >5 ISQ, all six readings | 12.9% |
 
-## Clinical Takeaway
-- **One ISQ measurement is reliable** — no need to repeat and average
-- **SmartPeg type (I vs II)** doesn't matter — use whichever fits the implant
-- Osstell Mentor readings are highly reproducible between operators and sessions
-- ICC of 0.97 qualifies the device as clinically excellent for longitudinal monitoring
+## Limitations
+
+- One operator, one implant system, one measuring direction.
+- No comparison between sessions; no diagnostic or clinical decision outcome.
 
 ## Related Papers
 - [[implants/isq/kastel-2019-smartpeg-torque-isq-rfa]] — tightening torque (hand vs machine) also has no effect on ISQ

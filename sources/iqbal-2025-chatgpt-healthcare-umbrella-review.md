@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-J Biomed Sci 2025;32:45 — PRISMA umbrella review of 17 reviews (15 SRs + 2 MAs) on ChatGPT in healthcare
+Umbrella review (J Biomed Sci 2025;32:45, search to February 2024) of 17 reviews of ChatGPT in healthcare (15 systematic reviews, 2 meta-analyses), assessed with AMSTAR-2.
 
-AMSTAR-2 quality: 5 moderate, 12 low
+Quality was moderate in 5 reviews and low in 12. General use was the focus of 82.4%, general healthcare of 52.9% and specific specialties of 41.2% (including public health dentistry). Three reviews (17.6%) used ChatGPT to help with reviewing or writing.
 
-most common theme — diagnosis/clinical decision-making; 52.9% general healthcare, 41.2% specialty-specific (incl. public health dentistry); methodology and funding-source reporting gaps flagged.
+The most common theme was diagnosis and clinical decision support. The authors conclude that ethical, legal and accuracy concerns require cautious integration.
 
 ## 세줄요약
 
-J Biomed Sci 2025;32:45 — PRISMA umbrella review of 17 reviews (15 SRs + 2 MAs) on ChatGPT in healthcare
+의료 분야 ChatGPT에 관한 고찰 17편(체계적 문헌고찰 15, 메타분석 2)을 AMSTAR-2로 평가한 우산 고찰(J Biomed Sci 2025;32:45, 2024년 2월까지).
 
-AMSTAR-2 quality: 5 moderate, 12 low
+질은 5편이 중간, 12편이 낮음. 일반적 활용을 다룬 것이 82.4%, 일반 의료 52.9%, 특정 전문과 41.2%(공중보건치과 포함). 3편(17.6%)은 고찰 작업이나 원고 작성에 ChatGPT를 직접 사용했다.
 
-most common theme — diagnosis/임상적 (Clinical) decision-making; 52.9% general healthcare, 41.2% specialty-specific (incl. public health dentistry); methodology and funding-source reporting gaps flagged.
+가장 흔한 주제는 진단과 임상 의사결정 지원. 저자들은 윤리, 법, 정확성 우려 때문에 신중하게 도입해야 한다고 결론.
 
 ## 1. Document Information
 - Journal: Journal of Biomedical Science 2025;32:45
@@ -33,9 +33,9 @@ most common theme — diagnosis/임상적 (Clinical) decision-making; 52.9% gene
 - Databases: Cochrane Library, PubMed, Scopus, Web of Science, Google Scholar
 
 ## 2. Key Contributions
-- First umbrella review synthesising ChatGPT-in-healthcare evidence base
+- Umbrella review of ChatGPT-in-healthcare evidence
 - AMSTAR-2 grading flags pervasive methodological deficiencies in the underlying SR literature
-- Maps thematic distribution across general healthcare, specialty domains, manuscript-review use cases
+- Maps thematic distribution across general healthcare, specialty domains
 
 ## 3. Methodology and Architecture
 - PRISMA-compliant umbrella review
@@ -49,12 +49,12 @@ most common theme — diagnosis/임상적 (Clinical) decision-making; 52.9% gene
 - Thematic dominance: ChatGPT in disease diagnosis or clinical decision-making
 - 82.4% general usage focus; 17.6% unique topics (medical examinations, conducting SRs)
 - Domain coverage: 52.9% general healthcare; 41.2% specialty-specific (radiology, neurosurgery, gastroenterology, public health dentistry, ophthalmology)
-- 17.6% reviews discussed ChatGPT for manuscript review/writing
+- 3 of 17 reviews (17.6%) used ChatGPT for reviewing or writing
 
 ## 5. Limitations and Future Work
-- High proportion of low-quality SRs in evidence base; downstream conclusions weakened
-- Ethical, legal, accuracy concerns require cautious integration
-- Calls for policymaker involvement and continued evidence-generation on reliability
+
+- Heterogeneity prevented quantitative pooling.
+- Most included reviews were of low methodological quality.
 
 ## 6. Related Work
 - Public health dentistry coverage links to Tiwari et al. 2023 (Cureus) public health dentistry SR

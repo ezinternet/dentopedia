@@ -68,7 +68,7 @@ This in vitro study compared 5 adhesive systems on 40 caries-free human third mo
 
 ## Related Papers
 
-- [[resin-bonding/hardan-2021-universal-adhesive-dentin-bond-sr-ma]] — SR+MA confirming 2-step SE/E&R superiority over 1-step SE at long-term timepoints
+- [[resin-bonding/hardan-2021-universal-adhesive-dentin-bond-sr-ma]] — meta-analysis of 61 in vitro studies on techniques that raise dentin bond strength of universal adhesives.
 - [[resin-bonding/breschi-2025-adhesive-dentistry-evolution-review]] — narrative review citing Clearfil SE Bond as benchmark; this paper provides mechanistic µ-TBS data
 - [[resin-bonding/daneshkazemi-2013-clearfil-se-bond-mechanical-thermal]] — companion in vitro study of Clearfil SE Bond properties; same era, complementary outcome data
 - [[resin-bonding/comba-2024-effects-etching-time-ethanol-wet]] — extends E&R discussion to ethanol wet-bonding strategies for reducing porous hybrid layer base

@@ -165,7 +165,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] | in-vitro | **4개 접착법 모두 열순환 후 유의 감소**. Signum Zirconia Bond만 유의하게 높음 |
-| [[dental-materials/ceramic/blatz-2018-resin-bonding-high-strength-ceramics-review]] | narrative-review | APC concept 원전 — Air-abrade · Prime · Cement. Grade 무관 적용 |
+| [[dental-materials/ceramic/blatz-2018-resin-bonding-high-strength-ceramics-review]] | narrative-review | 공기분사 + MDP 계열 프라이머/레진 시멘트 권고(고강도 세라믹 전반). 등급별 비교는 없음 |
 
 **임상 ladder — grade 별 접착 차이**:
 1. **3Y-TZP**: Air-abrasion (50 µm, 1-2 bar) — 충분. Phase transformation 우려 있으나 1-2 bar 에서는 net 이득. 두꺼운 코어 권장 시 sandblasting 시간 단축.

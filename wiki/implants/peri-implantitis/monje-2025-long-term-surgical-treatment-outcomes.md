@@ -67,7 +67,7 @@ Systematic review (MEDLINE/PubMed + EMBASE, through June 2025; no language restr
 
 ## Related Papers
 
-- [[implants/peri-implantitis/herrera-2023-prevention-treatment-peri-implant-efp]] — refines: supplies the long-term outcome numbers (~60% resolution, ~90% survival) behind the EFP S3 guideline's surgical access-therapy recommendation.
+- [[implants/peri-implantitis/herrera-2023-prevention-treatment-peri-implant-efp]] — refines: adds long-term outcome numbers (~60% resolution, ~90% survival) to the surgical step recommended when non-surgical end points are not met.
 - [[implants/peri-implantitis/mahardawi-2023-lack-keratinized-mucosa-peri-implantitis-sr-ma]] — extends: carries the KM-insufficiency risk finding (OR 2.78 for peri-implantitis) into the post-surgical recurrence setting (KM <2 mm).
 - [[implants/peri-implantitis/mojaver-2025-supportive-peri-implant-therapy-efficacy-sr]] — all long-term outcomes here were achieved within supportive peri-implant care (~3×/year), underscoring maintenance dependence.
 - [[implants/peri-implantitis/monje-2025-surface-decontamination-reconstructive-peri-implantitis]] — same group's 12-month multicenter RCT; short-term counterpart to this long-term synthesis.

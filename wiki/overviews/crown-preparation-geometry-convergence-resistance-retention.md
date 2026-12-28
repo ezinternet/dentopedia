@@ -29,7 +29,7 @@ source: synthesis
 > - **디지털 시대 재구성**(핵심 발견): retention을 돕는 바로 그 기하 선택(단순 형태·큰 TOC·chamfer·치은연상 finish line)이 IOS 스캔 정확도도 높인다(Revilla-León 2025 SR, 39편). 즉 retention 최적화와 digital scannability 최적화가 같은 방향으로 정렬 — 단, 아주 낮은 TOC는 retention엔 좋지만 스캔엔 불리할 수 있어 임상 10–22° band가 양쪽 모두에 합리적 절충.
 > - **디지털 지르코니아 finish line 최적화**(Sengottaiyan 2025 SR, in vitro 27편): 변연 간극(Marginal Gap) 최소 = rounded-shoulder finish line; 내면 간극(Internal Gap) 최소 = chamfer; 테이퍼 증가+평면형 교합삭제 = 양쪽 모두 개선. 두 선택 모두 임상 허용 범위 내 — 변연 vs 내면 중 어느 쪽 우선인지로 finish line을 선택한다. Chamfer는 IOS 정확도(Revilla-León)·내면 간극(Sengottaiyan) 두 축 모두에서 방어적 선택.
 > - **변연 간극 우산연구 정량 확인**(Dudley & Farook 2025 Umbrella Review, 17 SRs, in vitro 301건): 평균 변연 간극 79.4 µm; 임상 허용 기준 **120 µm 재확인**; 크라운 종류·재료·CAD-CAM여부 전부 NS — 재료 선택은 변연적합 기준으로 할 필요 없음. 논문 간 reported gap 차이의 핵심 혼란변수는 측정기기(인상 레플리카(Impression Replica)가 현미경 대비 β=37.86 µm 과대평가).
-> - **지르코니아 시적 후 오염 세정**(Genc 2025 in vitro, n=105, 열순환 5,000회): sandblasting + Ivoclean 병용 최우수(SBS 9.3 MPa); IPA(Isopropyl Alcohol)는 오염 무처리 대조군(3.65 MPa)보다도 낮아(3.04 MPa) **임상 금기**; 퍼미스·물분사 = 무처리와 동등(비효과적).
+> - **지르코니아 시적 후 오염 세정**(Genc 2025 in vitro, n=105, 열순환 5,000회): sandblasting + Ivoclean 병용 최우수(SBS 9.3 MPa); IPA(Isopropyl Alcohol) 3.04·퍼미스 4.82·물분사 4.15 MPa는 대조군(3.65 MPa, 오염도 샌드블라스팅도 하지 않은 시편)과 유의차가 없어 **결합 회복 효과 없음** → 단독 세정으로 쓰지 않는다.
 > - **가장 흔한 prep 오류 = 가장 치명적 오류**(Sadid-Zadeh 2020): 학생 형성치 223개 중 136개에서 finish line 품질 오류가 최빈 — 그런데 이 finish line이 곧 IOS 정확도를 가장 떨어뜨리는 변수(Revilla-León). 잘못하기 쉬운 항목이 곧 디지털 적합을 가장 망치는 항목. Han 2023의 software 자동평가(SAE)는 TOC·교합삭제를 완벽 재현성으로 측정해 인간 채점 불일치 문제를 해소.
 > - **갭**: core 9편 in-vitro/cross-sectional이라 5–10년 임상 생존율 RCT 부재, 한국 인구 TOC 데이터 부재, adhesive cement 시대의 TOC 재평가 부재, 3D 프린팅 retention 우위의 기전 미규명. 추가 디지털 prep 근거도 trueness/precision(µm) 위주라 임상 적합/생존 outcome과의 연결은 아직 미확립.
 
@@ -70,7 +70,7 @@ Clinical bottom line: avoid prophylactic auxiliary features when geometry is alr
 | han-2023-software-automated-tooth-preparation-evaluation | in-vitro | TOC·교합삭제 software 자동평가(SAE) 35개 |
 | sengottaiyan-2025-influence-tooth-preparation-design-margin | sr | 디지털 지르코니아 prep → 변연/내면 간극 SR (27편): rounded-shoulder = 변연↓, chamfer = 내면↓ |
 | dudley-2025-determinants-marginal-gap-crowns | umbrella-review | 변연 간극 결정요인 우산연구 (17 SRs, 301건): 크라운 종류·재료·제작법 NS; 측정기기 혼란변수; 79.4 µm mean; 120 µm 기준 재확인 |
-| genc-2025-cleaning-protocols-zirconia-bond-strength | in-vitro | 타액 오염 지르코니아 세정: sandblasting+Ivoclean 최우수(9.3 MPa); IPA 임상 금기(3.04 MPa) |
+| genc-2025-cleaning-protocols-zirconia-bond-strength | in-vitro | 타액 오염 지르코니아 세정: sandblasting+Ivoclean 최우수(9.3 MPa); IPA는 회복 효과 없음(3.04 MPa) |
 
 ## Cluster 1 — 권장 TOC vs 임상 실제 TOC
 
@@ -177,12 +177,12 @@ Clinical bottom line: avoid prophylactic auxiliary features when geometry is alr
 | Ivoclean 단독 | 7.21 |
 | Pumice | 4.82 |
 | Air-water spray | 4.15 |
-| 대조군 (무처리) | 3.65 |
-| IPA (Isopropyl Alcohol) | **3.04** ← 최열등 |
+| 대조군 (오염 없음·샌드블라스팅 없음) | 3.65 |
+| IPA (Isopropyl Alcohol) | 3.04 (대조군과 유의차 없음) |
 
-**핵심 발견**: IPA는 오염 무처리 대조군보다도 낮아 **임상 금기**. Ivoclean 기전: 지르코니아 산화물 입자가 타액의 인산염 오염물질을 흡착. Sandblasting은 기계적 오염 제거; Ivoclean은 화학적 오염 제거 → 병용 시 상승효과.
+**핵심 발견**: IPA는 결합강도를 회복시키지 못했다. 대조군보다 평균은 낮지만 유의차는 없다. Ivoclean 기전: 지르코니아 산화물 입자가 타액의 인산염 오염물질을 흡착. Sandblasting은 기계적 오염 제거; Ivoclean은 화학적 오염 제거 → 병용군의 평균이 가장 높았다.
 
-**임상 적용**: 시적(try-in) 후 타액 오염 → air-abrasion(50 µm Al₂O₃) + Ivoclean 세정 → MDP primer → 시멘테이션. IPA 닦기는 오히려 접착력을 해친다.
+**임상 적용**: 시적(try-in) 후 타액 오염 → air-abrasion(50 µm Al₂O₃) + Ivoclean 세정 → MDP primer → 시멘테이션. IPA 닦기만으로는 부족하다.
 
 ## Cluster 6 — 과학적 원칙 anchor (Goodacre 2001)
 
@@ -292,7 +292,7 @@ prep 기하는 retention만이 아니라 **(a) 최종 변연 간극**과 **(b) �
 ### 신규 추가 (2026-06)
 
 - [[prosthetic-materials/tooth-preparation/dudley-2025-determinants-marginal-gap-crowns]] — 클러스터 7(a) 우산연구: 크라운 종류·재료·제작법 NS; 측정기기 혼란변수; 79.4 µm mean; 120 µm 기준 재확인
-- [[dental-materials/zirconia/genc-2025-cleaning-protocols-zirconia-bond-strength]] — 클러스터 5 지르코니아 시적 후 세정: sandblasting+Ivoclean 최우수; IPA 임상 금기
+- [[dental-materials/zirconia/genc-2025-cleaning-protocols-zirconia-bond-strength]] — 클러스터 5 지르코니아 시적 후 세정: sandblasting+Ivoclean 최고; IPA는 회복 효과 없음
 - [[prosthetic-materials/tooth-preparation/gehrke-2019-influence-margin-location-luting]] — CAD/CAM 임플란트 어버트먼트 변연 깊이 × 잔류 시멘트 in-vitro (1.5 mm 초과 시 설측 위험)
 - [[prosthetic-materials/tooth-preparation/sadid-zadeh-2021-assessment-tooth-preparations-submitted-dental]] — Cross-sectional STL audit (n=392 posterior preparations from 3 labs) found most monolithic zirconia preparations exceeded 20° TOC and >50% had undercu … (cross-sectional, 2021)
 - [[prosthetic-materials/tooth-preparation/sengottaiyan-2025-influence-tooth-preparation-design-margin]] — Systematic review of 27 in vitro studies: rounded-shoulder finish line favored marginal fit, chamfer favored internal adaptation … (sr, 2025)

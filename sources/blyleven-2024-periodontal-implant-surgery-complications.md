@@ -11,31 +11,25 @@ source_collection: external
 
 ## Three-line Summary
 
-Retrospective single-investigator chart review of 1135 periodontal/implant surgeries performed by 8 periodontal residents (Fort Eisenhower, 2018–2022) with logistic regression to identify predictors of intraoperative and postoperative complications.
+Retrospective chart review of 1,135 periodontal and implant surgeries by 8 periodontics residents over 4 years at a US Army graduate dental school.
 
-Intraoperative complication rate was 2.8% (most common: Schneiderian membrane perforation 1.3%); postoperative complication rate was 15.2% (most common: dentin hypersensitivity 2.6%, excessive pain 2.5%); lateral sinus elevation carried OR 102.5 (CI 12.3–852.9) for intraoperative and CTG carried OR 3.2 (CI 1.6–6.1) for postoperative complications.
+Intraoperative complications occurred in 2.8%, with lateral sinus elevation the main risk (OR 102.5 vs delayed implant placement, 95% CI 12.3–852.9). Postoperative complications occurred in 15.2%; subepithelial connective tissue graft (OR 3.2), GBR alone (3.0) and GBR with implant (3.1) had higher odds.
 
-Procedure type is the dominant complication predictor (operator and patient factors contributed less), providing evidence-based risk estimates for patient counseling across common periodontal/implant surgical procedures.
+Operator, age, sex, diabetes and smoking were not significant. All residents were supervised by a board-certified periodontist and the postoperative model explained only 8% of variance, so the study does not show that experience is irrelevant.
 
 ## 세줄요약
 
-후향적 단일 조사자 차트 검토 (치주과 전공의 8명, 1135건 치주·임플란트 수술, 2018–2022) — 로지스틱 회귀로 수술 중·후 합병증 예측인자 분석.
+미 육군 치의학 대학원 치주과 전공의 8명이 4년간 시행한 치주·임플란트 수술 1,135건의 후향적 기록 조사.
 
-수술 중 합병증 2.8%(슈나이더막 천공 1.3% 최다); 수술 후 합병증 15.2%(상아질 과민증 2.6%, 과도한 통증 2.5% 최다); 측방 상악동거상술 수술 중 합병증 OR 102.5(CI 12.3–852.9), CTG 수술 후 합병증 OR 3.2(CI 1.6–6.1).
+술중 합병증 2.8%. 측방 상악동거상술이 가장 큰 위험(지연 임플란트 식립 대비 OR 102.5, 95% CI 12.3–852.9). 술후 합병증 15.2%. 상피하 결합조직이식(SCTG) OR 3.2, 골유도재생술(Guided Bone Regeneration, GBR) 단독 3.0, GBR+임플란트 3.1.
 
-합병증 예측의 주요 인자는 술식 유형(술자·환자 요인보다 우세) — 일반적인 치주·임플란트 수술의 환자 상담을 위한 근거 기반 위험 추정치 제공.
+술자, 나이, 성별, 당뇨, 흡연은 유의하지 않았다. 모두 치주 전문의 감독 아래 시행됐고 술후 모형의 설명력은 8%뿐이라, 술자 경험이 무관하다는 뜻은 아니다.
 
 ## 1. Document Information
 - **Journal**: Clinical and Experimental Dental Research 2024;10:e849, 14 pages
 - **Institution**: Department of Periodontics, Army Postgraduate Dental School, Fort Eisenhower (Augusta GA, USA)
 - **Funding**: Defense Health Agency
 - **Study type**: Retrospective single-centre cohort/chart review (residency clinic)
-
-## 2. Key Contributions
-- Largest single-investigator record-review of periodontal/implant complications to date (n=1135 procedures).
-- Reports **procedure-stratified ORs** for both intraoperative and postoperative complications — useful for chair-side risk discussion.
-- Applies a **standardised severity grading** to postoperative complications rather than binary present/absent.
-- Confirms long-standing intuition that **procedure type, not patient or operator factors, dominates complication risk**.
 
 ## 3. Methodology and Architecture
 - Single investigator audited records from 8 periodontal residents across 4 academic years (July 2018 – June 2022).
@@ -44,31 +38,26 @@ Procedure type is the dominant complication predictor (operator and patient fact
 - Statistical analysis: logistic regression for occurrence; postoperative severity assessed with a standardised grading system.
 
 ## 4. Key Results and Benchmarks
-- **Total procedures**: 1135.
-- **Intraoperative complication rate**: 2.8%. Most common: Schneiderian membrane perforation 1.3%; gingival flap perforation/tear 1.0%.
-- **Postoperative complication rate**: 15.2%. Most common: dentin hypersensitivity 2.6%; excessive pain 2.5%; infection 2.2%.
-- **Postoperative ORs (vs reference scaling/root-planing)**:
-  - Subepithelial connective tissue graft (CTG): **OR 3.2 (95% CI 1.6–6.1, p<.001)**.
-  - Guided bone regeneration (GBR): **OR 3.0 (95% CI 1.4–6.5, p=.004)**.
-  - GBR with implant placement: **OR 3.1 (95% CI 1.3–7.6, p=.011)**.
-- **Intraoperative ORs**:
-  - Lateral sinus elevation (SES): **OR 102.5 (95% CI 12.3–852.9, p<.001)**.
-  - Transalveolar sinus elevation: **OR 22.4 (95% CI 2.2–224.5, p=.008)**.
-  - Open flap debridement: **OR 36.4 (95% CI 3.0–440.7, p=.005)**.
-  - Surgically facilitated orthodontic therapy: **OR 20.5 (95% CI 1.2–358.4, p=.039)**.
-- Procedure type dominates; operator/patient covariates contributed less.
+
+- **Intraoperative complications**: 2.8%. Most common: Schneiderian membrane perforation 1.3%, flap perforation or tear 1.0%. Reference category: delayed implant placement.
+  - Lateral sinus elevation ± implant: OR 102.5 (95% CI 12.3–852.9, p < 0.001).
+  - Transalveolar sinus elevation ± implant: OR 22.4 (2.2–224.5, p = 0.008).
+  - Open flap debridement: OR 36.4 (3.0–440.7, p = 0.005), from only 2 events in 11 procedures (one flap tear, one aborted for tachycardia).
+  - Surgically facilitated orthodontic therapy: OR 20.5 (1.2–358.4, p = 0.039).
+- **Postoperative complications**: 15.2%. Most common: dentin hypersensitivity 2.6%, excessive pain 2.5%, infection 2.2%.
+  - SCTG: OR 3.2 (1.6–6.1, p < 0.001). GBR alone: OR 3.0 (1.4–6.5, p = 0.004). GBR + implant: OR 3.1 (1.3–7.6, p = 0.011).
+  - Procedure type overall p = 0.096 in Table 3, although the text calls it a significant predictor; the model explained 8% of variance (intraoperative model 30.3%).
+- **Severity**: grade 1 31.8%, grade 2 45.7%, grade 3 22.5%; no grade 4 or 5.
 
 ## 5. Limitations and Future Work
-- Single-centre, single-investigator audit → risk of detection bias and limited generalisability.
-- All operators are periodontal residents — learning-curve effects.
-- Wide CIs on some ORs (e.g., lateral SES) reflect rare events; need multi-centre confirmation.
-- Severity grading is standardised but novel; cross-study comparability is limited.
+
+- One teaching centre, all procedures supervised; no comparison across a broad range of operator experience.
+- Few events for several procedures, giving very wide intervals.
 
 ## 6. Related Work
 - Tan 2008 — systematic review of sinus membrane perforation incidence (10–56%).
 - Goodacre 2003 — classification of implant complications.
 - Schwartz 2008 — risk factors for soft-tissue grafting failure.
-- Other residency-based chart audits (Bilhan, Khoury) generally show 5–25% postoperative complication ranges, congruent with present 15.2%.
 
 ## 7. Glossary
 - **Intraoperative complication**: any unintended deviation during the surgical procedure (perforation, bleeding, fracture, etc.).

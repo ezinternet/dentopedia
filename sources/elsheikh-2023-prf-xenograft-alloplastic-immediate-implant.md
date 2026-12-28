@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Egyptian RCT (n=미상, 3군 균등배정): 즉시식립 jumping gap management — PRF (자가 혈장), 이종 이식(xenograft), 합성골(alloplastic) 3-arm 비교.
+Three-arm randomized trial (36 maxillary anterior and premolar implants, 12 per group) comparing platelet-rich fibrin (PRF), xenograft and β-tricalcium phosphate as gap filler at immediate placement, followed for 18 months.
 
-세 군 모두 임상 골 변화(primary endpoints) 유의 차이 없음; PRF군은 이식물 대비 동등 결과 but 공여자 부위 이환 없음·저비용.
+PRF gave significantly more buccal bone loss: 1.53 mm vs 0.76 (xenograft) and 0.80 (alloplast) at 18 months (p < 0.001), and more loss of buccal bone thickness (1.56 vs 0.65 and 0.69 mm). ISQ, pocket depth and palatal bone loss did not differ.
 
-전치부 상악 특정 부위; 단기 추적; 표본 크기 명시 부족; jumping gap 관리 효과 평가 필요.
+The authors say PRF can be used as gap filler, but the bone grafts gave superior results for buccal bone.
 
 ## 세줄요약
 
-이집트 RCT (3군): 즉시식립 jumping gap — PRF vs 이종이식 vs 합성골.
+상악 전치·소구치 즉시 식립 36개(군당 12개)에서 간극 충전재로 혈소판 풍부 섬유소(Platelet-Rich Fibrin, PRF), 이종골, β-TCP를 비교한 3군 무작위 시험, 18개월 추적.
 
-세 군 임상 결과 동등 (p=NS); PRF는 공여자 부위 이환 없고 저비용.
+PRF군의 협측 골소실이 유의하게 컸다: 18개월 1.53 mm 대 이종골 0.76, 합성골 0.80(p < 0.001). 협측 골 두께 감소도 1.56 대 0.65·0.69 mm. ISQ, 탐침 깊이, 구개측 골소실은 차이가 없었다.
 
-전치부 상악 제한; 단기 평가; 표본 크기·long-term data 부족.
+저자들은 PRF를 충전재로 쓸 수는 있지만 협측 골에서는 골이식재가 더 낫다고 결론.
 
 ## 1. Document Information
 - **Title:** Comparison between platelet rich fibrin as space filling material versus xenograft and alloplastic bone grafting materials in immediate implant placement: a randomized clinical trial
@@ -32,17 +32,23 @@ Egyptian RCT (n=미상, 3군 균등배정): 즉시식립 jumping gap management 
 - **DOI:** 10.1186/s12903-023-03678-5
 - **Study type:** rct
 
-## 2. Key Contributions
-Direct head-to-head RCT data supporting PRF as a viable alternative to xenograft/alloplastic for jumping-gap management.
-
 ## 3. Methodology and Architecture
-Three-arm RCT. Standardized immediate implant placement, jumping gap filled per assignment, follow-up imaging for buccal bone changes and clinical implant outcomes.
+
+Three arms of 12 implants (sample size calculated as 10 plus 2 for attrition). Maxillary incisors, canines and first premolars. CBCT, ISQ and probing at baseline, 6 and 18 months.
 
 ## 4. Key Results and Benchmarks
-No statistically significant difference between the three groups on primary bone-change endpoints at follow-up. PRF arm showed comparable outcomes to bone substitutes.
+
+| | PRF | Xenograft | β-TCP | p |
+|---|---|---|---|---|
+| Buccal bone loss, 6 months (mm) | 0.79 | 0.41 | 0.43 | <0.001 |
+| Buccal bone loss, 18 months (mm) | 1.53 | 0.76 | 0.80 | <0.001 |
+| Buccal thickness change, 18 months (mm) | 1.56 | 0.65 | 0.69 | <0.001 |
+| Palatal bone loss, 18 months (mm) | 0.72 | 0.78 | 0.80 | 0.636 |
+| ISQ, 18 months | 73.5 | 73.9 | 74.9 | 0.216 |
 
 ## 5. Limitations and Future Work
-Short-term follow-up. Site-specific (anterior maxilla) generalization to molar sockets unclear.
+
+- Twelve implants per group; anterior and premolar maxilla only, so molar sockets are not covered.
 
 ## 6. Related Work
 - [[immediate-implant/esthetic-soft-tissue/qian-2023-iip-buccal-bone-dehiscence-anterior-maxilla]]

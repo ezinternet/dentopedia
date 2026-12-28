@@ -74,7 +74,7 @@ tags: [navigation, category-index, isq]
 | [[gu-2025-inter-rater-reliability-implant-stability|Multi-Method Assessment of Inter-rater Reliability in Dental Implant Stability Measurements]] |
 | [[guler-2013-resonance-frequency-analysis-straumann-dental|Resonance frequency analysis of 208 Straumann dental implants during the healing period]] |
 | [[heimes-2023-macrogeometry-primary-stability-implants-narrative-review|How Dental Implant Macrogeometry Affects Primary Implant Stability: A Narrative Review]] |
-| [[herrero-climent-2013-osstell-isq-reliability-icc|Assessment of the Reliability and Repeatability of the Osstell Mentor Device for ISQ Measurement]] |
+| [[herrero-climent-2013-osstell-isq-reliability-icc|Assessment of Osstell ISQ's reliability for implant stability measurement: A cross-sectional clinical study]] |
 | [[hong-2025-comparative-analysis-of-novel-damping|Comparative analysis of novel damping capacity analysis devices for assessing implant stability in clinical practice]] |
 | [[huang-2016-influencing-factors-implant-stability-quotient|Mathematical evaluation of the influence of multiple factors on implant stability quotient values in clinical practice: a retrospective study]] |
 | [[huang-2017-multivariate-regression-isq-prediction|Multivariate linear regression analysis to identify general factors for quantitative predictions of implant stability quotient values]] |

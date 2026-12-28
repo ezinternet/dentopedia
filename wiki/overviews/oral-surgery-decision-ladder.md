@@ -31,33 +31,33 @@ relations:
 > - LLLT(저출력 레이저 치료): 발치 후 통증·부종·trismus 중등도 감소, dry socket 치료에 Alvogyl 대안.
 > - 축3 지혈 ladder: 표준은 봉합+거즈 압박 30분 → 산화셀룰로오스(Surgicel)/젤라틴 스폰지(Gelfoam) 85%↑ → 항응고제·다중 발치는 트라넥사민산 5% 양치액 → 고위험·실패 시 피브린 실란트 70–90%.
 > - 축4 심경부 감염: 치성 origin 42.66%, 루드비히 협심증(Ludwig's angina) 24.66% — 1차 amoxicillin-clavulanate + clindamycin(페니실린 알러지), 아미노글리코사이드는 연쇄구균 내성으로 부적합; 기도 폐쇄 위험 시 응급실·기관절개 준비, 원인 dental 처치 즉시.
-> - 축5 골 drilling 열: 임계 47°C/1min·50°C/30s → osteonecrosis(Bertollo 2011); 충분한 saline irrigation·sharp bur·intermittent drilling. 의인성 하악 골절은 0.0033–0.075%로 드물지만 발생 시 중대.
+> - 축5 골 drilling 열: 흔히 인용되는 임계 47°C/1min·50°C 초과/30s(Bertollo 2011, 저자는 확정된 합의가 없다고 밝힘); 충분한 saline irrigation·sharp bur·intermittent drilling. 의인성 하악 골절은 0.0033–0.075%로 드물지만 발생 시 중대.
 > - 확신도: 축1·2·4 [확인](SR+MA·NMA·prospective), 축3 [확인](narrative), 축5 [확인](고전 임계값).
 
 ## Three-line Summary
 
-Synthesis of 22 oral-surgery papers across 5 clinical axes — third molars + inferior alveolar nerve (IAN), post-extraction complication reduction, hemostasis, deep neck infection, and bone-drilling thermal biology: extract third molars for absolute indications (recurrent pericoronitis, cyst, adjacent tooth resorption) and use coronectomy for high IAN risk (IAN injury 0.59% with coronectomy vs significantly higher with full extraction; Cervera-Espert 2016 SR+MA; re-intervention rate 4.45% (Di Spirito 2025) to 5.28% (Povoa 2021), with higher odds than extraction (OR 5.38, 95% CI 1.14–25.28; Peixoto 2024)); antibiotic prophylaxis reduces dry socket and SSI risk but NNT≈25 — reserved for impacted/surgical extractions only (single preop amoxicillin 2g, Camps-Font 2024 NMA, 16 RCTs, n=2158).
+Synthesis of 22 oral-surgery papers across 5 clinical axes — third molars + inferior alveolar nerve (IAN), post-extraction complication reduction, hemostasis, deep neck infection, and bone-drilling thermal biology: extract third molars for absolute indications (recurrent pericoronitis, cyst, adjacent tooth resorption) and use coronectomy for high IAN risk (IAN injury 0.59% with coronectomy, Povoa 2021; sensory loss OR 0.11 vs full extraction, Cervera-Espert 2016 SR+MA; re-intervention rate 4.45% (Di Spirito 2025) to 5.28% (Povoa 2021), with higher odds than extraction (OR 5.38, 95% CI 1.14–25.28; Peixoto 2024)); antibiotic prophylaxis reduces dry socket and SSI risk but NNT≈25 — reserved for impacted/surgical extractions only (single preop amoxicillin 2g, Camps-Font 2024 NMA, 16 RCTs, n=2158).
 
 PRF placed in the socket improves early outcomes (pain −66%, soft-tissue healing +75%, bone fill +85% at 2–3 months) but is equivalent to natural healing by 6 months (Al-Maawi 2021 SR, 20 studies); hemostasis escalates suture+30-min gauze → oxidized cellulose/gelatin sponge (85%+ control) → tranexamic acid 5% rinse (anticoagulant/multiple-extraction cases) → fibrin sealant (70–90%); LLLT moderately reduces post-extraction pain, swelling, and trismus (Gonzalez 2025 SR+MA).
 
-Deep neck infections are ~43% odontogenic (Gargava 2022), Ludwig's angina 24.66% of these, requiring first-line amoxicillin-clavulanate + airway vigilance + immediate dental source control; bone drilling exceeding 47°C/1 min risks osteonecrosis (Bertollo 2011 threshold) — mitigated by saline irrigation, sharp burs, and intermittent drilling.
+Deep neck infections are ~43% odontogenic (Gargava 2022), Ludwig's angina the most common presentation (24.66% of all 150 cases); incision and drainage 38%, emergency tracheostomy 12%, with IV antibiotics adjusted to culture. First-line amoxicillin-clavulanate, airway vigilance and dental source control are this page's working rule, not findings of that abstract; bone drilling exceeding 47°C/1 min risks osteonecrosis (Bertollo 2011 threshold) — mitigated by saline irrigation, sharp burs, and intermittent drilling.
 
 ## 세줄요약
 
-구강외과 5축(제3대구치·IAN·관상절제술 / 발치후 PRF·dry socket / 항생제·LLLT 합병증 감소 / 지혈 / 심경부 감염·골 drilling) 33편 종합: 제3대구치는 절대 적응증(반복 치관주위염·낭종·인접치 흡수) 때 발치, IAN 고위험 시 관상절제술(Coronectomy) — IAN 손상률 0.59%(완전 발치 대비 유의 감소; Cervera-Espert 2016 SR+MA), 재시술률은 4.45%(Di Spirito 2025)–5.28%(Povoa 2021), 발치 대비 오즈는 높음(OR 5.38, Peixoto 2024); 항생제 예방은 dry socket·SSI 감소하나 NNT=25 → 매복·외과적 발치 한정(술전 amoxicillin 2g, Camps-Font 2024 NMA).
+구강외과 5축(제3대구치·IAN·관상절제술 / 발치후 PRF·dry socket / 항생제·LLLT 합병증 감소 / 지혈 / 심경부 감염·골 drilling) 33편 종합: 제3대구치는 절대 적응증(반복 치관주위염·낭종·인접치 흡수) 때 발치, IAN 고위험 시 관상절제술(Coronectomy) — IAN 손상률 0.59%(Povoa 2021), 완전 발치 대비 감각 소실 OR 0.11(Cervera-Espert 2016 SR+MA), 재시술률은 4.45%(Di Spirito 2025)–5.28%(Povoa 2021), 발치 대비 오즈는 높음(OR 5.38, Peixoto 2024); 항생제 예방은 dry socket·SSI 감소하나 NNT=25 → 매복·외과적 발치 한정(술전 amoxicillin 2g, Camps-Font 2024 NMA).
 
 PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 이후 자연치유와 동등(Al-Maawi 2021 SR, 20편); 지혈 ladder: 봉합+거즈 → 산화셀룰로오스/젤라틴 스폰지(85%+) → 트라넥사민산 5% 양치(항응고제·다중 발치) → 피브린 실란트(70–90%).
 
-심경부 감염의 42.66%가 치성(Gargava 2022) — 루드비히 협심증 24.66%; 1차 amoxicillin-clavulanate + 기도 관리 + 즉시 치과 원인 처치; 골 drilling 임계 47°C/1min(Bertollo 2011) 초과 시 골괴사(Osteonecrosis) 위험 → saline 관개·예리한 bur·간헐적 drilling 필수.
+심경부 감염의 42.66%가 치성(Gargava 2022) — 루드비히 협심증은 전체 150례의 24.66%, 응급 기관절개 12%; 1차 amoxicillin-clavulanate + 기도 관리 + 즉시 치과 원인 처치는 이 위키의 운영 기준(Gargava 초록의 결과 아님); 골 drilling 임계 47°C/1min(Bertollo 2011) 초과 시 골괴사(Osteonecrosis) 위험 → saline 관개·예리한 bur·간헐적 drilling 필수.
 
 ## Summary
 
 본 페이지는 wiki/oral-surgery/ 22 paper의 5-axis spine. 발치·코로네토미·합병증 관리·심경부 감염을 포함.
 
 핵심 명제 6개:
-1. **제3대구치 적응증 — 반복 관주위염, 낭종, 인접치 흡수 절대. IAN 고위험 시 coronectomy** — Damico 2025 narrative. [확인]
-2. **Coronectomy IAN 손상률 0.59%. 완전 발치 대비 IAN·dry socket 유의 감소. 재시술률 4.45–5.28%, 발치 대비 재시술 OR 5.38** — Cervera-Espert 2016 SR+MA, Peixoto 2024 SR+MA(IAN OR 0.14; 치조골염 OR 0.38은 CI가 1 포함), Di Spirito 2025, Povoa 2021 SR (16편 2,176례). [확인]
-3. **제3대구치 발치 항생제 예방 — dry socket·SSI 위험 통계적 감소 but NNT=25 (de Angelis 2025 + Camps-Font 2024 NMA). 매복·외과적 발치에 한정** — Camps-Font 2024 NMA (16 RCT 2158명). [확인]
+1. **제3대구치 적응증 — 지치주위염, 수복 불가 우식, 제2대구치 원심 우식, 낭종·종양** — Damico 2025 narrative(절대·상대 구분은 이 논문에 없음). IAN 고위험 시 coronectomy는 아래 2번의 근거를 따른다. [확인]
+2. **Coronectomy IAN 손상률 0.59%(Povoa 2021). 완전 발치 대비 감각 소실 OR 0.11·dry socket OR 0.44(Cervera-Espert 2016, 비교 연구 4편). 재시술률 4.45–5.28%, 발치 대비 재시술 OR 5.38** — Cervera-Espert 2016 SR+MA, Peixoto 2024 SR+MA(IAN OR 0.14; 치조골염 OR 0.38은 CI가 1 포함), Di Spirito 2025, Povoa 2021 SR (16편 2,176례). [확인]
+3. **제3대구치 발치 항생제 예방 — dry socket·SSI 위험 통계적 감소 but NNT=25 (Camps-Font 2024 NMA; de Angelis 2025는 결과가 엇갈린다고 정리). 이 위키의 운영 기준은 매복·외과적 발치에 한정** — Camps-Font 2024 NMA (16 RCT 2158명). [확인]
 4. **LLLT (Low-Level Laser Therapy) 발치 후 통증·부종·trismus 유의 감소. 중등도 효과 크기** — Gonzalez 2025 SR+MA. [확인]
 5. **PRF 발치와 — 초기 2-3개월 통증 66%↓, 연조직 75%↑, 골 충전 85%↑. 6개월 이후 자연치유와 차이 없음** — Al-Maawi 2021 SR (20편). [확인]
 6. **단측 상악 후방 sinusitis의 30-72%가 치성. 심경부 감염의 42.66%가 치성 — 발치·근관 처치가 1차 원인 통제** — [[overviews/oral-medicine-decision-ladder]] 축 6 + Gargava 2022 prospective. [확인]
@@ -68,14 +68,14 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[oral-surgery/third-molar/damico-2025-third-molar-surgical-indications-guidelines]] | narrative-review | NICE·AAOMS — 절대적응증 (관주위염·낭종·인접 흡수). IAN 고위험 coronectomy |
+| [[oral-surgery/third-molar/damico-2025-third-molar-surgical-indications-guidelines]] | narrative-review | 적응증 정리(지치주위염·우식·낭종/종양)와 지침 비교: NICE는 무질환 치아의 일상 발치 반대, AAOMS 2008은 조기 발치 지지. 관상절제술은 다루지 않음 |
 | [[oral-surgery/third-molar/bailey-2020-surgical-techniques-mandibular-wisdom-teeth-sr]] | sr (Cochrane) | 피판·설신경 보호·골삭제 — 종합 비교 |
 | [[oral-surgery/nerve-injury/sarikov-2014-ian-injury-third-molar-review]] | narrative-review (14편) | IAN 손상 0.35-8.4%. 24세 초과·수평매복·수련의 위험 |
 | [[oral-surgery/nerve-injury/li-2022-ian-position-nerve-injury-sr-ma]] | sr+ma (11편) | 설측 canal 위치 → IAN 손상 위험↑. 사전 영상평가 |
 | [[oral-surgery/nerve-injury/lee-2015-inferior-alveolar-nerve-injury-management]] | case-report | IAN 노출 → dexamethasone 국소 + prednisolone tapering → 36일째 감각 거의 회복(대조군 없음, 자연 회복과 구분 불가) |
 | [[oral-surgery/third-molar/pires-2017-late-mandibular-fracture-third-molar-sr]] | sr (124례) | 지연 골절은 대부분 술후 2–4주. 35세 초과 남성·II/III급·B/C·완전 골매복이 전형; 대체로 비변위, 비수술 치료. 과도한 골삭제가 위험 |
 | [[guillaumet-claure-2022-iatrogenic-mandibular-fracture-third-molar-sr]] | sr | 의인성 골절 0.0033-0.075%. 40-60세 남성·깊은 매복 |
-| [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] | sr+ma (12편) | Coronectomy — IAN·dry socket 유의 감소. 치근편 2y 2mm 이동 |
+| [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] | sr+ma (12편) | Coronectomy — IAN·dry socket 유의 감소. 치근 이동: 초록은 2년 평균 2 mm, 본문 개별 연구는 약 3–4 mm |
 | [[oral-surgery/third-molar/peixoto-2024-coronectomy-benefits-lower-third-molar-sr-ma]] | sr+ma | 42편 3,095명 — coronectomy IAN 손상 OR 0.14, 재시술 OR 5.38 |
 | [[oral-surgery/third-molar/povoa-2021-coronectomy-inferior-alveolar-nerve-sr]] | sr (16편 2,176례) | Coronectomy IAN 손상 0.59%. 안전·실행 가능 대안 |
 
@@ -102,7 +102,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 | [[oral-surgery/third-molar/garola-2021-clinical-management-alveolar-osteitis-systematic]] | sr (17편, 39 치료, 2010–2020) | 성공 치료(통증 VAS ≤4 by day 2 또는 ≥85% pain-free by day 7) 53.8%; Alveogyl·Neocones·SaliCept·LLLT·PRF 유효 군집 |
 
 **임상 ladder (발치 합병증 감소)**:
-1. **단순 발치** → 표준 처치, 항생제 불요 (de Angelis 2025).
+1. **단순 발치** → 표준 처치, 건강한 환자는 예방 항생제를 일상적으로 쓰지 않음(Torof 2023; 이 위키의 운영 기준). de Angelis 2025는 단순 발치와 외과적 발치를 비교하지 않았다.
 2. **매복·외과적 발치** → amoxicillin 2g 단일 술전 (Camps-Font 2024 NMA). 술후 연장 안 함.
 3. **고위험 환자 (당뇨·면역저하·심내막염 고위험)** → 항생제 + 적극 monitoring.
 4. **PRF 적응** — 심미부 발치, 임플란트 계획, 자가 치유 가속 원하는 환자. 2-3mo benefit, 6mo 자연치유와 동등.
@@ -132,7 +132,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[oral-surgery/gargava-2022-deep-neck-space-infection-150-cases]] | prospective (n=150) | 치성 42.66%. 루드비히 24.66%. 연쇄구균 31.33%. 응급기관절개 일부 |
+| [[oral-surgery/gargava-2022-deep-neck-space-infection-150-cases]] | prospective (n=150) | 치성 42.66%. 루드비히 24.66%. 연쇄구균 31.33%. 절개배농 38%, 응급 기관절개 12% (초록) |
 | [[oral-surgery/van-der-merwe-2023-aminoglycosides-ludwigs-angina-63-cases]] | retrospective (n=63) | 루드비히 — 연쇄구균이 아미노글리코사이드 내성. 경험적 아미노글리코사이드 부적합 |
 
 **임상 ladder (심경부 감염)**:
@@ -146,7 +146,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[oral-surgery/bertollo-2011-drilling-bone-practicality-limitations-complications]] | narrative-review (book chapter) | 골 drilling — 47°C/1min, 50°C/30s, 56°C 임계 — osteonecrosis; drill geometry·feed rate·irrigation |
+| [[oral-surgery/bertollo-2011-drilling-bone-practicality-limitations-complications]] | narrative-review (book chapter) | 골 drilling — 47°C/1min, 50°C 초과/30s, 56°C 초과를 인용하되 확정된 합의는 없음; 드릴 마모 영향이 가장 일관적, geometry·feed rate·irrigation |
 | [[oral-surgery/cebrian-carretero-2014-free-flap-implant-guided-surgery]] | narrative-review | 악골 재건 free flap + guided implant 위치 선정 |
 | [[oral-surgery/third-molar/guillaumet-claure-2022-iatrogenic-mandibular-fracture-third-molar-sr]] | sr | **하악 제3대구치 발치 의인성 골절** 유병률 0.0033%–0.075%; intra-/post-op 위험인자 |
 

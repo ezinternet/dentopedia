@@ -16,45 +16,47 @@ tags: [peri-implant, primordial-prevention, primary-prevention, risk-factor-cont
 
 ## Three-line Summary
 
-SR+MA (PRISMA; observational + interventional studies with ≥6-month follow-up; search through August 2022) supporting the EFP S3 peri-implant disease prevention guideline and distinguishing primordial (pre-placement risk factor control) from primary (post-placement health maintenance) prevention.
+Systematic review and meta-analysis (48 studies, search to August 2022) on primordial prevention (before implant placement) and primary prevention (after placement) of peri-implant diseases, prepared for the EFP guideline.
 
-Both prevention layers — controlling smoking, periodontitis, and glycemia before placement, and delivering supportive peri-implant care and oral hygiene reinforcement after — reduce peri-implant mucositis and peri-implantitis incidence.
+No study tested primordial prevention, and all evidence for primary prevention was indirect. Regular supportive peri-implant care was associated with fewer peri-implant diseases (OR 0.42, 95% CI 0.24–0.75; mucositis alone not significant). Good glycaemic control was associated with less peri-implantitis (OR 0.16, 0.03–0.96). Augmenting deficient peri-implant keratinized mucosa may favour inflammation control and stable marginal bone.
 
-Evidence is predominantly observational with few RCTs of risk factor modification, and follow-up is generally shorter than the natural history of peri-implantitis, limiting certainty of effect estimates.
+Studies of smoking cessation and oral hygiene behaviour were inconclusive. Almost 58% of studies had moderate to high risk of bias.
 
 ## 세줄요약
 
-SR+MA (PRISMA; 관찰연구+중재연구, 추적 ≥6개월, 검색 ~2022-08): EFP S3 임플란트주위 질환 예방 가이드라인 근거 — 원초 예방 (식립 전 위험인자 통제)과 1차 예방 (식립 후 건강 유지)을 구분.
+임플란트 주위 질환의 원초적 예방(식립 전)과 일차 예방(식립 후)을 다룬 체계적 문헌고찰·메타분석(48편, 2022년 8월까지). EFP 지침의 근거 자료.
 
-흡연 중단·치주염 사전 치료·혈당 조절 (원초 예방) 및 지지 임플란트주위 관리·구강위생 교육 (1차 예방) 모두 임플란트주위 점막염 (Peri-implant Mucositis) 및 임플란트주위염 (Peri-implantitis) 발생 감소.
+원초적 예방을 검증한 연구는 없었고 일차 예방의 근거도 모두 간접적이다. 정기 유지관리(Supportive Peri-implant Care, SPC)는 주위 질환 감소와 관련(OR 0.42, 95% CI 0.24–0.75, 점막염만 보면 비유의). 혈당 조절이 좋으면 주위염이 적었다(OR 0.16, 0.03–0.96). 부족한 각화점막 증대는 염증 조절과 변연골 안정에 유리할 수 있다.
 
-위험인자 중재 RCT가 드물고 추적기간이 임플란트주위염 자연경과보다 짧아 효과 추정치의 근거 수준이 낮음.
+금연과 구강위생 행동 연구는 결론을 내리지 못했다. 약 58%가 비뚤림 위험 중등도 이상.
 
 ## Summary
-SR+MA supporting the EFP S3 peri-implant disease prevention/treatment guideline. Distinguishes:
-- **Primordial prevention**: controlling risk factors *before* implant placement in patients awaiting implants (e.g., smoking cessation, periodontal disease treatment, glycemic control).
-- **Primary prevention**: maintaining healthy peri-implant tissues *after* placement (e.g., supportive peri-implant care, oral hygiene).
 
-Both intervention layers reduce peri-implant mucositis and peri-implantitis incidence per pooled data of observational and interventional studies with ≥6 month follow-up.
-
-## Key Contributions
-- Anchors EFP S3 prevention recommendations.
-- Articulates the primordial-vs-primary distinction (often blurred in practice).
-- Quantifies the protective effect of modifiable risk factor control.
+Systematic review and meta-analysis for the EFP S3 guideline. It separates primordial prevention (before placement) from primary prevention (after placement). Direct evidence was not found for either.
 
 ## Methodology
 PRISMA SR+MA through Aug 2022; observational + interventional studies; ≥6 mo follow-up; outcomes peri-implant mucositis and/or peri-implantitis; random-effect pooling.
 
 ## Results
-[확인] Risk factor control (smoking cessation, periodontal management before implant, OH reinforcement, glycemic control in diabetes) reduces peri-implant disease incidence.
+
+| Intervention | Finding |
+|---|---|
+| Any primordial prevention | No study |
+| Regular vs irregular or no supportive care | All peri-implant diseases OR 0.42 (0.24–0.75); mucositis alone, not significant |
+| Good vs poor glycaemic control | Peri-implantitis OR 0.16 (0.03–0.96) |
+| Keratinized mucosa augmentation where deficient | Less inflammation and marginal bone change; incident peri-implantitis not significant |
+| Smoking cessation | Inconclusive |
+| Oral hygiene behaviour | Three studies, inconclusive; no meta-analysis possible |
 
 ## Limitations
-- Heterogeneity in intervention definitions
-- Mostly observational; few RCTs of risk factor modification
-- Follow-up generally shorter than peri-implantitis natural history
+
+- No direct evidence for primordial or primary prevention; the authors call this the main limitation.
+- Almost 58% of studies had moderate to high risk of bias.
+- Studies that only linked a risk factor with disease were excluded, so the review does not rank risk factors.
 
 ## Clinical Implication
-For Korean implant practice: every implant case should screen for and address modifiable risk factors *before* placement — smoking, untreated periodontitis, uncontrolled diabetes — not just as informed-consent items but as actively-modified pre-implant care. This is the primordial-prevention argument.
+
+Supports regular supportive peri-implant care and good glycaemic control after placement. It does not show that treating periodontitis, smoking or diabetes before placement lowers peri-implant disease, because no study tested that.
 
 ## Related Papers
 - [[implants/peri-implantitis/herrera-2023-prevention-treatment-peri-implant-efp]] — EFP S3 main guideline.

@@ -105,6 +105,6 @@ The headline finding is wide variability and systematic over-prescription in sur
 - [[drug/antibiotics/sutej-2024-antibiotic-prescribing-trends-dentistry-croatia]] — parallel single-country prescribing-trends survey (Croatia) for cross-national comparison.
 - [[drug/antibiotics/mendez-romero-2025-antibiotic-stewardship-dentistry-sr]] — reinforces; SR of dental stewardship interventions, supports this study's call for audit/feedback strategies.
 - [[drug/antibiotics/sandulescu-2024-antibiotic-prescribing-dental-best-practices-review]] — applies-to; best-practice prescribing review against which appropriateness can be benchmarked.
-- [[drug/antibiotics/de-angelis-2025-antibiotic-third-molar-extraction-prevention-sr]] — evidence base contradicting the 71.2% routine third-molar prophylaxis seen here.
+- [[drug/antibiotics/de-angelis-2025-antibiotic-third-molar-extraction-prevention-sr]] — recommends prudent use because of adverse effects and resistance; context for the 71.2% routine third-molar prophylaxis seen here.
 - [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]] — quantifies the small implant-failure benefit (cited here as 2.9% ARR) versus the 73.5% routine implant prophylaxis.
 - [[drug/antibiotics/wilson-2021-ie-prophylaxis-aha-scientific-statement]] — AHA infective-endocarditis prophylaxis basis for the misunderstood medical-indication scoring.

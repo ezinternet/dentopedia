@@ -134,7 +134,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 | **IV BP·Antiangiogenic** | 침습적 처치 전 prophylaxis | 합의수준 — [[drug-mronj-antiresorptive-overview]] |
 | **방사선 두경부** (Osteoradionecrosis 예방) | 발치 전 prophylaxis | 합의수준 |
 | **단순 발치 (intact dentition)** | **권고 안 함** | 근거강함 — Lodi 2021 Cochrane |
-| **매복 third molar 외과적 발치** | 선택적 (case-by-case) | 합의수준 — De Angelis 2025 |
+| **매복 third molar 외과적 발치** | 선택적 (case-by-case) | 이 위키의 운영 기준. 근거: De Angelis 2025(고찰 16편, 결과 엇갈림·신중 사용 권고), Torof 2023 |
 | **임플란트 식립** | 단일 술전 Amoxicillin 2g | 합의수준 — Salgado-Peralvo 2022 SEI, Esposito 2026 Cochrane (Torof 2023은 일상적 투여에 반대) |
 | **치근단치주염 (전신 증상 없음)** | **권고 안 함** | 근거강함 — Mendez-Millan 2024 |
 | **치근단농양 + 전신 증상** | 적응 | 합의수준 |
@@ -222,7 +222,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 [확인] Lodi 2021 Cochrane 3rd update — 무합병증 발치에서 prophylactic 항생제는 dry socket·infection·통증 감소에 effect size 작거나 무. 표준 권고: **시행 안 함**.
 
 ### 4-2. 매복 third molar 외과적 발치
-[확인] De Angelis 2025 SR — 단순 발치에는 효과 미미. **매복·외과적 발치**에 한정 적응. 일관된 prophylaxis 권고는 없음 (수술 침습도·환자 risk factor 통합 판단).
+[확인] De Angelis 2025 (체계적 문헌고찰 16편의 고찰) — 항생제가 술후 감염과 치조골염을 줄이는 경향이지만 결과가 엇갈리고(Camps-Font 감염 NNT 18, Torof는 건성 발치와 효과 없음), 부작용과 내성 때문에 신중한 사용을 권고. 단순·외과적 발치 비교는 없다. **매복·외과적 발치에 한정**하는 것은 이 위키의 운영 기준이다.
 
 ### 4-3. 임플란트
 [확인] Torof 2023 SR-MA (RCT 12편, 약제·시기 무관) — 임플란트 실패 RR 0.31 (NNT 32)로 감소, 술후 합병증은 차이 없음 (RR 1.01). 저자 결론은 **일상적 예방 투여를 정당화하기 부족**하고 2 g 용량도 근거 불충분. 술후 7일 연장의 무익은 포함 시험 1편 (Durand 2021)의 결과. Esposito 2026 Cochrane pub5 (RCT 15편, 2,874명) — 술전 단일 2g이 임플란트 실패 RR 0.34 (NNT 19, moderate 확실성)로 감소, 단일 = 다회 (low 확실성); 이중맹검 한정 Momand 2024 (RR 0.66, 비유의)와 방향이 갈리므로 예방 효과의 크기는 포함 기준에 민감. Salgado-Peralvo 2022 SEI 합의 — 통상 식립 Amoxicillin 2–3 g 술전 1시간 (GRADE A), 술후·연장 투여 불필요, 단순 증례에서 비처방도 허용 (GRADE B); 보철 단계는 불필요 (GRADE D). Mohammadpour 2025 스코핑 리뷰: 복잡/골이식 임플란트는 perioperative ≤24h 허용; 이후 연장은 불필요.

@@ -10,64 +10,51 @@ evidence_level: prospective
 pdf_path: /Users/oracleneo/llm-wiki/papers/gargava-2022-deep-neck-space-infection-150-cases.pdf
 pdf_filename: gargava-2022-deep-neck-space-infection-150-cases.pdf
 source_collection: external
+full_text: false
 tags: []
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-Prospective observational study (n=150 consecutive DNSI patients) at an Indian tertiary ENT/oral surgery center documenting etiology, microbiology, management, and outcomes of deep neck space infections.
+Prospective observational study of 150 deep neck space infections at a tertiary hospital in India. Only the abstract is held.
 
-Odontogenic origin was the leading etiology (42.66%); Ludwig's angina the most common space involved (24.66%); Streptococcus spp. the dominant organism (31.33%); I&D required in 38%; emergency tracheostomy performed in airway-compromised cases; mediastinitis was the most serious complication.
+Odontogenic infection was the most common cause (42.66%), Ludwig's angina the most common presentation (24.66%) and Streptococcus the organism found on pus culture (31.33%). Incision and drainage was done in 38% and emergency tracheostomy in 12%.
 
-DNSI carries life-threatening airway and mediastinal spread risk — odontogenic infection is the single most preventable etiology, and diabetic patients are at elevated risk for Gram-negative involvement.
+Treatment was incision and drainage with intravenous antibiotics, updated to the culture report. The abstract gives no data on diabetes, mortality or complications.
 
 ## 세줄요약
 
-인도 3차 병원 전향적 관찰 연구(n=150): 심경부감염(Deep Neck Space Infection, DNSI)의 원인·균학·치료·결과 기술.
+인도 3차 병원의 심경부 감염(Deep Neck Space Infection, DNSI) 150례 전향적 관찰 연구. 초록만 보유.
 
-원인은 치성(42.66%) 1위, 루드비히 앙기나(Ludwig's Angina)가 가장 흔한 침범 공간(24.66%), 주요 원인균 연쇄구균(31.33%), 절개배농(I&D) 38%, 응급기관절개술 일부 시행, 종격동염이 가장 심각한 합병증.
+원인은 치성 감염이 가장 많고(42.66%), 루드비히 협심증(Ludwig's Angina)이 가장 흔한 양상(24.66%), 농 배양에서 연쇄상구균 31.33%. 절개배농 38%, 응급 기관절개 12%.
 
-심경부감염은 기도 폐쇄·종격동염 위험을 지닌 응급 상황 — 치성 원인이 가장 예방 가능하며, 당뇨 환자는 그람음성균 감염 위험이 높아 별도 항생제 고려 필요.
+치료는 절개배농과 정맥 항생제이며 배양 결과에 맞춰 바꿨다. 당뇨, 사망률, 합병증 자료는 초록에 없다.
 
 ## Summary
-This prospective observational study (Indian J Otolaryngol Head Neck Surg 2022;74:5832-5835) describes etiology, microbiology, management, and outcomes of 150 deep neck space infection (DNSI) cases at a tertiary care hospital in India. DNSI is a potentially life-threatening condition due to proximity to the airway and risk of mediastinal spread. The study documents the epidemiology of DNSI in an Indian tertiary care context, highlighting odontogenic infections as the primary source and Ludwig's angina as the most common clinical presentation. Streptococcus is the dominant organism. Surgical drainage is required in a substantial proportion.
 
-## Key Contributions
-- Odontogenic origin accounts for 42.66% of DNSI cases — the single most common etiology
-- Ludwig's angina is the most frequently involved deep neck space (24.66%)
-- Streptococcus spp. is the most common causative organism (31.33%)
-- I&D surgical drainage required in 38% of cases; remainder managed conservatively
-- Emergency tracheostomy performed in a subset with airway compromise
-- Mediastinitis documented as most serious complication
-- Diabetes mellitus is a significant comorbidity predisposing to Gram-negative infections
+Observational series describing causes, organisms and management of deep neck space infections. The authors recommend regular dental check-ups to prevent dental infections.
 
 ## Methodology
-- Prospective observational study
-- Setting: Tertiary care hospital, India (ENT + Oral Surgery)
-- n = 150 consecutive DNSI patients
-- Data: demographics, source of infection, space involved, CT/ultrasound findings, pus cultures, management (conservative/I&D/tracheostomy), complications, outcomes
-- Descriptive statistical analysis
+
+- Prospective observational study of 150 patients with deep neck space infection at a tertiary hospital in India
+- Causes, organisms, management and complications were the stated aims; methods beyond this are not available in the abstract
 
 ## Results
-- **Etiology**:
-  - Odontogenic: 42.66% (most common)
-  - Tonsillitis/peritonsillar: second most common
-  - Parapharyngeal/retropharyngeal/other: remainder
-- **Space involved**:
-  - Ludwig's angina (bilateral submandibular + sublingual): 24.66% — most common
-  - Parapharyngeal: frequent
-  - Retropharyngeal: particularly in pediatric cases
-- **Microbiology**:
-  - Streptococcus spp.: 31.33%
-  - Staphylococcus aureus: second most common
-  - Klebsiella, E. coli, Pseudomonas: minority; more frequent in diabetics
-  - Mixed flora with anaerobes common
-- **Management**:
-  - I&D: 38%
-  - Conservative (IV antibiotics): remainder without drainable collection
-  - Emergency tracheostomy: performed in airway-compromised patients (12% of all 150 cases per the abstract; not broken down by Ludwig's angina)
-- **Complications**: Mediastinitis, aspiration pneumonia, airway obstruction
-- **Mortality**: Low overall; highest in mediastinitis cases
+
+| Finding | Share of 150 cases |
+|---|---|
+| Odontogenic cause | 42.66% |
+| Ludwig's angina | 24.66% |
+| Streptococcus on pus culture | 31.33% |
+| Incision and drainage | 38% |
+| Emergency tracheostomy | 12% |
+
+## Limitations
+
+- Abstract only; other causes, spaces, organisms, complications and mortality are not available here.
 
 ## Related Papers
 - [[oral-surgery/van-der-merwe-2023-aminoglycosides-ludwigs-angina-63-cases]] — focused microbiology and antibiotic analysis of Ludwig's angina (63 cases, South Africa)

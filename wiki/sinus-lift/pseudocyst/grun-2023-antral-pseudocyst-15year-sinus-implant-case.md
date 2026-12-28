@@ -16,47 +16,39 @@ tags: [maxillary-sinus, antral-pseudocyst, untreated, 15-year-follow-up, sinus-f
 
 ## Three-line Summary
 
-Case report (n=1, Danube Private University Austria) of an antral pseudocyst left untreated during sinus floor augmentation and implant placement with 15-year radiographic follow-up.
+Case report (one 69-year-old man) of a very large antral pseudocyst present before sinus floor augmentation and simultaneous implant placement (sites 26 and 27) in 2008, re-examined after 15 years.
 
-The implant remained stable and sinus health was maintained throughout; the pseudocyst showed dynamic radiographic changes over time but caused no major complications.
+Both implants still functioned. The pseudocyst was larger and more radiopaque, with sclerosis of the sinus floor, partial bone erosion between the implants and a 2.6 cm cystic structure. Endoscopic removal was advised and declined; a biopsy showed no malignancy.
 
-This is one of the longest documented follow-ups in the sinus pseudocyst literature, providing a long-term anchor for the "untreated" management option in small, non-obstructing lesions.
+One case cannot show that leaving a pseudocyst untreated is safe. The authors call management controversial and advise close monitoring.
 
 ## 세줄요약
 
-증례보고(n=1, 오스트리아 다뉴브 사립대): 상악동거상술 및 임플란트 식립 전부터 존재하던 상악동 가성낭종(Antral Pseudocyst, AP)을 미처치한 채 수술 진행 후 15년 방사선학적 추적.
+2008년 상악동저 거상과 26·27번 임플란트 동시 식립 전부터 매우 큰 상악동 가성낭(Antral Pseudocyst, AP)이 있던 69세 남성 1명의 15년 뒤 재검 증례.
 
-임플란트 안정·상악동 건강 유지되었으며, AP는 시간 경과에 따른 영상학적 형태 변화를 보였으나 주요 합병증 없음.
+임플란트 2개는 모두 기능 중이었다. 그러나 가성낭은 더 커지고 방사선 불투과성이 늘었으며, 상악동저 경화, 두 임플란트 사이 골의 부분 침식, 2.6 cm 낭성 구조가 보였다. 내시경 제거를 권했으나 환자가 거부했고 조직검사에서 악성 소견은 없었다.
 
-15년 추적은 문헌상 최장 datapoint 중 하나로, 소형 비폐쇄성 AP의 "미처치 옵션"이 장기적으로 안전함을 뒷받침하는 근거 anchor로 활용 가능.
+증례 1건으로 치료하지 않아도 안전하다고 말할 수 없다. 저자들은 처치에 논란이 있다며 면밀한 추적을 권했다.
 
 ## Summary
-Krems 대학병원 사례. 15년이라는 이례적 장기 추적은 sinus cyst 문헌에서 드물다. AP는 처치하지 않고 sinus augmentation·implant 식립을 진행 — 이후 15년간 implant 정상 기능·sinus health 유지, 단 AP의 영상 모습은 dynamic하게 변화.
+
+Radiographic comparison of an antral pseudocyst before sinus augmentation (2007–2008) and in 2023. The implants survived, but the lesion and the surrounding bone changed.
 
 ## Methodology
-- Single case, 15-year follow-up
-- Untreated AP + sinus floor augmentation + implant placement
-- 정기 radiographic (panoramic·CBCT) 추적
-- AP 자체에는 처치 없음
+
+Single case. Panoramic radiographs in 2007/2008 and 2023, CT and CBCT in 2023, surgical biopsy. No serial imaging between 2008 and 2023 is reported. The sinus was augmented with Bio-Oss and implants were placed simultaneously.
 
 ## Results
-- 15년 implant 정착·기능 유지
-- AP 모양·크기 시간 경과에 따라 dynamic change
-- Major sinus 합병증 없음
 
-## Decision Tree Position
-이 case는 **장기 anchor for "untreated" 옵션**:
-- 단기 cohort (Fu 2025, 6mo) → graft loss 더 크다 보고
-- 단기 case (Berberi 2023, 1yr) → 양호
-- 장기 case (본 case, 15yr) → untreated도 implant 자체엔 큰 영향 없음
+- Implants 26 and 27: no functional failure at 15 years.
+- Pseudocyst: larger and more radiopaque; 2.6 cm cystic structure craniocaudally.
+- Bone: sclerosis on the sinus floor and partial erosion between the implants.
+- Management in 2023: complete removal by functional endoscopic sinus surgery (FESS) was advised and refused. Biopsy showed small bone and fibrous tissue fragments without malignancy.
 
-→ 의사결정 시: 환자가 침습 처치 거부하거나 작은 AP일 때 "untreated 옵션" 정당화 가능, 단 graft volume 손실은 감수.
+## Limitations
 
-## Strengths and Caveats
-[case-report] n=1 — 일반화 안 됨
-[미검증] 15년 추적은 저자들이 분야 최장 datapoint 중 하나로 소개하나, 문헌 전체와의 체계적 비교로 검증된 것은 아님
-[미검증] AP의 dynamic radiographic 변화는 일반적 관찰 — 임상 의미 작음
-[미검증] Untreated MRC (진성낭종)에 같은 결과 적용 가능 여부 — 본 case는 AP
+- One case; no imaging between 2008 and 2023.
+- The diagnosis was radiographic; histology showed no characteristic changes.
 
 ## Related Papers
 - [[sinus-lift/pseudocyst/silva-2025-sinus-lift-mrc-drainage-6year]] — 6yr treated case

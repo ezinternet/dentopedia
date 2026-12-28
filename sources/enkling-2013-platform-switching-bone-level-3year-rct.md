@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Multicenter (Berne/Witten/Bonn) 3-year RCT: 2-piece bone-level implant randomized to platform switching (PS) vs platform matching (PM) abutment, follow-up at 1, 2, 3 years with standardized periapical radiographs.
+Within-subject randomized trial (25 patients, two adjacent posterior mandibular implants each) comparing platform switching (3.3 mm abutment on a 4 mm implant) with a standard platform, followed to 38 months after placement.
 
-PS group showed significantly less crestal bone loss over 3 years vs PM; benefit maintained through 36-month follow-up; no difference in implant survival between groups.
+Bone-level change at 3 years was 0.69 ± 0.43 mm (platform switching) vs 0.74 ± 0.57 mm (standard); difference 0.05 mm (95% CI −0.19 to 0.29), p = 0.363. The bone-preserving hypothesis was not confirmed.
 
-3-year RCT extends prior short-term evidence on PS advantage; addresses controversy in the literature; confirms PS clinical benefit beyond 12-month follow-up.
+The authors conclude that either platform can be chosen by clinician preference. Bone levels were read on standardized panoramic radiographs without examiner blinding.
 
 ## 세줄요약
 
-다기관(스위스/독일) RCT (3년): 2-piece bone-level 임플란트에서 플랫폼 스위칭(PS) vs 플랫폼 매칭(PM) 무작위배정.
+환자 25명의 하악 구치부에 인접 임플란트 2개씩 심어 플랫폼 스위칭(Platform Switching, 4 mm 임플란트에 3.3 mm 지대주)과 표준 플랫폼을 비교한 환자 내 무작위 시험, 식립 후 38개월까지.
 
-PS군 변연골 소실 유의 적음 (3년 추적); 이식 실패 군간 차이 없음; PS 이점 36개월 지속.
+3년 골 높이 변화는 스위칭 0.69 ± 0.43 mm, 표준 0.74 ± 0.57 mm, 차이 0.05 mm(95% CI −0.19~0.29), p = 0.363. 골 보존 가설은 확인되지 않았다.
 
-3년 장기 RCT로 12개월 이상 PS 효과 확인; 플랫폼 스위칭 골보존 메커니즘 임상 근거 강화.
+저자들은 술자 선호에 따라 고르면 된다고 결론. 골 높이는 표준화 파노라마로 쟀고 평가자 눈가림은 없었다.
 
 ## 1. Document Information
 - **Title**: Influence of Platform Switching on Bone-level Alterations: A Three-year Randomized Clinical Trial
@@ -34,29 +34,27 @@ PS군 변연골 소실 유의 적음 (3년 추적); 이식 실패 군간 차이 
 - **Study type**: rct
 - **Category**: implants
 
-## 2. Key Contributions
-- 3-year follow-up extending beyond the typical 12-month studies
-- Randomized controlled trial design with PS vs PM groups
-- Platform switching: significantly less crestal bone loss
-- Multi-center university collaboration (Berne, Witten, Bonn)
-- Addresses controversy around platform switching clinical evidence
-
 ## 3. Methodology and Architecture
-Randomized clinical trial. Two-piece dental implants randomized to PS or PM abutment configurations. Follow-up at 1, 2, and 3 years post-loading. Radiographic bone level changes measured on standardized periapical radiographs.
+
+Within-subject randomization; two neighbouring 4 mm implants in the posterior mandible; circular step 0.35 mm; loading at 4 months. Digital panoramic radiographs at baseline, 3, 4, 12, 25 and 38 months.
 
 ## 4. Key Results and Benchmarks
-- PS group: significantly less crestal bone loss over 3 years vs PM
-- Benefit of platform switching maintained through 36-month follow-up
-- No significant difference in implant survival between groups
-- Results extend and confirm short-term PS advantages to 3 years
+
+| | Platform switching | Standard | Difference |
+|---|---|---|---|
+| Bone-level change, 38 months | 0.69 ± 0.43 mm | 0.74 ± 0.57 mm | 0.05 mm (−0.19 to 0.29) |
+
+Bone change depended on time (p < 0.001), not on platform type (p = 0.363). With a margin of ±0.4 mm the two were statistically equivalent at every time point.
 
 ## 5. Limitations and Future Work
-(See wiki page for details)
+
+- Examiner blinding was not possible.
+- Panoramic rather than intraoral radiographs.
 
 ## 6. Related Work
 - [[implants/rocha-2016-platform-switching-crestal-bone-3year-rct]] — another 3-year multicenter RCT: PS 0.28 vs PM 0.68 mm
-- [[implants/messias-2019-platform-switching-mbl-5year-rct]] — 5-year follow-up of same PS/PM RCT cohort
-- [[implants/strietzel-2015-platform-switching-mbl-sr-ma]] — SR+MA confirming PS benefit across 22 studies
+- [[implants/messias-2019-platform-switching-mbl-5year-rct]] — separate 5-year multicentre RCT
+- [[implants/strietzel-2015-platform-switching-mbl-sr-ma]] — SR+MA reporting less bone loss with PS across 22 studies
 
 ## 7. Glossary
 - **PS**: Platform switching — use of smaller-diameter abutment on larger implant collar

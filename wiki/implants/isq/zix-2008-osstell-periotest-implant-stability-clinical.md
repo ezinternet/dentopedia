@@ -60,7 +60,7 @@ Clinical implication: when a single, reproducible stability number per implant i
 ## Related Papers
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — ISQ theory (bone quality, BIC, exposed length).
 - [[implants/isq/bhandarkar-2023-rfa-mathematical-modeling-implant-stability]] — engineering basis of electromagnetic RFA.
-- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — Osstell ISQ ICC=0.97; single measurement sufficient.
+- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — Osstell ISQ intra-examiner ICC 0.97 (one examiner, buccal side); one measurement may be enough, SmartPeg I and II similar.
 - [[implants/isq/huang-2020-isq-clinical-significance-literature-review]] — 17 ISQ-influencing factors review.
 - [[implants/isq/shiffler-2016-implant-length-diameter-location-isq]] — location > length > diameter for ISQ; diameter NS in their cohort.
 - [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] — diameter > length for ISQ in PU foam.

@@ -15,41 +15,46 @@ tags: []
 
 ## Three-line Summary
 
-Critical narrative review (JDR 2018) of clinical evidence for resin bonding protocols on high-strength ceramics (alumina and zirconia), covering surface pretreatment methods (Al2O3 abrasion, silica/silane coating via Rocatec/CoJet), and cementation strategies by restoration type.
+Critical narrative review (J Dent Res 2018) of resin bonding for high-strength ceramics (alumina and zirconia) and its effect on long-term clinical success.
 
-Resin bonding is mandatory for adhesion-dependent restorations (veneers, RBFDPs, thin ceramics), while conventional cementation remains acceptable for retentive full-coverage crowns; tribochemical silica + silane (Rocatec, CoJet) produces superior bond strength for zirconia versus sandblasting alone.
+For zirconia the review recommends air-particle abrasion with Al2O3 plus an adhesive-monomer (MDP-type) primer or composite resin cement; silica/silane coating is also mentioned, and conventional silane alone does not bond to metal-oxide ceramics. Resin bonding is needed for low-retention restorations, veneers and resin-bonded fixed dental prostheses (RBFDPs). Conventional cementation is acceptable for retentive crowns, although most selected studies recommend resin.
 
-Single-retainer cantilever RBFDPs achieved 92.3% survival at 5 years and 94.4% at 10 years; monolithic full-contour zirconia crowns had limited long-term clinical data available as of 2018.
+The often-quoted cantilever RBFDP survival (92.3% at 5 years, 94.4% at 10 years) comes from glass-infiltrated alumina anterior bridges, not zirconia. No clinical studies of monolithic full-contour zirconia crowns were found.
 
 ## 세줄요약
 
-비평적 서술 리뷰(JDR 2018): 고강도 세라믹(알루미나·지르코니아) 레진 결합 프로토콜 임상 근거 — Al2O3 연마, 실란 코팅(Rocatec·CoJet), 수복물 유형별 시멘트 선택 전략.
+고강도 세라믹(알루미나·지르코니아)의 레진 접착이 장기 임상 성공에 미치는 영향을 다룬 비평적 서술 고찰(J Dent Res 2018).
 
-접착 의존형 수복물(베니어·수지 결합 고정성 치아보철물(Resin-Bonded FDP, RBFDP)·박형 세라믹)에는 레진 결합 필수; 유지형 전부피개 크라운은 통상 시멘트 사용 가능; 트리보화학적 실리카+실란(Rocatec·CoJet)이 지르코니아 접착강도 우위.
+지르코니아에는 Al2O3 공기분사와 접착성 단량체(MDP 계열) 프라이머 또는 레진 시멘트를 권고. 실리카/실란 코팅도 언급하며, 일반 실란만으로는 금속산화물 세라믹에 결합하지 않는다. 유지력이 낮은 수복물, 비니어, 접착성 고정성 보철(Resin-Bonded Fixed Dental Prosthesis, RBFDP)은 레진 접착이 필요하다. 유지력이 좋은 크라운은 일반 시멘트도 가능하지만 선정 연구 대부분은 레진을 권한다.
 
-편측 캔틸레버 RBFDP: 5년 92.3%, 10년 94.4% 생존율; 단일구조 완전해부학적 지르코니아(Full-Contour Zirconia, FCZ) 크라운은 2018년 기준 장기 임상 데이터 부족.
+자주 인용되는 캔틸레버 RBFDP 생존율(5년 92.3%, 10년 94.4%)은 지르코니아가 아니라 유리침투 알루미나 전치부 보철의 결과다. 단일구조 지르코니아 크라운의 임상 연구는 없었다.
 
 ## Summary
-Critical review in JDR discussing clinical evidence for resin bonding protocols for high-strength ceramic restorations (alumina, zirconia). Covers surface pretreatment methods (Al₂O₃ air-particle abrasion, silica/silane coating via Rocatec/CoJet), cementation strategies by restoration type, and clinical survival data for zirconia-based FDPs and RBFDPs.
 
-## Key Contributions
-- Resin bonding mandatory for adhesion-dependent restorations: veneers, RBFDPs, thin ceramics
-- Conventional cementation acceptable for retentive full-coverage crowns
-- Al₂O₃ air-particle abrasion: durable bond to zirconia
-- Silica/silane coating (Rocatec, CoJet): recommended for zirconia surface activation
-- Single-retainer cantilever RBFDP: 5yr 92.3%, 10yr 94.4% survival
-- Monolithic full-contour zirconia (FCZ): limited long-term data available (2018)
+Critical narrative review (J Dent Res 2018) of resin bonding for high-strength ceramics (alumina and zirconia) and its effect on long-term clinical success. For zirconia the review recommends air-particle abrasion with Al2O3 plus an adhesive-monomer (MDP-type) primer or composite resin cement; silica/silane coating is also mentioned, and conventional silane alone does not bond to metal-oxide ceramics. Resin bonding is needed for low-retention restorations, veneers and resin-bonded fixed dental prostheses (RBFDPs). Conventional cementation is acceptable for retentive crowns, although most selected studies recommend resin.
 
 ## Methodology
-Critical narrative review in Journal of Dental Research (2018). Reviewed clinical evidence on resin bonding for high-strength ceramics including alumina (In-Ceram, Procera) and zirconia. Surface pretreatment protocols: tribochemical silica coating (Rocatec, CoJet), Al₂O₃ sandblasting, laser irradiation, selective infiltration etching. Clinical outcome data for zirconia FDPs, RBFDPs, cantilever prostheses extracted from published studies.
+
+Critical narrative review of clinical studies on resin bonding of high-strength ceramics.
 
 ## Results
-- Resin bonding: mandatory for adhesion-dependent restorations
-- Conventional cementation: acceptable for structurally retentive preparations
-- Rocatec/CoJet: superior bond strength for zirconia vs sandblasting alone
-- Zirconia-based 3-unit FDP: 100% survival at 5yr with proper design
-- Cantilever RBFDP 5yr: 92.3%; 10yr: 94.4%
-- Monolithic FCZ crowns: insufficient long-term clinical data in 2018
+
+### Bonding protocol
+- Air abrasion with Al2O3 is described as effective and practical for durable bond strength to zirconia.
+- Use a primer or composite cement with special adhesive monomers (the APC concept: air abrasion, primer, composite resin).
+- Silica/silane coating (Rocatec, CoJet) has also been recommended; the review reports no superiority over air abrasion.
+
+### Clinical data
+- Single-retainer cantilever RBFDP, glass-infiltrated alumina, anterior: 92.3% at 5 years, 94.4% at 10 years (n = 21–22, one group) vs 73.9% for two-retainer designs at 5 years.
+- Zirconia fixed dental prostheses: 5-year survival from 73.9% (Sailer 2007) to 100% (two studies); 67% at 10 years (Sax 2011).
+- Monolithic full-contour zirconia crowns: no clinical studies found.
+- Zirconia with 5 mol% or more yttria: flexural strength 550–800 MPa; minimum thickness and resin bonding may be critical to prevent fracture.
+- Most selected studies recommend resin bonding, especially for implant-supported restorations.
+
+## Limitations
+
+- Evidence on how the cementation medium itself affects clinical performance is limited.
+- No long-term clinical data on resin-bonded partial-coverage high-strength ceramic or monolithic zirconia restorations.
 
 ## Related Papers
 - [[dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review]] — zirconia types and development history (post-2018 advances)

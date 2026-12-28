@@ -12,58 +12,47 @@ source_collection: external
 
 ## Why Ingested
 
-Extends [[overviews/socket-preservation-arp-overview]] into the socket-sealing dimension — the first network meta-analysis ranking sealing materials (autologous soft tissue > membranes > collagen matrix) rather than the bone graft itself, and complements the barrier-material evidence in [[overviews/gbr-barrier-membrane-overview]]. IAO consensus weight makes it practice-shaping.
+Extends [[overviews/socket-preservation-arp-overview]] into the socket-sealing dimension — a network meta-analysis of sealing materials rather than the bone graft itself, and complements the barrier-material evidence in [[overviews/gbr-barrier-membrane-overview]].
 
 ## Three-line Summary
 
-SR + network meta-analysis (12 RCTs, 312 extraction sites; IAO consensus paper; search to April 2021) comparing biomaterials used to seal post-extraction sockets, with SUCRA ranking for horizontal dimensional change.
+Systematic review and network meta-analysis (12 RCTs, 312 sites, search to April 2021) on materials used to seal the socket in alveolar ridge preservation.
 
-Autologous soft tissue grafts ranked highest for horizontal ridge preservation in both pairwise and NMA analyses; resorbable collagen membranes, d-PTFE, and acellular dermal matrices (ECM) showed no significant differences among themselves; buccal plate thickness >1 mm at baseline was a consistent predictor of better preservation.
+Covering the site gave better results than leaving it uncovered (horizontal p < 0.00001, vertical p = 0.03), and non-crosslinked collagen membranes did better than crosslinked ones. New bone formation was higher with a collagen membrane than without (p = 0.003).
 
-Evidence is limited by a sparse comparison network with some single-trial contrasts, high heterogeneity in tooth type and defect morphology, and co-administration of graft materials that prevents isolating the sealing effect alone.
+No specific sealing technique or material can be recommended over another. Autogenous soft tissue ranked first for horizontal change, but the authors describe the network comparisons as not significant.
 
 ## 세줄요약
 
-SR + 네트워크 메타분석 (NMA; RCT 12편, 312개 발치와, IAO 컨센서스 논문; 검색 2021년 4월까지) — 발치와 봉합 재료를 SUCRA 기반으로 수평적 치조제 변화에 대해 순위 매겼다.
+치조제 보존술에서 발치와를 덮는 재료를 비교한 체계적 문헌고찰·네트워크 메타분석(RCT 12편, 312부위, 2021년 4월까지).
 
-자가 연조직 이식재가 수평 치조제 보존에 가장 높은 순위를 기록했으며, 흡수성 콜라겐 막·d-PTFE·탈세포 진피 기질(ECM) 간에는 유의한 차이가 없었다. 기저 구순측 골판 두께 >1 mm는 일관된 좋은 결과 예측 인자였다.
+덮는 쪽이 덮지 않는 쪽보다 결과가 좋았고(수평 p < 0.00001, 수직 p = 0.03), 비가교 콜라겐막이 가교막보다 나았다. 신생골 형성도 콜라겐막을 쓴 쪽이 더 많았다(p = 0.003).
 
-비교 네트워크가 희소해 일부 대조는 단일 연구에 기반하고, 치아 유형·결손 형태 이질성이 높으며, 이식재를 함께 사용해 봉합 효과만을 분리하기 어렵다는 한계가 있다.
+특정 밀폐 술식이나 재료를 다른 것보다 권할 수 없다는 것이 결론. 자가 연조직이 수평 변화 순위 1위였지만 저자들은 네트워크 비교를 유의하지 않다고 기술했다.
 
 ## 1. Document Information
 - **Journal**: Clinical Oral Investigations 2022;26(2):1137–1154 (online 2022)
 - **Status**: Italian Society of Osseointegration (IAO) consensus conference proceedings
 - **Type**: Systematic review with pairwise + network meta-analysis (NMA)
-- **Funding**: IAO; open access
-
-## 2. Key Contributions
-- First **NMA dedicated to socket-sealing materials** (not the bone graft itself), addressing a gap in the ARP literature.
-- Uses SUCRA + multidimensional ranking to handle the asymmetric, sparse evidence network.
-- Provides treatment ranking (autologous soft tissue > membranes > collagen matrix > no coverage) for ridge preservation when a graft is already in place.
-- Italian Society of Osseointegration (IAO) consensus weight — practice-shaping in EU prosthodontics.
+- **Funding**: Self-supported; open access funding by the University of Bern
 
 ## 3. Methodology
-- Search: MEDLINE/PubMed + EMBASE + CENTRAL + Scopus up to 4 April 2021.
-- Inclusion: parallel/split-mouth RCTs, ≥10 patients per study, sealing materials over extraction sockets.
-- Excluded: studies altering both graft and coverage between arms, complete socket-wall destruction.
-- Random-effects pairwise MA + Bayesian-style NMA; SUCRA for ranking; prediction intervals for clinical efficacy.
-- Stata 16 with xtgee, metan, mvmeta, network commands.
+
+PubMed, Embase, CENTRAL and Scopus to April 2021. Parallel or split-mouth RCTs with at least 10 patients. Random-effects pairwise and network meta-analysis; SUCRA ranking.
 
 ## 4. Key Results and Benchmarks
-- **12 RCTs included; 312 extraction sites evaluated.**
-- Pairwise:
-  - Autologous soft tissue grafts → best horizontal preservation vs other sealing materials.
-  - Resorbable collagen membranes vs d-PTFE: no significant difference (Arbab et al.).
-  - Collagen membrane vs extracellular matrix (ECM): no significant difference (Parashis et al.).
-- NMA SUCRA: autologous soft tissue > collagen matrix xenograft > membranes > no coverage (for horizontal dimensional change).
-- Correlation between pre-op buccal plate thickness and outcome consistently observed (>1 mm thickness predicts better preservation).
-- New bone formation %: insufficient consistent data for robust ranking.
+
+- Pairwise, membrane vs no membrane: better horizontal (p < 0.00001) and vertical (p = 0.03) change; more new bone (p = 0.003).
+- Pairwise, non-crosslinked vs crosslinked collagen membrane: non-crosslinked better horizontally and vertically (p = 0.02).
+- No other pairwise pooling was possible.
+- Network nodes: no coverage, autogenous soft tissue, crosslinked membrane, non-crosslinked membrane, non-resorbable membrane. SUCRA for horizontal change: autogenous first, then non-resorbable membranes. The abstract says autologous grafts were associated with better horizontal change than resorbable membranes and one network interval excludes zero, while the results and discussion call all comparisons non-significant.
+- Single trials: collagen membrane vs d-PTFE, no significant difference (Arbab); collagen membrane vs extracellular collagen matrix, no significant difference (Parashis).
 
 ## 5. Limitations and Future Work
-- Sparse network (some comparisons single-trial) → wide prediction intervals.
-- High heterogeneity in tooth type (anterior vs posterior), defect morphology, and follow-up.
-- Most trials co-administered a graft material → cannot fully isolate sealing effect.
-- Long-term (>6 months) outcomes scarce; implant-level outcomes not assessed.
+
+- Sparse network; several comparisons rest on one trial.
+- Buccal plate thickness was not analysed by the review; single studies reported correlations.
+- Implant survival and marginal bone loss were not assessed.
 
 ## 6. Related Work
 - [[bone-regeneration/ridge-preservation/avila-ortiz-2019-alveolar-ridge-preservation-interventions]] — parent SR including sealing as one component.
@@ -74,5 +63,5 @@ SR + 네트워크 메타분석 (NMA; RCT 12편, 312개 발치와, IAO 컨센서�
 - **NMA**: Network Meta-Analysis — combines direct and indirect comparisons across treatment network.
 - **SUCRA**: Surface Under the Cumulative RAnking curve — relative ranking metric (0–1, higher = better).
 - **d-PTFE**: Dense Polytetrafluoroethylene (e.g., Cytoplast) — non-resorbable membrane.
-- **ECM**: Extracellular Matrix (acellular dermal substitute).
+- **ECM**: Extracellular collagen matrix (xenogeneic).
 - **IAO**: Italian Society of Osseointegration.
