@@ -2,7 +2,7 @@
 title: "Immediate Implant Placement — Decision Ladder (Type 1 vs 2/3/4, IIPP, Socket Shield)"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-12-22
+date: 2026-12-30
 doi: N/A
 source: N/A
 category: overviews
@@ -44,11 +44,12 @@ tags: [immediate-implant, type-1, iipp, socket-shield, esthetic-zone, loading, d
 > - **협측벽 두께가 리모델링 크기를 정한다 (2026-12-15)**: 상악 즉시식립 93명 16주 재진입 층화분석(Ferrus 2010)에서 협측벽 >1 mm는 수평 치조제 감소 21% vs ≤1 mm 43%(P=0.0095), 간극 충전율 84% vs 67%. 대구치 즉시식립+GBR 코호트(Matarasso 2009, n=12)도 내측 간극은 전부 채웠지만 외측 협측벽은 줄었다 — **간극 충전 ≠ 외측 흡수 방지**. 두 연구 모두 수직 치조정 소실 차이는 비유의.
 > - **Tonetti 2017과 반대 방향 결과의 해석 (2026-12-15)**: 무판막·최대 구개측·간극 이식·즉시 임시수복(Flapless Immediate Implant Placement and Provisionalization, FIIPP) 다기관 증례군(Groenendijk 2023, 3년 83명)은 PES 부적절 2%로 Tonetti RCT의 42%와 대조된다. 대조군 없는 선택 증례라 RCT를 뒤집지 않고, Tonetti가 스스로 꼽은 원인(일차봉합 시도·임시수복 없음)을 바꾼 프로토콜에서는 결과가 좋다는 **조건부** 신호로 읽는다.
 > - **소켓실드 5년 자료 (2026-12-15)**: 10례 증례군 1편(Bäumer 2017, 평균 58개월)이 협측 윤곽 전체 평균 −0.21 mm(소실 7명만의 평균 −0.37 mm)·합병증 0을 보고 — "장기 자료 전무"는 아니지만 원저자 클리닉의 10례라 저자 스스로 일상 적용을 권하지 않는다.
+> - **치조제 보존 후 지연식립과 비교한 새 다기관 RCT (2026-12-30)**: Ickroth 2026(6개 센터, 60명, 1년) — 양군 모두 경조직 이식과 즉시 임시수복을 했을 때 협측 연조직 윤곽 소실은 즉시 −0.48 vs 지연 −0.67 mm(차이 0.19 mm, 95% CI 0.01–0.38, p=0.05), PES 11.10 vs 10.14(p=0.06), 실패 7.14%(2건) vs 0%(비유의). 윤곽은 사전 지정 1차 평가변수가 아니고 다중비교 보정도 없으며 저자 스스로 임상적 의미가 논쟁적이라 했다. 온전하거나 경미한 열개만 있는 소켓·비감염·비흡연 한정이고 중안면 퇴축은 측정하지 않았다.
 > - 근거 등급: 축 1 timing·축 2 site·축 3 술식·축 5 loading 모두 [확인]. 축 4 SST는 [확인]+합병증 인지(신규 RCT·NMA는 단기·탐색적). 한국 가용성·비용은 [미검증].
 
 ## Three-line Summary
 
-Hub decision-ladder over ~135 directly cited immediate implant placement (IIP) papers (of ~285 held under wiki/immediate-implant/) organized into 5 axes — placement timing (ITI Type 1–4), site selection, surgical execution, soft-tissue augmentation, loading — with depth delegated to ~20 sibling overviews.
+Hub decision-ladder over ~138 directly cited immediate implant placement (IIP) papers (of ~292 held under wiki/immediate-implant/) organized into 5 axes — placement timing (ITI Type 1–4), site selection, surgical execution, soft-tissue augmentation, loading — with depth delegated to ~20 sibling overviews.
 
 Any survival gap by timing is small (about 0–4 points across pooled estimates; Patel 2023 SR+MA: 97.4% vs 97.5%; esthetic-zone Type 1A 5-year 95.8%, Wittneben 2023), so the real decision currency is complications, esthetics and the placement×loading combination: immediate placement carried more augmentation, wound-healing failure and inadequate PES (Tonetti 2017 RCT) and ~3× early complications (Garcia-Sanchez 2022), dissenting syntheses/registries show lower survival (Cosyn 2019: 94.9% vs 98.9%, RR 0.96, same estimate in its RCT-only subgroup; Mello 2017; Findler 2026 OR 1.49), and immediate placement + early loading (Type 1B) is the weakest, least-documented combination (91.6%, 70 implants; Gallucci 2026).
 
@@ -56,7 +57,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 
 ## 세줄요약
 
-발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임.
+발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~292편 중 ~138편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임.
 
 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 95.8%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치유 실패·부적절 PES가 더 많고(Tonetti 2017 RCT) 조기 합병증 약 3배(Garcia-Sanchez 2022), 생존 열위를 보인 MA·레지스트리도 있으며(Cosyn 2019: 94.9% vs 98.9%, RR 0.96, RCT만 묶어도 동일; Mello 2017; Findler 2026 OR 1.49), 즉시식립+조기부하(Type 1B)는 91.6%·70개로 가장 약한 조합(Gallucci 2026).
 
@@ -78,7 +79,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 
 ## Key Contributions
 
-본 페이지는 wiki/immediate-implant/ (현재 ~285 페이지, 2026-12-15 기준; 초판 2026-05 기준 92편)의 5-axis 재분류 spine이자 형제 overview로 가는 라우터. Hamilton 2023 ITI consensus(2023 ITI Treatment Guide volume 12 기반), Gallucci 2026 식립×부하 조합 SR, Cosyn 그룹의 SR+MA 시리즈 (Seyssens 2021, 2022; Pitman 2022, 2023; Ickroth 2024) 가 본 페이지의 학술 backbone.
+본 페이지는 wiki/immediate-implant/ (현재 ~292 페이지, 2026-12-30 기준; 초판 2026-05 기준 92편)의 5-axis 재분류 spine이자 형제 overview로 가는 라우터. Hamilton 2023 ITI consensus(2023 ITI Treatment Guide volume 12 기반), Gallucci 2026 식립×부하 조합 SR, Cosyn 그룹의 SR+MA 시리즈 (Seyssens 2021, 2022; Pitman 2022, 2023; Ickroth 2024) 가 본 페이지의 학술 backbone.
 
 ## Methodology (Synthesis Approach)
 
@@ -90,6 +91,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 
 - 2026-12-15 갱신: 사용자 PDF 배치 13편을 대조했다. 축 1(Groenendijk 2023)·축 3(Ferrus 2010·Matarasso 2009·Saito 2018·Berglundh 2003)·축 4(Bäumer 2017·Kolerman 2016·Chu 2018)에 8편을 엮고, 나머지 5편은 "검토 후 미편입 (2026-12-15)"에 사유를 적었다. 새로 엮은 8편은 모두 증례군·코호트·동물실험이라 rung을 바꾸지 않고 기존 rung의 조건·한계를 구체화한다.
 - 2026-12-22 보정: 축 1에 Cosyn 2019(단일 임플란트 SR+MA)를 엮고, "RCT면 동등, 관찰연구면 열위"라는 설명을 내렸다 — Cosyn은 RCT만 묶어도 같은 추정치(RR 0.96)였다. rung 자체는 바뀌지 않는다.
+- 2026-12-30 갱신: 서베일런스 6편 중 이 사다리의 판단에 닿는 3편을 엮었다 — 축 1 Ickroth 2026(RCT), 축 2 Campi 2025(SR+MA, 초록만), 축 5 Carosi 2026(RCT 중간 보고). 연조직 3편(Zhang 2026·Lu 2024·Godani 2024)은 [[overviews/immediate-implant-esthetic-soft-tissue-overview]]에 엮었다. rung은 바뀌지 않는다.
 
 ## 허브 라우팅 — 각 결정의 깊이는 어디에
 
@@ -143,13 +145,14 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 | [[immediate-implant/esthetic-soft-tissue/ickroth-2024-immediate-vs-early-implant-esthetic-zone-sr-ma]] | sr+ma (6 RCT n=222; 초록, 4/6 고편향) | 저위험·협측벽 온전 심미부: 즉시 vs 조기 — 중안면 연조직·PES·생존·MBL 모두 NS (낮은 확실성) |
 | [[immediate-implant/esthetic-soft-tissue/hicklin-2024-immediate-vs-early-blt-implants-pink-esthetic-pilot-rct]] | rct pilot (n=60, 5기관; 초록) | 즉시 vs 조기 BLT — 1y 골수준·ISQ·퇴축 차이 없음 (기술통계만) |
 | [[immediate-implant/yang-2026-immediate-vs-delayed-implants-survival-qol-rct]] | rct (n=220, 단일기관) | 1y 생존 95.45% vs 92.73% (NS); PES·WES·OHIP-14·만족도는 즉시 우위 |
+| [[immediate-implant/ickroth-2026-immediate-vs-delayed-implant-placement-multicenter-rct]] | rct (n=60, 6개 센터, 1y 군당 26명) | 즉시+소켓 이식 vs 치조제 보존+4개월 지연, 양군 즉시 임시수복 — 윤곽 소실 −0.48 vs −0.67 mm (p=0.05), PES 11.10 vs 10.14 (p=0.06), MBL −0.45 vs −0.24 mm (p=0.20), 실패 7.14% vs 0% (NS) |
 | [[immediate-implant/esthetic-soft-tissue/rieder-2014-placement-restoration-timing-esthetic-outcome-rct]] | rct 4-arm (n=48; 초록) | 조기식립+즉시수복(EPIR) PES 6.62로 최저 — 즉시+즉시(8.47)·조기+조기(8.10) 대비 유의 열위 |
 | [[immediate-implant/findler-2026-clinical-success-rates-of-dental]] | retrospective 레지스트리 (158,824 imp) | 골증대 동반 임플란트 중 즉시식립 실패 3.08% vs 2.07% (OR 1.487); 실패 70%가 첫 1년 |
 | [[immediate-implant/esthetic-soft-tissue/groenendijk-2023-factors-associated-esthetic-outcomes-flapless]] | prospective 다기관 증례군 (100명 → 3년 83명, 대조군 없음) | 상악 절치 FIIPP(무판막·최대 구개측·간극 ≥2 mm Bio-Oss·즉시 임시수복) — 생존 100%, PES 12.2, PES 부적절 2%; 낮은 PES 연관: 측절치·넓은 간극(−0.41/mm)·볼록한 출현윤곽(−1.26) |
 
 **보강 근거 — 생존 차이는 작고, 주된 대가는 합병증·심미·조합 (2026-12 추가).** 이 축의 결론은 "Type 1은 안전하다"에서 "Type 1은 생존 손해가 있더라도 작지만 다른 데서 값을 치른다"로 옮겨야 한다. (1) **생존**: Patel 2023(RR 0.99, 0.96–1.02)·Garcia-Sanchez 2022(RR 0.98, 0.95–1.01)는 즉시 vs 지연에서, Ickroth 2024는 즉시 vs 조기에서 유의차가 없었다. 반면 단일 임플란트만 묶은 Cosyn 2019는 즉시식립 생존이 유의하게 낮았고(94.9% vs 98.9%, RR 0.96, 0.93–0.99; 모두 조기 실패), 30편·3,049개를 묶은 Mello 2017(초록만 보유)은 지연식립 생존 우위(98.38% vs 95.21%)를, 158,824개 이스라엘 레지스트리(Findler 2026, 행정 코딩·흡연 미보정)는 골증대 동반 즉시식립의 실패 OR 1.49를 보고했다 — 이 갈림은 "RCT면 동등, 관찰연구면 열위"로 정리되지 않는다: Cosyn 2019는 RCT만 묶어도 RR 0.96(0.93–1.00)으로 비무작위(0.95, 0.90–1.01)와 거의 같았고, Garcia-Sanchez 2022와 공유하는 RCT는 Tonetti 2017 한 편뿐이라 시험 선택의 영향도 배제할 수 없다. 술후 항생제 투여 연구에서는 차이가 없고(RR 0.98, 0.94–1.02) 미투여 연구에서는 열세 경향(RR 0.93, 0.86–1.00)이었으나 가설 수준이다. (2) **합병증·심미**: Tonetti 2017 다기관 RCT에서 즉시식립은 골증대가 더 자주 필요했고 창상치유 실패와 부적절 PES가 2–5배였으며(PROM은 동등), Garcia-Sanchez 2022는 즉시식립의 11%가 엄격한 성공 기준이었다면 실패로 셌을 합병증을 겪었다고 보고했다. 반대로 Yang 2026 RCT(n=220)는 즉시식립의 PES·삶의 질 우위를 보고해, 결과는 **증례 선택과 술자**에 크게 좌우된다는 해석이 가장 일관된다. (3) **조합**: Gallucci 2026에서 즉시식립+조기부하(1B)는 91.6%로 9조합 중 최저였다 — 70개·범위 66.7–96.3%로 정밀도가 매우 낮아 "1B가 나쁘다"보다 "1B는 거의 검증되지 않았다"가 정확하다. Rieder 2014는 수복 쪽에서 비슷한 교훈을 준다: 조기식립 후 즉시수복은 즉시+즉시나 조기+조기보다 PES가 낮았다. → **임상 함의**: Type 1을 고를 때는 조기 실패 가능성을 설명하고 "이 환자·이 술자에서 합병증·심미 실패를 감당할 수 있는가"를 묻고, 식립 시기와 부하 시기를 처음부터 한 조합(1A 또는 1C)으로 정한다. 시기 결정의 세부 trade-off는 [[overviews/implant-placement-timing-immediate-early-delayed]]·[[overviews/immediate-implant-placement-loading-timing-evidence-overview]]. [확인]
 
-**보강 근거 — Tonetti 2017과 "반대" 결과의 위치 (2026-12-15).** Groenendijk 2023 다기관 증례군은 즉시식립의 PES 부적절을 2%로 보고해 Tonetti 2017의 42%와 정반대처럼 보인다. 그러나 두 연구는 바로 결과를 가른 변수에서 다르다: Tonetti는 Bio-Oss+Bio-Gide 후 일차봉합을 시도했고(실제 달성 62% vs 지연 82%) 즉시 임시수복 없이 접착 브릿지를 썼으며, 고찰에서 스스로 "임시수복을 하지 않은 선택이 결과에 영향을 주었을 수 있다"고 적었다. Groenendijk는 무판막·최대 구개측 식립·간극 이식·즉시 나사유지 임시수복을 쓰고 치주염·다량 흡연을 제외했으며 구개측 골 ≥5 mm를 요구했다. → 단일군·17% 탈락·제조사 지원 APC라 RCT를 뒤집지 못하며, Tonetti의 "선택된 증례에 한정" 결론과도 모순되지 않는다. 읽는 법은 "즉시식립의 심미 대가는 프로토콜에 따라 크게 줄어든다"는 조건부 정밀화다(relations: `refines`). 같은 코호트의 CBCT 결과는 축 3의 Staas 2026. [확인]
+**보강 근거 — Tonetti 2017과 "반대" 결과의 위치 (2026-12-15).** Groenendijk 2023 다기관 증례군은 즉시식립의 PES 부적절을 2%로 보고해 Tonetti 2017의 42%와 정반대처럼 보인다. 그러나 두 연구는 바로 결과를 가른 변수에서 다르다: Tonetti는 Bio-Oss+Bio-Gide 후 일차봉합을 시도했고(실제 달성 62% vs 지연 82%) 즉시 임시수복 없이 접착 브릿지를 썼으며, 고찰에서 스스로 "임시수복을 하지 않은 선택이 결과에 영향을 주었을 수 있다"고 적었다. Groenendijk는 무판막·최대 구개측 식립·간극 이식·즉시 나사유지 임시수복을 쓰고 치주염·다량 흡연을 제외했으며 구개측 골 ≥5 mm를 요구했다. → 단일군·17% 탈락·제조사 지원 APC라 RCT를 뒤집지 못하며, Tonetti의 "선택된 증례에 한정" 결론과도 모순되지 않는다. 읽는 법은 "즉시식립의 심미 대가는 프로토콜에 따라 크게 줄어든다"는 조건부 정밀화다(relations: `refines`). 2026-12-30에 대조군 있는 자료가 하나 더해졌다: Ickroth 2026 RCT는 양군에 경조직 이식·가이드 수술·즉시 임시수복을 적용했고 즉시식립의 PES가 낮지 않았다(11.10 vs 10.14, p=0.06). 다만 실패 2건은 모두 즉시군이었고(7.14% vs 0%, NS), 비교군이 치조제 보존 후 4개월 식립이라 Tonetti의 12주 지연과 같은 비교는 아니다. 같은 코호트의 CBCT 결과는 축 3의 Staas 2026. [확인]
 
 **임상 ladder**:
 1. **Type 1 후보** — 협측 plate intact (CBCT 확인) + 4벽 socket + 1차 안정성 ≥35 Ncm 가능 + 환자 협조 양호 + 술자 숙련.
@@ -193,6 +196,8 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 **보강 근거 — periapical pathology socket.** 술전 치근단 병소가 있는 socket의 IIP는 적절한 debridement 동반 시 가능하다는 Pranckeviciene 2024 결론을 후향 코호트가 뒷받침한다([[immediate-implant/infected-socket/colak-2023-immediate-implant-periapical-pathology-retrospective]]), 치주염 병력 socket에서도 단기 생존이 보고된다([[immediate-implant/infected-socket/li-2025-immediate-implant-periodontitis-short-term-retrospective]]). [미검증] 단 장기 데이터는 여전히 부족. **상충 근거 (2026-12 추가)**: [[immediate-implant/infected-socket/de-oliveira-neto-2019-immediate-dental-implants-placed-into]] (SR+MA, 8편·935개, 항생제 투여·≥1년 추적 연구만)는 감염 socket의 실패 RR 2.99 (95% CI 1.04–8.56, I²=0%)를 보고했다 — 다만 하한이 1.04로 경계적이고, 포함 연구가 전부 비무작위·편향 불명확~높음이며, 급성/만성·근관/치주 기원을 구분하지 않았다. Hamilton 2023 ITI 합의도 "근관 감염 부재"를 Type 1A 생존 개선 인자(+2.6%p)로 보았다. → "근단 병변 = 금기"는 여전히 오판이지만 "근단 병변 = 위험 0"도 아니다. **만성 병변 + 철저한 소파 + 항생제 → IIP 가능, 급성 화농 → 조기식립** 분기는 [[overviews/immediate-implant-infected-sites-decision]]이 담당한다. [확인]
 
 **보강 근거 — 부위별 위험과 상악동 병변 flag.** site selection은 협측벽뿐 아니라 악골 부위에도 강하게 좌우된다. Aung 2024 (단일 술자 후향, tapered SLA 골수준 49개, 평균 7.4y)는 즉시식립의 부위별 5년 생존을 지도화했다 — 하악 전 부위·상하악 소구치 100%, 상악 대구치 95.8%, **상악 전치 85.4%로 최저**이며, 3건의 실패가 모두 **상악동 병변(부비동염·기낭화·기왕 sinus 수술)** 연관이었다. → **임상 함의**: 즉시식립은 하악·소구치에서 가장 예측 가능하고 상악 전치/대구치는 case selection이 엄격해야 하며, **상악동 병변이 있는 socket은 즉시식립보다 sinus lift/graft 동반 지연식립을 우선**한다. [확인] (이 SLA 표면에서는 흥미롭게도 변연골이 소실이 아닌 5년에 걸친 점진적 증가를 보였다.)
+
+**손상 소켓 RCT 통합 (2026-12-30, 초록만).** [[immediate-implant/gap-grafting/campi-2025-immediate-implant-damaged-sockets-rct-sr-ma]] (RCT 5편, 135명·138개)는 손상 발치와의 즉시식립을 비손상 발치와 또는 치유 부위와 비교해 생존 100%, PES 유의차 없음을 보고했다. 저자들은 골재생이 필수였고 자료가 단기라고 적었으며, 초록에는 통합 추정치·결손 크기가 없어 위 rung의 결손 기준을 바꾸지 않는다.
 
 같은 방향의 더 큰 표본이 2026-12 갱신에서 추가됐다. [[immediate-implant/yang-2026-immediate-dental-implants-insights-into]] (단일기관 후향, 즉시식립 1,513개·781명, 10년 누적생존 93.15%)에서 조기(부하 전) 실패 위험은 하악 구치 대비 **상악 전치 HR 3.15·상악 구치 HR 2.75**, **동시 상악동 거상 HR 2.49**, 남성 HR 2.48로 높았고, 매몰 치유는 HR 0.53으로 낮았다 — 단 매몰 치유는 IT 20–25 Ncm 미만일 때 선택돼 적응증 교란이 있고, 흡연은 수집되지 않았다. 레지스트리(Findler 2026)도 상악 대구치 3.36%·상악 절치 3.09% vs 하악 1.61–1.69% 실패로 같은 기울기를 보였다. 후방부 전체로 보면 즉시 vs 지연 생존은 동등하다([[immediate-implant/moy-2016-single-implants-dorsal-posterior-areas-sr]]: 즉시 96.9% vs 지연 96.8%, 골소실 0.85 vs 0.55 mm; [[immediate-implant/molar-septum/atieh-2010-immediate-placement-loading-molar-implants-sr-ma]]: 발치와 대구치 9편·1,013개 생존 99.0%, 둘 다 초록만 보유). → **임상 함의**: "상악 + 상악동 처치 동반"은 즉시식립의 독립 위험 신호로 반복 확인됐다. 증례 선택에서 부위를 협측벽과 같은 무게로 채점한다. [확인]
 
@@ -362,6 +367,12 @@ Liu 2025 ([[immediate-implant/liu-2025-iip-iipp-classification-surgical-restorat
 - Type 1 IIP — 환자 동의 시 보험 적용 (single-tooth). 다중 IIP·CTG·GBR add-on은 환자 부담.
 
 ## Related Papers
+
+### 신규 추가 (2026-12-30) — 서베일런스
+
+- 축 1 timing: [[immediate-implant/ickroth-2026-immediate-vs-delayed-implant-placement-multicenter-rct]] — 치조제 보존+지연식립과 비교한 다기관 RCT
+- 축 2 site: [[immediate-implant/gap-grafting/campi-2025-immediate-implant-damaged-sockets-rct-sr-ma]] — 손상 소켓 RCT 5편 SR+MA (초록만)
+- 축 5 loading: [[immediate-implant/primary-stability/carosi-2026-implant-macrogeometry-immediate-isq-rct]] — 구치부 즉시식립 30개, 공격적(TLX) vs 보존적(TLC) 디자인: 보정 ISQ 차이는 1·2개월에만(+3.84·+3.70), 6개월 양군 74.9; 2개월 임시수복에서 6개월 생존 100%. 중간 보고이고 저자들은 ISQ ≥70이 검증된 부하 기준이 아니라고 밝힘
 
 ### 신규 추가 (2026-12-15) — 사용자 PDF 배치, 본문 축에 엮음
 
