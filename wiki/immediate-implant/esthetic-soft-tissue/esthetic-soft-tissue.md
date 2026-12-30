@@ -2,7 +2,7 @@
 title: "즉시식립·심미연조직 — esthetic-soft-tissue"
 authors: navigation
 year: 2026
-date: 2026-12-15
+date: 2026-12-31
 doi: N/A
 source: navigation
 category: immediate-implant/esthetic-soft-tissue
@@ -15,20 +15,20 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·심미연조직
 > - **범위**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-> - **수록 논문**: 87편
+> - **수록 논문**: 90편
 
 ## Three-line Summary
 
 **Scope**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-**Indexed papers**: 87 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
+**Indexed papers**: 90 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·심미연조직
-**수록 논문**: 87편
+**수록 논문**: 90편
 **하위 카테고리**: 없음
 
-## Papers in this Category (87)
+## Papers in this Category (90)
 
 | Paper |
 |---|
@@ -66,6 +66,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma|Soft and hard tissue changes after immediate implant placement and immediate loading in esthetic zone: SR+MA]] |
 | [[galve-huertas-2024-inverted-body-shift-design-pilot|Immediate Implant Placement in the Esthetic Area Using an Inverted Body-Shift Design: A Prospective Clinical Pilot Study]] |
 | [[girlanda-2019-deproteinized-bovine-bone-derived-collagen|Deproteinized bovine bone derived with collagen improves soft and bone tissue outcomes in flapless immediate implant approach and immediate provisionalization: a randomized clinical trial]] |
+| [[godani-2024-immediate-interim-restoration-immediate-implant-sr-ma|Impact of immediate interim restoration on peri-implant tissues around immediately placed single dental implants in the esthetic region: A systematic review and meta-analysis]] |
 | [[gomez-meda-2021-esthetic-biological-contour-emergence-profile|The esthetic biological contour concept for implant restoration emergence profile design]] |
 | [[gonzalez-martin-2020-contour-management-implant-restorations-emergence-profiles|Contour Management of Implant Restorations for Optimal Emergence Profiles: Guidelines for Immediate and Delayed Provisional Restorations]] |
 | [[groenendijk-2023-factors-associated-esthetic-outcomes-flapless|Factors Associated with Esthetic Outcomes of Flapless Immediate Placed and Loaded Implants in the Maxillary Incisor Region—Three-Year Results of a Prospective Case Series]] |
@@ -82,6 +83,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[lambert-2025-soft-tissue-augmentation-immediate-implant-sr|Esthetic and patient-reported outcomes in immediate implants with adjunctive surgical procedures to increase soft tissue thickness/height: A systematic review]] |
 | [[li-2019-dynamic-peri-implant-soft-tissue-scan|Dynamic changes of peri-implant soft tissue after interim restoration removal during a digital intraoral scan]] |
 | [[lim-2022-immediate-implant-gbr-sctg-dog|Immediate implant placement in conjunction with guided bone regeneration and/or connective tissue grafts: an experimental study in canines]] |
+| [[lu-2024-wound-closure-immediate-implant-esthetic-nma|Effect of different wound closure interventions on the clinical outcomes following immediate implant placement in the aesthetic area: A network meta-analysis based on thirty-four studies]] |
 | [[mahramli-2026-immediate-implant-provisionalization-soft-hard-tissue-sr|Effects of Immediate Implant Placement and Provisionalization on Soft and Hard Tissues: A Systematic Review]] |
 | [[martins-2024-facial-bone-wall-immediate-implant-esthetic|Is the facial bone wall critical to achieving esthetic outcomes in immediate implant placement with immediate restoration? A systematic review]] |
 | [[nassani-2025-immediate-vs-delayed-implant-bony-defect-commentary|Immediate versus delayed single-tooth implant placement in bony defect sockets in the aesthetic zone: Is an intact buccal wall necessary?]] |
@@ -119,3 +121,4 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[yan-2016-soft-hard-tissue-immediate-placement-restoration-esthetic|Soft and Hard Tissue Changes Following Immediate Placement or Immediate Restoration of Single-Tooth Implants in the Esthetic Zone: A Systematic Review and Meta-Analysis.]] |
 | [[yang-2019-labial-bone-thickness-esthetics-iipp|The thickness of labial bone affects the esthetics of immediate implant placement and provisionalization in the esthetic zone: A prospective cohort study]] |
 | [[zadikian-2026-open-healing-immediate-implant-mucosa|Impact of an open healing approach on peri-implant mucosa following immediate implant placement with transmucosal provisionalization: a systematic review and meta-analysis]] |
+| [[zhang-2026-ctg-soft-tissue-dimensions-iipp-rct|The Effect of Connective Tissue Grafting on Soft Tissue Dimensional Changes After Immediate Implant Placement and Provisionalization: A Randomized Clinical Trial]] |
