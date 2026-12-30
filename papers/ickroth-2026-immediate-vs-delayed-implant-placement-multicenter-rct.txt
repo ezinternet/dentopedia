@@ -1,0 +1,233 @@
+TITLE: A Multicenter Randomized Controlled Trial Comparing Immediate to Delayed Implant Placement: One‐Year Results
+AUTHORS: Ickroth Axelle, Colman Roos, De Bruyckere Thomas, Eghbali Aryan, Lasserre Jérôme, Pitman Jeremy, Toma Selena, Tudts Marco, Younes Faris, Cosyn Jan
+JOURNAL: Clinical Implant Dentistry and Related Research
+ID[pmcid]: PMC13884677
+ID[pmcid-ver]: PMC13884677.1
+ID[pmcaid]: 13884677
+ID[pmcaiid]: 13884677
+ID[pmid]: 43209653
+ID[doi]: 10.1111/cid.70207
+ID[publisher-id]: CID70207
+ID[other]: CID-26-00641
+
+## ABSTRACT
+ABSTRACT
+ObjectivesTo compare immediate implant placement (IIP) with delayed implant placement (DIP) 1 year after tooth extraction.
+Materials and MethodsThis multicenter, parallel, randomized controlled superiority trial included 60 patients requiring a single implant in the anterior maxilla (15–25). Patients were randomly allocated to the test group (IIP: n = 30) or control group (DIP: N = 30). IIP was performed in combination with buccal socket grafting. DIP included alveolar ridge preservation and implant installation after 4 months. In both groups, implants were immediately provisionalized and permanent crowns were installed at 9 months. The following outcome parameters were assessed at 1 year and an intention‐to‐treat analysis was performed: hard and soft tissue changes, pink esthetic score, clinical outcomes, and patients' esthetic satisfaction.
+ResultsFifty‐two patients (IIP: n = 26; DIP: n = 26) could be re‐assessed at 1 year. The estimated mean difference in soft tissue contour changes between the groups was 0.19 mm (95% CI [0.01–0.38]; p = 0.05), with IIP showing less contour loss. The estimated mean difference in pink esthetic score between the groups was −0.96 (95% CI [−1.96 to 0.04]; p = 0.06), indicative of a superior esthetic outcome for IIP. Horizontal buccal bone changes were less than 1 mm, and vertical buccal bone changes were close to 0 without significant between‐group differences. Buccal bone thickness was over 2 mm close to the implant platform without significant between‐group difference. Healthy peri‐implant conditions were found in both groups. Patients' esthetic satisfaction was high with no between‐group difference.
+ConclusionIIP resulted in greater soft tissue preservation and showed a trend toward superior esthetic outcomes when compared to DIP.
+Trial RegistrationNCT04741607
+
+## Introduction
+
+Immediate implant placement (IIP) has become a well‐established treatment concept for replacing missing teeth in the anterior maxilla, primarily due to its ability to shorten treatment time and facilitate early restoration [1]. Nevertheless, IIP remains technically demanding and does not prevent the physiological remodeling of both the alveolar bone and overlying soft tissues that follows tooth extraction [2, 3]. Grafting of the buccal gap and soft tissue augmentation have been shown to mitigate these post‐extraction dimensional changes [4, 5, 6]. In addition, immediate provisionalization contributes substantially to the preservation and stabilization of the peri‐implant soft tissues [7]. This trimodal approach, combining hard tissue augmentation, soft tissue augmentation, and immediate provisionalization, has enhanced the predictability of IIP and may be considered the current state of the art for implant therapy in the esthetic zone [8].
+
+Despite these advantages, IIP is not always feasible, as sufficient apical and/or palatal bone is required to achieve prosthetically driven implant placement with adequate primary stability [8]. In addition, very long roots may limit the feasibility of IIP [9]. When IIP cannot be performed, alveolar ridge preservation (ARP) in combination with delayed implant placement (DIP) may serve as a valuable alternative. Main advantages are its versatility [9], and lower technical demands compared with IIP [10].
+
+Despite earlier studies comparing IIP and DIP [11, 12, 13, 14, 15], few have specifically investigated soft tissue contour changes. Cosyn and co‐workers [10] assessed soft tissue changes following IIP and DIP, both performed in combination with hard tissue augmentation and immediate provisionalization, but without soft tissue augmentation. At 6 months, significantly greater soft tissue loss was observed following DIP. Interestingly, this finding did not appear to influence the decision to perform soft tissue augmentation, as only a minority of patients in either group received a connective tissue graft after 6 months. The objective of the present study was to report the one‐year outcomes of the same patient cohort, with a particular focus on soft tissue contour changes.
+
+## Materials and Methods
+
+This study reports the one‐year outcomes of a previously initiated multicenter, parallel, randomized controlled superiority trial comparing IIP with DIP. The study protocol was registered at ClinicalTrials.gov (NCT04741607). The trial was conducted in accordance with the Declaration of Helsinki (1975, revised in 2013), approved by the Ethical Committee of Ghent University Hospital (B6702020000834) and adhered to the ID‐COSM initiative on the reporting of a core set of mandatory outcomes for clinical trials in implant dentistry [16].
+
+### Patient Selection
+
+Patients were recruited between June 2021 and June 2022 across six centers. Ten patients per center were enrolled during a screening visit based on predefined inclusion and exclusion criteria.
+
+Inclusion criteria were as follows:
+At least 18 years old.Good oral hygiene defined as full‐mouth plaque score ≤ 25% [17].Presence of a single‐rooted tooth in the anterior maxilla (15–25) that needs to be extracted for any reason.At least one neighboring tooth present.At least 3 mm bone available at the apical or palatal aspect of the root as assessed on CBCT to ensure primary implant stability of at least 25 Ncm.Intact buccal bone wall (Type I socket) or minor buccal bone dehiscence (Type IIa socket) at the time of extractionSigned informed consent.
+
+Exclusion criteria were as follows:
+Any systemic disease.Pregnancy.Smoking.Untreated periodontal disease.Untreated caries lesions.Suppuration and/or active infection around the failing tooth.Midfacial recession at the failing tooth.
+
+### Randomization, Allocation Concealment and Blinding
+
+Six experienced implant surgeons from different periodontal practices in Belgium participated in this multicenter RCT, each treating 10 patients. Prior to study initiation, a training and calibration session was conducted to standardize the digital workflow and all surgical and prosthetic procedures.
+
+Block randomization was performed per center, with each center receiving an equal number of sealed envelopes per treatment group (n = 5). Allocation was disclosed only after tooth extraction and remained concealed from the examiners and statistician to ensure blinded outcome assessment and data analysis, respectively. Only a subset of clinical parameters (implant survival, plaque, bleeding on probing, and probing depth) was assessed non‐blinded, as these were recorded by the treating surgeon.
+
+### Study Interventions
+
+During the first screening visit, a CBCT scan and intra‐oral scan of the maxillary arch were taken, and data was collected in DICOM and STL format, respectively. Files were imported into dedicated treatment planning software (DTX Studio, Nobel Biocare AB, Göteborg, Sweden) to enable partial‐static computer‐assisted implant surgery. Surgical guides were manufactured for all patients upon inclusion, irrespective of group allocation, although in the DIP group they were only utilized after a 4‐month healing period.
+
+Patients received prophylactic systemic antibiotics (amoxicillin 2 × 1000 mg) and anti‐inflammatory medication (ibuprofen 600 mg) 1 hour prior to surgery. After oral disinfection (PerioAid 0.12% mouth rinse, Dentaid, The Netherlands) and administration of local anesthesia (Septanest Special, Septodont, Saint‐Maur‐des‐Fossés, France), the failing tooth was extracted without flap elevation. After socket debridement, a sealed envelope was opened to determine allocation to one of the treatment modalities.
+
+#### Test Group: IIP
+
+Patients in the test group received an immediate implant (Straumann BLX RB, 3.75 mm; Institut Straumann AG, Basel, Switzerland) in the safe zone as described by Cosyn and De Bruyckere (2026) [8]. If primary stability reached ≥ 25 Ncm, an implant impression was taken for provisional crown fabrication. The buccal gap was filled with collagen‐enriched deproteinized bovine bone mineral (Bio‐Oss Collagen, Geistlich Pharma AG, Wolhusen, Switzerland) up to the implant shoulder, and a healing abutment was placed.
+
+Post‐operatively, patients received antibiotics (amoxicillin 1000 mg, twice daily for 4 days), analgesics as needed (ibuprofen 600 mg), and chlorhexidine 0.12% rinses (twice daily for 7 days). After 2 days, the healing abutment was replaced with a non‐occluding provisional crown adhering to the EBC concept [18]. At 6 months, a connective tissue graft was applied when deemed necessary. At 9 months, the permanent crown was installed.
+
+#### Control Group: DIP
+
+In the control group, the socket was filled with collagen‐enriched deproteinized bovine bone mineral (Bio‐Oss Collagen, Geistlich Pharma AG, Wolhusen, Switzerland) up to the palatal bone crest and covered with a collagen matrix (Mucograft Seal, Geistlich Pharma AG, Wolhusen Switzerland). Monofilament sutures were applied to secure the collagen matrix, and the same postoperative measures were applied as in the test group (amoxicillin, ibuprofen, chlorhexidine rinses). Sutures were removed after 1 week. A removable partial denture was provided when considered necessary by the patient. The denture allowed undisturbed healing by avoiding coverage of the buccal tissues and maintaining space for the collagen matrix.
+
+After 4 months, implant placement (Straumann BLX RB, 3.75 mm; Institut Straumann AG, Basel, Switzerland) was performed using the surgical guide fabricated at intake. If primary stability was ≥ 25 Ncm, an impression was taken. A healing abutment was placed before suturing and replaced after 2 days by a non‐occluding provisional crown adhering to the EBC concept [18]. At 6 months, a connective tissue graft was applied when deemed necessary. At 9 months the permanent crown was installed.
+
+### Soft Tissue Contour Changes
+
+An intraoral scan of the maxillary arch was obtained for each patient at the screening visit and at the 1‐year follow‐up. Digital surface models were generated in STL format and imported into dedicated software (SMOP, Swissmeda AG, Baar, Switzerland). Horizontal changes in the buccal soft tissue profile were assessed according to the methodology described by De Bruyckere et al. (2020) [19]. First, a study‐relevant area of interest (AOI) was defined on the 1‐year digital surface model. The AOI extended from the buccal soft‐tissue margin to 3 mm apically in the apico‐coronal direction and was limited mesially and distally by the line angles of the implant crown. Subsequently, the digital surface models were superimposed, and the mean volumetric change in the buccal soft tissue profile (mm [3]) was calculated. Finally, the software divided the volumetric change by the AOI to obtain a linear measurement.
+
+### Hard Tissue Changes
+
+Pre‐operatively and at 1 year, a low‐dose CBCT scan was taken with standardized settings (90 kV, 6.3 mA, 9 s, voxel size 200 μm) of the complete maxillary arch. Proper patient positioning and stabilization were ensured. Cotton rolls were placed to prevent occlusal contact, and a lip retractor was used to separate the lips from the buccal soft tissues. CBCT data were delivered in DICOM format and superimposed in dedicated software (InVivo Dental Application, Anatomage, San Jose, CA) based on the best‐fit algorithm for anatomical landmarks. A horizontal reference line at the level of the implant platform and perpendicular to the long axis of the implant was constructed on the one‐year scan. Three additional horizontal lines were then constructed parallel to the horizontal reference line at 1, 3, and 5 mm apical to the platform. Linear measurements were performed to determine the overall alveolar width change, as well as the horizontal buccal bone change at the predefined levels (Figure 1). Additionally, vertical buccal bone changes were assessed (Figure 2). Finally, buccal bone thickness was assessed on the one‐year scan at the predefined levels.
+
+[FIGURE] Case illustrating the horizontal hard tissue measurements. A horizontal reference line was drawn at the level of the implant platform (brown). Three additional horizontal lines were constructed at −1 mm (yellow), −3 mm (blue), and −5 mm (orange) relative to the implant platform. Alveolar width was measured at the different levels preoperatively (first image) and at 1 year (second image). Buccal measurements were also performed at the different levels preoperatively (third image) and at 1 year (fourth image).
+
+[FIGURE] Case illustrating the vertical buccal bone measurements in relation to the implant platform. Preoperative measurement (left) and 1‐year measurement (right).
+
+CBCT scans of 10 patients were analyzed twice by the same examiner, with a two‐week interval between assessments. Depending on the outcome, the intraclass correlation coefficient (ICC) varied between 0.88 [95% CI, 0.72; 0.95] and 0.98 [95% CI, 0.95; 0.99].
+
+### Clinical Parameters and Patient's Esthetic Satisfaction
+
+Pink Esthetic Score at 1 year was evaluated based on frontal and occlusal clinical photographs.Probing depth (mm), plaque (%), and bleeding on probing (%) were registered at 1 year.Marginal bone changes (mm) were registered between the post‐operative timepoint and 1 year with the implant shoulder as reference and calibrating the distance to the implant length.Patients' esthetic satisfaction was assessed by means of a visual analogue scale (VAS) (0–100).
+
+### Statistical Analysis
+
+An intention‐to‐treat analysis was performed, retaining patients in their originally randomized groups irrespective of subsequent protocol deviations or interventions.
+
+For the numerical outcomes, linear mixed models were fitted with treatment group included as a fixed factor, the baseline measurement (if available) as a continuous covariate, and center as a random factor. Restricted maximum likelihood was used for parameter estimation. Estimated marginal means and 95% CIs were presented per treatment group. In addition, the estimated mean difference with 95% CI and p‐value were reported. Ordinal regression models were fitted for outcome variables plaque score and bleeding on probing. To avoid convergence problems, center was included in the imputation model but not in the ordinal regression model. Regarding missing values for the numerical and ordinal outcomes, a hypothetical strategy was applied in line with the ICH E9 R (1) guidance, using predictive mean matching (pmm) multiple imputation (20 imputed datasets) with the baseline measurement (if applicable), randomization arm, and center as predictors. Any implant that had to be removed during follow‐up was considered a failure. The number of failed implants was expected to be low; they were not imputed and were not included in the analyses for the numerical outcomes. Wilson score confidence intervals as well as a score confidence interval for the risk difference were calculated for implant failure based on the complete case dataset. As sensitivity analyses, score confidence intervals for the risk difference were calculated for the extreme hypothetical situation that all missing values were failed implants, and the situation where all missing values were non‐failures. Inter‐rater reliability between the measurements obtained by 2 raters was assessed using a two‐way random effects intraclass correlation coefficient (ICC) for absolute agreement of single measurements.
+
+## Results
+
+### Patient Selection
+
+Sixty patients (35 females; mean age 56.5 [SD 12.2] years) who met the inclusion criteria were enrolled in six centra and randomly allocated to either the test or control group. Patients were either periodontally healthy or had a history of successfully treated Stage I, II, or III periodontitis (two in the test group; three in the control group). All patients were enrolled in a supportive periodontal care program. Patient and site characteristics as well as the reason for tooth loss can be found in Table 1. In nine patients (five in the test group; four in the control group), an implant‐supported provisional crown could not be delivered due to lack of primary implant stability (< 25 Ncm). These patients received a healing abutment and removable partial denture (n = 5) or none (n = 4). In the test group (20 females; 10 males; mean age 53.1 [SD 10.9] years), one implant was removed due to non‐integration during initial healing, and one implant showed extensive bone loss; thus, it was removed at the one‐year visit. Two patients dropped out in the test group. In the control group (15 females; 15 males; mean age 59.8 [SD 12.7] years), there were no implant failures, yet four patients dropped out before the one‐year visit. The participants who dropped out were contacted by phone but were unable to return for reassessment due to practical constraints. The estimated percentage of implant failures amounted to 7.14% (95% CI [1.98%–22.65%]) for IIP and 0% (95% CI [0%–12.87%]) for DIP with no significant between‐group difference. A CONSORT flow diagram (Figure 3) was provided to reflect the final study population and any deviations during follow‐up. Additional baseline data pertaining to soft tissue thickness, buccal bone thickness, and the distance from the soft tissue margin to the buccal bone crest after tooth extraction can be found in an earlier paper [10].
+
+[TABLE] Baseline characteristics.
+ | Test group (IIP) | Control group (DIP)
+Age
+a | 53.1 (10.9) | 59.8 (12.7)
+Gender
+Female | 20 | 15
+Male | 10 | 15
+Location
+Central incisor | 5 | 10
+Lateral incisor | 11 | 6
+Canine | 1 | 3
+Premolar | 13 | 11
+Reason for tooth loss
+Periodontal | 0 | 2
+Endodontic | 2 | 3
+Caries profunda | 1 | 4
+Root fracture | 8 | 3
+Unrestorable | 17 | 16
+Other | 2 | 2
+
+[FIGURE] CONSORT flow diagram.
+
+At 6 months, 7 patients in the IIP group and 6 patients in the DIP group received a connective tissue graft at the buccal aspect of the implant as this was deemed necessary by the treating surgeon.
+
+### Soft Tissue Contour Changes
+
+The AOI was 26.75mm [2] (95% CI [24.36–29.13]) in the test group and 23.52 mm [2] (95% CI [21.34–25.70]) in the control group. The estimated mean difference in profilometric soft tissue changes was 0.19 mm (95% CI [0.01–0.38]; p = 0.05), with IIP showing less contour loss compared with DIP (Table 2). Figure 4 shows a clinical case of both groups illustrating soft tissue contour changes.
+
+[TABLE] Outcomes.
+ | Test group (IIP) | Control group (DIP) | p‐value
+Soft tissue contour changes
+
+a
+
+, 
+
+b | −0.48 [−0.61 to −0.35] | −0.67 [−0.80 to −0.54] | 0.05
+Overall alveolar width changes
+
+a
+
+, 
+
+b
+Level −1 mm | −0.91 [−1.31 to −0.51] | −1.28 [−1.69 to −0.86] | 0.17
+Level −3 mm | −0.55 [−0.86 to −0.24] | −0.89 [−1.21 to −0.57] | 0.13
+Level −5 mm | −0.67 [−1.04 to −0.29] | −0.86 [−1.23 to −0.48] | 0.47
+Horizontal buccal bone changes
+
+a
+
+, 
+
+b
+Level −1 mm | −0.72 [−1.02 to −0.41] | −0.94 [−1.26 to −0.62] | 0.30
+Level −3 mm | −0.59 [−0.83 to −0.34] | −0.85 [−1.14 to −0.56] | 0.19
+Level −5 mm | −0.54 [−0.81 to −0.28] | −0.87 [−1.16 to −0.58] | 0.10
+Vertical buccal bone changes
+
+a
+
+, 
+
+b | 0.28 [−0.30 to 0.85] | −0.06 [−0.63 to 0.52] | 0.32
+Buccal bone thickness
+a
+Level −1 mm | 2.34 [1.92–2.76] | 2.07 [1.61–2.53] | 0.29
+Level −3 mm | 2.09 [1.73–2.45] | 1.77 [1.40–2.15] | 0.18
+Level −5 mm | 1.73 [1.34–2.11] | 1.32 [0.94–1.70] | 0.14
+Pink Esthetic Score
+a | 11.10 [10.17–12.04] | 10.14 [9.17–11.12] | 0.06
+Probing depth
+a | 2.95 [2.53–3.37] | 2.93 [2.52–3.34] | 0.93
+Marginal bone changes
+a | −0.45 [−0.71 to −0.18] | −0.24 [−0.50 to 0.02] | 0.20
+Patients' esthetic satisfaction
+a | 92.19 [87.13–97.24] | 90.17 [85.05–95.28] | 0.30
+
+[FIGURE] Immediate implant case (a–c). Note full preservation of buccal convexity at the implant in position 25. Delayed implant case (d–f). Note soft tissue contour loss at the implant in position 24.
+
+### Hard Tissue Changes
+
+At one‐year evaluation, small overall alveolar width changes were observed in both groups (Table 2). Estimated mean differences in overall alveolar width reduction between the groups were −0.37 mm (95% CI [−0.89 to 0.15]; p = 0.17), −0.34 mm (95% CI [−0.78 to 0.10]; p = 0.13), and −0.19 mm (95% CI [−0.72 to 0.34]; p = 0.47) at level −1, −3, and −5 mm, respectively. Estimated mean differences in horizontal buccal bone changes between the groups amounted to −0.22 mm (95% CI [−0.64 to 0.20]; p = 0.30), −0.27 mm (95% CI [−0.66 to 0.13]; p = 0.19), and −0.33 mm (95% CI [−0.72 to 0.07]; p = 0.10) at level −1, −3, and −5 mm, respectively.
+
+Estimated mean differences in vertical buccal bone changes between the groups were −0.34 mm (95% CI [−1.01 to 0.34]; p = 0.32).
+
+Buccal bone thickness was 2.34 mm (95% CI [1.92–2.76]) for IIP and 2.07 mm (95% CI [1.61–2.53]) for DIP at −1 mm apical to the implant platform. When comparing IIP with DIP, the estimated mean differences in buccal bone thickness were −0.27 mm (95% CI [−0.77 to 0.23]; p = 0.29), −0.31 mm (95% CI [−0.77 to 0.15]; p = 0.18), and −0.40 mm (95% CI [−0.94 to 0.13]; p = 0.14) at levels −1, −3, and −5 mm, respectively (Table 2). None of the hard tissue changes were significantly different between the groups.
+
+### Clinical Parameters and Patient's Esthetic Satisfaction
+
+Pink Esthetic Score was 11.10 (95% CI [10.17–12.04]) in the IIP group and 10.14 (95% CI [9.17–11.12]) in the DIP group. The estimated mean difference between the groups of −0.96 (95% CI [−1.96 to 0.04]; p = 0.06) was indicative of a trend favoring IIP (Table 2).
+
+The estimated mean difference in probing depth was −0.02 mm (95% CI [−0.43 to 0.40]; p = 0.93) (Table 2). Compared with IIP, the odds of having a higher plaque score were estimated to be 30.45% lower in the DIP group (95% CI [−77.30% to 113.06%]; p = 0.52). Similarly, the odds of having a higher bleeding on probing score were estimated to be 14.73% lower in the DIP group (95% CI [−72.71% to 166.43%]; p = 0.78) (Figure 5). However, no significant differences were found between the groups.
+
+[FIGURE] Distribution of bleeding on probing and plaque scores at 1 year per group. Stacked bar charts show the percentage of patients in each score category.
+
+The estimated mean marginal bone changes amounted to −0.45 mm (95% CI [−0.71 to −0.18]) for IIP and −0.24 mm (95% CI [−0.50 to 0.02]) for DIP. The difference between groups was not significant (p = 0.20) (Table 2).
+
+VAS scores assessing patients' esthetic satisfaction were high in both groups, with a mean score of 92.19 (95% CI [87.13–97.24]) for IIP and 90.17 (95% CI [85.05–95.28]) for DIP. The difference between groups was not significant (p = 0.30) (Table 2).
+
+## Discussion
+
+This multicenter RCT compared IIP with DIP in terms of hard and soft tissue alterations after permanent crown installation. Both treatment approaches incorporated contemporary strategies to mitigate such alterations, including hard tissue augmentation and immediate provisionalization. In addition, a collagen matrix was used in the DIP group to facilitate wound closure after alveolar ridge preservation [20].
+
+The most important finding was that DIP resulted in 0.19 mm more soft tissue contour loss when compared to IIP (p = 0.05). Only a minority of the patients underwent soft tissue augmentation at 6 months, being 7/30 in the IIP group and 6/30 in the DIP group. Therefore, the observed difference was only to a minor extent affected by soft tissue augmentation. A possible explanation for the superior soft tissue contour observed in the IIP group may be the provisional restoration, which provided continuous support to the soft tissues throughout the healing process. Alternatively, some soft tissue collapse may have been inevitable following DIP since an implant‐supported provisional restoration was only installed at 4 months.
+
+Whether the observed between‐group difference of 0.19 mm in soft tissue contour loss is of clinical significance remains debatable. It was not prespecified as the primary endpoint of the study and from the patients' perspective, there is no clear evidence of a clinically meaningful difference since no statistically significant between‐group difference was observed in patient‐reported esthetic satisfaction. However, from the clinician's perspective, the difference in soft tissue contour loss may be more relevant, given a one‐unit lower Pink Esthetic Score observed in the DIP group (10.14 versus 11.10; p = 0.06). In a recent systematic review with network meta‐analysis, the estimated pink esthetic score was even 1.53 lower for DIP when compared to IIP, both in combination with immediate provisionalization [21]. In fact, IIP with immediate provisionalization was the first‐ranked treatment approach in terms of pink esthetic score outperforming DIP and early implant placement. Whether the observed difference in pink esthetic score between the IIP and DIP groups is of clinical relevance remains debatable, as patients' esthetic satisfaction was high in both groups (DIP: 90.19; IIP: 92.19), with no significant between‐group difference (p = 0.30).
+
+After 1 year, both treatment approaches showed slight alveolar ridge resorption, especially at the buccal aspect of the implant. Horizontal buccal bone changes at 1 mm apical to the implant platform amounted to −0.72 mm and −0.94 mm for IIP and DIP, respectively. Similar findings were observed at the other levels. However, there were no significant differences between the groups at any level. Vertical buccal bone changes were close to zero in both groups. In addition, IIP as well as DIP resulted in thick buccal bone walls at 1 mm apical to the implant platform pointing to 2.34 mm and 2.07 mm, respectively. These findings are consistent with healthy peri‐implant conditions, as reflected by shallow probing depths, low plaque scores, low bleeding‐on‐probing scores, and minimal marginal bone loss.
+
+Only a limited number of studies have compared IIP and DIP regarding changes in buccal bone width using CBCT. Cardaropoli and co‐workers (2022) [14] compared the overall alveolar width changes between IIP and DIP and found no significant differences between the groups at 1 year follow‐up, which is in accordance with the present study. In contrast, Prashanthi et al. (2026) [22] showed significantly greater horizontal bone loss for IIP versus DIP (−0.89 mm vs. −0.42 mm, p < 0.001). Especially, the results for DIP were lower than the ones reported in the present study and may be explained by ancillary grafting procedures at the time of implant placement in their study.
+
+Several studies have reported on buccal bone thickness following IIP. Slagter and co‐workers (2017) [23] described a buccal bone thickness of 2.05 mm at 1 year following IIP with immediate provisionalization, which is slightly lower than 2.34 mm found in the present study. In a prospective CBCT study on 100 patients who had been treated in a similar way, buccal bone thickness even amounted to 2.40 mm [24]. These results may be considered at the higher end of the range since also other cohort studies describing a buccal bone thickness of only 1 mm have been published [25]. The variability in buccal bone thickness across studies may be partly explained by differences in implant positioning. In the present study, computer‐assisted implant surgery was systematically employed, minimizing deviations between the planned and actual implant positions [26]. DIP may result in less variability in implant positioning, as the procedure is technically less demanding than IIP [10]. Donker and co‐workers (2026) [27] reported 1.9 mm buccal bone thickness after alveolar ridge preservation, DIP and immediate provisionalization, which is in accordance with the present study.
+
+Implant survival was high in both treatment groups, with estimated failure rates of 7.14% for IIP and 0% for DIP at 1 year. Although both failures occurred in the IIP group, the difference between treatment protocols was not significant, which is in line with recent systematic [28, 29]. A slightly higher risk of implant failure may be anticipated with IIP, as achieving optimal primary stability in a fresh extraction socket can sometimes be challenging. However, given the absence of a significant difference between the groups and the fact that both failing implants yielded high primary stability, any speculation regarding the underlying reasons for these failures would be conjectural.
+
+Several limitations of the present study should be acknowledged. First, CBCT‐based assessment of hard tissue dimensional changes is subject to artifacts related to scattering and variations in gray values, which may affect the delineation of bone boundaries and consequently the reproducibility and comparability of measurements. Although standardized acquisition and measurement protocols were applied, these inherent limitations of CBCT imaging cannot be eliminated. Second, changes in the vertical dimension of the peri‐implant soft tissues, including midfacial recession, were not assessed, and therefore the present analysis does not provide a complete three‐dimensional evaluation of soft tissue dimensional changes. Third, 6/60 patients could not be re‐assessed at 1 year, which may have reduced the statistical power of the study. Third, no adjustments were made for multiple comparisons; therefore, the reported p‐values should be interpreted accordingly. Finally, some protocol deviations and additional interventions occurred during the study, including the absence of a surgical guide in four patients, the lack of an implant‐supported provisional crown in nine patients, the need for ancillary guided bone regeneration in two patients in the delayed implant placement (DIP) group, and connective tissue grafting in 13 patients during follow‐up. Although these deviations and additional interventions may have influenced the clinical outcomes, they also reflect the variability encountered in clinical practice. An intention‐to‐treat approach was therefore maintained, retaining patients in their originally randomized groups irrespective of subsequent interventions. Consequently, the results should be interpreted within a treatment‐policy framework, reflecting the overall clinical outcomes of the originally assigned treatment strategies, including any additional interventions received during follow‐up, rather than the isolated effect of implant placement in the absence of further treatment.
+
+## Conclusion
+
+IIP resulted in greater soft tissue preservation and showed a trend toward superior esthetic outcomes when compared to DIP.
+
+## Author Contributions
+
+Axelle Ickroth: literature review, data collection, data interpretation, data analysis, first draft, second draft, and final article. Roos Colman: research protocol development, data analysis, final article. Thomas De Bruyckere: research protocol, surgeon, data interpretation, final article. Aryan Eghbali: research protocol, surgeon, data interpretation, final article. Jérôme Lasserre: research protocol, data interpretation, second draft, final article. Jeremy Pitman: research protocol development, data collection, data interpretation, data analysis, final article. Selena Toma: research protocol, surgeon, data interpretation, final article. Marco Tudts: research protocol, surgeon, data interpretation, final article. Faris Younes: research protocol, surgeon, data interpretation, final article. Jan Cosyn: principal investigator, funding, coordinator, research protocol development, surgeon, data interpretation, final article.
+
+## Funding
+
+The project was supported by an ITI grant (2021‐1612). Biomaterials were delivered free of charge by Institut Straumann AG (Basel, Switzerland) and Geistlich Pharma AG (Wolhusen, Switzerland).
+
+## Ethics Statement
+
+This study was registered in ClinicalTrials.gov (NCT04741607). The trial was conducted in accordance with the Declaration of Helsinki (1975, revised in 2013) and approved by the Ethical Committee of Ghent University Hospital (B6702020000834).
+
+## Conflicts of Interest
+
+The authors have stated explicitly that there are no conflicts of interest in connection with this article. Prof. Cosyn has a collaboration agreement with Institut Straumann AG (Basel, Switzerland).
