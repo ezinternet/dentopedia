@@ -310,7 +310,7 @@ Find the correct section by matching the category to the section header. Use Edi
 python3 scripts/source-fidelity-check.py {stem} --new
 ```
 
-lint checks format; this checks content against `papers/{stem}.*` — author, DOI, title, every key number in the three-line summary, every Key Quote. **ERROR → re-read the original and fix the page. Never fix it by rewording around the check.** Own arithmetic: `[calc]` on the line. Own interpretation: `[inference]`. Read the warnings too ("first/largest", "equivalent/non-inferior", numbers outside the summary). `--finish` runs the same check and stops on errors, but the single-paper path does not use `--finish`, so run it here.
+lint checks format; this checks content against `papers/{stem}.*` — author, DOI, title, every key number in the three-line summary, every Key Quote. **ERROR → re-read the original and fix the page. Never fix it by rewording around the check.** Own arithmetic: `[calc]` on the line. Own interpretation: leave it out, labelled or not (INGEST.md "인제스트 기준"). Read the warnings too ("first/largest", "equivalent/non-inferior", numbers outside the summary). `--finish` runs the same check and stops on errors, but the single-paper path does not use `--finish`, so run it here.
 
 A pass does not prove the page is right: a real number with the wrong meaning (e.g. BDI = depression scale, read as bruxism severity) passes. Check what each scale, group and comparator means yourself.
 
