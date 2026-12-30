@@ -2,7 +2,7 @@
 title: "즉시식립·초기고정 — primary-stability"
 authors: navigation
 year: 2026
-date: 2026-08-11
+date: 2026-12-31
 doi: N/A
 source: navigation
 category: immediate-implant/primary-stability
@@ -15,24 +15,25 @@ tags: [navigation, category-index, primary-stability]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·초기고정
 > - **범위**: Achieving & measuring primary/early-secondary stability specific to IIP — implant macrogeometry (wide-thread/tapered/body-shift), undersized/osteotome drilling protocols, ISQ/RFA stability-dip trajectory, CBCT primary-stability prediction (five-thread guideline), low/absent-primary-stability salvage…
-> - **수록 논문**: 10편
+> - **수록 논문**: 11편
 
 ## Three-line Summary
 
 **Scope**: Achieving & measuring primary/early-secondary stability specific to IIP — implant macrogeometry (wide-thread/tapered/body-shift), undersized/osteotome drilling protocols, ISQ/RFA stability-dip trajectory, CBCT primary-stability prediction (five-thread guideline), low/absent-primary-stability salvage, osseointegration biomechanics.
-**Indexed papers**: 10 papers in `wiki/immediate-implant/primary-stability/`.
+**Indexed papers**: 11 papers in `wiki/immediate-implant/primary-stability/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·초기고정
-**수록 논문**: 10편
+**수록 논문**: 11편
 **하위 카테고리**: 없음
 
-## Papers in this Category (10)
+## Papers in this Category (11)
 
 | Paper |
 |---|
 | [[askinekinci-2026-bic-surface-immediate-implant-stability|Virtual bone-implant contact surface effect on implant stability in fresh extraction and healed sites: a pilot randomised clinical trial]] |
+| [[carosi-2026-implant-macrogeometry-immediate-isq-rct|Design Matters? Evaluating Implant Macro-Geometry in Immediate Implants: A Randomized Clinical Trial With Six-Month Interim Analysis]] |
 | [[galve-huertas-2026-inverted-body-shift-vs-conical-rct|Immediate implant using an inverted body-shift design versus a conventional conical implant: A randomized clinical trial with 1 year follow-up]] |
 | [[hernandez-2026-wide-thread-implant-macrogeometry-immediate|Wide-thread implant macrogeometry and immediate implant placement: A systematic review of primary stability, marginal bone loss, and survival outcomes]] |
 | [[jang-2025-flapless-immediate-implant-low-primary-stability|Outcomes of flapless immediate implants with low primary stability]] |
