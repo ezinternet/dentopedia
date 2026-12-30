@@ -121,9 +121,9 @@ source_collection: external
 An empty section invites invented content. Write only what the abstract says.
 
 - `sources/`: Why Ingested · Three-line Summary · 세줄요약 · Key Quotes (≥2) · 1. Document Information · 4. Key Results and Benchmarks · 5. Limitations and Future Work
-- `wiki/`: Three-line Summary · 세줄요약 · Summary (2–3 sentences) · Results · Wiki Inference (optional) · Related Papers
+- `wiki/`: Three-line Summary · 세줄요약 · Summary (2–3 sentences) · Results · Related Papers
 - **Not allowed**: any mechanism, clinical, protocol, decision or guidance section (the check stops the ingest). If the abstract does not give a method, dose, p-value or subgroup, write "not reported in the abstract".
-- **Our own interpretation** goes only under `## Wiki Inference`, or on a line marked `[inference]` / `[추론]`. Third summary line: what the abstract cannot tell us, not advice.
+- **No interpretation of our own**, labelled or not (INGEST.md "인제스트 기준"). Third summary line: what the abstract cannot tell us, not advice.
 
 ---
 
