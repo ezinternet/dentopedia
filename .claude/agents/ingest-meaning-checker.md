@@ -21,7 +21,7 @@ Input (from the caller): the original (`papers/{stem}.pdf` or `.txt`), the sourc
 - direction or comparator reversed
 - significance wrong (a p-value moved to another comparison, "no difference" read as equivalence)
 - overstatement: causation from observational data, one study's figure generalised, a subgroup result stated for all, a safety claim the paper never reports
-- anything not in the original that is not marked `[inference]`/`[추론]` or `[calc]`/`[계산]`
+- anything not in the original, including lines marked `[inference]`/`[추론]` (not allowed on pages ingested from 2026-12-30 on); only own arithmetic marked `[calc]`/`[계산]` is allowed
 - English and Korean summaries saying different things
 - omission: the primary outcome, the main limitation, or a harm / opposite-direction result left out so that a clinician would be misled
 - the original contradicting itself (abstract vs table, text vs figure): follow the table or Results, and report it as `SOURCE-CONFLICT`, not as a page error, unless the page picked the side the data do not support
