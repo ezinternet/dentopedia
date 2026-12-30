@@ -373,14 +373,14 @@ def check_page(path: Path, tier: str, text: str, pages, sq, nums, new: bool, is_
                 if pat.search(ln) and not ok.search(flat):
                     warn.append(f"CLAIM line {i}: \"{name}\" wording, the original has none")
             if new and abstract and ADVICE.search(ln) and not re.search("inference|추론", sec, re.I):
-                warn.append(f"INFER line {i}: advice on an abstract-only page; if it is ours, mark it [inference]/[추론]")
+                warn.append(f"INFER line {i}: advice on an abstract-only page; if it is not in the abstract, delete it")
     if soft:
         warn.append("NUMBER not in the original: " + ", ".join(soft))
     if new:
         if abstract:
             for h in re.findall(r"^##\s+(.+)$", body, re.M):
                 if ABSTRACT_BAN.search(h):
-                    err.append(f"ABSTRACT section \"{h}\" is not allowed on an abstract-only page; use `## Wiki Inference`")
+                    err.append(f"ABSTRACT section \"{h}\" is not allowed on an abstract-only page; delete it")
         elif len(text) < ABSTRACT_TEXT:
             err.append(f"ABSTRACT the original has only {len(text)} characters: set `full_text: false` and use the short template")
         if tier == "S":
