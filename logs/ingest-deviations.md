@@ -1974,3 +1974,8 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-27 | ogata-2013-comparison-double-flap-incision-periosteal | source-data-issue | Batch 2 recheck: bleeding (P=.061) still listed as an advantage in the periosteal overview, the index and the Bahaa 2022 pages |
 | 2026-12-27 | pjetursson-2023-implant-fdp-material-design-outcomes-sr-ma | source-data-issue | Batch 2 recheck: ceramic-material overview attached p<0.01 to veneered zirconia only and extended the design comparison to cantilevers; the abstract compares PFM pontic FDPs with PFM splinted crowns |
 | 2026-12-27 | krennmair-2024-maxillary-sinus-augmentation-with-anorganic | source-data-issue | Batch 2 recheck: DBBM overview drew a selection rule from 11 patients and omitted the bone-to-graft contact difference |
+| 2026-12-30 | zhang-2026-ctg-soft-tissue-dimensions-iipp-rct | source-data-issue | Table 3 crest-level CTG: SD baseline 0.12, 6mo 0.51, change 0.73 exceeds max possible 0.63; same cohort as jiang-2020 but n differs (44/43 vs 42/40) |
+| 2026-12-30 | lu-2024-wound-closure-immediate-implant-esthetic-nma | source-data-issue | Corrigendum PMID 40082124 exists; content not available in PubMed |
+| 2026-12-30 | campi-2025-immediate-implant-damaged-sockets-rct-sr-ma | abstract-only | no PMC record; built from PubMed abstract |
+| 2026-12-30 | lu-2024-wound-closure-immediate-implant-esthetic-nma | abstract-only | no PMC record; built from PubMed abstract |
+| 2026-12-30 | godani-2024-immediate-interim-restoration-immediate-implant-sr-ma | abstract-only | no PMC record; built from PubMed abstract |
