@@ -414,11 +414,11 @@ function calculate(e){
       rec='Ibuprofen 600mg / Acetaminophen 1000mg alternate × 2–3일 (6–8h 급성엔 Diclofenac+APAP 또는 Ketorolac, 24h 지속엔 Naproxen·Novafen)' + (proc === 'endo_acute' ? ' + Diclofenac potassium 50mg 고려' : '');
       why='Smith 2017 SR-MA: 술전 통증 동반 endo에 Ibuprofen 600mg 유효. 단회 진통은 시간대 의존 — Diclofenac+APAP·Ketorolac이 6–8h 최강(Ping 2026: Ketorolac SMD −0.82, rescue RR 0.50)이나 12–24h 소실, Naproxen·Novafen이 24h 지속 (Kelidari 2026 NMA). ' + (proc === 'endo_acute' ? 'Vatankhah 2023: 비가역 치수염에 Diclofenac K 우월.' : '');
     } else if (proc === 'simple_ext') {
-      rec='Ibuprofen 400mg 또는 Naproxen Na 440mg (단독 또는 +APAP 500mg)'; why='ADA 2024 CPG (Carrasco-Labra, JADA 155:102-117): 단순 발치 후 오피오이드 사용 반대 권고(Conditional, Low certainty). 코르티코스테로이드 진통 보조 추가도 반대(Conditional, Very Low certainty). 비오피오이드 1차 — NSAID가 치과 통증의 염증 기전을 직접 차단. Miroshnychenko 2023 NMA: IBU+APAP 병용 최저 NNT.';
+      rec='Ibuprofen 400mg 또는 Naproxen Na 440mg (단독 또는 +APAP 500mg)'; why='ADA 2024 CPG (Carrasco-Labra, JADA 155:102-117): 단순 발치 후 오피오이드 사용 반대 권고(Conditional, Low certainty). 코르티코스테로이드 진통 보조 추가도 반대(Conditional, Very Low certainty). 비오피오이드 1차 — NSAID가 치과 통증의 염증 기전을 직접 차단. Miroshnychenko 2023 NMA: IBU+APAP 병용의 통증 완화 점추정이 가장 큼.';
     } else if (painExp === 'low') {
-      rec=firstLine; why='ADA 2024 CPG 근거: 비오피오이드 1차. Miroshnychenko 2023: NNT ~1.5. Opioid 처방 금지.';
+      rec=firstLine; why='ADA 2024 CPG 근거: 비오피오이드 1차. Moore 2015 Cochrane: IBU+APAP 병용 NNT ~1.5. Opioid 처방 금지.';
     } else {
-      rec=firstLine; why='Miroshnychenko 2023 Network MA (82 RCT, n=9,095): Ibuprofen+APAP 병용이 최저 NNT. Opioid·Tramadol은 placebo 동등. ADA 2024 CPG 비오피오이드 1차 원칙.';
+      rec=firstLine; why='Miroshnychenko 2023 Network MA (외과적 발치, 82편, 통증 분석 n=9,095): Ibuprofen+APAP 병용의 통증 완화가 가장 큼. Oxycodone 5mg·Codeine 60mg 단독과 Tramadol+APAP는 위약과 차이 없음. ADA 2024 CPG 비오피오이드 1차 원칙.';
     }
     blocks.push(axis(lvl, '축 4 — 진통제', rec, why, ref));
   }

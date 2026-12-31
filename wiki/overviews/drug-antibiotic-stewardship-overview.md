@@ -72,7 +72,7 @@ agenda: agenda/2026-05-27_drug-overview-split.md
 > [!summary] 한국어 핵심요약
 > - 치과 항생제 처방의 1차 원칙은 제한 (restrictive) — 25편 (SR+MA 7, umbrella SR 4, SR 3, RCT 2, 지침·합의 2, narrative 2, 처방행태 3, retrospective 2) 종합 결론으로, 권고가 가장 빠르게 좁아지는 영역이다.
 > - 감염성 심내막염 (Infective Endocarditis, IE) 예방적 항생제는 4개 최고위험군 (인공판막·과거 IE·선천성 청색 심장병·심장이식 후 판막병변) 에만 적응 — Wilson 2021 AHA, Sperotto 2024 SR-MA (n=1.15M). Loper 2025 SR은 소아 선천성 심장질환 (Congenital Heart Disease, CHD) 집단에서 균혈증 (Bacteremia) 감소 연관 (OR 0.24)을 보고했으나 GRADE 근거 수준 매우 낮음 — 일상 구강위생 강조는 Wilson 2021 AHA 권고. [확인]
-> - 단순 발치 (intact dentition) 에는 예방적 항생제가 dry socket·감염·통증 감소에 효과 없음 → 시행 안 함 (Lodi 2021 Cochrane). [확인]
+> - 단순 발치 (intact dentition) 에는 예방적 항생제를 쓰지 않음. Lodi 2021 Cochrane에서 통증·발열·부종·개구장애에는 효과 근거가 없고, 건성와는 1명을 막는 데 46명 투여가 필요했다(대부분 매복 사랑니를 뽑은 건강한 환자). 이득이 작아 내성·이상반응과 견주면 건강한 환자의 단순 발치에는 정당화되지 않는다는 판단. [확인]
 > - 치주치료 (Scaling and Root Planing, SRP) 보조 전신 항생제: Botelho 2025 우산형 고찰 (Umbrella Review, 44개 SR, 221개 메타분석) — CAL 0.3–0.4 mm 통계적 개선 있으나 전체 근거 등급 "약함", SR의 65.6%가 방법론적 질 "매우 낮음". 전신 항생제는 중증 치주염에만, 국소 전달 (Local Delivery, LD) 방식이 부위 특이 깊은 치주낭에 우선. [확인]
 > - 상악동거상술 (Sinus Floor Elevation, SFE) 항생제: Díaz 2025 우산형 고찰 (7개 SR/MA, 18,900명+) — 술전 Amoxicillin 2g가 SSI 감소; 술후 연장 투여 추가 효과 없음; 슈나이더막 (Schneiderian Membrane, SM) 천공·광범위 측방 접근·전신질환 등 고위험군에만 항생제 적응. [확인]
 > - 스튜어드십 (Stewardship) 중재: Méndez-Romero 2025 SR+MA (23개 연구) — 감사+피드백 (Audit and Feedback, A&F) 기반 중재가 부적절 처방 70% 감소 (95% CI 33–86%); 교육 단독은 불충분, 디지털 임상 의사결정 지원 (Clinical Decision Support, CDS) 도구가 가장 효과적. [확인]
@@ -100,7 +100,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 
 ## 세줄요약
 
-치과 항생제 54편(SR+MA·umbrella 16·SR 6·RCT 2·지침·합의 4·narrative 8·처방행태 단면조사 6·retrospective 5·prospective 1·in silico 1) 통합: 1차 원칙은 제한(restrictive) — 감염성 심내막염(Infective Endocarditis, IE) 예방은 4개 최고위험 심장군만(Wilson 2021·Sperotto 2024 n=1.15M); 단순 발치 예방 처방 효과 없음(Lodi 2021 Cochrane); 구강외과 대부분 술기에 단일 술전 투약으로 충분, 24시간 초과 연장은 항균제 내성(Antimicrobial Resistance, AMR)만 증가(Mohammadpour 2025 125편).
+치과 항생제 54편(SR+MA·umbrella 16·SR 6·RCT 2·지침·합의 4·narrative 8·처방행태 단면조사 6·retrospective 5·prospective 1·in silico 1) 통합: 1차 원칙은 제한(restrictive) — 감염성 심내막염(Infective Endocarditis, IE) 예방은 4개 최고위험 심장군만(Wilson 2021·Sperotto 2024 n=1.15M); 단순 발치 예방 처방은 이득이 작아 권하지 않음(Lodi 2021 Cochrane, 건성와 NNT 46); 구강외과 대부분 술기에 단일 술전 투약으로 충분, 24시간 초과 연장은 항균제 내성(Antimicrobial Resistance, AMR)만 증가(Mohammadpour 2025 125편).
 
 약물 선택: 아목시실린(Amoxicillin) 1차(부작용 21.5/백만·치명 0.1/백만), 클린다마이신(Clindamycin) 회피(치명 2.9/백만, 대부분 C. difficile; Thornhill 2019 NHS 7년); 치주 깊은 낭에는 국소 전달 항생제(Local Delivery, LD)가 7일 전신 코스와 유의차 없음(Milinkovic 2025, n=38, 동등성 입증 아님), 수술 전 국소 DOX는 재생 결과 개선(Aimetti 2025 RCT NNT=2.73); 2026 처방 행태 조사 — 싱가포르·이란은 가이드라인 대비 과처방 광범위, 독일은 절제됐으나 불일치, 지식↔수행 괴리.
 
@@ -219,7 +219,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 ## 4. 처치별 근거 요약
 
 ### 4-1. 단순 발치
-[확인] Lodi 2021 Cochrane 3rd update — 무합병증 발치에서 prophylactic 항생제는 dry socket·infection·통증 감소에 effect size 작거나 무. 표준 권고: **시행 안 함**.
+[확인] Lodi 2021 Cochrane 3rd update — 예방 항생제는 감염·건성와를 조금 줄이지만(건성와 NNT 46) 통증·발열·부종·개구장애에는 효과 근거가 없음. 건강한 환자의 단순 발치에는 **시행 안 함**(이득과 내성·이상반응을 견준 판단).
 
 ### 4-2. 매복 third molar 외과적 발치
 [확인] De Angelis 2025 (체계적 문헌고찰 16편의 고찰) — 항생제가 술후 감염과 치조골염을 줄이는 경향이지만 결과가 엇갈리고(Camps-Font 감염 NNT 18, Torof는 건성 발치와 효과 없음), 부작용과 내성 때문에 신중한 사용을 권고. 단순·외과적 발치 비교는 없다. **매복·외과적 발치에 한정**하는 것은 이 위키의 운영 기준이다.
@@ -471,7 +471,7 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 
 **Q1.** 건강한 성인 환자에게 단순 사랑니(매복치 아님) 발치를 시행합니다. "예방 목적으로" 아목시실린 500mg 3일을 처방하려 합니다. 이 오버뷰에 근거해 이 처방이 적절합니까? *(근거: Lodi 2021 Cochrane)*
 
-> **모범답안**: **부적절하다.** Lodi 2021 Cochrane은 단순 발치(intact dentition)에서 항생제 예방이 건조치조골(dry socket)·감염·통증 감소에 효과 없음을 확인했다. 이 오버뷰는 "단순 발치 예방 처방 폐지"를 5룰의 1번으로 명시하고 있다. 건강한 환자의 단순 발치에서 항생제는 항균제 내성(AMR)만 기여한다. 매복치·복잡 발치·면역저하·IE 고위험군은 별도로 판단해야 하며, 이 환자는 해당하지 않는다.
+> **모범답안**: **부적절하다.** Lodi 2021 Cochrane은 단순 발치(intact dentition)에서 예방 항생제의 이득이 작다고 봤다. 건성와(dry socket) 1명을 막는 데 46명 투여가 필요했고 통증·발열·부종에는 효과 근거가 없었다. 이 오버뷰는 "단순 발치 예방 처방 폐지"를 5룰의 1번으로 명시하고 있다. 건강한 환자의 단순 발치에서 항생제는 항균제 내성(AMR)만 기여한다. 매복치·복잡 발치·면역저하·IE 고위험군은 별도로 판단해야 하며, 이 환자는 해당하지 않는다.
 
 **Q2.** 페니실린 알레르기를 이유로 클린다마이신(Clindamycin)을 처방하려 합니다. 이 오버뷰가 클린다마이신을 회피 약물로 분류하는 이유를 설명하고, 대안을 제시하세요. *(근거: Thornhill 2019 NHS 7년 약물 안전 데이터)*
 

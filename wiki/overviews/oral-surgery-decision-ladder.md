@@ -166,7 +166,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 
 Papers that cite this overview but were not yet covered above.
 
-- [[pdrn/kim-2026-efficacy-submucosal-polydeoxyribonucleotide-injection-impacted]] [rct] — split-mouth RCT after impacted third-molar removal: submucosal PDRN lowered pain on days 3 and 7 (P < 0.05) without shortening its duration. Optional adjunct, with one trial behind it.
+- [[pdrn/kim-2026-efficacy-submucosal-polydeoxyribonucleotide-injection-impacted]] [rct] — split-mouth RCT after impacted third-molar removal: submucosal PDRN lowered pain and swelling on days 3 and 7 (P < 0.05) without shortening pain duration. Optional adjunct, with one trial behind it.
 
 ## Related overviews
 

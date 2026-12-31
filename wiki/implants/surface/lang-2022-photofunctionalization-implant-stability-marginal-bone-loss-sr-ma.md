@@ -99,7 +99,7 @@ Photofunctionalization significantly accelerates the *rate* of establishing impl
 - [[implants/surface/park-2025-uv-photofunctionalization-osseointegration-soft-tissue]] — narrative synthesis of UV-PF across bone/soft-tissue/bacterial interfaces.
 - [[implants/surface/iwasa-2011-tio2-micro-nano-hybrid-biological-aging]] — mechanistic basis: UV-PF restores bioactivity via persistent electropositivity.
 - [[implants/surface/hayashi-2014-hydrocarbon-attenuates-osteoblast-titanium]] — mechanistic basis: hydrocarbon contamination suppresses osteoblasts (the contamination UV removes).
-- [[implants/surface/minamikawa-2016-long-term-degradation-titanium-biological]] — mechanistic basis: titanium biological aging persists to 6 months.
+- [[implants/surface/minamikawa-2016-long-term-degradation-titanium-biological]] — titanium discs kept losing bioactivity up to 6 months of storage (in vitro)
 - [[implants/surface/dorigatti-de-avila-2015-uv-photofunctionalization-bacterial-biofilm]] — UV-PF reduces bacterial biofilm adhesion.
 - [[implants/surface/ogawa-2025-3d-theory-osseointegration-material-topography]] — 3D theory: UV-PF reverses the time/aging dimension of osseointegration.
 - [[overviews/plasma-surface-treatment-dental-implants]] — cross-paper overview.

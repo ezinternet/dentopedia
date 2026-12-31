@@ -1,6 +1,6 @@
 ---
-title: "Aphthous stomatitis: a potentially disabling recurrent oral mucosal condition"
-authors: Mills, et al.
+title: "Recurrent Aphthous Stomatitis: A Review"
+authors: Edgar NR, Saleh D, Miller RA
 year: 2017
 date: 2017-03-01
 doi: N/A
@@ -15,33 +15,39 @@ tags: []
 
 ## Three-line Summary
 
-Narrative review of recurrent aphthous stomatitis (RAS) covering epidemiology (~20% adult prevalence), multifactorial pathogenesis (immunological, genetic, nutritional, stress), trigger factors, and a stepwise treatment algorithm.
+Narrative review of recurrent aphthous stomatitis (RAS; J Clin Aesthet Dermatol 2017; Edgar, Saleh, Miller) covering types, associated conditions, differential diagnosis and stepwise treatment.
 
-Key triggers include local trauma, emotional stress, iron/B12/folate deficiency, and gluten sensitivity; nutritional correction resolves a subset of cases; treatment steps from topical corticosteroids and analgesic mouthwashes up to systemic immunosuppressants.
+RAS is a diagnosis of exclusion: drugs, Behçet disease, Crohn disease, celiac disease, fever syndromes, blistering disease and infection must be considered. Ulcers linked to iron, folate or B12 deficiency respond dramatically to supplementation.
 
-RAS is self-limiting but frequently recurrent with significant quality-of-life impact — distinguishing nutritional/systemic causes is clinically important as it identifies a correctable subset.
+Treatment moves from topical agents to systemic drugs for severe disease, but none is curative. The review gives no RAS prevalence figure and does not mention gluten sensitivity apart from celiac disease.
 
 ## 세줄요약
 
-서술 리뷰 — 재발성 아프타성 구내염(Recurrent Aphthous Stomatitis, RAS)의 역학(성인 ~20% 유병률)·다인성 병인(면역·유전·영양·스트레스)·유발인자·단계적 치료 알고리즘을 개관.
+재발성 아프타성 구내염(Recurrent Aphthous Stomatitis, RAS)의 서술적 고찰(J Clin Aesthet Dermatol 2017; Edgar·Saleh·Miller). 유형, 동반 질환, 감별진단, 단계적 치료를 다룬다.
 
-주요 유발인자: 국소 외상, 정서적 스트레스, 철분·비타민B12·엽산 결핍, 글루텐 감수성; 영양 교정으로 일부 완치 가능; 치료는 국소 스테로이드·진통 함수제에서 전신 면역억제제까지 단계적.
+RAS는 다른 원인을 배제한 뒤 내리는 진단이다. 약물, 베체트병, 크론병, 셀리악병, 발열 증후군, 수포성 질환, 감염을 감별해야 한다. 철·엽산·B12 결핍과 관련된 궤양은 보충하면 크게 좋아진다.
 
-RAS는 자연회복되나 재발이 잦고 삶의 질 영향이 크므로, 영양/전신 원인 감별이 교정 가능한 아형을 찾는 임상적으로 중요한 과정.
+치료는 국소제에서 시작해 심하면 전신 약물로 올리지만 완치하는 약은 없다. RAS 유병률 수치는 없고, 글루텐은 셀리악병으로만 다룬다.
 
 ## Summary
-Review covering RAS epidemiology (~20% adults), pathogenesis, trigger factors, and stepwise treatment algorithm.
 
-## Key Contributions
-- ~20% adult prevalence; family history common; onset in childhood/adolescence
-- Triggers: trauma, stress, iron/B12/folate deficiency, gluten sensitivity
-- Step-up treatment: topical → systemic for frequent/major ulcers
+Narrative review of recurrent aphthous stomatitis (RAS; J Clin Aesthet Dermatol 2017; Edgar, Saleh, Miller) covering types, associated conditions, differential diagnosis and stepwise treatment. RAS is a diagnosis of exclusion: drugs, Behçet disease, Crohn disease, celiac disease, fever syndromes, blistering disease and infection must be considered. Ulcers linked to iron, folate or B12 deficiency respond dramatically to supplementation.
 
 ## Methodology
+
 Narrative review.
 
 ## Results
-RAS is self-limiting but recurrent; quality of life impact significant. Nutritional correction (iron, B12, folate) resolves subset.
+
+- **Diagnosis**: made only after other causes have been considered and dismissed.
+- **Associated factors**: trauma, stress, iron, folate or B12 deficiency, genetic factors (HLA haplotype, IL-6 polymorphism).
+- **Celiac disease**: 16% of children and 26% of adults with biopsy-proven disease reported recurrent aphthous ulcers.
+- **Minor type**: typically starts between 5 and 19 years.
+- **Treatment**: topical corticosteroids, benzocaine paste or lidocaine for pain, chlorhexidine 0.2% against superinfection; systemic drugs for severe disease. RAS remains incurable.
+
+## Limitations
+
+Narrative review without a described search or quality appraisal.
 
 ## Related Papers
 - [[oral-medicine/aphthous-stomatitis/manfredini-2021-recurrent-aphthous-stomatitis-treatment]] — related

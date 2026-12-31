@@ -15,40 +15,38 @@ tags: [access-cavity, MIA, TEC, minimally-invasive, guided-endodontics, fracture
 
 ## Three-line Summary
 
-Literature review (PubMed/Scopus/Web of Science) comparing traditional endodontic cavity (TEC) and minimally invasive access (MIA) designs on canal location, instrument operation, fracture resistance, and iatrogenic risk.
+Literature review (22 included reports: 12 in vitro studies, 4 case reports, 2 observational studies, 1 systematic review, 3 others) of traditional, minimally invasive and guided endodontic access cavities.
 
-Evidence does not support replacing TEC with MIA: MIA makes canal orifice location more difficult, restricts straight-line access for NiTi instruments, and shows conflicting or no fracture-resistance benefit, while increasing iatrogenic complication risk.
+The benefits of minimally invasive access are not fully supported by data. Studies conflict on canal location (Saygili found the traditional design unnecessary for detecting MB2) and on instrumentation (Rover and Moore found no impact). The authors consider traditional cavities the safer method.
 
-Guided endodontics (static 3D-printed templates or dynamic real-time tracking) is identified as a promising, anatomy-specific solution for pulp canal obliteration but lacks cost-benefit and RCT comparison data.
+Template-guided access is promising for straight canals or the straight part of curved canals, but evidence is mostly case reports, with concerns about cracks, heat and CBCT radiation. No randomized trial was included.
 
 ## 세줄요약
 
-문헌고찰(PubMed/Scopus/WoS): 전통 접근와동(TEC)과 최소침습 접근와동(MIA)을 근관구 위치·기구 조작·파절 저항·의원성 위험 측면에서 비교.
+전통, 최소침습, 유도 근관 접근와동을 다룬 문헌고찰(22편: 시험관 12, 증례보고 4, 관찰연구 2, 체계적 고찰 1, 기타 3).
 
-MIA로의 전환을 지지하는 근거 불충분: MIA는 근관구 탐색 어려움 증가·직선 접근 제한·파절 저항 이득 불명확·의원성 합병증 위험 증가.
+최소침습 와동의 이점은 아직 충분히 뒷받침되지 않는다. 근관 탐색(Saygili는 MB2 탐지에 전통 와동이 꼭 필요하지 않다고 보고)과 기구 조작(Rover·Moore는 영향 없음)의 결과가 엇갈린다. 저자들은 전통 와동이 더 안전한 방법이라고 본다.
 
-유도 근관치료(정적 3D 인쇄 스텐트·동적 실시간 추적)는 근관 석회화에 유망하나 비용-편익 분석·RCT 비교 데이터 부재.
+템플릿 유도 접근은 직선 근관이나 만곡 근관의 직선부에서 유망하지만 대부분 증례보고이고 균열, 발열, CBCT 피폭이 우려된다. 포함된 무작위시험은 없다.
 
 ## Summary
-Literature review evaluating traditional 근관 접근와동 (Traditional Endodontic Cavity, TEC) vs 최소침습 접근와동 (Minimally Invasive Access, MIA) cavity designs. Evidence does not support replacing TEC with MIA: MIA increases difficulty of 근관구 탐색 (canal orifice location) and iatrogenic complication risk, while fracture resistance benefits are conflicting. 직선 접근 (straight-line access) remains essential for safe NiTi instrument operation. Guided endodontics (static/dynamic) is noted as a promising approach for 근관 석회화 (pulp canal obliteration) but lacks cost-benefit data.
 
-## Key Contributions
-- Refutes the claim that MIA improves tooth prognosis over conventional TEC
-- Identifies straight-line access as still the gold standard for preventing instrument separation
-- Reviews guided endodontics as PCO-specific solution — not a universal access approach
+Literature review (22 included reports: 12 in vitro studies, 4 case reports, 2 observational studies, 1 systematic review, 3 others) of traditional, minimally invasive and guided endodontic access cavities. The benefits of minimally invasive access are not fully supported by data. Studies conflict on canal location (Saygili found the traditional design unnecessary for detecting MB2) and on instrumentation (Rover and Moore found no impact). The authors consider traditional cavities the safer method.
 
 ## Methodology
-- Literature review; PubMed, Scopus, Web of Science, Science Direct, OpenGrey
-- Two independent reviewers; supplemented by manual search and expert contact
+
+Literature review; no PRISMA flow or quality appraisal is reported. Twenty-two reports, 12 of them in vitro.
 
 ## Results
-| Feature | TEC | MIA |
-|---|---|---|
-| Canal location | Easier | More difficult |
-| Instrument operation | Better (straight-line) | Restricted |
-| Fracture resistance | Standard | Conflicting; no clear benefit |
-| Iatrogenic risk | Lower | Higher |
-| Evidence level | Well-established | Insufficient |
+
+- **Minimally invasive access**: intended to preserve tooth structure; benefit not fully supported. Conflicting results on canal location and instrumentation. No complication rates are reported.
+- **Traditional access**: judged the safer method by the authors.
+- **Guided endodontics**: a 3D-printed template guides a minimally invasive drill. For straight canals or the straight part of curved canals. Possible root cracks, root-surface heating and CBCT radiation. Dynamic navigation is not covered.
+
+## Limitations
+
+- Mostly in vitro studies and case reports; no randomized trial.
+- The authors call for more in vitro studies, then randomized and observational clinical studies.
 
 ## Related Papers
 - [[endodontics/anatomy/ribeiro-2022-guided-endodontics-static-dynamic-review]] — static vs dynamic guided endodontics

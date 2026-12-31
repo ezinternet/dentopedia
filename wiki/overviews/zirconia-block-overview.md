@@ -130,7 +130,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 - **EDS 검출 오염물(Al·Si·Ca·Fe)**: 파절기원에서 확인 — 분말 오염 또는 bur 마모 파편 추정. **제조사별 블랭크 품질 차이는 임상적으로 중요하나 불투명한 위험 인자.** [확인 — in-vitro]
 - **5Y 이질성**: 5Y 3종 중 2종은 연마해도 유의 변화 없음(소결 중 self-heal 추정), 1종은 강도↑·신뢰도↓ — 제조사 편차가 grade 편차보다 클 수 있다(Kwon 2024). [확인]
 - **임상 함의**: 유약/경량 연마로 납품된 full-contour 보철은 밀링 결함을 활성 기원으로 유지한다. 교합 조정 등으로 새 grinding mark를 도입하면 즉시 재연마한다([[overviews/zirconia-material-clinical-overview]] Thread 3). [확인]
-- **마감 관련 블록**: [[dental-materials/zirconia/ramos-2016-grinding-heat-treatment-zirconia-flexural]](연삭 손상의 열처리 회복), [[dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia]](과유약 > 연마의 강도 회복) — 단 유약은 LTD 보호가 아니다. [확인 — in-vitro]
+- **마감 관련 블록**: [[dental-materials/zirconia/ramos-2016-grinding-heat-treatment-zirconia-flexural]](연삭 손상의 열처리 회복), [[dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia]](연마는 강도 유지, 과유약은 강도 저하, 초록만) — 단 유약은 LTD 보호가 아니다. [확인 — in-vitro]
 
 ### 축 5 — 소결: 수축률·프로그램·고속소결·HIP
 

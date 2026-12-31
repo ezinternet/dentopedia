@@ -10,39 +10,45 @@ evidence_level: rct
 pdf_path: /Users/oracleneo/llm-wiki/papers/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct.pdf
 pdf_filename: kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct.pdf
 source_collection: external
+full_text: false
 tags: [DPC, MTA, calcium-hydroxide, RCT, adult, carious-exposure, 3-year]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-Multicenter parallel-group RCT (IEJ 2017, 70 adults aged 18–55, 36 months) comparing White ProRoot MTA vs Dycal Ca(OH)₂ for direct pulp capping (DPC) of carious posterior pulp exposures.
 
-MTA showed significantly superior 3-year survival vs Ca(OH)₂ (Dycal); post-operative pain at 1 week was similar between groups; success was defined as asymptomatic + positive vitality response + no radiographic pathology.
+Multicenter randomized trial (Int Endod J 2017; 70 adults aged 18–55) comparing White ProRoot MTA (n = 33) with Dycal calcium hydroxide (n = 37) for direct capping of carious pulp exposures in molars.
 
-This adult-focused RCT complements pediatric-dominant DPC literature and supports MTA as the superior capping material over Ca(OH)₂ specifically for carious adult posterior pulp exposures.
+Cumulative survival at 36 months was 85% with MTA and 52% with calcium hydroxide (p = 0.006). Postoperative pain was not associated with the capping material.
+
+The authors conclude that MTA was more effective as a direct capping material in molars with carious exposure in adults. Only the abstract is held.
 
 ## 세줄요약
-성인(18–55세) 영구 구치 우식 노출 직접치수복조(Direct Pulp Capping, DPC): White ProRoot MTA vs Dycal 수산화칼슘(Calcium Hydroxide, Ca(OH)₂) 다기관 병렬 무작위 대조 연구(RCT)(70명, 36개월, IEJ 2017).
 
-MTA 군이 3년 생존율에서 Ca(OH)₂(Dycal) 군보다 유의하게 우월; 술후 1주 통증은 양 군 유사; 성공 기준: 무증상·생활 반응 양성·방사선 이상 없음.
+성인(18–55세) 70명의 대구치 우식성 치수 노출에서 White ProRoot MTA(33명)와 Dycal 수산화칼슘(37명)의 직접치수복조를 비교한 다기관 무작위시험(Int Endod J 2017).
 
-소아 편중 문헌 흐름에 성인 데이터를 추가한 RCT로, 우식 성인 구치 노출에서 수산화칼슘 대비 MTA의 우위를 뒷받침한다.
+36개월 누적 생존율은 MTA 85%, 수산화칼슘 52%(p = 0.006). 술후 통증은 재료와 유의한 관련이 없었다.
+
+저자들은 성인 대구치 우식성 노출에서 MTA가 더 효과적이라고 결론지었다. 초록만 보유.
 
 ## Summary
-IEJ 2017 다기관 RCT. 18–55세 성인 70명; MTA(White ProRoot, n=33) vs Ca(OH)₂(Dycal, n=37); 36개월 추적. 성공 기준: 무증상 + 활력 반응 + 방사선 이상 없음.
 
-## Key Contributions
-- 성인 대상 DPC RCT — 소아 연구 편중 보완
-- MTA > Ca(OH)₂: 3년 생존율 우위
-- 술후 1주 통증: 양 군 유사
-- GI 임시 후 레진 영구 수복
+Multicenter randomized trial (Int Endod J 2017; 70 adults aged 18–55) comparing White ProRoot MTA (n = 33) with Dycal calcium hydroxide (n = 37) for direct capping of carious pulp exposures in molars. Cumulative survival at 36 months was 85% with MTA and 52% with calcium hydroxide (p = 0.006). Postoperative pain was not associated with the capping material.
 
 ## Methodology
-Multicenter; parallel-group RCT; 70명; White ProRoot MTA vs Dycal; 1wk, 6, 12, 24, 36M follow-up; vitality test + PA X-ray
+
+Multicenter randomized trial; review at 1 week and 6, 12, 24 and 36 months.
 
 ## Results
-- 3년 생존율: MTA > Ca(OH)₂ (유의)
-- 술후 통증(1주): 유의차 없음
-- 성공 정의: 무증상 + 활력 + 방사선 정상
+
+- **36-month cumulative survival**: MTA 85%, calcium hydroxide 52% (p = 0.006).
+- **Postoperative pain**: no significant association with the material.
+
+## Limitations
+
+Only the abstract is held.
 
 ## Related Papers
 - [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — 재료 비교 SR+MA

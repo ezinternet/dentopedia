@@ -15,51 +15,49 @@ source_collection: external
 
 ## Three-line Summary
 
-매복 하악 제3대구치 발치 후 submucosal PDRN
+Split-mouth RCT (Yonsei Med J 2026; 30 patients, 60 sites) after extraction of bilateral impacted mandibular third molars: submucosal PDRN 1.0 mL (1.875 mg) on one side, 1.0 mL saline placebo on the other.
 
-injection (split-mouth RCT)에서 POD3·POD7의 통증이 control side
+Pain was lower with PDRN on days 3 and 7 (p < 0.05). Swelling was also lower on day 3 (3.24% vs 5.39%, p = 0.002) and day 7 (0.27% vs 1.29%, p = 0.012). Pain duration and 2-month probing depth did not differ.
 
-대비 유의하게 감소. 통증 지속기간·부종은 유의차 없거나 작음.
+The authors ask for cautious interpretation, larger trials and head-to-head comparisons. Drug spill to the other side was possible, and adverse events were not reported as an outcome beyond the absence of systemic inflammation.
 
 ## 세줄요약
 
-매복 하악 제3대구치 발치 후 submucosal PDRN
+양측 매복 하악 제3대구치 발치 후 분할구강 무작위시험(Yonsei Med J 2026; 30명, 60부위). 한쪽에 PDRN 1.0 mL(1.875 mg), 반대쪽에 생리식염수 1.0 mL를 점막하 주사했다.
 
-injection (split-mouth RCT)에서 POD3·POD7의 통증이 control side
+통증은 3일과 7일에 PDRN 쪽이 낮았다(p < 0.05). 부종도 3일(3.24% 대 5.39%, p = 0.002)과 7일(0.27% 대 1.29%, p = 0.012)에 적었다. 통증 지속기간과 2개월 탐침 깊이는 차이가 없었다.
 
-대비 유의하게 감소. 통증 지속기간·부종은 유의차 없거나 작음.
+저자들은 신중한 해석과 더 큰 시험, 직접 비교 연구를 요청했다. 약물이 반대쪽에 영향을 줬을 수 있고, 이상반응은 전신 염증이 없었다는 언급 외에 따로 보고되지 않았다.
 
 ## 1. Document Information
 
 - **Type**: Randomized controlled trial (split-mouth design)
-- **Journal**: Yonsei Medical Journal 2026;67(2):79-86 (DOI 부분으로 추정)
+- **Journal**: Yonsei Medical Journal 2026 Jan;67(1):79-86
 - **Affiliation**: Wonju Severance Christian Hospital, OMS Dept
 - **Design**: Bilateral IMTM extraction, split-mouth (experimental side: PDRN submucosal injection, control side: saline)
 
-## 2. Key Contributions
-
-- **Oral surgery 영역 PDRN 첫 human RCT**: 기존 PDRN oral surgery evidence는 animal histomorphometry에 한정
-- POD3·POD7에서 실험측 통증 유의 감소 (split-mouth design으로 환자 간 변동성 제거)
-- Postoperative swelling 평가에 Laskin method 사용 — 비침습 reproducibility 확보
-
 ## 3. Methodology and Architecture
 
-- Split-mouth design: 동일 환자의 좌·우 IMTM에 PDRN vs saline 무작위 배정
-- Outcome: pain intensity (VAS), pain duration, swelling (Laskin method = 2 linear measurement 합)
-- Time points: POD1/POD3/POD7
+- Split-mouth RCT; 30 patients with bilateral impacted mandibular third molars; Wonju Severance Christian Hospital.
+- 1.0 mL PDRN (1.875 mg) or 1.0 mL saline, submucosal, after extraction.
+- VAS on days 3 and 7; pain duration; swelling by Laskin linear measurements (3D facial scan qualitatively); PCOQ on day 14; probing depth at 2 months.
 
 ## 4. Key Results and Benchmarks
 
-- POD3·POD7: 실험측 통증 강도 유의 ↓ (P<0.05)
-- Pain duration: 양측 유의차 없음 — split-mouth design 한계로 환자가 좌우 구분 어려움
-- Swelling: Laskin method 측정, 자세한 수치는 본문 참조 (abstract에서는 결론 기준 일부 유의 향상 시사)
+| Outcome | PDRN | Saline | p |
+|---|---|---|---|
+| Swelling, day 3 (%) | 3.24 ± 2.22 | 5.39 ± 2.56 | 0.002 |
+| Swelling, day 7 (%) | 0.27 ± 0.71 | 1.29 ± 1.97 | 0.012 |
+| PCOQ, day 14 | 18.70 ± 6.89 | 24.30 ± 6.18 | 0.010 (favours PDRN) |
+| Probing depth, 2 months (mm) | 3.12 ± 1.16 | 3.25 ± 1.22 | 0.164 |
+
+- Pain intensity was lower with PDRN on days 3 and 7 (p < 0.05); pain duration did not differ.
+- No systemic inflammation was seen in any case; adverse events were not otherwise reported.
 
 ## 5. Limitations and Future Work
 
-- Pain은 subjective + split-mouth에서 좌우 구분 모호 → pain duration 평가 한계
-- Blood clot 형성·food debris·infection 등 통증 영향 confounder 분리 어려움
-- Single center, 작은 표본 (정확 n은 본문 확인 필요)
-- PDRN dose·timing의 최적화 추가 검증 필요
+- Small, single-center. Spill or cross-contamination between sides was possible.
+- The authors suggest the split-mouth design may have made pain duration hard to judge.
 
 ## 6. Related Work
 

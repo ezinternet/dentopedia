@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Meta-analysis of 21 RCTs (up to 60-month follow-up) showing that silorane,
+Systematic review of 21 randomized trials (20 pooled; up to 60 months) comparing composites with modified monomers (13 silorane, 4 ormocer, 3 bulk-fill, 1 InTen-S) with conventional methacrylate composites in posterior permanent teeth.
 
-ormocer, and bulk-fill composites have similar clinical performance to conventional methacrylate
+Marginal adaptation at 12 months favored methacrylate (OR 1.77, 95% CI 1.25–2.50, p = 0.001). Marginal discoloration, recurrent caries, retention and postoperative sensitivity showed no significant difference.
 
-composites, except for marginally inferior marginal adaptation at 12 months for modified-monomer composites.
+The low-shrinkage claim did not bring a clinical advantage. Silorane dominates the data and bulk-fill has only three studies, so the result says little about bulk-fill.
 
 ## 세줄요약
 
-Meta-analysis of 21 무작위 대조 시험 (RCT)s (up to 60-month follow-up) showing that silorane,
+구치부 영구치에서 변형 단량체 레진(실로레인 13편, 오모서 4편, 벌크필 3편, InTen-S 1편)과 일반 메타크릴레이트 레진을 비교한 무작위시험 21편의 체계적 문헌고찰(통합 20편, 최장 60개월).
 
-ormocer, and bulk-fill composites have similar 임상적 (Clinical) performance to conventional methacrylate
+12개월 변연 적합은 메타크릴레이트가 우수했다(OR 1.77, 95% CI 1.25–2.50, p = 0.001). 변연 변색, 이차우식, 유지, 술후 민감성은 유의차가 없었다.
 
-composites, except for marginally inferior marginal adaptation at 12 months for modified-monomer composites.
+수축이 적다는 특성이 임상 이점으로 이어지지 않았다. 자료 대부분이 실로레인이고 벌크필은 3편뿐이라 벌크필에 그대로 적용하기 어렵다.
 
 ## 1. Document Information
 - **Type**: Systematic Review and Meta-analysis
@@ -32,37 +32,23 @@ composites, except for marginally inferior marginal adaptation at 12 months for 
 - **Funding**: State University of Maringá; CNPq (#307217-2014-0), Brazil
 - **Affiliations**: State University of Maringá (Maringá, Paraná); State University of Campinas (Piracicaba, São Paulo), Brazil
 
-## 2. Key Contributions
-- First meta-analysis specifically comparing low-polymerization-shrinkage composites (silorane, ormocer, bulk-fill) as a group against conventional methacrylate composites in posterior Class I/II restorations
-- Defined inclusion target: composites that (1) do not use Bis-GMA or traditional di-/methacrylates as main monomer, and (2) contain modified monomers allowing reduced shrinkage, modified incremental technique, or increased depth of cure
-- Maximum follow-up in included studies: 60 months (5 years)
-- Only statistically significant finding: conventional methacrylates showed better marginal adaptation at 12 months than modified-monomer composites
-
 ## 3. Methodology and Architecture
-- **Databases**: PubMed, Web of Science, Scopus, LILACS, EMBASE
-- **Study type**: RCTs with ≥6 months follow-up
-- **Target composites**: Modified-monomer types (silorane, ormocer, bulk-fill) — NOT Bis-GMA or conventional di-/methacrylates
-- **Restorations**: Class I or II, permanent dentition
-- **Outcomes**: Marginal integrity/adaptation, marginal discoloration, recurrent caries, retention, postoperative sensitivity
-- **Initial search**: 14,217 studies → 21 articles after screening
-- **Risk of bias**: Cochrane Collaboration scheme; two independent reviewers
-- **Result**: 6 of 11 studies "low risk"; 5 "unclear risk"
+
+- PROSPERO CRD42015023940; PubMed, Web of Science, Scopus, LILACS, EMBASE; RCTs of at least 6 months in Class I or II posterior permanent teeth.
+- 21 studies included, 20 pooled. Results reported per follow-up period.
+- Cochrane risk of bias: the authors call it low overall, but blinding of participants and personnel gave most unclear and high ratings.
 
 ## 4. Key Results and Benchmarks
-- **Marginal adaptation at 12 months**: Methacrylate composites significantly better than modified-monomer composites — the only statistically significant result
-- **All other outcomes** (marginal discoloration, recurrent caries, retention, postoperative sensitivity): No statistically significant differences
-- Heterogeneity (I²): Not significant across parameters
-- Excluding studies <24 months follow-up did not change the meta-analysis results
-- Longest follow-up: 60 months
-- Composite types evaluated: silorane-based, ormocer-based, bulk-fill (single-increment)
-- **Key conclusion**: Low polymerization shrinkage is NOT the principal factor determining clinical superiority of a resin
+
+| Outcome | Result |
+|---|---|
+| Marginal adaptation, 12 months | Methacrylate better, OR 1.77 (1.25–2.50), p = 0.001 |
+| Marginal discoloration, recurrent caries, retention, postoperative sensitivity | No significant difference |
 
 ## 5. Limitations and Future Work
-- Heterogeneous group of "low-shrinkage" composites (silorane, ormocer, bulk-fill) pooled together — may mask material-specific differences
-- Limited number of studies per composite type
-- Maximum 60-month follow-up — very long-term behavior (>10 years) unknown
-- RCT-level risk of bias: 5 of 11 "unclear" — some uncertainty remains
-- Self-reported manufacturer monomer classification may not always reflect actual shrinkage behavior
+
+- Few long-term trials; longest follow-up 60 months.
+- Three bulk-fill studies only.
 
 ## 6. Related Work
 - Magno et al. 2016: Silorane-specific meta-analysis reaching same conclusion (SBC = MBC clinically)

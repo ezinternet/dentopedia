@@ -15,37 +15,38 @@ tags: [sinus-membrane-perforation, re-entry, sinus-floor-elevation, rabbit, anim
 
 ## Three-line Summary
 
-Pilot preclinical animal study (rabbit sinus model, n=6, Kyung Hee University) assessing early bone formation when re-entry sinus floor elevation (SFE) was performed 8 weeks after intentional complete sinus membrane perforation (≥10 mm) sealed with collagen matrix.
+Rabbit pilot study (Kyung Hee University; 6 animals, 5 analyzed) of sinus floor elevation (SFE) done 8 weeks after an intentional complete membrane perforation of more than 10 mm, compared with intact sinuses.
 
-Histomorphometric new bone area was significantly smaller in the re-entry after perforation group vs intact controls (5.8±2.7 vs 10.5±1.9 mm², P<0.05); micro-CT showed no significant difference in total augmented or mineralized tissue volume.
+Four weeks after SFE, histological new bone area was smaller after perforation (5.8 ± 2.7 vs 10.5 ± 1.9 mm², p < 0.05). Augmented and mineralized volume on micro-CT did not differ.
 
-Large perforation (>10 mm) repaired with collagen matrix alone may not fully restore membrane integrity for bone formation; staged re-entry should allow more than 8 weeks of healing.
+Results reflect early healing only and may catch up later. The collagen matrix over the bony window was placed to prevent adhesion, not to repair the membrane, and intervals other than 8 weeks were not tested.
 
 ## 세줄요약
 
-파일럿 전임상 동물 연구 (토끼 상악동 모델, n=6, 경희대학교): 콜라겐 매트릭스로 봉합된 완전 상악동막 천공 (≥10 mm) 후 8주 뒤 재시도 상악동저 거상술 (Sinus Floor Elevation, SFE)의 초기 골형성 평가.
+토끼 예비 연구(경희대; 6마리 중 5마리 분석). 10 mm가 넘는 완전 천공을 만들고 8주 뒤 상악동저 거상술(Sinus Floor Elevation, SFE)을 다시 해 천공이 없던 쪽과 비교했다.
 
-조직계측학적 신생골 면적 재시도군이 대조군보다 유의하게 작음 (5.8±2.7 vs 10.5±1.9 mm², P<0.05); 마이크로 CT상 전체 증대·무기화 조직 부피는 유의 차이 없음.
+거상 4주 뒤 조직학적 신생골 면적은 천공군이 작았다(5.8 ± 2.7 대 10.5 ± 1.9 mm², p < 0.05). 마이크로 CT의 증대·광화 부피는 차이가 없었다.
 
-대형 천공 (>10 mm) 후 콜라겐 매트릭스 단독 봉합만으로는 골형성을 위한 막 완전성 회복 불충분; 재시도 거상술은 8주 이상의 충분한 치유 기간 확보 필요.
+초기 치유 결과일 뿐이고 이후 따라잡을 수 있다. 콜라겐 매트릭스는 막을 수리한 것이 아니라 유착을 막으려고 골창에 덮은 것이며, 8주 외의 대기 기간은 시험하지 않았다.
 
 ## Summary
-Pilot animal study (Kyung Hee University, n=6 rabbits) evaluating early bone formation outcomes when re-entry sinus floor elevation (SFE) is performed 8 weeks after intentional complete sinus membrane perforation (≥10mm) sealed with collagen matrix.
 
-## Key Contributions
-- **Complete perforation (>10mm)** followed by collagen matrix repair; re-entry SFE at 8 weeks
-- **Micro-CT**: no significant differences in total augmented or mineralized tissue volume
-- **Histomorphometry**: new bone area significantly smaller in SFE_ComPerf vs SFE control:
-  - SFE_ComPerf: **5.8±2.7 mm²**
-  - SFE intact: **10.5±1.9 mm²** (P<0.05)
-- Histology: impaired new bone formation near sinus membrane in SFE_ComPerf group
-- Conclusion: complete perforation may compromise bone formation in subsequent re-entry SFE
+Rabbit pilot study (Kyung Hee University; 6 animals, 5 analyzed) of sinus floor elevation (SFE) done 8 weeks after an intentional complete membrane perforation of more than 10 mm, compared with intact sinuses. Four weeks after SFE, histological new bone area was smaller after perforation (5.8 ± 2.7 vs 10.5 ± 1.9 mm², p < 0.05). Augmented and mineralized volume on micro-CT did not differ.
 
-## Clinical Implications
-- Large sinus membrane perforation (>10mm) impairs bone formation when SFE is re-attempted
-- Collagen matrix alone may not fully restore membrane integrity for bone formation
-- Staged re-entry after large perforation should allow extended healing > 8 weeks
-- Further clinical studies needed to translate rabbit findings to humans
+## Results
+
+| Outcome, 4 weeks after SFE | After perforation | Intact |
+|---|---|---|
+| New bone area | 5.8 ± 2.7 mm² | 10.5 ± 1.9 mm² (p < 0.05) |
+| Augmented and mineralized volume (micro-CT) | no significant difference | |
+
+Less new bone formed near the sinus membrane in the perforated group.
+
+## Limitations
+
+- One animal died; 5 analyzed.
+- Early healing only. The authors want longer healing after SFE tested (8 or 12 weeks).
+- The perforation may be large relative to rabbit anatomy.
 
 ## Related Papers
 - [[sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift]] — perforation incidence and management; survival rates with repair

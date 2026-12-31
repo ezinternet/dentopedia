@@ -23,7 +23,7 @@ tags: [REP, regenerative-endodontics, revitalization, apexification, MTA-apical-
 > - 생존율·성공률은 REP ≈ MAP로 동등: 생존 97.1%(MAP) vs 97.8%(REP), 성공 94.6% vs 91.3%, 모두 유의차 없음(Torabinejad 2017 SR+MA). 단 근거 수준은 LOW(증례군·후향 위주).
 > - 치근 발육은 REP > MAP: Stefanidou 2024는 치근 길이·상아질 벽 두께 모두 revitalization 우위로 보고했으나, Panda 2022에서는 치근 길이 차이가 유의하지 않았고(MD 1.98, 95% CI −0.36–4.32, I² 98%) 벽 두께는 통합하지 않았다.
 > - 임상 함의: 외상·우식으로 괴사된 미성숙 영구치 소아에서 구조적 치근 완성이 목표라면 REP가 생물학적으로 우월한 선택.
-> - 치근단치주염(apical periodontitis)이 있어도 REP는 여전히 유효 — 충분한 소독이 결정 인자이며, 병변 단독으로 REP 부적격이 되지 않음(Meschi 2023).
+> - 치근단치주염(apical periodontitis)이 있어도 REP의 12개월 생존·성공은 기존 치료와 차이가 없었음(RR 1.00·1.06, 확실성 낮음~매우 낮음). 저자들은 효과적이라는 견고한 근거가 없다며 적응증이 분명한 경우로 제한함(Meschi 2023).
 > - 소독 프로토콜: 1.5% NaOCl(1세션, 세균량 유의 감소)+17% EDTA(2세션, smear layer 제거). 공통 세균총 — Fusobacterium nucleatum, Treponema denticola, Enterococcus faecalis(Sellami 2023).
 > - 약제 선택(Alovisi 2026 SR+MA, 24편 n=791): 삼제항생제 페이스트(Triple Antibiotic Paste, TAP, 96.7%)와 수산화칼슘(Calcium Hydroxide, CH, 97.4%)이 1년 성공률 동등(GRADE high), 둘 다 이제항생제 페이스트(Double Antibiotic Paste, DAP, 84.2%)보다 우월 — 동등 효능이면 변색 없는 CH가 유리; 스캐폴드 종류(혈병 vs PRP/PRF)는 성공률에 유의한 영향 없음.
 > - LPRF(백혈구·혈소판풍부 피브린) 스캐폴드는 비권장: 14례 중 2례 재치료·2례 3년 추적 시 치근단치주염 지속 vs 대조군(LPRF 없음)은 완전 치유. 표준 스캐폴드는 혈병(blood clot), 관상 차단재는 MTA 또는 Biodentine.
@@ -88,14 +88,14 @@ Clinical implication: for a child with an immature traumatized or carious necrot
 
 ---
 
-## Apical Periodontitis: REP Still Effective
+## Apical Periodontitis: No Difference Shown, Weak Evidence
 
 Meschi 2023 (IEJ SR+MA, pulp necrosis + apical periodontitis):
-- Clinical symptom resolution: high in revitalization
-- Periapical radiographic healing: favorable
-- Application in mature teeth: possible but limited evidence [확인]
+- Survival at 12 months: RR 1.00 (0.96–1.04), low certainty
+- Success at 12 months: RR 1.06 (0.83–1.35), very low certainty; one mature-tooth study, 92% vs 80%
+- Discoloration was the most reported adverse event; avoid bismuth-oxide-containing cements [확인]
 
-Apical periodontitis alone does not disqualify a case from REP — adequate disinfection is the critical factor.
+The authors found no robust evidence of effectiveness and limit revitalization to well-indicated cases with consent.
 
 ---
 

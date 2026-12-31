@@ -15,33 +15,45 @@ tags: []
 
 ## Three-line Summary
 
-Narrative overview (Cancers 2021, PubMed-based) mapping the full oral potentially malignant disorder (OPMD) spectrum — leukoplakia (OLK), OLP, erythroplakia (OE), oral submucous fibrosis (OSF), actinic cheilitis — to their respective risk factors, malignant transformation rates, and available therapies.
+Narrative review (Cancers 2021) of oral potentially malignant disorders: leukoplakia, erythroplakia, erythroleukoplakia, oral lichen planus, oral submucous fibrosis and dysplasia.
 
-OLK MTR ~3–17% (non-homogeneous highest; size >200 mm² additional risk); OLP MTR ~0.5–3%; OSF requires surgical intervention when mouth opening <35 mm; OLP first-line: topical corticosteroids; second-line: tacrolimus; OSF primary etiology: areca nut.
+Risk is highest for erythroplakia and high for non-homogeneous and proliferative verrucous leukoplakia. Malignant transformation is given as 7–30% for submucous fibrosis and below 1–6% for lichen planus. No rate is given for leukoplakia.
 
-The clinical value is a single reference mapping each OPMD to its risk stratification and therapy algorithm, supporting evidence-based surveillance intensity and treatment selection across lesion types.
+Surgery or CO2 laser is the main treatment for leukoplakia, yet recurrence is about 25–30% and there is no evidence that any treatment prevents malignant transformation. Submucous fibrosis has no established treatment guideline.
 
 ## 세줄요약
 
-구강잠재악성질환(OPMD) 전 스펙트럼(백반증·OLP·홍반증·구강점막하섬유증(OSF)·광선구순염)의 위험인자·악성전환율·치료를 매핑한 내러티브 개요 (Cancers 2021, PubMed 기반).
+구강 잠재적 악성 질환(Oral Potentially Malignant Disorders, OPMD)의 서술적 고찰(Cancers 2021). 백반증, 홍반증, 홍백반증, 구강편평태선, 구강점막하섬유증, 이형성증을 다룬다.
 
-백반증(OLK) 악성전환율(MTR) ~3–17% (비균질형·면적>200mm² 고위험); OLP MTR ~0.5–3%; OSF는 개구도<35mm 시 수술; OLP 1차: 국소 코르티코스테로이드, 2차: 타크로리무스; OSF 주요 원인: 아레카넛.
+위험은 홍반증이 가장 높고, 비균질 백반증과 증식성 사마귀양 백반증도 높다. 악성화율은 점막하섬유증 7–30%, 편평태선 1–6% 미만으로 적었고 백반증의 수치는 제시하지 않았다.
 
-각 OPMD별 위험층화 및 치료 알고리즘을 단일 참고문헌으로 제공해 병소 유형별 추적 강도·치료 선택을 근거 기반으로 지원.
+백반증의 주된 치료는 수술과 CO2 레이저지만 재발이 약 25–30%이고, 어떤 치료도 악성화를 막는다는 근거는 없다. 점막하섬유증은 확립된 치료 지침이 없다.
 
 ## Summary
-Narrative overview mapping OPMD subtypes (OLK, OLP, OE, OSF, actinic cheilitis) to their respective risk factors, transformation rates, and available therapies.
 
-## Key Contributions
-- OLK risk stratification: homogeneous vs non-homogeneous; size >200mm²
-- OLP treatment: topical corticosteroids (1st line), tacrolimus (2nd line)
-- OSF: areca nut primary cause; severity-based surgical algorithm
+Narrative review (Cancers 2021) of oral potentially malignant disorders: leukoplakia, erythroplakia, erythroleukoplakia, oral lichen planus, oral submucous fibrosis and dysplasia. Risk is highest for erythroplakia and high for non-homogeneous and proliferative verrucous leukoplakia. Malignant transformation is given as 7–30% for submucous fibrosis and below 1–6% for lichen planus. No rate is given for leukoplakia.
 
 ## Methodology
-PubMed narrative review.
+
+Narrative review; no search method is reported.
 
 ## Results
-OLK MTR ~3–17%; non-homogeneous highest. OLP MTR ~0.5–3%. OSF requires surgical intervention when mouth opening <35mm.
+
+| Disorder | Malignant potential | Treatment |
+|---|---|---|
+| Leukoplakia | Low if homogeneous, high if non-homogeneous; no rate given | Surgery, CO2 laser: 70–90% complete response, about 25–30% recurrence |
+| Proliferative verrucous leukoplakia | High | |
+| Erythroplakia | Very high | Excision and CO2 laser ablation recommended |
+| Lichen planus | Low (below 1–6%) | Palliative; topical steroids |
+| Submucous fibrosis | 7–30% | Mouth-exercising devices, surgery if severe; no established guideline |
+
+- **Etiology of submucous fibrosis**: mainly betel nut chewing, though probably multifactorial.
+- **Prevention of cancer**: no evidence that treatment prevents transformation. No chemopreventive drug has enough evidence; the erlotinib trial (EPOC) missed its primary endpoint.
+- Transformation correlates with the grade of dysplasia.
+
+## Limitations
+
+Narrative review without search or quality assessment; no mouth-opening or lesion-size criteria for treatment are given.
 
 ## Related Papers
 - [[oral-medicine/opmd/warnakulasuriya-2020-opmd-comprehensive-review]] — related

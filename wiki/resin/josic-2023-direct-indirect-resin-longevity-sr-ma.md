@@ -15,44 +15,44 @@ tags: [composite, longevity, direct, indirect, posterior]
 
 ## Three-line Summary
 
-Updated SR+MA (23 studies qualitative, 8 meta-analyzed; PROSPERO CRD42021282801) comparing longevity of direct versus indirect posterior resin composite restorations in permanent teeth.
+Systematic review and meta-analysis of randomized trials (23 studies, 8 pooled) on the longevity of direct versus indirect posterior resin composite restorations in permanent teeth.
 
-No statistically significant difference at any time horizon: short-term RR=1.54 (p=0.27), medium-term RR=1.87 (p=0.27), long-term RR=0.95 (p=0.86); worn-dentition subgroup also non-significant (RR=0.46, p=0.13).
+No significant difference: short-term RR 1.54 (0.72–3.33), medium-term 1.87 (0.61–5.72), long-term 0.95 (0.57–1.59); worn dentition 0.46 (0.17–1.25). Certainty was very low because of risk of bias and few events.
 
-Evidence certainty was rated very low by GRADE, and most included studies carried high risk of bias — robust long-term RCTs are urgently needed before preferring either technique on longevity grounds.
+The authors leave the choice to the dentist's preference and the patient's risks, and suggest a clinician may give the direct technique an advantage. Few pooled studies covered cusp-replacing restorations.
 
 ## 세줄요약
 
-구치부 직접 vs 간접 복합레진 수명 비교 SR+MA (정성 합성 23편, 메타분석 8편; PROSPERO CRD42021282801), 영구치 대상.
+영구치 구치부 직접 대 간접 복합레진 수복의 수명을 비교한 무작위시험 체계적 문헌고찰·메타분석(23편, 통합 8편).
 
-단기(RR=1.54, p=0.27)·중기(RR=1.87, p=0.27)·장기(RR=0.95, p=0.86) 모든 관찰 기간에서 통계적으로 유의한 수명 차이 없음; 마모 치열 하위분석도 비유의(RR=0.46, p=0.13).
+유의차 없음: 단기 RR 1.54(0.72–3.33), 중기 1.87(0.61–5.72), 장기 0.95(0.57–1.59), 마모 치열 0.46(0.17–1.25). 비뚤림 위험과 적은 사건 수 때문에 근거 확실성은 매우 낮음.
 
-GRADE 근거 수준 매우 낮음, 고위험 비뚤림 연구 다수 — 현 증거로는 한 기법을 수명 우위로 권고 불가.
+저자들은 술자의 선호와 환자의 위험에 따라 고르되 직접법에 이점을 줄 수 있다고 했다. 통합된 연구 중 교두를 대체한 수복은 적다.
 
 ## Summary
-This 2023 updated SR+MA (Dental Materials) addressed whether direct and indirect resin composite restorations differ in clinical longevity in permanent posterior teeth. Twenty-three studies were included in qualitative synthesis; 8 in meta-analysis. No statistically significant differences were found at any follow-up horizon: short-term (RR=1.54, p=0.27), medium-term (RR=1.87, p=0.27), or long-term (RR=0.95, p=0.86). A subgroup analysis for worn dentition also showed no significant difference. The certainty of evidence was rated as "very low" by GRADE, underscoring the need for high-quality long-term RCTs.
 
-## Key Contributions
-- **No longevity advantage** for either direct or indirect technique across all time horizons
-- 23 studies qualitative; 8 studies meta-analyzed; PROSPERO CRD42021282801
-- RoB-2: 5 low risk, 7 some concerns, 11 high risk
-- Worn dentition subgroup: indirect technique not superior (RR=0.46, p=0.13)
-- Evidence certainty: very low (GRADE)
+Systematic review and meta-analysis of randomized trials (23 studies, 8 pooled) on the longevity of direct versus indirect posterior resin composite restorations in permanent teeth. No significant difference: short-term RR 1.54 (0.72–3.33), medium-term 1.87 (0.61–5.72), long-term 0.95 (0.57–1.59); worn dentition 0.46 (0.17–1.25). Certainty was very low because of risk of bias and few events.
 
 ## Methodology
-- PICOS: permanent posterior teeth; direct vs indirect composite; all RCTs; longevity outcome
-- Multiple databases, no language/date restriction
-- Cochrane RoB-2 for bias assessment; GRADE for evidence certainty
+
+PICOS: permanent posterior teeth, direct versus indirect composite, randomized trials. Multiple databases without language or date limits; PROSPERO CRD42021282801. RoB-2 (5 low, 7 some concerns, 11 high) and GRADE.
 
 ## Results
-| Time horizon | RR | 95% CI | p |
-|---|---|---|---|
-| Short-term | 1.54 | [0.72, 3.33] | 0.27 |
-| Medium-term | 1.87 | [0.61, 5.72] | 0.27 |
-| Long-term | 0.95 | [0.57, 1.59] | 0.86 |
-| Worn dentition (short) | 0.46 | [0.17, 1.25] | 0.13 |
 
-Primary failure modes: secondary caries and fracture.
+| Time horizon | RR | 95% CI | p | I² |
+|---|---|---|---|---|
+| Short-term | 1.54 | 0.72–3.33 | 0.27 | 16% |
+| Medium-term | 1.87 | 0.61–5.72 | 0.27 | 70% |
+| Long-term | 0.95 | 0.57–1.59 | 0.86 | 41% |
+| Worn dentition, short-term | 0.46 | 0.17–1.25 | 0.13 | 80% |
+
+- The paper's Table 1 gives different figures for some rows (medium-term 1.30, 0.44–3.80; worn dentition 0.60, 0.13–2.69); all remain non-significant.
+- **Failures, indirect**: debonding, then restoration fracture, secondary caries and tooth fracture. **Direct**: restoration and tooth fracture, then caries; tooth fracture was more frequent in the direct group.
+
+## Limitations
+
+- Very low certainty: risk of bias, few events, heterogeneity.
+- Only a few pooled studies assessed cusp-replacing restorations, so the result should not be carried over to cusp coverage.
 
 ## Related Papers
 - [[resin/tennert-2024-direct-vs-indirect-composite-longevity-sr-ma]] — 2024 Bern SR+MA, same PICO, 5 RCTs, direct lower RR

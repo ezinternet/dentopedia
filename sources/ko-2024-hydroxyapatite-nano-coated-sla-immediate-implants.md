@@ -1,5 +1,5 @@
 ---
-title: "Implant stability, volumetric changes, and patient-reported outcomes of hydroxyapatite nano-coated sandblasted/acid-etched (SLA) implants compared to uncoated SLA implants in immediate placement: a randomized clinical trial"
+title: "A randomized controlled trial of immediate implant placement comparing hydroxyapatite nano-coated and uncoated sandblasted/acid-etched implants using a digital surgical guide"
 authors: Young-Chang Ko, Dongseob Lee, Ki-Tae Koo, Yang-Jo Seol, Yong-Moo Lee, Jungwon Lee
 year: 2024
 doi: 10.1186/s40729-024-00549-8
@@ -25,7 +25,7 @@ The coating favored early stability only: both groups exceeded ISQ 70, so the au
 이점은 초기 안정성에 한정된다: 두 군 모두 ISQ 70을 넘어 저자들도 임상적 우월성은 제한적일 수 있다고 밝혔고, 직경 혼재·4개월 추적·제조사(Osstem) 연구비가 한계다.
 
 ## 1. Document Information
-- **Title**: Implant stability, volumetric changes, and patient-reported outcomes of hydroxyapatite nano-coated sandblasted/acid-etched (SLA) implants compared to uncoated SLA implants in immediate placement: a randomized clinical trial
+- **Title**: A randomized controlled trial of immediate implant placement comparing hydroxyapatite nano-coated and uncoated sandblasted/acid-etched implants using a digital surgical guide
 - **Authors**: Young-Chang Ko, Dongseob Lee, Ki-Tae Koo, Yang-Jo Seol, Yong-Moo Lee, Jungwon Lee
 - **Year**: 2024
 - **Journal**: International Journal of Implant Dentistry 2024;10:29
@@ -69,4 +69,4 @@ Higher early ISQ in immediate maxillary posterior sites, without a difference in
 - 4-month interim data; no marginal bone or long-term survival outcome yet.
 - Mixed implant diameters; the authors advise caution in attributing the ISQ difference solely to the coating.
 - Both groups were above ISQ 70, so the clinical meaning of the difference may be limited.
-- Funded by the implant manufacturer (Osstem).
+- Sponsored by the implant manufacturer (Osstem), with additional Korean government (KHIDI) funding.

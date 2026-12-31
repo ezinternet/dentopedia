@@ -7,51 +7,49 @@ category: [digital-workflow]
 pdf_path: /Users/oracleneo/llm-wiki/papers/lee-2025-ai-dentistry-emerging-applications-narrative.pdf
 pdf_filename: lee-2025-ai-dentistry-emerging-applications-narrative.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-J Dent 2025;155:105648 — narrative review (120 articles, 4 reviewers) of
+Narrative review (J Dent 2025) of 120 English-language articles on artificial intelligence in dental education, patient care and practice management, with subtopics divided among four reviewers.
 
-AI applications across dental education, patient care, and practice management; emphasises
+Education topics include adaptive learning and virtual-reality simulation; patient-care topics include diagnosis, prediction and treatment support across specialties. The review makes no formal assessment of evidence quality and does not rank applications.
 
-adaptive learning, simulation/VR training, multi-specialty diagnostic/clinical decision support, and operational workflow integration.
+Concerns are data privacy, the need for large training datasets and the perpetuation of existing biases. Only the abstract and truncated section previews are held.
 
 ## 세줄요약
 
-J Dent 2025;155:105648 — narrative review (120 articles, 4 reviewers) of
+치의학 교육, 환자 진료, 병원 운영에서의 인공지능(Artificial Intelligence, AI)을 다룬 영어 논문 120편의 서술적 고찰(J Dent 2025). 세부 주제를 네 명이 나눠 검토했다.
 
-AI applications across dental education, patient care, and practice management; emphasises
+교육은 적응형 학습과 가상현실 시뮬레이션, 진료는 진단·예측·치료 지원을 다룬다. 근거 수준은 평가하지 않았고 활용 분야의 우열도 매기지 않았다.
 
-adaptive learning, simulation/VR training, multi-specialty diagnostic/임상적 (Clinical) decision support, and operational workflow integration.
+우려는 개인정보, 대규모 학습자료의 필요, 기존 편향의 고착이다. 초록과 잘린 본문 미리보기만 보유.
 
 ## 1. Document Information
 - Journal: Journal of Dentistry 2025;155:105648
 - Published: April 2025
 - Type: Narrative review (no formal evidence-based quality assessment)
 
-## 2. Key Contributions
-- Three-pillar framework for AI in dentistry: education, patient care, practice management
-- Highlights adaptive learning and simulation/VR for dental training as emerging educational use cases
-- Discusses AI-enabled administrative workflow optimisation
-
 ## 3. Methodology and Architecture
-- Topic-divided narrative review (4 reviewers); electronic searches across multiple databases
-- 120 articles included; English-language restriction; no PRISMA, no formal quality grading
-- Scope keywords: AI, technologies, healthcare, education, dentistry, restorative, prosthodontics, periodontics, endodontics, oral surgery, oral pathology, oral medicine, implant dentistry, dental education, patient care, practice management
+
+Narrative review; electronic searches; English-language articles; no formal quality assessment.
 
 ## 4. Key Results and Benchmarks
-- Education: adaptive learning systems, simulation, VR, administrative efficiency
-- Patient care: improved diagnosis, disease prediction, prognosis classification, clinical decision-making, treatment execution across specialties
-- Practice management: AI-driven operational tools, claim processing, scheduling, communication
+
+- **Education**: adaptive learning systems, simulation and virtual reality.
+- **Patient care**: diagnosis, disease prediction, decision support and treatment across specialties.
+- **Practice management**: reviewed, but the held preview does not list the applications.
 
 ## 5. Limitations and Future Work
-- Data privacy as primary ethical concern
-- Need for large datasets for model training (institutional data sharing barrier)
-- Ethical considerations require ongoing clinical, regulatory, and educational engagement
+
+- Data privacy, large datasets and possible perpetuation of bias (from the preview).
+- Only the abstract and truncated previews are held.
 
 ## 6. Related Work
-- Aligned with Schwendicke and other contemporary dental AI curriculum/review series
 
 ## 7. Glossary
 - AI: 인공지능 (Artificial Intelligence)

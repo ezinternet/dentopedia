@@ -15,28 +15,23 @@ tags: [miniscrew, TAD, anchorage, failure-rate, anatomical-site, palate, interra
 
 ## Three-line Summary
 
-SR+MA of 61 studies (PRISMA; up to October 2017) reporting orthodontic miniscrew implant (OMI) failure rates separately for each anatomical insertion site, providing site-specific clinical guidance beyond pooled overall estimates.
+Systematic review and meta-analysis of 61 studies (to October 2017) of orthodontic miniscrew failure by insertion site.
 
-Failure rates ranged from 1.3% at the midpalate to 16.4% at the zygomatic buttress; maxillary buccal inter-radicular (M1–P2) 9.2%, mandibular buccal (M1–P2) 13.5%; root contact was the dominant modifiable risk factor (RR 8.7, 95% CI 5.1–14.7, moderate quality).
+Failure ranged from 1.3% midpalatal to 16.4% at the zygomatic buttress; first molar–second premolar sites failed in 9.2% (maxilla) and 13.5% (mandible). At those sites root contact (RR 8.7, 95% CI 5.1–14.7) and sinus perforation (RR 5.26, 1.47–18.74) raised failure.
 
-Palatal sites — especially the midpalate — are the most reliable anchorage locations; avoiding root contact during inter-radicular placement is the single most impactful modifiable decision.
+Evidence is low or very low for site rates and moderate for root contact. The maxillary first molar–second premolar rate rises to 10.9% after correction for publication bias, and the mandibular rate falls to 8.4% in randomized studies only.
 
 ## 세줄요약
 
-교정용 미니스크류 임플란트(OMI)의 해부학적 삽입 부위별 실패율을 처음으로 분리 보고한 SR+MA (61편, 2017년까지).
+식립 부위별 교정용 미니스크루 실패율을 다룬 연구 61편의 체계적 문헌고찰·메타분석(2017년 10월까지).
 
-정중구개 1.3%로 최저, 광대뼈 지지부 16.4%로 최고; 상악협측 인접근(M1–P2) 9.2%, 하악협측(M1–P2) 13.5%; 치근 접촉은 실패 위험비 8.7배(중등질 근거)로 가장 중요한 가변 위험 인자.
+실패율은 정중구개 1.3%부터 협골 버트레스 16.4%까지였다. 제1대구치–제2소구치 사이는 상악 9.2%, 하악 13.5%. 이 부위에서 치근 접촉(RR 8.7, 95% CI 5.1–14.7)과 상악동 천공(RR 5.26, 1.47–18.74)이 실패를 높였다.
 
-구개 부위(특히 정중구개)가 가장 신뢰할 수 있는 고정원 위치이며, 인접근 식립 시 치근 접촉 회피가 단일 가장 중요한 임상적 결정사항임.
+근거 수준은 부위별 실패율이 낮음~매우 낮음, 치근 접촉이 중등도다. 상악 제1대구치–제2소구치 값은 출판 비뚤림을 보정하면 10.9%, 하악은 무작위 연구만 보면 8.4%다.
 
 ## Summary
-A systematic review and meta-analysis of 61 studies examining failure rates of orthodontic miniscrew implants (OMIs) stratified by anatomical insertion site. Palatal sites — especially the midpalate — demonstrated the lowest failure rates, while the zygomatic buttress had the highest. Mandibular buccal interradicular sites showed intermediate failure rates. The most clinically important finding was that **root contact increased failure risk by a factor of 8.7** (RR 8.7, 95% CI 5.1–14.7), based on moderate quality evidence.
 
-## Key Contributions
-- First SR+MA to report failure rates separately for each anatomical insertion site (not just overall)
-- Provides site-specific failure estimates with 95% CIs to guide clinical placement decisions
-- Quantifies root contact as the dominant modifiable risk factor for interradicular miniscrews
-- Evidence quality: Very low–low for palatal sites; moderate for root contact finding
+Systematic review and meta-analysis of 61 studies (to October 2017) of orthodontic miniscrew failure by insertion site. Failure ranged from 1.3% midpalatal to 16.4% at the zygomatic buttress; first molar–second premolar sites failed in 9.2% (maxilla) and 13.5% (mandible). At those sites root contact (RR 8.7, 95% CI 5.1–14.7) and sinus perforation (RR 5.26, 1.47–18.74) raised failure.
 
 ## Methodology
 - **Design**: SR + MA; PRISMA; pre-registered protocol (dissertation)
@@ -47,19 +42,27 @@ A systematic review and meta-analysis of 61 studies examining failure rates of o
 - **Statistics**: Random-effects model; 95% CI; sensitivity analyses; dual independent reviewers
 
 ## Results
-| Insertion Site | Failure Rate (95% CI) |
+
+| Insertion site | Failure rate (95% CI) |
 |---|---|
 | Midpalatal | 1.3% (0.3–6.0) |
 | Paramedian palatal | 4.8% (1.6–13.4) |
 | Parapalatal | 5.5% (2.8–10.7) |
-| Maxillary buccal M1–P2 | 9.2% (7.4–11.4) |
-| Maxillary buccal C–LI | 9.7% (5.1–17.6) |
+| Maxillary first molar–second premolar | 9.2% (7.4–11.4); 10.9% after trim and fill |
+| Maxillary canine–lateral incisor | 9.7% (5.1–17.6) |
+| Mandibular canine–first premolar | 9.9% (4.9–19.1) |
+| Mandibular first molar–second premolar | 13.5% (7.3–23.6); 8.4% (1.4–37.8) without non-randomized studies |
 | Zygomatic buttress | 16.4% (4.9–42.5) |
-| Mandibular buccal M1–P2 | 13.5% (7.3–23.6) |
-| Mandibular buccal C–P1 | 9.9% (4.9–19.1) |
 
-- **Root contact**: RR 8.7 (95% CI 5.1–14.7) — moderate quality evidence; most powerful single predictor identified
-- Evidence quality: very low to low for palatal sites; moderate for root contact
+- **Root contact** (first molar–second premolar sites, CBCT): RR 8.7 (5.1–14.7), moderate quality.
+- **Sinus perforation** (same sites, 3 studies): RR 5.26 (1.47–18.74).
+- One study reported 25.9% failure between the mandibular molars; it was not pooled.
+
+## Limitations
+
+- Low or very low quality for site-specific rates; heterogeneity.
+- Publication bias suspected for the maxillary first molar–second premolar pool (Egger p < 0.001).
+- Protocol not publicly registered.
 
 ## Related Papers
 - [[orthodontics/alharbi-2018-miniscrew-failure-rate-orthodontics-sr-ma]] — companion SR+MA on overall failure rates and general risk factors (same senior author Bearn)

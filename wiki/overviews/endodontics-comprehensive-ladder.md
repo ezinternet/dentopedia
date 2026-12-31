@@ -24,7 +24,7 @@ tags: [endodontics, vital-pulp-therapy, regenerative-endodontics, dpc, pulpotomy
 > - AAPD 2025(영구치 VPT 최초 가이드라인): 비가역 치수염도 case 신중 선택 시 VPT(pulpotomy) 고려 가능 — 지혈되고 치근단 병변이 없을 때.
 > - 유치: MTA pulpotomy 1차 권고(성공 약 93%, Smail-Faugeron 2018 Cochrane), Formocresol(85–92%) 대안 허용.
 > - VPT 사다리: 노출 없는 가역 치수염→IPC, 기계적 노출<1mm+출혈통제→DPC, 우식노출+출혈통제 곤란→partial pulpotomy(Cvek), 성숙치 깊은 노출→full pulpotomy, 실패→통상 근관치료 전환.
-> - REP: 미성숙 비활력 영구치+치근단 치주염에서 apexification보다 1차 — 생존·성공 동등하면서 치근 발육 이득 기대(Stefanidou·Meschi SR+MA; 단 Panda 2022는 치근 길이 유의차 없음). [확인]
+> - REP: 미성숙 비활력 영구치+치근단 치주염에서 apexification보다 1차 — 생존·성공 동등하면서 치근 발육 이득 기대(Stefanidou SR+MA; 단 Panda 2022는 치근 길이 유의차 없음). [확인]
 > - REP 프로토콜: NaOCl 1.5% 세정(고농도는 stem cell 손상)+TAP/DAP 최소농도 1mg/mL(착색 방지)+혈전 유도+MTA 차폐, 성공률 85–90%.
 > - "REP 성공률 낮다"는 오판 — SR+MA 다수가 apexification과 생존·성공 유사(치근 형태 우위는 근거가 엇갈림).
 > - 균열치 사다리: craze line→관찰·교합조정, fractured cusp→수복/onlay, cracked(증상 무)→banding 후 monitoring, cracked+치수증상→근관+crown, split·수직치근파절→발치.
@@ -54,7 +54,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 1. **DPC·pulpotomy 1차 재료는 Biodentine 또는 MTA. Ca(OH)₂는 대안적으로만** — Hatipoglu 2025 Bayesian NMR (직접치수복조 RCT 21편 1733명, Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂; 확실성 낮음~매우 낮음, pulpotomy는 다루지 않음). [확인]
 2. **AAPD 2025 — 영구치 비가역 치수염도 VPT 고려 가능. 단 case 신중 선택** — AAPD 2025 guideline (영구치 VPT 최초 가이드라인). [확인]
 3. **유치 — MTA pulpotomy 1차 권고 (24개월 MTA 94% vs formocresol 86%). Formocresol은 조건부** — AAPD 2024 유치 VPT, Smail-Faugeron 2018 Cochrane. [확인]
-4. **미성숙 비활력 영구치 — Revitalization (REP) > Apexification — 치근 발육 기대** — Stefanidou 2024 SR+MA, Meschi 2023 SR+MA. Panda 2022 SR+MA는 치근 길이 유의차 없음. [확인]
+4. **미성숙 비활력 영구치 — Revitalization (REP) > Apexification — 치근 발육 기대** — Stefanidou 2024 SR+MA. Panda 2022 SR+MA는 치근 길이 유의차 없음. Meschi 2023 SR+MA는 치근단 치주염 치아에서 생존·성공 차이가 없고 견고한 근거도 없다고 함. [확인]
 5. **REP 임상 프로토콜 — NaOCl 1.5% 세정 + TAP/DAP 약물 + 혈전 유도 + MTA 차폐. 성공률 85-90%** — Wei 2022 중국 expert consensus, AAE 2021. [확인]
 
 ## Results
@@ -91,7 +91,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 |---|---|---|
 | [[endodontics/regenerative/stefanidou-2024-revitalization-apexification-immature-sr-ma]] | sr+ma | REP vs apexification — 치근 길이·상아질 벽 두께 REP 우위 |
 | [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] | sr+ma | 생존·성공 유사. 치근 길이 증가 유의차 없음 (I² 98%), 벽 두께 비교 없음 |
-| [[endodontics/regenerative/meschi-2023-revitalization-apical-periodontitis-sr-ma]] | sr+ma | 치수괴사 + 치근단 치주염 — 임상 증상 소실 + 치유. 성숙치 제한 |
+| [[endodontics/regenerative/meschi-2023-revitalization-apical-periodontitis-sr-ma]] | sr+ma | 치수괴사 + 치근단 치주염 — 12개월 생존·성공 차이 없음 (RR 1.00·1.06), 견고한 근거 없음 |
 | [[endodontics/regenerative/torabinejad-2017-ret-mta-apical-plug-sr-ma]] | sr+ma | RET vs MTA apical plug — 생존 97.8 vs 97.1%, 성공 91.3 vs 94.6% NS |
 | [[endodontics/regenerative/sellami-2023-regenerative-endodontic-microbiology-outcome]] | prospective (n=14 qPCR) | NaOCl 1.5% 1회로 세균 부하 유의 감소. F. nucleatum·T. denticola 감소 |
 | [[endodontics/regenerative/zhou-2022-regenerative-endodontic-immature-teeth-trauma]] | narrative-review | 외상 IPT REP — 치수보존·Ca(OH)₂·MTA 근단폐쇄·혈관재생 비교 |

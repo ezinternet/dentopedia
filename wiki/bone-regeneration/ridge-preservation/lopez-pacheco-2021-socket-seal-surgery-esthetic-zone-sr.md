@@ -14,38 +14,38 @@ tags: [socket-seal-surgery, SSS, FGG, collagen-matrix, ridge-preservation, esthe
 ---
 
 ## Three-line Summary
-SR+MA with trial sequential analysis (TSA; Int J Implant Dent 2021) of 6 RCTs evaluating socket seal surgery (SSS) techniques in 135 esthetic-zone extraction sockets, comparing FGG, collagen matrix (CM), collagen sponge, acellular dermal matrix, and PTFE membrane.
 
-FGG without bone fill showed the best buccal and lingual bone height preservation; CM vs FGG with bone fill showed no clinically significant dimensional differences; TSA confirmed the evidence base is still insufficient and further RCTs are needed to establish superiority.
+Systematic review (Int J Implant Dent 2021) of 6 randomized trials (135 esthetic-zone sockets) on socket seal surgery with free gingival graft (FGG), collagen matrix, collagen sponge, acellular dermal matrix or PTFE membrane. Only 2 trials were pooled.
 
-No single SSS technique is proven superior overall, and technique selection should be guided by site-specific soft-tissue goals and clinician experience rather than current evidence alone.
+In one split-mouth trial FGG without bone graft kept buccal crest height better than spontaneous healing (loss −0.01 vs −1.42 mm in the results text). Collagen matrix and FGG, both with bone graft, did not differ significantly.
+
+The abstract prints the −1.42 and −0.01 mm values under the opposite groups, and Table 2 gives other figures that also favor FGG. No technique is shown to be superior; trial sequential analysis found too little data.
 
 ## 세줄요약
-시험 순차 분석 (Trial Sequential Analysis, TSA) 포함 SR+MA (Int J Implant Dent 2021): 심미영역 발치와 135개에서 소켓실링 수술 (SSS) 기법을 비교한 6개 RCT — FGG, 콜라겐 기질 (CM), 콜라겐 스펀지, 무세포 진피 기질, PTFE막 비교.
 
-FGG (골이식 없음)가 협·설측 골높이 보존에서 가장 우수했으며, 골이식 동반 CM vs FGG는 임상적으로 유의한 차원 차이 없음; TSA상 현 근거는 불충분하여 추가 RCT 필요.
+심미부위 발치와 135개를 다룬 무작위시험 6편의 체계적 문헌고찰(Int J Implant Dent 2021). 소켓 실 수술에 쓴 유리치은이식(Free Gingival Graft, FGG), 콜라겐 매트릭스, 콜라겐 스펀지, 무세포 진피, PTFE 막을 다뤘고 통합한 것은 2편뿐이다.
 
-어떤 SSS 기법도 전반적 우월성이 입증되지 않았으므로, 기법 선택은 현 근거보다 부위별 연조직 목표와 술자 경험에 따라야 한다.
+분할구강 시험 1편에서 골이식 없는 FGG가 자연치유보다 협측 골 높이를 잘 유지했다(본문 기준 −0.01 대 −1.42 mm). 골이식을 함께 한 콜라겐 매트릭스와 FGG는 유의차가 없었다.
+
+초록은 두 값을 반대 군에 적었고, 표 2의 수치는 또 다르지만 방향은 FGG에 유리하다. 어느 술식이 우월하다는 근거는 없으며 시험순차분석에서도 자료가 부족했다.
 
 ## Summary
-Systematic review with meta-analysis and trial sequential analysis (TSA) of 6 RCTs evaluating socket seal surgery (SSS) techniques in the esthetic zone. Techniques compared: FGG, collagen matrix (CM), collagen sponge (CS), acellular dermal matrix (ADM), and PTFE membrane. No single technique proven superior; FGG shows best evidence for height but data insufficient.
 
-## Key Contributions
-- 6 RCTs; 135 sockets; esthetic zone; minimum 3-month follow-up
-- **FGG without bone fill**: best buccal (−1.42mm exp vs −0.01mm ctrl) and lingual bone height preservation
-- **CM vs FGG with bone fill**: no clinical differences in dimensional changes
-- **CM vs CS**: no differences in width or gingival thickness
-- **Meta-analysis CM vs FGG**: trend toward less horizontal reduction with FGG at −1, −3, −5mm (NS)
-- **TSA**: data insufficient — definitive superiority claims not yet supported
+Systematic review (Int J Implant Dent 2021) of 6 randomized trials (135 esthetic-zone sockets) on socket seal surgery with free gingival graft (FGG), collagen matrix, collagen sponge, acellular dermal matrix or PTFE membrane. Only 2 trials were pooled. In one split-mouth trial FGG without bone graft kept buccal crest height better than spontaneous healing (loss −0.01 vs −1.42 mm in the results text). Collagen matrix and FGG, both with bone graft, did not differ significantly.
 
-## Techniques Compared
-| Technique | Abbreviation | Key Finding |
-|-----------|-------------|-------------|
-| Free gingival graft (no bone fill) | FGG | Best height preservation |
-| Collagen matrix (with bone fill) | CM | Similar to FGG; less morbidity |
-| Collagen sponge | CS | Similar to CM |
-| Acellular dermal matrix | ADM | Limited data |
-| PTFE membrane | PTFEm | Limited data |
+## Results
+
+| Comparison | Finding |
+|---|---|
+| FGG without bone graft vs spontaneous healing (1 split-mouth trial, 10 patients, 3 months) | Buccal crest −0.01 vs −1.42 mm (results text); Table 2: +0.6 ± 1.2 vs −1.03 ± 2.9 mm, p = 0.03 |
+| Collagen matrix vs FGG, both with bone graft (pooled, 2 trials) | No significant difference; trend to less horizontal loss with FGG |
+| Collagen matrix vs collagen sponge | No difference in width or gingival thickness |
+| Acellular dermal matrix vs PTFE membrane | No statistically significant difference; the PTFE membranes exfoliated by 28 days |
+
+## Limitations
+
+- Only two trials pooled; information size not reached.
+- The abstract, results text and Table 2 do not agree on the FGG values.
 
 ## Related Papers
 - [[bone-regeneration/ridge-preservation/avila-ortiz-2014-alveolar-ridge-preservation-systematic-review]] — SR+MA ARP vs extraction alone; xenograft + membrane superior

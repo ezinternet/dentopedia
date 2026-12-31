@@ -143,7 +143,7 @@ Beyond the interrupt-or-not question, three axes now carry practical weight: app
 - VKA(와파린) 지속 vs 중단: 출혈 차이 없음 (Moldovan 2023, 5편)
 - 브리징 요법 (bridging therapy): 출혈 증가, 혈전 감소 없음 → **권고 안 함** (Moldovan 2023, 2편). 미국흉부의사협회 지침([[drug/anticoagulants/douketis-2022-perioperative-management-antithrombotic-therapy-accp]], ACCP 2022)의 강한 권고 2개 중 하나가 **심방세동 환자 헤파린 브리징 반대**다(초록 기반 — 치과 세부 권고 내용은 미확보). 한국 치과 자료에서도 같은 방향의 *관찰* 신호가 있다 — 브리징 와파린군 술후 출혈 보정 OR 9.837([[drug/anticoagulants/kim-2026-dental-complications-antithrombotic-korean-cohort]], 노출 40명·전체 출혈 41건, 신뢰구간 1.276–15.062가 점추정과 맞지 않음, 브리징 환자는 애초 고위험군이라 적응증 교란) — 권고의 근거가 아니라 "브리징하지 않는다"와 어긋나지 않는다는 정도로만 읽는다(§2-1).
 - DOAC 지속 vs 중단: 발치 후 출혈 차이 없음 — Korean retrospective cohort (Kim 2024, 4.9% continued vs 0% discontinued, P=0.122) and Italian prospective cohort (Izzetti 2024, suspension gave no post-op benefit) both confirm suspension does not lower bleeding.
-- 단일/이중 항혈소판 비중단 발치: 임상적으로 의미 있는 출혈 차이 없음 (Krishnan 2024). 최근 스텐트(PCI ≤1년) 고위험군에서도 단일 vs 이중 항혈소판 비중단 발치 출혈 차이 없음 — Yari 2023 (complete hemostasis 78% SAPT vs 64% DAPT, p=0.08, 모든 출혈 국소 처치로 조절).
+- 단일/이중 항혈소판 비중단 발치 (Krishnan 2024, 904명 관찰연구): 이중요법에서 출혈이 더 길었고, 1시간을 넘긴 74명 중 72명이 아스피린+티카그렐러였다. 모두 국소 처치로 조절됐으나 이중요법 조정 여부는 논문 안에서 결론이 엇갈린다. 항혈소판제는 처방의와 상의 없이 끊지 않는다. 최근 스텐트(PCI ≤1년) 고위험군에서도 단일 vs 이중 항혈소판 비중단 발치 출혈 차이 없음 — Yari 2023 (complete hemostasis 78% SAPT vs 64% DAPT, p=0.08, 모든 출혈 국소 처치로 조절).
 - DOAC vs VKA: 비중단 DOAC이 VKA보다 출혈 21% 낮음 (Dou 2025 SR+MA, RR 0.79, n=29,212), dabigatran 특이적 (RR 0.40).
 
 > **"중단해도 이득 없다" ≠ "출혈이 안 는다" — 두 명제를 구분하라.**
@@ -491,7 +491,7 @@ TXA 제형(양치액·분말·병용·거즈), 제제 간 head-to-head 비교, �
 | Continue vs interrupt DOAC 둘 다 허용 (minimal-risk) | 매우 낮음~낮음 (SR+MA, RCT만 보면 NS) | Xiang 2026 |
 | DOAC vs VKA 출혈 21% 낮음, dabigatran 특이적 | 매우 낮음 (SR+MA 29편, 관찰연구만; Mahé 2025는 반대 방향) | Dou 2025 |
 | 출혈 결정 요인 = 시술 침습도(>3치·판막·골삭제) | 중간 (코호트) | Izzetti 2024 |
-| 항혈소판 단독·DAPT 중단 금지 | 중간 (SR-MA + 코호트) | Shah 2022, Krishnan 2024, Yari 2023 |
+| 항혈소판 단독·DAPT 중단 금지 | 중간 (SR-MA + 코호트) | Shah 2022, Yari 2023 (Krishnan 2024는 티카그렐러 병용에서 지혈 지연) |
 | 최근 스텐트(PCI ≤1년) 비중단 발치 안전 | 낮음 (전향 n=100) | Yari 2023 |
 | Socket dressing: oxidized cellulose > gelatin sponge | 낮음 (전향 split-mouth) | Al-Suliman 2025 |
 | DOAC 발치를 trough 시각에 예약하면 시행 가능 (안전성 인과는 미입증) | 낮음 (전향 3군, n=58·4사건, 중단군 대조 없음) | Higashi 2025 |

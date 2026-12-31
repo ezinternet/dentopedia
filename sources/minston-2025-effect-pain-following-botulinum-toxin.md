@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Swedish multicentre double-blind RCT pilot (n=45) — single 100-U Botox session
+Swedish double-blind multicentre pilot RCT of one session of 100 U BTX-A (14 sites in masseter and temporalis) vs saline in adults with DC/TMD jaw myalgia. The results analyze 24 vs 22 patients, although the abstract states 23 vs 22.
 
-into masseter and temporalis showed no significant change in days with
+Days with pain on jaw function at 2 months did not differ (median 10.5 vs 14, p = 0.585). Responders with at least 50% fewer days were 29% vs 18% (p = 0.383). Pain intensity, function and global change also did not differ.
 
-functional jaw pain at 2 months (p=0.585) vs. saline in DC/TMD-diagnosed jaw myalgia.
+The main limitation is lack of power: about 67 patients per group would be needed. The trial neither supports nor excludes a benefit.
 
 ## 세줄요약
 
-Swedish multicentre double-blind 무작위 대조 시험 (RCT) pilot (n=45) — single 100-U Botox session
+DC/TMD 기준 저작근통 성인에게 보툴리눔 톡신 A 100 U 1회(교근·측두근 14곳)와 생리식염수를 비교한 스웨덴 다기관 이중맹검 예비 무작위시험. 초록은 23 대 22명이지만 본문은 24 대 22명을 분석했다.
 
-into masseter and temporalis 보였음 no 유의미한 (Significant) change in days with
+2개월에 기능 시 통증이 있던 날은 차이가 없었다(중앙값 10.5 대 14일, p = 0.585). 50% 이상 줄어든 환자는 29% 대 18%(p = 0.383). 통증 강도, 기능, 전반적 변화도 차이가 없었다.
 
-functional jaw pain at 2 months (p=0.585) 대 (vs). saline in DC/TMD-diagnosed jaw myalgia.
+가장 큰 한계는 검정력 부족으로, 군당 약 67명이 필요하다. 효과가 있다고도, 없다고도 말할 수 없는 시험이다.
 
 ## 1. Document Information
 - **Journal**: Journal of Oral Rehabilitation 2025;52:587-596
@@ -33,12 +33,6 @@ functional jaw pain at 2 months (p=0.585) 대 (vs). saline in DC/TMD-diagnosed j
 - **Design**: Randomised, double-blind, parallel-group, controlled, multicentre hypothesis-generation pilot
 - **Lead institution**: Postgraduate Dental Education Center / Public Dental Health Service, Örebro and 5 other Swedish specialist clinics
 - **Sponsor**: Folktandvården, Regionala Forskningsrådet Uppsala/Örebro, Landstinget Västmanland
-
-## 2. Key Contributions
-- First study to use "days with functional jaw pain" (diary-based) rather than pain-intensity VAS as the primary BTX-A outcome — explicitly designed for hypothesis generation about responsive endpoints.
-- Conducted across 6 Swedish orofacial-pain specialist clinics with calibrated examiners.
-- Strictly DC/TMD-defined myalgia inclusion.
-- Negative primary outcome reinforces the Swedish National Board of Health and Welfare's stance that BTX-A is not recommended for myofascial pain.
 
 ## 3. Methodology and Architecture
 - 45 randomised subjects (23 BTX-A, 22 saline placebo) with DC/TMD jaw myalgia (≥18 y, ≥3 months symptoms).
@@ -53,20 +47,26 @@ functional jaw pain at 2 months (p=0.585) 대 (vs). saline in DC/TMD-diagnosed j
 - Exclusion: pre-existing polyarthritis, fibromyalgia, neuro disorders, prior BTX in jaw/face <6 mo, hypersensitivity, pregnancy.
 
 ## 4. Key Results and Benchmarks
-- Final analysis: 23 BTX-A vs. 22 saline.
-- Days with jaw pain at function:
-  - BTX-A: median 14 (IQR 4) → 10.5 (IQR 6) days at 2 months.
-  - Placebo: median 14 (IQR 1.5) → 14 (IQR 5) days at 2 months.
-  - Between-group p = 0.585 (not significant).
-- Adverse events: mild and transient in both groups; no serious events; similar AE rate.
-- Authors conclude one session of BTX-A in masseter + temporalis was not effective in this pilot, but acknowledge underpowering.
+
+| Outcome, 2 months | BTX-A (24) | Saline (22) | p |
+|---|---|---|---|
+| Days with pain on function, median (baseline 14 in both) | 10.5 | 14 | 0.585 |
+| At least 50% fewer days | 29% | 18% | 0.383 |
+| At least 30% pain relief | 48% | 64% | not significant |
+| Global-change responders | 26% | 32% | not significant |
+
+- Adverse events were mild and transient in both groups.
 
 ## 5. Limitations and Future Work
-- Pilot/hypothesis-generation design — n=45 underpowered to detect modest effect sizes.
-- Primary outcome ("days with pain at function") is novel and not directly comparable to VAS-based meta-analyses.
-- Single dose, single session — no dose-response or repeat-dosing data.
-- 2-month follow-up — does not capture longer BTX-A pharmacodynamics or AE evolution.
-- Authors suggest an adequately powered RCT could still support efficacy.
+
+- Underpowered pilot; post hoc estimate 67 per group.
+- One dose, one session, 2 months; wide use of analgesics during the trial.
+
+## Clinical Relevance
+
+- One session of 100 U was not shown to reduce pain days, but the trial was too small to exclude a benefit.
+- The change within the BTX-A group (14 to 10.5 days) is not a treatment effect.
+- The paper says earlier meta-analyses conflict: some inconclusive, others showing less jaw-muscle pain.
 
 ## 6. Related Work
 - De la Torre Canales 2024 (Drugs umbrella review) — consistent with non-superiority over standard care.

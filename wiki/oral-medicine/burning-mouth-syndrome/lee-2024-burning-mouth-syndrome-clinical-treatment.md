@@ -15,34 +15,37 @@ tags: []
 
 ## Three-line Summary
 
-Retrospective cohort study (n=248, 87.5% female, mean age 64.7 y) at Seoul National University Department of Oral Medicine applying a stepwise BMS treatment protocol with NRS outcome tracking.
+Retrospective chart review (Seoul National University; 248 patients with burning mouth syndrome, 87.5% women, mean age 64.7) of a stepwise protocol. Only patients with blood tests and at least three visits were analyzed.
 
-NRS decreased significantly after visit 1 (parafunctional habit control + saliva substitutes + counseling alone); further NRS reductions followed clonazepam and zinc supplementation at visits 2–4; 19.35% (48/248) had serum zinc ≤70 μg/dL.
+Pain (NRS) fell from 5.87 to 5.25 by the second visit, after habit control, saliva substitutes and counseling, and to 3.86 by the fourth visit after clonazepam or zinc. Serum zinc was below 70 μg/dL in 48 patients (19.35%).
 
-A real-world Korean BMS cohort confirming that non-pharmacologic management produces measurable initial benefit and that zinc deficiency screening is warranted given the ~1-in-5 deficiency rate.
+There was no control group, and the authors could not separate the effects of drugs, supplements and underlying disease. They say a reference value for zinc deficiency still needs to be set; zinc screening is not recommended by the paper.
 
 ## 세줄요약
 
-단일기관 후향적 코호트(서울대 구강내과, n=248, 여 217·남 31, 평균 64.7세) — 단계적 구강작열감증후군(Burning Mouth Syndrome, BMS) 치료 프로토콜(방문 1: 비약물, 방문 2–4: 약물 추가) 적용 후 통증수치평가(NRS, Numeric Rating Scale)로 결과 추적.
+구강작열감증후군 248명(여성 87.5%, 평균 64.7세)에게 단계적 치료를 적용한 서울대 후향적 차트 연구. 혈액검사를 하고 3회 이상 내원한 환자만 분석했다.
 
-1차 방문 시 부기능 습관 교정(parafunctional habit control)+타액대체제+상담만으로 NRS 유의 감소; 2~4차 방문에서 클로나제팜(clonazepam)+아연(zinc) 보충제 추가로 추가 감소; 혈청 zinc ≤70 μg/dL인 환자 19.35%(48명).
+통증(NRS)은 습관 조절, 타액대체제, 상담 뒤 두 번째 내원 때 5.87에서 5.25로, 클로나제팜 또는 아연 투여 뒤 네 번째 내원 때 3.86으로 줄었다. 혈청 아연 70 μg/dL 미만은 48명(19.35%).
 
-한국인 BMS 환자의 비약물 1차 접근 효과를 실증하고, 아연 결핍이 약 5명 중 1명에서 동반됨을 보여 아연 검사의 임상적 필요성을 시사하나, 비교군 없는 후향적 단일기관 연구라는 한계가 있음.
+대조군이 없고 약물, 영양제, 기저질환의 효과를 나누지 못했다. 저자들은 아연 부족의 기준 농도부터 정해야 한다고 했으며, 아연 선별검사를 권고하지는 않았다.
 
 ## Summary
-Retrospective study of 248 burning mouth syndrome (BMS) patients at Seoul National University Department of Oral Medicine. Stepwise treatment protocol with parafunctional habit control, saliva substitutes, psychological counseling, then clonazepam and zinc supplements. NRS as outcome.
 
-## Key Contributions
-Korean-population BMS clinical profile and a documented stepwise treatment protocol — practical reference for the oral medicine treatment of BMS, including the role of zinc supplementation.
+Retrospective chart review (Seoul National University; 248 patients with burning mouth syndrome, 87.5% women, mean age 64.7) of a stepwise protocol. Only patients with blood tests and at least three visits were analyzed. Pain (NRS) fell from 5.87 to 5.25 by the second visit, after habit control, saliva substitutes and counseling, and to 3.86 by the fourth visit after clonazepam or zinc. Serum zinc was below 70 μg/dL in 48 patients (19.35%).
 
 ## Methodology
-Retrospective chart review. 248 patients, mean age 64.7 ± 11.2, 87.5% female. Stepwise protocol applied. NRS measured at each visit. Serum zinc evaluated.
+
+Of 285 patients with at least three visits, 5 with psychiatric diagnoses and 32 with candidiasis were excluded. Visit 1: parafunction control, saliva substitutes, counseling. Visits 2–4: clonazepam or zinc (combined in some); gabapentin 100 mg three times daily in some when clonazepam failed.
 
 ## Results
-Significant NRS reduction after visit-1 (non-pharmacologic only). Further reduction with clonazepam / zinc supplements at visits 2–4. 19.35% (48/248) had serum zinc ≤70 μg/dL — sub-threshold for biochemical deficiency in many references.
+
+- **NRS**: 5.87 (visit 1), 5.25 (visit 2), 3.86 (visit 4); the falls were significant.
+- **Serum zinc below 70 μg/dL**: 48 of 248 (19.35%), which the authors call zinc deficiency while noting that cutoffs vary.
 
 ## Limitations
-Retrospective; single-center; no comparator arm; NRS subject to recall and reporting bias.
+
+- Retrospective, single-center, no comparator; patients with fewer than three visits excluded.
+- Effects of drugs, supplements and underlying disease could not be compared.
 
 ## Related Papers
 - (none)

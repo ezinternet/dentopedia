@@ -18,43 +18,50 @@ relations:
 
 ## Three-line Summary
 
-Frequentist network meta-analysis (82 RCTs, n=9,095) comparing 10 pharmacological interventions for acute pain after dental extraction, conducted to inform the 2022 ADA clinical practice guidelines.
+Network meta-analysis behind the 2022 ADA guideline: 85 randomized trials (82 publications) of 10 interventions for pain after surgical tooth extraction. Fifty-six studies with 9095 participants entered the pain-relief network.
 
-Ibuprofen 200–400 mg + APAP 500–1,000 mg ranked highest (MDp 1.68 vs placebo, moderate–high certainty); oxycodone 5 mg, codeine 60 mg, and tramadol 37.5 mg + APAP 325 mg were no better than placebo.
+Four regimens were classed as most effective over 6 h: ibuprofen 200–400 mg plus acetaminophen 500–1000 mg (MD 1.68), naproxen 400–440 mg (1.44), ibuprofen 400 mg (1.31) and acetaminophen 650 mg plus oxycodone 10 mg (1.19).
 
-NSAIDs ± APAP outperformed opioid-containing regimens (except APAP + oxycodone 10 mg) — the evidence base underpinning opioid de-escalation in dental prescribing.
+Oxycodone 5 mg or codeine 60 mg alone and tramadol plus acetaminophen were no better than placebo. Opioid regimens were worse than placebo for at least one adverse effect. Only 9 of 85 trials were at low risk of bias.
 
 ## 세줄요약
 
-빈도주의 네트워크 MA (82개 RCT, n=9,095): 발치 후 급성 통증에 대한 10가지 약물 중재 비교, 2022 ADA 임상진료지침 근거 연구.
+2022년 미국치과의사협회(ADA) 지침의 근거가 된 네트워크 메타분석. 외과적 발치 후 통증에 대한 약물 10종을 비교한 무작위시험 85건(논문 82편)이며, 통증 완화 분석에는 56편 9095명이 들어갔다.
 
-이부프로펜 200–400 mg + APAP 500–1,000 mg이 최고 효과(MDp 1.68 vs 위약, 중-고 확실성); 옥시코돈 5 mg·코데인 60 mg·트라마돌 37.5 mg+APAP는 위약과 차이 없음.
+6시간 동안 가장 효과적인 군으로 네 가지를 꼽았다: 이부프로펜 200–400 mg+아세트아미노펜 500–1000 mg(평균차 1.68), 나프록센 400–440 mg(1.44), 이부프로펜 400 mg(1.31), 아세트아미노펜 650 mg+옥시코돈 10 mg(1.19).
 
-NSAIDs±APAP가 마약성 진통제 병용(APAP+옥시코돈 10 mg 제외)보다 우수 — 치과 마약 처방 감소를 뒷받침하는 근거.
+옥시코돈 5 mg 또는 코데인 60 mg 단독, 트라마돌+아세트아미노펜은 위약과 차이가 없었다. 마약성 진통제가 든 요법은 적어도 한 가지 이상반응에서 위약보다 나빴다. 비뚤림 위험이 낮은 시험은 85건 중 9건뿐이다.
 
 ## Summary
-Frequentist network meta-analysis of 82 RCTs (9,095 participants) comparing 10 pharmacological interventions for acute pain after dental extraction (simple and surgical). Conducted to inform the 2022 ADA clinical practice guidelines. At 6 hours post-extraction, ibuprofen 200–400mg + APAP 500–1,000mg ranked highest (MDp 1.68 vs placebo, moderate–high certainty), followed by naproxen 400–440mg and ibuprofen 400mg alone. APAP 650mg + oxycodone 10mg was the only opioid-containing regimen with meaningful effect. Oxycodone 5mg, codeine 60mg, and tramadol 37.5mg + APAP 325mg were no better than placebo. NSAIDs ± APAP resulted in better outcomes than opioids ± APAP (except APAP+oxycodone 10mg) with moderate–high certainty.
 
-## Key Contributions
-- Most comprehensive NMA on dental extraction pain pharmacotherapy; directly informs ADA 2022 CPG
-- Establishes ibuprofen+APAP as unambiguous first-line with moderate–high evidence
-- Oxycodone 5mg, codeine, tramadol+APAP: no better than placebo — major finding supporting opioid de-escalation
-- APAP 650mg+oxycodone 10mg (not 5mg) = only opioid regimen with meaningful effect
-- GRADE applied; most interventions similar to placebo for adverse effects
+Network meta-analysis behind the 2022 ADA guideline: 85 randomized trials (82 publications) of 10 interventions for pain after surgical tooth extraction. Fifty-six studies with 9095 participants entered the pain-relief network. Four regimens were classed as most effective over 6 h: ibuprofen 200–400 mg plus acetaminophen 500–1000 mg (MD 1.68), naproxen 400–440 mg (1.44), ibuprofen 400 mg (1.31) and acetaminophen 650 mg plus oxycodone 10 mg (1.19).
 
 ## Methodology
-Systematic review + frequentist NMA. Search: Medline, EMBASE, CENTRAL, US ClinicalTrials.gov (through Nov 21, 2020). 10 interventions, outcomes at 6h: PR (0–4 scale), TOTPAR6, SPID, global efficacy, rescue analgesia, AEs. RoB: modified Cochrane RoB 2.0. Certainty: GRADE. Analysis: RStudio v3.5.3.
+
+Frequentist network meta-analysis; MEDLINE, Embase, CENTRAL and ClinicalTrials.gov to November 2020; surgical extraction in all included studies; outcomes over 6 h; modified Cochrane tool; GRADE.
 
 ## Results
-| Intervention | MDp vs placebo | 95% CI | Certainty |
-|---|---|---|---|
-| Ibuprofen 200–400mg + APAP 500–1,000mg | 1.68 | 1.06–2.31 | Moderate–high |
-| Naproxen 400–440mg | 1.44 | 1.07–1.80 | Moderate–high |
-| Ibuprofen 400mg | 1.31 | 1.17–1.45 | High |
-| APAP 650mg + oxycodone 10mg | 1.19 | 0.85–1.54 | Moderate–high |
-| Oxycodone 5mg | ≈0 | — | No better than placebo |
-| Codeine 60mg | ≈0 | — | No better than placebo |
-| Tramadol 37.5mg + APAP 325mg | ≈0 | — | No better than placebo |
+
+| Intervention | Pain relief vs placebo, MD (95% CI) | Class |
+|---|---|---|
+| Ibuprofen 200–400 mg + acetaminophen 500–1000 mg | 1.68 (1.06–2.31) | Most effective; moderate certainty |
+| Naproxen 400–440 mg | 1.44 (1.07–1.80) | Most effective |
+| Ibuprofen 400 mg | 1.31 (1.17–1.45) | Most effective; moderate certainty |
+| Acetaminophen 650 mg + oxycodone 10 mg | 1.19 (0.85–1.54) | Most effective; moderate certainty |
+| Acetaminophen 600–650 mg + codeine 60 mg | 0.49 (0.27–0.71) | See below |
+| Acetaminophen 500–1000 mg | 0.42 (0.23–0.62) | See below |
+| Oxycodone 5 mg or codeine 60 mg (one node) | 0.10 (−0.06 to 0.25) | No better than placebo |
+| Tramadol 37.5 mg + acetaminophen 325 mg | 0.01 (−0.34 to 0.36) | No better than placebo |
+
+- **Acetaminophen alone or with codeine 60 mg**: the text says no convincing difference from placebo for pain relief, although both exceed the 0.4 threshold in Table 2; on total pain relief and pain-intensity difference they beat placebo but less than the top four.
+- **Order**: ibuprofen plus acetaminophen has the largest pain-relief estimate, but for pain-intensity difference it was only possibly better than placebo (low certainty).
+- **Harms**: most interventions no worse than placebo for most adverse effects (low or very low certainty). Opioid regimens were worse for at least one; ibuprofen 400 mg and acetaminophen were worse for drowsiness.
+- **No evidence found** for the two hydrocodone combinations.
+
+## Limitations
+
+- Only 9 of 85 trials at low or probably low risk of bias.
+- Ten interventions, English-language studies, 6-hour outcomes, search to 2020.
 
 ## Related Papers
 - [[drug/analgesics/feldman-2024-nonopioid-opioid-third-molar-rct]] — largest confirmatory RCT (n=1,815) for NMA's top finding

@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Cochrane systematic review (3rd update, CD003811.pub3) evaluating antibiotic prophylaxis to
+Cochrane review (2021 update; 23 placebo-controlled randomized trials, 3206 participants) of prophylactic antibiotics for tooth extraction. Twenty-one trials involved healthy people having impacted third molars removed.
 
-prevent post-extraction complications; outcomes tracked at day 6–7 include infectious
+Low-certainty evidence: fewer infections (RR 0.34, 95% CI 0.19–0.64; NNT 19) and dry sockets (RR 0.66, 0.45–0.97; NNT 46). There was no evidence of an effect on pain, fever, swelling or trismus, and effects were uncertain for adverse events.
 
-complications, pain, fever, swelling, trismus, dry socket, and adverse events.
+The authors ask clinicians to decide for each patient, given bacterial resistance and the low infection risk in healthy people. The evidence does not cover people at higher risk of infection, such as the immunocompromised.
 
 ## 세줄요약
 
-Cochrane systematic review (3rd update, CD003811.pub3) evaluating antibiotic prophylaxis to
+발치 시 예방적 항생제를 다룬 코크란 리뷰(2021 개정; 위약대조 무작위시험 23편, 3206명). 21편이 건강한 사람의 매복 제3대구치 발치 연구다.
 
-prevent post-extraction complications; outcomes tracked at day 6–7 include infectious
+확실성 낮은 근거로 감염(RR 0.34, 95% CI 0.19–0.64; NNT 19)과 건성와(RR 0.66, 0.45–0.97; NNT 46)가 줄었다. 통증, 발열, 부종, 개구장애를 줄인다는 근거는 없고 이상반응 효과는 불확실하다.
 
-complications, pain, fever, swelling, trismus, dry socket, and adverse events.
+내성균과 건강한 사람의 낮은 감염 위험을 고려해 환자별로 결정하라고 했다. 면역저하자처럼 감염 위험이 높은 환자에 대한 근거는 없다.
 
 ## 1. Document Information
 - **Journal**: Cochrane Database of Systematic Reviews 2021, Issue 2, Art. No.: CD003811
@@ -31,46 +31,32 @@ complications, pain, fever, swelling, trismus, dry socket, and adverse events.
 - **Type**: Cochrane systematic review (3rd update of original review)
 - **Institution**: Università degli Studi di Milano and collaborators, Italy
 
-## 2. Key Contributions
-- Provides the highest level of evidence (Cochrane SR) on antibiotic prophylaxis specifically for tooth extraction complications in otherwise healthy patients
-- Evaluates multiple outcomes at day 6–7: post-surgical infectious complications, pain (dichotomous and VAS score), fever, swelling, trismus, dry socket, and adverse events
-- Synthesized data from multiple randomized trials comparing antibiotic versus placebo around the time of tooth extraction
-- Addresses both prophylactic and therapeutic aspects in the peri-extraction period
-- Informs the ongoing debate over routine antibiotic prescribing for dental extractions in healthy patients and the public health imperative of antibiotic stewardship
-
 ## 3. Methodology and Architecture
-- **Search strategy**: Cochrane Oral Health Group Trials Register, CENTRAL, MEDLINE, EMBASE; bibliographic databases searched with no language restrictions
-- **Study design**: Randomized controlled trials comparing antibiotic versus placebo or no treatment in patients undergoing tooth extraction
-- **Population**: Adult patients (immunocompetent) undergoing tooth extraction (routine or surgical)
-- **Intervention**: Any antibiotic regimen (type, dose, duration not restricted) given perioperatively
-- **Comparator**: Placebo or no antibiotic
-- **Outcomes measured at day 6–7**:
-  - Postsurgical infectious complications (primary)
-  - Pain (dichotomous)
-  - Pain score (VAS 0–10)
-  - Fever
-  - Swelling
-  - Trismus
-  - Dry socket (alveolar osteitis)
-  - Adverse events
-- **Data analyses**: Meta-analyses labeled 1.1 through 1.8; risk ratio (RR) and mean difference (MD) with 95% confidence intervals
+
+- Double-blind placebo-controlled randomized trials of systemic antibiotic prophylaxis (no infection present) in anyone having a tooth extracted.
+- Risk of bias: 16 trials high, 4 unclear, 3 low.
 
 ## 4. Key Results and Benchmarks
-- **Infectious complications**: Antibiotics reduce post-extraction infection risk; meta-analysis 1.1 (Analysis 1.1, day 6–7)
-- **Pain**: Antibiotics reduce pain (dichotomous; Analysis 1.2) and pain score (VAS, Analysis 1.3) at day 7
-- **Fever**: Antibiotic effect on fever assessed (Analysis 1.4)
-- **Swelling**: Antibiotic effect on swelling at day 7 (Analysis 1.5)
-- **Trismus**: Antibiotic effect on trismus at day 7 (Analysis 1.6)
-- **Dry socket**: Antibiotics reduce dry socket rate (Analysis 1.7, day 6–7) — clinically relevant as dry socket is the most common post-extraction complication in third-molar surgery
-- **Adverse events**: Antibiotic-related adverse events (principally gastrointestinal) documented (Analysis 1.8); number needed to harm must be weighed against benefit
-- Overall conclusion consistent with limited benefit of routine antibiotic prophylaxis for healthy patients and concerns about antibiotic resistance; guidelines generally recommend restriction to high-risk cases
+
+| Outcome | Effect | Participants / studies | Certainty | NNT |
+|---|---|---|---|---|
+| Infection | RR 0.34 (0.19–0.64) | 1728 / 12 | Low | 19 (15–34) |
+| Dry socket | RR 0.66 (0.45–0.97) | 1882 / 13 | Low | 46 |
+| Pain (yes/no) | RR 0.59 (0.31–1.12) | 675 / 3 | Very low | |
+| Pain (VAS) | MD −0.26 (−0.59 to 0.07) | 422 / 4 | Very low | |
+| Fever | RR 0.66 (0.24–1.79) | 475 / 4 | Very low | |
+| Swelling | RR 0.80 (0.50–1.27) | 452 | | |
+| Trismus | RR 0.77 (0.42–1.41) | 199 | | |
+| Adverse effects (mild, transient) | RR 1.46 (0.81–2.64) | 1277 / 8 | Very low | |
+
+- The upper limit of the dry-socket NNT is 62 in the abstract but 521 in the discussion; the relative-risk interval fits the wider range.
+- Timing of administration: no clear evidence that it matters.
+- One trial of extractions for severe caries or periodontal disease in healthy patients found no significant role for prophylaxis.
 
 ## 5. Limitations and Future Work
-- Heterogeneity in antibiotic type, dosing, timing, and patient populations across included trials
-- Most trials conducted before modern antibiotic stewardship policies; generalizability to current practice may be limited
-- Limited data on immunocompromised patients; review focused on generally healthy individuals
-- Adverse events reporting inconsistent across trials
-- Evidence certainty variable across outcomes due to risk of bias in primary studies
+
+- Mostly healthy, young third-molar patients.
+- No evidence for patients at increased infection risk; they need individual assessment with their physician.
 
 ## 6. Related Work
 - Vidovic-Juras 2024: antibiotic prophylaxis for dental procedures — updated indications; routine not recommended

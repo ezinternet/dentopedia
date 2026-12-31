@@ -11,56 +11,44 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 21 RCTs: NSPT significantly reduces
+Systematic review and meta-analysis of 21 randomized trials (search to April 2023) of non-surgical periodontal therapy and cardiovascular risk markers in periodontitis.
 
-CRP, IL-6, and SBP (moderate certainty); no
+Treatment lowered IL-6 and systolic blood pressure (WMD −7.85 mmHg, 95% CI −12.77 to −2.94; six trials) with moderate certainty and CRP with low certainty. Lipids, diastolic pressure, TNF-α, IL-1β and flow-mediated dilation did not change significantly.
 
-significant effect on LDL, HDL, TC, TG, or DBP.
+CRP did not fall significantly in otherwise healthy patients or with follow-up of 6 months or more, and publication bias was suspected. No cardiovascular events were studied.
 
 ## 세줄요약
 
-SR+MA of 21 무작위 대조 시험 (RCT)s: NSPT 유의미한 (Significant)ly reduces
+치주염 환자의 비외과적 치주치료와 심혈관 위험 지표를 다룬 무작위시험 21편의 체계적 문헌고찰·메타분석(2023년 4월까지 검색).
 
-CRP, IL-6, and SBP (moderate certainty); no
+IL-6와 수축기 혈압(가중평균차 −7.85 mmHg, 95% CI −12.77~−2.94; 6편)은 중등도 확실성, CRP는 낮은 확실성으로 줄었다. 지질, 이완기 혈압, TNF-α, IL-1β, 혈류매개 혈관확장은 유의한 변화가 없었다.
 
-유의미한 (Significant) effect on LDL, HDL, TC, TG, or DBP.
+CRP는 동반질환이 없는 환자와 6개월 이상 추적에서는 유의하게 줄지 않았고 출판 비뚤림이 의심되었다. 심혈관 사건은 보지 않았다.
 
 ## 1. Document Information
 - **Journal**: BMC Oral Health 2024; 24: 692
 - **Study type**: Systematic review with meta-analysis of RCTs
 - **PROSPERO**: CRD42022377565
 
-## 2. Key Contributions
-- Up-to-date SR+MA of RCTs specifically examining NSPT effect on CVD biomarkers
-- Separates effect on inflammatory markers vs lipid profile vs vascular function
-- GRADE certainty ratings for each outcome
-- Found significant reductions in IL-6 and SBP (moderate certainty); CRP (low certainty)
-
 ## 3. Methodology
-- PICOS: periodontitis patients; NSPT (OHI + SRP); vs no treatment/OHI only; 11 CVD markers; RCTs only
-- 4 databases searched to April 2023
-- 1353 studies screened → 21 RCTs included
-- Random and fixed-effects models; WMD with 95% CI
+
+Four databases to April 2023; 1353 records identified, 21 trials included. Comparators: no treatment, oral hygiene instruction, or control periodontal therapy including supragingival scaling. GRADE.
 
 ## 4. Key Results
-| Marker | Effect after NSPT | Certainty |
-|--------|------------------|-----------|
-| CRP | Significant decrease | Low |
-| IL-6 | Significant decrease | Moderate |
-| SBP | Significant decrease | Moderate |
-| LDL | No significant change | Moderate |
-| HDL | No significant change | Moderate |
-| TC | No significant change | Moderate |
-| TG | No significant change | Moderate |
-| IL-1β | No significant change | Low |
-| TNF-α | No significant change | Low |
-| DBP | No significant change | Low |
-| FMD | No significant change | Low |
+
+| Marker | Effect | Certainty |
+|---|---|---|
+| IL-6 | Lower | Moderate |
+| Systolic pressure | −7.85 mmHg (−12.77 to −2.94), 6 trials, I² 66% | Moderate |
+| CRP | Lower; −1.20 mg/L in patients with cardiovascular disease; not significant in otherwise healthy patients or at 6 months or more | Low |
+| LDL, HDL, total cholesterol, triglycerides | No significant change | Moderate |
+| IL-1β, TNF-α, diastolic pressure, flow-mediated dilation | No significant change | Low |
 
 ## 5. Limitations
-- Heterogeneity among RCTs in NSPT protocols
-- Short follow-up in most included trials
-- Causal relationship between periodontitis and CVD unproven
+
+- Only 5 of 21 trials enrolled patients with periodontitis alone.
+- Funnel-plot asymmetry for CRP (Egger p = 0.02).
+- Surrogate markers only.
 
 ## 6. Related Work
 - Sanz 2020 EFP guideline: NSPT as gold standard for Stage I–III; systemic effects acknowledged

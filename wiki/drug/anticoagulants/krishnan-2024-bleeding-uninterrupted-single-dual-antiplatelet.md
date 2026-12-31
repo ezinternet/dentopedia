@@ -15,36 +15,46 @@ tags: [SAPT, DAPT, antiplatelet, aspirin, clopidogrel, dental-extraction, bleedi
 ---
 
 ## Three-line Summary
-Comparative single-center observational study (Amrita School of Dentistry, Kerala, India; Ann Maxillofac Surg 2024) evaluating bleeding time after dental extractions in patients on uninterrupted single antiplatelet therapy (SAPT: aspirin) vs dual antiplatelet therapy (DAPT: aspirin + clopidogrel).
 
-DAPT produced a longer bleeding time than SAPT, but both groups completed extractions without clinically significant bleeding; oxidized cellulose plus sutures provided adequate hemostasis in all cases.
+Single-center observational study (Amrita, India; 904 patients) of time to hemostasis after extraction without stopping antiplatelet therapy: single agents (aspirin, clopidogrel or ticagrelor) vs dual therapy (aspirin with clopidogrel or ticagrelor).
 
-This South Asian real-world dataset supports the non-interruption recommendation for DAPT before routine extractions, with local hemostatic measures as the primary safeguard.
+Dual therapy bled longer. Bleeding beyond 1 hour occurred in 74 patients: 72 on aspirin plus ticagrelor and 2 on ticagrelor alone. All prolonged bleeding was managed with local hemostatic measures.
+
+The conclusions conflict. The abstract says dual therapy is better managed if altered, while the discussion also says extraction can proceed without modification. It does not support continuing dual therapy with ticagrelor without extra precautions. Do not stop antiplatelets on this paper alone.
 
 ## 세줄요약
-인도 Amrita 치과대학 단일기관 관찰 연구(Ann Maxillofac Surg 2024): 단일(아스피린) vs 이중(아스피린+클로피도그렐) 항혈소판요법 유지 상태에서 발치 후 출혈시간 비교.
 
-DAPT군이 SAPT군보다 출혈시간 길었으나, 두 군 모두 임상적으로 유의한 출혈 없이 oxidized cellulose+봉합으로 지혈 완료.
+항혈소판제를 끊지 않고 발치한 904명의 지혈 시간을 본 단일기관 관찰연구(인도 Amrita). 단독요법(아스피린, 클로피도그렐, 티카그렐러 중 하나)과 이중요법(아스피린 + 클로피도그렐 또는 티카그렐러)을 비교했다.
 
-남아시아 실제 임상 데이터로 DAPT 발치 전 중단 불필요 권고 지지; 국소 지혈이 핵심 안전장치.
+이중요법에서 출혈이 더 길었다. 1시간을 넘긴 출혈은 74명이며 72명이 아스피린+티카그렐러, 2명이 티카그렐러 단독이었다. 길어진 출혈은 모두 국소 지혈로 조절되었다.
+
+결론이 논문 안에서 엇갈린다. 초록은 이중요법이면 약을 조정하는 편이 낫다고 하고, 고찰에는 조정 없이 발치할 수 있다는 문장도 있다. 티카그렐러 병용을 별도 대비 없이 유지해도 된다는 근거는 아니며, 이 논문만으로 약을 중단시키지도 않는다.
 
 ## Summary
-Comparative single-center study at Amrita School of Dentistry (Kerala, India) evaluating bleeding time after dental extractions in patients on uninterrupted single (SAPT) or dual antiplatelet therapy (DAPT). Confirms — for Indian population — that DAPT need not be discontinued for routine extractions; local hemostatic measures suffice.
 
-## Key Contributions
-- South Asian real-world data on uninterrupted DAPT extractions.
-- Quantifies the bleeding-time differential between SAPT and DAPT without clinical bleeding sequelae.
+Single-center observational study (Amrita, India; 904 patients) of time to hemostasis after extraction without stopping antiplatelet therapy: single agents (aspirin, clopidogrel or ticagrelor) vs dual therapy (aspirin with clopidogrel or ticagrelor). Dual therapy bled longer. Bleeding beyond 1 hour occurred in 74 patients: 72 on aspirin plus ticagrelor and 2 on ticagrelor alone. All prolonged bleeding was managed with local hemostatic measures.
 
 ## Methodology
-Comparative observational study, dental extraction in patients on continuing SAPT vs DAPT; primary outcome bleeding time, secondary outcome clinically significant bleeding.
+
+Comparative observational study. Gauze pressure for all; periosteal silk suture, or Gel Foam/Surgicel with a figure-of-8 suture, for prolonged bleeding. Outcome: time to hemostasis (30 min, 1 h, 24 h).
 
 ## Results
-Both groups: extractions completed without clinically significant bleeding; local hemostasis (oxidized cellulose / Surgicel + sutures) sufficient. DAPT bleeding time longer than SAPT but within manageable range.
+
+| Regimen | Hemostasis within 30 min |
+|---|---|
+| Aspirin | 247 (100%) |
+| Clopidogrel | 206 (100%) |
+| Ticagrelor | 1 (5.6%) |
+| Aspirin + clopidogrel | 178 (74.2%) |
+| Aspirin + ticagrelor | 0 |
+
+- **More than 1 hour**: 74 patients (72 aspirin + ticagrelor, 2 ticagrelor alone).
+- **Reporting problems**: the aspirin + ticagrelor row of Table 3 repeats the column totals, and one sentence in the results says this group stopped bleeding sooner, against the table and the discussion.
 
 ## Limitations
-- Single center, small sample, observational (no randomization)
-- No DOAC or triple-therapy comparator
-- No long-term follow-up
+
+- No platelet count or coagulation profile; several surgeons; dual therapy confounded with multiple extractions; tooth type not recorded.
+- Contradictory recommendation on altering dual therapy; inconsistent totals (904 vs 903).
 
 ## Related Papers
 - [[drug/anticoagulants/lu-2018-warfarin-antiplatelet-dental-extraction-management]] — Taiwan cohort, all regimens.

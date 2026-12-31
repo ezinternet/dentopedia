@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-JERD 34(1):55-64, 2022 — Josic·Breschi et al. (Bologna·Belgrade·Bristol) SR+MA — PRISMA·PICOS, 4 clinical trials 정성, 2 정량 분석. RoB-2 "some concerns", GRADE very-low/low. IDS vs DDS의 POS 차이 P>.05 (baseline·2년). 결론
+Systematic review and meta-analysis (search June 2020; four reports from three patient cohorts, two pooled) of immediate dentin sealing (IDS) versus delayed dentin sealing (DDS) for postoperative sensitivity under indirect restorations.
 
-"IDS does NOT reduce POS" — clinical significance
+No significant difference at 1 week, 1 year or final follow-up (2–3 years). At 1 week, 45/55 IDS vs 34/55 DDS restorations were free of sensitivity (81.8% vs 61.8%, p = 0.32). Certainty was very low at 1 week and low later.
 
-no evidence to favor IDS over DDS.
+The authors find no clinical evidence to favor IDS over DDS for sensitivity. This is low-certainty evidence of no difference, and Alghauli 2025 (11 studies) reports the opposite.
 
 ## 세줄요약
 
-체계적 문헌고찰 및 메타분석 (JERD 2022): 즉시 상아질 밀폐(IDS) vs 지연 밀폐(DDS) 간접수복에서 술후 민감성 비교, 4편 정성·2편 정량분석
+간접수복 치아의 술후 민감성에서 즉시상아질밀봉(Immediate Dentin Sealing, IDS)과 지연상아질밀봉(Delayed Dentin Sealing, DDS)을 비교한 체계적 문헌고찰·메타분석(2020년 6월 검색, 환자군 3개에서 나온 논문 4편, 통합 2편).
 
-술후 민감성 차이 유의하지 않음 (기초값·2년 추적, P>.05, GRADE 매우 낮음-낮음)
+1주, 1년, 최종 추적(2–3년) 모두 유의차 없음. 1주에 민감성이 없던 수복은 IDS 45/55, DDS 34/55(81.8% 대 61.8%, p = 0.32). 확실성은 1주 매우 낮음, 이후 낮음.
 
-임상적으로 IDS가 POS 감소를 보여주지 못함 — in-vitro 결합강도 증가가 임상 민감성 감소로 이어지지 않음.
+저자들은 민감성 면에서 IDS를 DDS보다 선호할 임상 근거가 없다고 결론. 확실성이 낮은 '차이 없음'이며, Alghauli 2025(11편)는 반대 결과를 보고했다.
 
 ## 1. Document Information
 
@@ -36,34 +36,31 @@ no evidence to favor IDS over DDS.
 DOI: 10.1111/jerd.12841.
 유형: Systematic review + meta-analysis (PRISMA·PICOS).
 
-## 2. Key Contributions
-
-1. **IDS POS 효과의 임상 evidence 부족 polemic** — Magne 2005 등 narrative claim ("reduced sensitivity")이 in-vivo RCT로 재현되지 않음.
-2. **GRADE downgrading**: very-low (baseline) → low (2y follow-up) — RoB + heterogeneity + small sample 문제.
-3. **임상 메시지의 신중성** — "literature reports higher bond strengths with IDS" (in-vitro) ≠ "lower POS" (clinical).
-
 ## 3. Methodology and Architecture
 
-- 검색·screening: PRISMA + PICOS.
-- 포함기준: 성인 환자, IDS vs DDS clinical trial (각 환자당 ≥1 indirect restoration).
-- Primary outcome: POS.
-- Secondary outcome: survival, retention, marginal adaptation/discoloration, surface roughness 등.
-- 4 studies → qualitative, 2 studies → quantitative meta-analysis.
-- RoB-2 risk of bias tool, GRADE certainty assessment.
+- PRISMA and PICOS; electronic search in the first week of June 2020.
+- Clinical trials in adults with at least one indirect restoration under IDS versus DDS. Primary outcome: postoperative sensitivity.
+- Four reports in the qualitative synthesis; two of them come from the same cohort. Two studies pooled. RoB-2 and GRADE.
 
 ## 4. Key Results and Benchmarks
 
-- POS at baseline: IDS vs DDS, P>.05, GRADE very-low.
-- POS at 2-year follow-up: IDS vs DDS, P>.05, GRADE low.
-- RoB-2: 2 studies "some concerns" for POS outcome.
-- Quantitative pooling: 2 studies만 → power 낮음, 광범위 CI.
+| Time point | Success IDS vs DDS | Certainty |
+|---|---|---|
+| 1 week | 45/55 (81.8%) vs 34/55 (61.8%); SMD 0.20 (−0.20 to 0.61), p = 0.32 | Very low (imprecision, inconsistency) |
+| 1 year | 53/55 vs 52/55 | Low (imprecision) |
+| Final (2–3 years) | 53/55 vs 52/55 | Low (imprecision) |
+
+Risk of bias: some concerns in the RoB-2 assessments (two studies in the abstract, all three reports in the results).
 
 ## 5. Limitations and Future Work
 
-- 포함 clinical trial 4편만, 정량 2편 — under-powered.
-- 다양한 indirect restoration material (ceramic·composite) heterogeneity.
-- POS 측정 timing·도구 (VAS·Schiff scale) 표준화 부재.
-- Long-term RCT (5y+) 부재 — alghauli-2025도 동일 한계 보고.
+- Three cohorts, two pooled; imprecise estimates.
+- Sensitivity scales differed (modified USPHS, customized discomfort scale, VAS, FDI).
+
+## Clinical Relevance
+
+- Do not promise less sensitivity from IDS as a settled benefit.
+- In-vitro bond-strength gains with IDS are a separate question.
 
 ## 6. Related Work
 

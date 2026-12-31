@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-2022년 발표된 한국 진정 가이드라인(non-anesthesiologist
+Special article (JKDA 2023) presenting the 2022 Korean clinical practice guideline for procedural sedation: 15 key questions on moderate sedation for adults and children, developed de novo with systematic reviews and GRADE; expert consensus was used where no literature existed.
 
-포함 대상, moderate sedation focus,
+Conditional recommendations include sedation by an anesthesiologist for high-risk adults (ASA class 3 or higher, expected difficult airway), fasting of 2 h for clear liquids and 6 h for solids, and capnography in adults where available. Oral ketamine is not recommended in children.
 
-15개 PICO question 기반)을 임상가 관점에서 해설.
+It is written for both anesthesiologists and other sedation providers, dentists included, but it is not a dental guideline. Evidence is moderate for only three questions (propofol vs midazolam, dexmedetomidine, adult capnography).
 
 ## 세줄요약
 
-2022년 발표된 한국 진정 가이드라인(non-anesthesiologist
+2022년 한국 진정 진료지침을 소개한 특집(JKDA 2023). 성인·소아 중등도 진정에 관한 핵심질문 15개를 체계적 고찰과 GRADE로 새로 개발했고, 문헌이 없는 질문은 전문가 합의로 정했다.
 
-포함 대상, moderate sedation focus,
+조건부 권고: 고위험 성인(ASA 3등급 이상, 어려운 기도 예상 등)은 마취통증의학과 의사가 진정, 금식은 맑은 액체 2시간·고형식 6시간, 성인은 가능하면 호기말이산화탄소 감시. 소아 경구 케타민은 권고하지 않는다.
 
-15개 PICO question 기반)을 임상가 관점에서 해설.
+마취과 의사와 치과의사를 포함한 비마취과 제공자 모두가 대상이며 치과 전용 지침은 아니다. 근거 수준이 중등도인 질문은 3개(프로포폴 대 미다졸람, 덱스메데토미딘, 성인 호기말이산화탄소 감시)뿐이다.
 
 ## 1. Document Information
 
@@ -36,25 +36,36 @@ source_collection: external
 - **Author**: Karm MH (서울대학교 치의학대학원 치과마취과학교실)
 - **Korean title**: 새로운 진정진료지침
 
-## 2. Key Contributions
-
-- 2022년 한국 진정 가이드라인의 구조 정리: 15개 PICO question 기반
-- Moderate sedation 중심이지만 deep sedation 전이 가능성 고려한 monitoring·complication management 항목 포함
-- 다음 영역 권고 정리: sedation provider education, 약물·장비 공급 요건, 적정 환자 선정, 고위험 환자 마취과 의뢰 기준, 금식, 성인·소아 sedation 사용, 약물 비교, 호흡·순환·sedation depth monitoring, 소아 호흡 합병증 대처, 퇴원 기준
-
 ## 3. Methodology and Architecture
 
-- 가이드라인 해설 형식
-- PICO 구조 (Participants, Intervention, Comparator, Outcome) 기반 권고
+De novo guideline led by the Korean Society of Anesthesiologists with other societies, including the Korean Academy of Dental Science. Systematic reviews, GRADE for certainty and strength; expert consensus or survey for questions without literature.
 
 ## 4. Key Results and Benchmarks
 
-본 paper는 권고 항목 enumeration이 핵심. 정량 outcome은 없음. 가이드라인 본문(2022년 한국 진정 가이드라인) 참조.
+| Question | Recommendation | Strength / evidence |
+|---|---|---|
+| Provider training | Regular sedation training | Conditional / expert consensus |
+| Drugs and equipment | Minimum drugs and equipment in the procedure area | Strong / expert consensus |
+| Patient selection | Each institution sets criteria for moderate sedation | Strong / expert consensus |
+| High-risk adults (ASA 3 or higher, expected difficult airway, earlier sedation difficulty, complex procedure) | Sedation by an anesthesiologist | Conditional / low |
+| Fasting, adults | Clear liquids 2 h, solids 6 h; judge with urgency and depth | Conditional / very low |
+| IV propofol vs midazolam, adults | Either; propofol shortens recovery | Conditional / moderate |
+| Oral chloral hydrate vs midazolam, children | Chloral hydrate may be used | Conditional / very low |
+| Oral ketamine, children | Not recommended (lower success than midazolam) | Conditional against / very low |
+| IV ketamine, children | May be used when rapid onset is needed | Conditional / very low |
+| Dexmedetomidine, children | May replace midazolam; lowers blood pressure and heart rate, better maintenance of depth | Conditional / moderate |
+| Monitoring | Depth, breathing, SpO2, blood pressure; add ECG in cardiovascular disease | Strong / expert consensus |
+| Capnography | Adults: recommended where available. Children: may be considered, e.g. sedation of about 30 min or longer | Conditional / moderate (adults), low (children) |
+| Depth scale, children | Use an assessment tool | Conditional / expert consensus |
+| Respiratory complications, children | Manage by an accepted standard | Conditional / expert consensus |
+| Discharge | Apply discharge criteria | Strong / expert consensus |
+
+The article also tabulates adult and pediatric drug doses (Tables 8–11), monitoring standards (Table 12) and a 14-point discharge score (Table 15). Take doses from the original tables.
 
 ## 5. Limitations and Future Work
 
-- 단일 저자 해설 → 가이드라인 본문 직접 참조 권장
-- 치과 특화 권고는 일부에 한정 (가이드라인 자체가 의료기관 전반 대상)
+- Mostly low, very low or expert-consensus evidence.
+- Not written for dentistry only; the article gives no dental-specific recommendation.
 
 ## 6. Related Work
 

@@ -117,7 +117,7 @@ PDRN은 salmon/trout sperm 유래 50–1500 kDa DNA fragment로, (1) adenosine �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[pdrn/kim-2026-efficacy-submucosal-polydeoxyribonucleotide-injection-impacted]] | rct (split-mouth) | 매복 하악 제3대구치 발치 후 submucosal PDRN → POD3·POD7 통증 유의 ↓ (P<0.05); pain duration 무차이 |
+| [[pdrn/kim-2026-efficacy-submucosal-polydeoxyribonucleotide-injection-impacted]] | rct (split-mouth) | 매복 하악 제3대구치 발치 후 submucosal PDRN → POD3·POD7 통증 유의 ↓ (P<0.05), 부종도 ↓ (p=0.002·0.012); pain duration 무차이 |
 | [[pdrn/choi-2026-efficacy-prolotherapy-temporomandibular-joint-disorders]] | retrospective (n=66) | TMD prolotherapy(dextrose/PDRN) → VAS 4.34→1.00·MMO 31.0→40.8mm (p<0.001); PDRN ≈ dextrose |
 | [[pdrn/ku-2025-prolotherapy-temporomandibular-joint-disorders]] | narrative-review | TMJ prolotherapy 기전·프로토콜; PDRN = dextrose 동등 효능 + 불편 적음 |
 

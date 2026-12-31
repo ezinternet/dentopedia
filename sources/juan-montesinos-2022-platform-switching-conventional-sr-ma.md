@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA(9편, PS 475 vs 일반 462 임플란트):
+Systematic review and meta-analysis (9 studies, 475 platform-switching vs 462 conventional implants) of peri-implant bone loss and probing depth.
 
-PS에서 변연골 소실 0.255 mm 유의하게 적음;
+Platform switching (PS) lost less bone after 1 year of loading (mean difference 0.255 mm, p < 0.05, I² 88%). Probing depth (six studies) rose slightly more with PS (0.082 mm, not significant, I² 89%).
 
-탐침 깊이는 PS에서 0.082 mm 증가(유의차 없음)
+Only bone loss favours PS. The probing-depth direction is uncertain because the text, table and sensitivity analysis disagree. The authors ask for longer trials.
 
 ## 세줄요약
 
-플랫폼 스위칭(PS) vs 일반(PM) 임플란트의 주위 조직 영향 비교 SR+MA (J Clin Med 2022): 9편, PS 475 vs PM 462개
+임플란트 주위 골소실과 탐침 깊이를 본 체계적 문헌고찰·메타분석(9편, 플랫폼 스위칭(Platform Switching, PS) 475개 대 일반 462개).
 
-PS는 변연골 소실 0.255mm 유의하게 적음 (P<0.05), 탐침 깊이는 0.082mm 증가하나 유의차 없음
+PS는 부하 1년 뒤 골소실이 적었다(평균차 0.255 mm, p < 0.05, I² 88%). 탐침 깊이(6편)는 PS에서 0.082 mm 더 늘었으나 비유의(I² 89%).
 
-PS는 골 보존에 유리하며 일회제거 민감도 분석에서 탐침 깊이 차이가 유의해짐.
+PS에 유리한 것은 골소실뿐이다. 탐침 깊이는 본문, 표, 민감도 분석이 서로 맞지 않아 방향이 불확실하다. 저자들은 더 긴 추적이 필요하다고 했다.
 
 ## 1. Document Information
 - **Title**: Comparative Study by Systematic Review and Meta-Analysis of the Peri-Implant Effect of Two Types of Platforms: Platform-Switching versus Conventional Platforms
@@ -34,25 +34,20 @@ PS는 골 보존에 유리하며 일회제거 민감도 분석에서 탐침 깊�
 - **Study type**: sr+ma
 - **Category**: implants
 
-## 2. Key Contributions
-- 9 studies included: 475 PS vs 462 conventional platform implants
-- PS: significantly less MBL (MD 0.255 mm, p<0.05)
-- PS: probing depth increase MD 0.082 mm — not significant
-- One Study Remove analysis: PD difference became significant (MD 0.190 mm)
-- 2022 update providing more recent SR+MA evidence on PS
-
 ## 3. Methodology and Architecture
-SR+MA following PRISMA. Multiple databases. Inclusion: studies comparing PS vs conventional (CM) platforms with peri-implant outcome data. Primary outcomes: peri-implant bone loss and probing depth. Meta-analysis: random-effects; mean difference (MD). Sensitivity: one-study-removed analysis.
+
+PRISMA; multiple databases; random-effects mean differences; one-study-removed sensitivity analysis.
 
 ## 4. Key Results and Benchmarks
-- PS: bone loss MD 0.255 mm less than CM (statistically significant)
-- PS: probing depth MD 0.082 mm greater — not significant (p>0.05)
-- One-study-removed sensitivity: PD difference became significant (MD 0.190 mm)
-- Both measures favour PS for bone preservation
-- Probing depth finding warrants further investigation
+
+- **Bone loss**: 0.255 mm less with PS (significant; I² 88.3%).
+- **Probing depth** (6 studies): increase 0.082 mm greater with PS, not significant (I² 88.8%).
+- **Sensitivity**: without Guerra 2014 the probing-depth difference became 0.190 mm greater with PS and significant, but the printed confidence interval (0.216 to 0.464) does not contain the printed estimate (−0.190).
 
 ## 5. Limitations and Future Work
-(See wiki page for details)
+
+- High heterogeneity for both outcomes; about 1 year of loading.
+- Inconsistent probing-depth reporting inside the paper.
 
 ## 6. Related Work
 - [[implants/strietzel-2015-platform-switching-mbl-sr-ma]] — earlier SR+MA: PS 0.49 mm vs PM 1.01 mm (p<0.0001)

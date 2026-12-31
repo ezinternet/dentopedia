@@ -16,43 +16,38 @@ tags: [missed-canal, CBCT, DOM, ultrasonic, access-cavity, transillumination, ca
 
 ## Three-line Summary
 
-Narrative review (Iranian Center for Endodontic Research + University of Western Australia, 2016) synthesizing five strategies to reduce missed root canals — a recognized major cause of endodontic treatment failure: preoperative angled radiographs, CBCT, complete access cavity design, ultrasonic tips, and dental operating microscope (DOM) magnification; transillumination is an adjunct.
+Narrative review (Iran Endod J 2016) of ways to avoid missing root canals: good preoperative radiographs, CBCT, access cavity design, ultrasonics, and magnification with illumination.
 
-No single method is sufficient; a combined stepwise escalation is recommended, with CBCT reserved for suspected complex anatomy (MB2, fused roots, dens invaginatus) before surgical intervention.
+In one cited study MB2 canals were found in 57.4% of teeth with a microscope, 55.3% with loupes and 18.2% without magnification. Another found no gain from the microscope once access was modified.
 
-Key limitation: narrative design without systematic search, and pre-2016 CBCT-guided navigation (static/dynamic guided endodontics) was not yet established, so this review reflects best pre-digital-guidance practice.
+The review cites the AAE/AAOMR position that CBCT is not for routine use but for suspected complex anatomy. It does not set out a stepwise protocol.
 
 ## 세줄요약
 
-서술적 리뷰(이란 근관치료연구센터 + 서호주대, 2016): 놓친 근관(근관치료 실패의 주요 원인)을 줄이기 위한 5가지 전략 — 술전 다각도 방사선, CBCT, 완전 접근와동 디자인, 초음파, DOM 확대; 투과조명은 보조.
+근관을 놓치지 않는 방법을 정리한 서술적 고찰(Iran Endod J 2016): 좋은 술전 방사선사진, CBCT, 접근와동 설계, 초음파 기구, 확대·조명.
 
-단일 방법 불충분; 단계적 병용 접근 권고 — CBCT는 복잡 해부(MB2, 유합근, 치내치) 의심 시 우선 적용.
+인용된 한 연구에서 MB2 발견율은 현미경 57.4%, 루페 55.3%, 확대 없음 18.2%였다. 접근와동을 수정한 뒤에는 현미경의 추가 이점이 없었다는 연구도 있다.
 
-한계: 비체계적 서술 리뷰이며 2016년 이전으로 디지털 유도 근관치료(정적/동적 항법)는 반영 안 됨.
+CBCT는 일상적으로 쓰지 않고 복잡한 해부가 의심될 때 쓴다는 AAE/AAOMR 입장을 인용했다. 단계별 프로토콜을 제시한 논문은 아니다.
 
 ## Summary
-Narrative review synthesizing 5 clinical strategies to reduce missed root canals — a major cause of endodontic treatment failure. Authors: Iranian Center for Endodontic Research + University of Western Australia. No formal systematic methodology.
 
-## Five Strategies to Reduce Missed Canals
-
-| Strategy | Key Role |
-|---|---|
-| **1. Pre-op radiographs** | Standard + angled views to identify extra roots/canals |
-| **2. CBCT** | Complex anatomy, inconclusive radiograph; identifies extra canals pre-surgery |
-| **3. Access cavity design** | Must be conservative but complete; inadequate removal → orifice hidden |
-| **4. Ultrasonic tips** | Remove calcified bridges without excessive dentin sacrifice |
-| **5. DOM + magnification** | Increases detection rate for difficult canals (MB2, C-shape, etc.) |
-
-**Transillumination**: adjunct technique; reveals root anatomy by light transmission patterns through thin dentin
-
-## Clinical Significance
-- Missed canals = major cause of endodontic failure
-- No single method sufficient; **stepwise/combined approach** recommended
-- CBCT before surgery when complex anatomy suspected (MB2, fused roots, dens invaginatus)
+Narrative review (Iran Endod J 2016) of ways to avoid missing root canals: good preoperative radiographs, CBCT, access cavity design, ultrasonics, and magnification with illumination. In one cited study MB2 canals were found in 57.4% of teeth with a microscope, 55.3% with loupes and 18.2% without magnification. Another found no gain from the microscope once access was modified.
 
 ## Limitations
-- Narrative review — no systematic search reported
-- 2016 — pre-dates post-2016 developments (CBCT-guided navigation, digital planning software)
+
+Narrative; no search method, quality appraisal or stepwise protocol.
+
+## Results
+
+| Approach | What the review says |
+|---|---|
+| Preoperative radiographs | Good images are the starting point |
+| CBCT | Finds more canals than digital radiographs (in vitro study); for suspected complex anatomy, not routine use |
+| Access cavity | Adequate design exposes the orifices |
+| Ultrasonic tips | Remove dentin and calcifications over orifices |
+| Microscope or loupes | MB2 found in 57.4% (microscope), 55.3% (loupes), 18.2% (neither); another study found no gain after access modification |
+| Transillumination | Helps locate calcified canals and landmarks in heavily restored teeth |
 
 ## Related Papers
 - [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]] — access cavity design scoping review

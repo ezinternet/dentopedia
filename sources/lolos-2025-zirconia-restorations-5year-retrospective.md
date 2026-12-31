@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-지르코니아(Zirconia, ZrO₂) 단관 vs FPD 5년
+Retrospective study from one private clinic and one clinician (Medicina 2025; 1143 zirconia restorations: 999 layered, 144 monolithic).
 
-후향적 비교 (Medicina 2025): 단관과 FPD
+Overall survival was 96.3%. All 42 failures were in layered restorations (95.8% vs 100% monolithic, p = 0.027), and all were single-tooth restorations (95.9% vs 100% multi-tooth, p = 0.012). Chipping accounted for 71.43% of failures.
 
-생존율 비교; 임상성적 및 합병증 분석.
+Patients with bruxism or parafunction were excluded, which the authors say probably raised survival. Marginal adaptation, wear, esthetics and biological complications were not reported.
 
 ## 세줄요약
 
-지르코니아(Zirconia, ZrO₂) 단관 vs FPD 5년
+한 개인 의원에서 한 술자가 치료한 지르코니아 수복 1143개(비니어 999, 단일구조 144)의 후향 연구(Medicina 2025).
 
-후향적 비교 (Medicina 2025): 단관과 FPD
+전체 생존율 96.3%. 실패 42건은 모두 비니어 수복이었고(95.8% 대 단일구조 100%, p = 0.027), 모두 단일 치아 수복이었다(95.9% 대 다수 치아 100%, p = 0.012). 실패의 71.43%가 치핑이었다.
 
-생존율 비교; 임상성적 및 합병증 분석.
+이갈이와 이상기능 환자를 뺐고, 저자들은 이 점이 생존율을 높였을 것이라고 했다. 변연 적합, 마모, 심미, 생물학적 합병증은 보고하지 않았다.
 
 ## 1. Document Information
 - **Journal**: Medicina 2025, 61, 210
@@ -31,30 +31,23 @@ source_collection: external
 - **Published**: 24 January 2025
 - **Study type**: Retrospective cohort; 5-year follow-up
 
-## 2. Key Contributions
-- Compared clinical performance and survival of zirconia single crowns vs zirconia fixed dental prostheses (FDPs) over 5 years
-- Real-world retrospective data from clinical practice
-- Addresses whether zirconia FPDs perform comparably to single crowns in mid-term follow-up
-- Assesses chipping, fracture, marginal adaptation, and biological complications by restoration type
-
 ## 3. Methodology
-- **Design**: Retrospective cohort
-- **Follow-up**: 5 years
-- **Groups**: ZrO₂ single crowns vs ZrO₂ FDPs
-- **Outcomes**: Survival rate, technical complications (chipping, fracture), biological complications (secondary caries, peri-implant/periodontal issues), marginal adaptation
-- **Authors**: University of Medicine and Pharmacy Timișoara, Romania + University of Arad, Romania
+
+Tooth-supported zirconia restorations placed 2013–2024 by one clinician in a private clinic with standardized protocols; monolithic (BruxZir) or layered (Lava with Vita VM 9). Kaplan-Meier and log-rank tests.
 
 ## 4. Key Results
-- ZrO₂ single crowns: high 5-year survival rate
-- ZrO₂ FPDs: comparable survival but higher rate of chipping/veneering fracture vs single crowns
-- Marginal adaptation acceptable in both groups over 5 years
-- Biological complications low for both restoration types
+
+| Comparison | Survival | p |
+|---|---|---|
+| Layered (999) vs monolithic (144) | 95.8% vs 100% | 0.027 |
+| Single-tooth (1035) vs multi-tooth (108) | 95.9% vs 100% | 0.012 |
+
+- **Failures (42)**: chipping 71.43%, coronal fracture 14.29%, coronal plus root fracture 14.29%.
 
 ## 5. Limitations
-- Retrospective design; no randomization
-- Single-center or limited-center data; operator variability not fully controlled
-- 5-year follow-up; long-term (>10 year) data lacking
-- Zirconia generation (monolithic vs veneered) may not be uniformly reported
+
+- One clinic and one clinician; retrospective; bruxism and parafunction excluded.
+- The paper describes a five-year follow-up but reports a mean survival period of 152 months, and its time-specific chipping percentages do not fit the event count.
 
 ## 6. Related Work
 - Aswal et al. 2023 (CAD/CAM zirconia/LDS SR+MA, Cureus)

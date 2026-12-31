@@ -85,7 +85,7 @@ Bioactive modification with calcium-phosphate (Ca/P) nanofiller generally improv
 
 ### 신규 추가 (2026-06)
 
-- [[dental-materials/lee-2023-alkasite-glass-ionomer-fluoride-antibacterial]] — In vitro comparison showing Cention N (alkasite) releases fluoride continuously over 3 months and is antibacterial like glass ionomers … (in-vitro, 2023)
+- [[dental-materials/lee-2023-alkasite-glass-ionomer-fluoride-antibacterial]] — In vitro comparison showing Cention N (alkasite) releases fluoride continuously but less than the glass ionomers tested; *S. mutans* effect not different from Fuji II LC (in-vitro, 2023)
 - [[caries-detection-remineralization-overview]] — GIC 불소·Ca/P 재광화 연결
 - [[glass-ionomer/tuygunov-2024-modified-gic-calcium-phosphate-remineralization-sr]] — 생체활성 개질 축
 - [[overviews/dental-materials-decision-ladder]] — 상위 재료 선택 사다리

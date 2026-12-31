@@ -1,6 +1,6 @@
 ---
-title: "Recurrent aphthous stomatitis: a potentially disabling condition"
-authors: Mills, et al.
+title: "Recurrent Aphthous Stomatitis: A Review"
+authors: Edgar NR, Saleh D, Miller RA
 year: 2017
 doi: N/A
 category: [oral-medicine]
@@ -11,42 +11,44 @@ source_collection: external
 
 ## Three-line Summary
 
-RAS 임상
+Narrative review of recurrent aphthous stomatitis (RAS; J Clin Aesthet Dermatol 2017; Edgar, Saleh, Miller) covering types, associated conditions, differential diagnosis and stepwise treatment.
 
-양상, 병인론(면역·유전·영양·스트레스),
+RAS is a diagnosis of exclusion: drugs, Behçet disease, Crohn disease, celiac disease, fever syndromes, blistering disease and infection must be considered. Ulcers linked to iron, folate or B12 deficiency respond dramatically to supplementation.
 
-치료 옵션 고찰.
+Treatment moves from topical agents to systemic drugs for severe disease, but none is curative. The review gives no RAS prevalence figure and does not mention gluten sensitivity apart from celiac disease.
 
 ## 세줄요약
 
-RAS 임상
+재발성 아프타성 구내염(Recurrent Aphthous Stomatitis, RAS)의 서술적 고찰(J Clin Aesthet Dermatol 2017; Edgar·Saleh·Miller). 유형, 동반 질환, 감별진단, 단계적 치료를 다룬다.
 
-양상, 병인론(면역·유전·영양·스트레스),
+RAS는 다른 원인을 배제한 뒤 내리는 진단이다. 약물, 베체트병, 크론병, 셀리악병, 발열 증후군, 수포성 질환, 감염을 감별해야 한다. 철·엽산·B12 결핍과 관련된 궤양은 보충하면 크게 좋아진다.
 
-치료 옵션 고찰.
+치료는 국소제에서 시작해 심하면 전신 약물로 올리지만 완치하는 약은 없다. RAS 유병률 수치는 없고, 글루텐은 셀리악병으로만 다룬다.
 
 ## 1. Document Information
-- **Title**: Recurrent aphthous stomatitis: a potentially disabling condition
-- **Authors**: Mills, et al.
+- **Title**: Recurrent Aphthous Stomatitis: A Review
+- **Authors**: Edgar NR, Saleh D, Miller RA
 - **Year**: 2017
 - **Journal**: Journal of Clinical and Aesthetic Dermatology
 - **DOI**: N/A
 - **Study Type**: narrative-review
 - **Category**: oral-medicine
 
-## 2. Key Contributions
-- RAS 유병률(성인 ~20%), 발병 연령, 가족력 경향
-- 트리거: 외상, 스트레스, 철/B12/엽산 결핍, 글루텐 과민
-- 1차 치료 알고리즘: 국소 스테로이드 → 전신 치료 단계적 접근
-
 ## 3. Methodology and Architecture
-서술적 고찰.
+
+Narrative review.
 
 ## 4. Key Results and Benchmarks
-RAS는 자기제한적이나 빈발·대형 병소는 삶의 질 저하. 영양 결핍 교정으로 일부 환자 개선.
+
+- **Diagnosis**: made only after other causes have been considered and dismissed.
+- **Associated factors**: trauma, stress, iron, folate or B12 deficiency, genetic factors (HLA haplotype, IL-6 polymorphism).
+- **Celiac disease**: 16% of children and 26% of adults with biopsy-proven disease reported recurrent aphthous ulcers.
+- **Minor type**: typically starts between 5 and 19 years.
+- **Treatment**: topical corticosteroids, benzocaine paste or lidocaine for pain, chlorhexidine 0.2% against superinfection; systemic drugs for severe disease. RAS remains incurable.
 
 ## 5. Limitations and Future Work
-저품질 연구 다수.
+
+Narrative review without a described search or quality appraisal.
 
 ## 6. Related Work
 - [[oral-medicine/aphthous-stomatitis/manfredini-2021-recurrent-aphthous-stomatitis-treatment]] — related

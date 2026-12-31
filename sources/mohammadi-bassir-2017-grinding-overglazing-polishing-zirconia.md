@@ -7,27 +7,37 @@ category: [dental-materials/zirconia]
 pdf_path: /Users/oracleneo/llm-wiki/papers/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia.pdf
 pdf_filename: mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-J Prosthet Dent 2017;118(5):658-665: 5 groups (standard polish, grind, grind+overglaze, grind+2-step polish, grind+polishing kit) — significant differences in Ra, Rz, flexural strength
+In vitro study (J Prosthet Dent 2017) of Y-TZP zirconia: standard polishing, grinding, grinding plus overglazing, and grinding plus either of two polishing systems.
 
-grinding + polishing partially restores surface
+Grinding made the surface rougher, and polishing and glazing reduced roughness similarly. Flexural strength was highest after grinding (283.35 MPa) and stayed similar after polishing, but overglazing after grinding lowered it significantly.
 
-overglazing alone insufficient.
+Monoclinic phase was found after grinding (26%) and polishing (23–24%), not after glazing. An erratum (2018) exists whose content is not held. Only the abstract is held.
 
 ## 세줄요약
 
-J Prosthet Dent 2017;118(5):658-665: 5 groups (standard polish, grind, grind+overglaze, grind+2-step polish, grind+polishing kit) — significant differences in Ra, Rz, flexural strength
+Y-TZP 지르코니아를 표준 연마, 연삭, 연삭 후 유약, 연삭 후 두 가지 연마로 나눈 시험관 연구(J Prosthet Dent 2017).
 
-grinding + polishing partially restores surface
+연삭하면 거칠어지고, 연마와 유약은 거칠기를 비슷하게 줄였다. 굴곡강도는 연삭군이 가장 높았고(283.35 MPa) 연마해도 비슷했지만, 연삭 후 유약을 바르면 유의하게 낮아졌다.
 
-overglazing alone insufficient.
+단사정상은 연삭(26%)과 연마(23–24%) 뒤에 보였고 유약군에는 없었다. 2018년 정오표가 있으나 내용은 보유하지 않았다. 초록만 보유.
 
 ## 1. Key Results
-- 50 bar-shaped Y-TZP specimens; 5 groups (n=10): SP, Gr, Gl (overglaze), BP (2-step polish), MP (polishing kit)
-- Significant differences in Ra, Rz (p<0.001) and flexural strength (p<0.001) among groups
-- XRD: monoclinic phase assessment; SEM: surface topography
-- Polishing after grinding partially restores surface quality
-- Overglazing alone: does not fully compensate for grinding-induced damage
+
+| Group | Finding |
+|---|---|
+| Ground | Highest roughness; highest flexural strength (283.35 ± 49.85 MPa); 26% monoclinic phase |
+| Ground + polished (two systems) | Roughness reduced; strength not different from ground; 24% and 23% monoclinic phase |
+| Ground + overglazed | Lowest roughness; lowest strength, not different from control; no monoclinic phase |
+| Standard polish (control) | No monoclinic phase |
+
+## Limitations
+
+Only the abstract is held; the content of the 2018 erratum is unknown.
