@@ -200,8 +200,8 @@ CBCT read of the maxillary sinus (pre-implant / pre-sinus-lift)
 - [[sinus-lift/pseudocyst/shenoy-2013-maxillary-antrolith-recurrent-sinusitis-case]] — symptomatic large antrolith with recurrent sinusitis and oroantral fistula
 - [[overviews/sinus-lift-pseudocyst-mrc-overview]] — dedicated decision tree for antral pseudocyst / mucous retention cyst subtype-and-size-based treatment (companion page; do not duplicate here)
 - [[overviews/odontogenic-maxillary-sinusitis-overview]] — diagnosis → source control → FESS sequencing → oroantral fistula closure, for the full/bilateral-opacification and active-sinusitis branch of the triage above
-- [[sinus-lift/pseudocyst/yeung-2022-cbct-maxillary-sinus-pathology-review]] — CBCT sinus-health assessment standard (SMT, septa, ostium patency) referenced by both prevalence studies
-- [[sinus-lift/pseudocyst/nosaka-2024-sinus-elevation-radiopaque-lesions-review]] — differential-diagnosis framework for radiopaque/faintly-radiopaque sinus lesions, directly relevant to the antrolith differential above
+- [[sinus-lift/pseudocyst/yeung-2022-cbct-maxillary-sinus-pathology-review]] — narrative review of sinus findings on CBCT (membrane thickening, septa, ostium); no numerical cut-offs for surgery
+- [[sinus-lift/pseudocyst/nosaka-2024-sinus-elevation-radiopaque-lesions-review]] — management of faintly radiopaque sinus lesions (enucleation and histology if > 8 mm or multiple); antrolith not covered
 
 ## Bottom Line (한 줄 결론)
 

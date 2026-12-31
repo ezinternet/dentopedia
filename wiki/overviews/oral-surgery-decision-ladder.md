@@ -70,7 +70,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 |---|---|---|
 | [[oral-surgery/third-molar/damico-2025-third-molar-surgical-indications-guidelines]] | narrative-review | 적응증 정리(지치주위염·우식·낭종/종양)와 지침 비교: NICE는 무질환 치아의 일상 발치 반대, AAOMS 2008은 조기 발치 지지. 관상절제술은 다루지 않음 |
 | [[oral-surgery/third-molar/bailey-2020-surgical-techniques-mandibular-wisdom-teeth-sr]] | sr (Cochrane) | 피판·설신경 보호·골삭제 — 종합 비교 |
-| [[oral-surgery/nerve-injury/sarikov-2014-ian-injury-third-molar-review]] | narrative-review (14편) | IAN 손상 0.35-8.4%. 24세 초과·수평매복·수련의 위험 |
+| [[oral-surgery/nerve-injury/sarikov-2014-ian-injury-third-molar-review]] | narrative-review (14편) | IAN 손상 0.35-8.4%. 24세 초과·파노라마 징후가 위험; 매복 각도·술자 경력은 본문에서 유의차 없음 |
 | [[oral-surgery/nerve-injury/li-2022-ian-position-nerve-injury-sr-ma]] | sr+ma (11편) | 설측 canal 위치 → IAN 손상 위험↑. 사전 영상평가 |
 | [[oral-surgery/nerve-injury/lee-2015-inferior-alveolar-nerve-injury-management]] | case-report | IAN 노출 → dexamethasone 국소 + prednisolone tapering → 36일째 감각 거의 회복(대조군 없음, 자연 회복과 구분 불가) |
 | [[oral-surgery/third-molar/pires-2017-late-mandibular-fracture-third-molar-sr]] | sr (124례) | 지연 골절은 대부분 술후 2–4주. 35세 초과 남성·II/III급·B/C·완전 골매복이 전형; 대체로 비변위, 비수술 치료. 과도한 골삭제가 위험 |

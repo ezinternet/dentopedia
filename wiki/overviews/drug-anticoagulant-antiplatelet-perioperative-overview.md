@@ -76,7 +76,7 @@ agenda: agenda/2026-05-27_drug-overview-split.md
 
 > [!summary] 한국어 핵심요약
 > - **핵심 원칙**: 항응고제(anticoagulant)·항혈소판제(antiplatelet)는 루틴 치과 처치에서 임의로 중단하지 않는다 — 중단에 따른 혈전색전증(뇌졸중·심근경색·스텐트 혈전증) 위험이 치과 출혈 위험보다 치명적·비가역적이다.
-> - 브리징 요법(bridging therapy)은 출혈만 증가시키고 혈전 감소 효과는 없어 **권고하지 않음** (Moldovan 2023).
+> - 브리징 요법(bridging therapy)은 출혈 증가와 연관되고 뚜렷한 혈전 예방 이득이 확인되지 않아 **권고하지 않음** (Chahine 2019; ACCP 2022는 심방세동 환자의 가교에 강하게 반대). Moldovan 2023의 가교 시험 2편에서는 출혈 유의차가 없었다.
 > - **VKA(와파린)**: 국제정상화비율(International Normalized Ratio, INR) ≤ 3.5면 중단 없이 처치 + 트라넥삼산(Tranexamic Acid, TXA) 양치액; 3.5–4.0은 선택적 연기·처방의 상담; > 4.0은 모든 선택적 처치 연기. 처치 24–72시간 전 INR 확인.
 > - **DOAC(직접경구항응고제, 리바록사반·아픽사반·에독사반·다비가트란)**: 단순 발치(1–3치)는 변경 없이 지속, 임플란트·다수 발치·골수술만 당일 아침 용량 생략 후 지혈 확인 시 재복용 — 이 침습 시술군에서는 처방의와 합의해 **전날 아침 마지막 복용(약 1–2일 중단)**도 근거 있는 대안(Mahé 2025, 2026-12 추가). 다비가트란은 신부전(CrCl < 50) 주의.
 > - **항혈소판제**: 아스피린·클로피도그렐 단독은 **절대 중단 금지**, 이중 항혈소판요법(Dual Antiplatelet Therapy, DAPT)은 반드시 심장내과 협진(스텐트 혈전증 위험).
@@ -109,7 +109,7 @@ agenda: agenda/2026-05-27_drug-overview-split.md
 
 ## Three-line Summary
 
-Synthesis of 59 papers on perioperative management of anticoagulants, antiplatelets, and heparin for dental procedures: do not routinely interrupt these drugs for simple procedures — thromboembolic risk (stroke, MI, stent thrombosis) outweighs dental bleeding risk; bridging therapy only increases bleeding without reducing thrombosis (Moldovan 2023; ACCP 2022 strong recommendation against bridging in AF); continue VKA when INR ≤3.5 (SECIB 2024 is stricter: contact the prescriber above INR 3 or for multiple extractions), continue DOACs for simple extractions (Kim 2024, Izzetti 2024 — no bleeding difference with suspension; Dou 2025 SR+MA n=29,212 — uninterrupted DOAC vs VKA RR 0.79). Interruption is not benefit-free: continuing raises intra-operative but not post-operative bleeding (Calcia 2021, 13 RCTs), a 2-day VKA hold lowered bleeding (Boccatonda 2023 NMA, OR 0.30), and the prospective PRADCO cohort (Mahé 2025, n=523) found continued DOACs bled ~3× more than continued VKAs while briefly interrupted DOACs matched VKAs — opposite in direction to Dou 2025; all such bleeding was minor and local, so the default holds for simple procedures while brief DOAC interruption becomes a legitimate prescriber-agreed option for invasive ones.
+Synthesis of 59 papers on perioperative management of anticoagulants, antiplatelets, and heparin for dental procedures: do not routinely interrupt these drugs for simple procedures — thromboembolic risk (stroke, MI, stent thrombosis) outweighs dental bleeding risk; bridging therapy is not recommended (more bleeding without clear thromboprophylactic benefit, Chahine 2019; ACCP 2022 strong recommendation against bridging in AF; no significant bleeding difference in the two trials pooled by Moldovan 2023); continue VKA when INR ≤3.5 (SECIB 2024 is stricter: contact the prescriber above INR 3 or for multiple extractions), continue DOACs for simple extractions (Kim 2024, Izzetti 2024 — no bleeding difference with suspension; Dou 2025 SR+MA n=29,212 — uninterrupted DOAC vs VKA RR 0.79). Interruption is not benefit-free: continuing raises intra-operative but not post-operative bleeding (Calcia 2021, 13 RCTs), a 2-day VKA hold lowered bleeding (Boccatonda 2023 NMA, OR 0.30), and the prospective PRADCO cohort (Mahé 2025, n=523) found continued DOACs bled ~3× more than continued VKAs while briefly interrupted DOACs matched VKAs — opposite in direction to Dou 2025; all such bleeding was minor and local, so the default holds for simple procedures while brief DOAC interruption becomes a legitimate prescriber-agreed option for invasive ones.
 
 For DOACs vs minimal-risk procedures, both continuous and brief interruption are acceptable (Xiang 2026 SR+MA 24 studies n=8,663 — high-quality RCTs show no difference; procedural extent — >3 teeth, flap, osteotomy — drives bleeding more than suspension decision); obtain cardiology consult before altering dual antiplatelet therapy (DAPT) though uninterrupted DAPT extraction is safe even within 1 year post-stent (Yari 2023 n=100); DAPT is the high-bleeding regimen (Alagil 2023: immediate RR 10.3 vs healthy controls; aspirin alone not different) and piezosurgery beats the turbine for flapless DAPT extraction (Zhang 2022 RCT); use tranexamic-acid (TXA) as first-line local hemostasis (only agent lowering bleeding events in the Mahardawi 2023 NMA, OR 0.27), but a placebo-controlled RCT found TXA mouthwash did not reduce early bleeding in DOAC patients, only delayed and multi-extraction bleeds (Ockerman 2021); bleeding clusters on days 2–7 (Mahé 2025), so post-op instructions must cover a week; oxidized cellulose > gelatin sponge as socket dressing in anticoagulated patients (Al-Suliman 2025).
 
@@ -117,7 +117,7 @@ Beyond the interrupt-or-not question, three axes now carry practical weight: app
 
 ## 세줄요약
 
-항응고제(anticoagulant)·항혈소판제(antiplatelet)·헤파린(heparin) 59편 통합: 단순 치과 처치 시 중단 불필요 — 혈전색전증(뇌졸중·심근경색·스텐트 혈전증) 위험 > 치과 출혈 위험; 브리징 요법(Bridging Therapy)은 출혈만 증가(Moldovan 2023, ACCP 2022 강한 권고); 비타민K 길항제(Vitamin K Antagonist, VKA) INR ≤3.5 지속(SECIB 2024는 INR >3·다수 발치 시 처방의 연락), 직접경구항응고제(Direct Oral Anticoagulant, DOAC) 단순 발치 지속(Kim 2024·Izzetti 2024; Dou 2025 비중단 DOAC vs VKA RR 0.79). 단 중단 이득이 0은 아니다 — 유지 시 술중 출혈↑·술후는 동일(Calcia 2021), VKA 2일 중단 OR 0.30(Boccatonda 2023), Mahé 2025(n=523)는 DOAC 유지가 VKA 유지의 약 3배 출혈·DOAC 단기 중단은 VKA와 동등(Dou와 반대 방향); 전부 경미·국소 조절이라 단순 처치 기본값은 유지, 침습 시술에서는 DOAC 단기 중단이 처방의 합의 하 정당한 선택지.
+항응고제(anticoagulant)·항혈소판제(antiplatelet)·헤파린(heparin) 59편 통합: 단순 치과 처치 시 중단 불필요 — 혈전색전증(뇌졸중·심근경색·스텐트 혈전증) 위험 > 치과 출혈 위험; 브리징 요법(Bridging Therapy)은 비권고(Chahine 2019 출혈 증가, ACCP 2022 심방세동 가교 반대 강한 권고); 비타민K 길항제(Vitamin K Antagonist, VKA) INR ≤3.5 지속(SECIB 2024는 INR >3·다수 발치 시 처방의 연락), 직접경구항응고제(Direct Oral Anticoagulant, DOAC) 단순 발치 지속(Kim 2024·Izzetti 2024; Dou 2025 비중단 DOAC vs VKA RR 0.79). 단 중단 이득이 0은 아니다 — 유지 시 술중 출혈↑·술후는 동일(Calcia 2021), VKA 2일 중단 OR 0.30(Boccatonda 2023), Mahé 2025(n=523)는 DOAC 유지가 VKA 유지의 약 3배 출혈·DOAC 단기 중단은 VKA와 동등(Dou와 반대 방향); 전부 경미·국소 조절이라 단순 처치 기본값은 유지, 침습 시술에서는 DOAC 단기 중단이 처방의 합의 하 정당한 선택지.
 
 이중 항혈소판요법(Dual Antiplatelet Therapy, DAPT) 변경 전 심장내과 협진 필수, 단 스텐트 1년 내 비중단 발치 안전(Yari 2023 n=100), DAPT 즉시 출혈 RR 10.3(Alagil 2023)이므로 피에조서저리(Piezosurgery) 비박리 발치 우선(Zhang 2022); 1차 국소 지혈제는 트라넥삼산(Tranexamic Acid, TXA)(NMA OR 0.27, Mahardawi 2023) — 단 DOAC 환자 조기 출혈은 TXA 양치액으로 줄지 않음(Ockerman 2021 RCT); 출혈 60%가 2–7일째(Mahé 2025)라 술후 안내는 1주일; socket dressing은 산화셀룰로오스(Surgicel) > 젤라틴 스폰지(Gelfoam, Al-Suliman 2025); Xiang 2026 SR+MA(n=8,663) — 침습도 최소 시술에서 지속·단기 중단 모두 허용, 시술 침습도가 중단 여부보다 출혈 결정.
 
@@ -140,8 +140,8 @@ Beyond the interrupt-or-not question, three axes now carry practical weight: app
 >
 > **전자가 후자보다 치명적이고 비가역적이다.**
 
-- VKA(와파린) 지속 vs 중단: 출혈 차이 없음 (Moldovan 2023, 5편)
-- 브리징 요법 (bridging therapy): 출혈 증가, 혈전 감소 없음 → **권고 안 함** (Moldovan 2023, 2편). 미국흉부의사협회 지침([[drug/anticoagulants/douketis-2022-perioperative-management-antithrombotic-therapy-accp]], ACCP 2022)의 강한 권고 2개 중 하나가 **심방세동 환자 헤파린 브리징 반대**다(초록 기반 — 치과 세부 권고 내용은 미확보). 한국 치과 자료에서도 같은 방향의 *관찰* 신호가 있다 — 브리징 와파린군 술후 출혈 보정 OR 9.837([[drug/anticoagulants/kim-2026-dental-complications-antithrombotic-korean-cohort]], 노출 40명·전체 출혈 41건, 신뢰구간 1.276–15.062가 점추정과 맞지 않음, 브리징 환자는 애초 고위험군이라 적응증 교란) — 권고의 근거가 아니라 "브리징하지 않는다"와 어긋나지 않는다는 정도로만 읽는다(§2-1).
+- VKA(와파린) 지속 vs 중단: 출혈 유의차 없음 (Moldovan 2023, 5편; 유일한 고품질 시험은 유지 26% 대 중단 14%)
+- 브리징 요법 (bridging therapy): 출혈 증가와 연관되고 뚜렷한 혈전 예방 이득 없음 → **권고 안 함** (Chahine 2019). Moldovan 2023의 가교 시험 2편은 출혈 유의차가 없었고 혈전은 비교하지 않았다. 미국흉부의사협회 지침([[drug/anticoagulants/douketis-2022-perioperative-management-antithrombotic-therapy-accp]], ACCP 2022)의 강한 권고 2개 중 하나가 **심방세동 환자 헤파린 브리징 반대**다(초록 기반 — 치과 세부 권고 내용은 미확보). 한국 치과 자료에서도 같은 방향의 *관찰* 신호가 있다 — 브리징 와파린군 술후 출혈 보정 OR 9.837([[drug/anticoagulants/kim-2026-dental-complications-antithrombotic-korean-cohort]], 노출 40명·전체 출혈 41건, 신뢰구간 1.276–15.062가 점추정과 맞지 않음, 브리징 환자는 애초 고위험군이라 적응증 교란) — 권고의 근거가 아니라 "브리징하지 않는다"와 어긋나지 않는다는 정도로만 읽는다(§2-1).
 - DOAC 지속 vs 중단: 발치 후 출혈 차이 없음 — Korean retrospective cohort (Kim 2024, 4.9% continued vs 0% discontinued, P=0.122) and Italian prospective cohort (Izzetti 2024, suspension gave no post-op benefit) both confirm suspension does not lower bleeding.
 - 단일/이중 항혈소판 비중단 발치 (Krishnan 2024, 904명 관찰연구): 이중요법에서 출혈이 더 길었고, 1시간을 넘긴 74명 중 72명이 아스피린+티카그렐러였다. 모두 국소 처치로 조절됐으나 이중요법 조정 여부는 논문 안에서 결론이 엇갈린다. 항혈소판제는 처방의와 상의 없이 끊지 않는다. 최근 스텐트(PCI ≤1년) 고위험군에서도 단일 vs 이중 항혈소판 비중단 발치 출혈 차이 없음 — Yari 2023 (complete hemostasis 78% SAPT vs 64% DAPT, p=0.08, 모든 출혈 국소 처치로 조절).
 - DOAC vs VKA: 비중단 DOAC이 VKA보다 출혈 21% 낮음 (Dou 2025 SR+MA, RR 0.79, n=29,212), dabigatran 특이적 (RR 0.40).
@@ -484,14 +484,14 @@ TXA 제형(양치액·분말·병용·거즈), 제제 간 head-to-head 비교, �
 
 | 주장 | 수준 | 출처 |
 |---|---|---|
-| VKA 중단 vs 지속: 출혈 차이 없음 | 낮음 (SR 7편, 이질성 높음) | Moldovan 2023 |
-| 브리징 요법 불필요 | 낮음 (SR 2편) | Moldovan 2023 |
+| VKA 중단 vs 지속: 출혈 유의차 없음 | 낮음 (SR 7편, 이질성 높음) | Moldovan 2023 |
+| 브리징 요법 불필요 | 강한 권고 (심방세동, ACCP 2022) · 치과 자료는 낮음 | ACCP 2022, Chahine 2019 |
 | DOAC 단순 발치 지속 | 중간 (SR 25편 + 코호트) | Inchingolo 2024(저위험 처치에 한함; 임플란트·큰 골이식은 "일시 중단이 필요한 경우가 많다"고 기술), Kim 2024, Izzetti 2024 |
 | DOAC 중단해도 출혈 안 줄어듦 | 낮음~중간 (코호트 2편; Mahé 2025 전향 n=523은 반대 신호 — §1·§2-2-2) | Kim 2024, Izzetti 2024 |
 | Continue vs interrupt DOAC 둘 다 허용 (minimal-risk) | 매우 낮음~낮음 (SR+MA, RCT만 보면 NS) | Xiang 2026 |
 | DOAC vs VKA 출혈 21% 낮음, dabigatran 특이적 | 매우 낮음 (SR+MA 29편, 관찰연구만; Mahé 2025는 반대 방향) | Dou 2025 |
 | 출혈 결정 요인 = 시술 침습도(>3치·판막·골삭제) | 중간 (코호트) | Izzetti 2024 |
-| 항혈소판 단독·DAPT 중단 금지 | 중간 (SR-MA + 코호트) | Shah 2022, Yari 2023 (Krishnan 2024는 티카그렐러 병용에서 지혈 지연) |
+| 항혈소판 단독·DAPT 중단 금지 | 중간 (SR-MA + 코호트) | Yari 2023; Shah 2022는 비심장 수술에서 아스피린 유지 시 출혈↑·혈전색전↓, 치과 소수술 RCT 3편은 확실성 매우 낮음 (Krishnan 2024는 티카그렐러 병용에서 지혈 지연) |
 | 최근 스텐트(PCI ≤1년) 비중단 발치 안전 | 낮음 (전향 n=100) | Yari 2023 |
 | Socket dressing: oxidized cellulose > gelatin sponge | 낮음 (전향 split-mouth) | Al-Suliman 2025 |
 | DOAC 발치를 trough 시각에 예약하면 시행 가능 (안전성 인과는 미입증) | 낮음 (전향 3군, n=58·4사건, 중단군 대조 없음) | Higashi 2025 |
@@ -642,8 +642,8 @@ Papers that cite this overview but were not yet covered above.
 
 ### SR·가이드라인 (1차 근거)
 - [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR 25편(통합분석 없음): 저위험 처치는 유지 + 국소 지혈; 임플란트·큰 골이식·광범위 수술은 일시 중단이 필요한 경우가 많다고 기술. INR 3.5·TXA 4.8%·DOAC 아침 생략은 이 논문에 없음
-- [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]] — SR 7편: 지속 vs 중단 vs 브리징 출혈 차이 없음
-- [[drug/anticoagulants/shah-2022-perioperative-antiplatelet-therapy-sr-ma]] — SR-MA: 항혈소판 perioperative 중단 vs 지속 비교
+- [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]] — SR 7편(모두 비타민 K 길항제): 유지 대 중단, 유지 대 브리징 모두 출혈 유의차 없음; 혈전색전은 비교하지 않음
+- [[drug/anticoagulants/shah-2022-perioperative-antiplatelet-therapy-sr-ma]] — SR-MA: 비심장 수술의 항혈소판 유지 vs 중단. 치과 소수술은 RCT 3편 155명(출혈 RR 0.95, 확실성 매우 낮음)
 - [[drug/anticoagulants/lu-2018-warfarin-antiplatelet-dental-extraction-management]] — Warfarin + 항혈소판 동시 복용 환자 발치 관리
 - [[drug/mronj/ufcd-2019-medically-complex-patients-management-guidelines]] — Warfarin INR 기준·DOAC 관리 기관 프로토콜
 
@@ -677,9 +677,9 @@ Papers that cite this overview but were not yet covered above.
 ## Clinical Quiz
 <!-- quiz_spec -->
 
-**Q1.** 와파린(warfarin) 복용 중인 심방세동 환자에게 발치를 계획합니다. 혈전색전증 예방을 위해 헤파린 브리징(bridging) 요법으로 전환하는 것이 적절합니까? 이 오버뷰의 핵심 원칙을 설명하세요. *(근거: 핵심 원칙 + Moldovan 2023)*
+**Q1.** 와파린(warfarin) 복용 중인 심방세동 환자에게 발치를 계획합니다. 혈전색전증 예방을 위해 헤파린 브리징(bridging) 요법으로 전환하는 것이 적절합니까? 이 오버뷰의 핵심 원칙을 설명하세요. *(근거: 핵심 원칙 + Chahine 2019, ACCP 2022)*
 
-> **모범답안**: **부적절하다.** 이 오버뷰는 루틴 치과 처치에서 항응고제를 임의로 중단하지 않는 것이 원칙임을 명시한다. 브리징 요법은 출혈만 증가시키고 혈전 감소 효과가 없어 권고하지 않는다(Moldovan 2023). 중단에 따른 혈전색전증(뇌졸중·심근경색·스텐트 혈전증) 위험이 치과 출혈 위험보다 치명적·비가역적이므로, 와파린을 유지한 채 적절한 국소 지혈 조치(흡수성 거즈, 압박, 봉합)를 시행한다.
+> **모범답안**: **부적절하다.** 이 오버뷰는 루틴 치과 처치에서 항응고제를 임의로 중단하지 않는 것이 원칙임을 명시한다. 브리징 요법은 출혈 증가와 연관되고 뚜렷한 혈전 예방 이득이 확인되지 않아 권고하지 않는다(Chahine 2019, ACCP 2022). 중단에 따른 혈전색전증(뇌졸중·심근경색·스텐트 혈전증) 위험이 치과 출혈 위험보다 치명적·비가역적이므로, 와파린을 유지한 채 적절한 국소 지혈 조치(흡수성 거즈, 압박, 봉합)를 시행한다.
 
 **Q2.** 직접 경구 항응고제(Direct Oral Anticoagulant, DOAC; Rivaroxaban 1일 1회 복용) 환자의 발치 타이밍을 계획합니다. 이 오버뷰가 권장하는 최적 수술 시점은 언제이며, 근거를 설명하세요. *(근거: trough-timing 원칙)*
 

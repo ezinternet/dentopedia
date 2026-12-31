@@ -16,43 +16,43 @@ CBCT는 sinus pathology 진단의 1차 도구 — 본 review는 **상악동 건�
 
 ## Three-line Summary
 
-Review (HKU 그룹, Diagnostics 2022): CBCT를 통한
+Narrative review (Diagnostics 2022, Hong Kong) of maxillary sinus anatomy and pathology on CBCT: septa, ostium, artery, lateral wall, membrane thickening, mucous retention cyst, antrolith and foreign bodies.
 
-상악동 건강·병변 평가의 종합 review — 정상
+Septa were present in about 27.1–59.7%. Sinuses with membranes thicker than 2 mm more often had teeth with periapical lesions (53.6 vs 42.1%); severe periodontal bone loss also raised the odds of thickening. The ostium was more often blocked with sinusitis or thickening above 10 mm.
 
-해부, 점막 두께, AP·MRC·sinusitis·odontogenic lesion·tumor 등 광범위 pathology 정리.
+The review sets no cut-off for normal membrane thickness and gives no decision tree. It does not cover antral pseudocyst or mucocele.
 
 ## 세줄요약
 
-Review (HKU 그룹, Diagnostics 2022): CBCT를 통한
+CBCT에서 보는 상악동 해부와 병변을 정리한 서술적 고찰(Diagnostics 2022, 홍콩). 격벽, 자연공, 동맥, 측벽, 점막 비후, 점액 저류낭, 상악동석, 이물질을 다룬다.
 
-상악동 건강·병변 평가의 종합 review — 정상
+격벽 유병률은 약 27.1–59.7%였다. 점막이 2 mm보다 두꺼운 상악동에는 치근단 병소 치아가 더 많았고(53.6 대 42.1%), 심한 치주 골소실도 비후 가능성을 높였다. 자연공 폐쇄는 부비동염이나 10 mm를 넘는 비후에서 더 많았다.
 
-해부, 점막 두께, AP·MRC·sinusitis·odontogenic lesion·tumor 등 광범위 pathology 정리.
+정상 점막 두께의 기준값이나 결정 트리는 제시하지 않았다. 상악동 가성낭과 점액류는 다루지 않았다.
 
 ## 1. Document Information
 저자: HKU (Hong Kong University) 치의학 + OMFS 그룹. Diagnostics (MDPI) open access. CBCT 활용에 특화된 review.
-
-## 2. Key Contributions
-- 정상 상악동 해부의 CBCT 표준화
-- Sinus mucosal thickness (SMT) 측정·임계값
-- 광범위 pathology 영상 특징 매핑
-- Implant 결정과의 연결
 
 ## 3. Methodology
 - Narrative review
 - 정상 해부 → 점막 변화 → 다양한 pathology 단계별
 
 ## 4. Key Results
-- 정상 SMT 일반적 <2mm; ≥2mm는 pathology 시사
-- AP (dome shape), MRC, mucocele, sinusitis 영상 감별
-- Septa, ostium, Schneiderian membrane 평가 표준
-- Implant 식립 전 sinus 평가의 CBCT 활용
+
+| Finding | What the review reports |
+|---|---|
+| Septa | 27.1–59.7%; may hinder sinus lift |
+| Membrane thickness | 2.56–2.74 mm with periapical lesions vs 1.18–1.21 mm in healthy controls |
+| Periodontal bone loss | Severe loss 4.6 times as likely to have thickening as mild |
+| Ostium | Blocked more often with sinusitis or thickening above 10 mm |
+| Posterior superior alveolar artery | Seen in 48.6–91.6%; bleeding risk |
+| Lateral wall thickness | 2.4 vs 1.2 mm in the perforation comparison |
+
+The authors advise referral to oral and maxillofacial surgery when needed.
 
 ## 5. Limitations
-- Review — primary data 부재
-- CBCT가 MRI 대체 못함 (soft tissue 진단)
-- Pathology 진단의 final reference는 조직검사
+
+Narrative review; no numerical criteria for when to delay sinus surgery.
 
 ## 6. Related Work
 - Nosaka 2024 — faintly radiopaque lesion 결정 framework

@@ -16,37 +16,47 @@ tags: []
 ---
 
 > [!note] Partially superseded → [[sanz-2020-treatment-stage-i-iii-periodontitis-efp]]
-> Adjunct-antibiotic recommendation is outdated: the 2020 EFP S3 guideline restricts systemic antibiotics to stage III grade C/D (antimicrobial stewardship), narrowing this page's broad PPD≥5mm doxycycline endorsement. Still valid as the ADA (US) guideline anchor and for its SRP effect-size figures (PPD 1–2mm, CAL 0.5–1mm). (set 2026-06-21)
+> Adjunct-antibiotic recommendation is outdated: the 2020 EFP S3 guideline restricts systemic antibiotics to stage III grade C/D (antimicrobial stewardship), narrowing the "weak" support for adjunctive systemic antimicrobials here. Still valid as the ADA (US) guideline anchor and for its CAL effect sizes (SRP alone 0.49 mm). (set 2026-06-21)
 
 ## Three-line Summary
 
-ADA evidence-based guideline (SR+MA + expert consensus panel) on nonsurgical treatment of chronic periodontitis, establishing SRP as strongly recommended first-line therapy.
+ADA guideline (JADA 2015) on nonsurgical treatment of chronic periodontitis, with systematic review and meta-analysis. The primary outcome was clinical attachment level (CAL).
 
-SRP alone reduces PPD 1–2 mm and gains 0.5–1 mm CAL; systemic doxycycline adjunct adds PPD reduction 0.2–0.4 mm and CAL gain 0.3 mm, especially at PPD ≥5 mm; local delivery antimicrobials (minocycline, chlorhexidine chip) also effective at PPD ≥5 mm sites.
+Scaling and root planing (SRP) gained 0.49 mm of CAL (95% CI 0.36–0.62) and is recommended "in favor". Added to SRP, subantimicrobial-dose doxycycline 20 mg twice daily gained 0.35 mm (in favor); systemic antimicrobials 0.35 mm and chlorhexidine chips 0.40 mm were graded weak.
 
-Adjunct-antibiotic recommendation is partially outdated — the 2020 EFP S3 guideline restricts systemic antibiotics to stage III grade C/D; this guideline remains valid as the US ADA anchor and for its SRP effect-size figures.
+Doxycycline gel and minocycline microspheres rest on expert opinion, with uncertain net benefit. Photodynamic diode laser is weak; other lasers are advised against. No analysis by pocket depth was made.
 
 ## 세줄요약
 
-만성 치주염 비수술 치료(SRP ± 보조)에 관한 미국치과의사협회(ADA) 근거기반 가이드라인으로, SR+MA 및 전문가 합의 패널을 기반으로 SRP를 1차 치료로 강력 권고.
+만성 치주염의 비외과 치료에 관한 ADA 지침(JADA 2015, 체계적 문헌고찰·메타분석 포함). 1차 결과는 임상 부착 수준(Clinical Attachment Level, CAL)이다.
 
-SRP 단독으로 PPD 1–2 mm 감소·CAL 0.5–1 mm 획득; 전신 독시사이클린 보조 시 PPD ≥5 mm 부위에서 추가 PPD −0.2–0.4 mm, CAL +0.3 mm; 국소 항균제(미노사이클린·CHX 칩)도 PPD ≥5 mm에 유효.
+치석제거·치근활택술(Scaling and Root Planing, SRP)의 CAL 이득은 0.49 mm(95% CI 0.36–0.62)이고 '권고(in favor)' 등급이다. SRP에 더했을 때 저용량 독시사이클린 20 mg 1일 2회는 0.35 mm(권고), 전신 항균제 0.35 mm와 클로르헥시딘 칩 0.40 mm는 약한 권고다.
 
-항생제 보조 권고는 2020 EFP S3 가이드라인(3기 grade C/D로 전신 항생제 제한)에 의해 부분 대체되었으나, SRP 효과크기 수치와 미국 가이드라인 근거로서의 가치는 유효.
+독시사이클린 겔과 미노사이클린 마이크로스피어는 순이득이 불확실해 전문가 의견에 근거한다. 광역동 다이오드 레이저는 약한 권고, 다른 레이저는 권하지 않는다. 치주낭 깊이별 분석은 없다.
 
 ## Summary
-Evidence-based clinical practice guideline on SRP with or without adjuncts for chronic periodontitis.
 
-## Key Contributions
-- SRP alone reduces PPD 1–2mm, gains 0.5–1mm CAL
-- Systemic doxycycline adjunct: additional PPD reduction 0.2–0.4mm, CAL gain 0.3mm
-- Local delivery antimicrobials (minocycline, chlorhexidine chip): effective at PPD ≥5mm sites
+ADA guideline (JADA 2015) on nonsurgical treatment of chronic periodontitis, with systematic review and meta-analysis. The primary outcome was clinical attachment level (CAL). Scaling and root planing (SRP) gained 0.49 mm of CAL (95% CI 0.36–0.62) and is recommended "in favor". Added to SRP, subantimicrobial-dose doxycycline 20 mg twice daily gained 0.35 mm (in favor); systemic antimicrobials 0.35 mm and chlorhexidine chips 0.40 mm were graded weak.
 
 ## Methodology
 Systematic review + meta-analysis + expert consensus panel (ADA).
 
 ## Results
-SRP is strongly recommended as first-line for chronic periodontitis. Doxycycline adjunct beneficial especially for PPD ≥5mm. SDD (subantimicrobial doxycycline) also supported.
+
+| Treatment | CAL gain (95% CI) | Recommendation |
+|---|---|---|
+| SRP alone | 0.49 mm (0.36–0.62) | In favor |
+| + Subantimicrobial-dose doxycycline 20 mg twice daily | 0.35 mm (0.15–0.56) | In favor |
+| + Systemic antimicrobials | 0.35 mm | Weak (adverse effects, resistance) |
+| + Chlorhexidine chip | 0.40 mm | Weak |
+| + Doxycycline hyclate gel | 0.64 mm (0.00–1.28) | Expert opinion for |
+| + Minocycline microspheres | 0.24 mm (−0.06 to 0.55) | Expert opinion for; net benefit uncertain |
+| + Photodynamic therapy, diode laser | — | Weak |
+| + Other diode, Nd:YAG, erbium lasers | — | Expert opinion against |
+
+## Limitations
+
+CAL is a surrogate outcome; site, tooth and mouth data were mixed; baseline severity was not analysed.
 
 ## Related Papers
 - [[periodontics/sanz-2020-treatment-stage-i-iii-periodontitis-efp]] — supersedes (partial); 2020 EFP S3 guideline restricting adjunctive antibiotics

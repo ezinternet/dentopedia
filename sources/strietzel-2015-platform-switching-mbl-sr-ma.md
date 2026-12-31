@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA(22편: 15 RCT + 7 PCCS): PS MBL 0.49 mm vs PM 1.01 mm(p<0.0001)
+Systematic review and meta-analysis (22 publications to June 2013; 13 RCTs pooled) of marginal bone loss with platform switching (PS) and platform matching (PM).
 
-플랫폼 스위칭이 변연골 소실 유의하게 감소
+Pooled loss was 0.49 mm with PS and 1.01 mm with PM; the mean difference was 0.49 mm (95% CI 0.26–0.73), with very high heterogeneity (I² 96%).
 
-이질성으로 신중한 해석 필요
+The authors describe a tendency favouring PS and say the question remains controversial, since most studies were short with unclear or high risk of bias. The Camlog Foundation funded the work.
 
 ## 세줄요약
 
-SR+MA(22편: 15 RCT + 7 PCCS): PS MBL 0.49 mm vs PM 1.01 mm(p<0.0001)
+플랫폼 스위칭(PS)과 플랫폼 매칭(PM)의 변연골 소실을 비교한 체계적 문헌고찰·메타분석(2013년 6월까지 22편, RCT 13편 통합).
 
-플랫폼 스위칭이 변연골 소실 유의하게 감소
+통합 소실량은 PS 0.49 mm, PM 1.01 mm였고 평균차는 0.49 mm(95% CI 0.26–0.73)였다. 이질성이 매우 컸다(I² 96%).
 
-이질성으로 신중한 해석 필요
+저자들은 PS에 유리한 경향이라고 하면서도 논란이 남는다고 했다. 대부분 추적이 짧고 비뚤림 위험이 불분명하거나 높았다. Camlog 재단이 연구비를 지원했다.
 
 ## 1. Document Information
 - **Title**: Impact of platform switching on marginal peri-implant bone-level changes. A systematic review and meta-analysis
@@ -34,27 +34,19 @@ SR+MA(22편: 15 RCT + 7 PCCS): PS MBL 0.49 mm vs PM 1.01 mm(p<0.0001)
 - **Study type**: sr+ma
 - **Category**: implants
 
-## 2. Key Contributions
-- 22 publications included (15 RCTs + 7 PCCS)
-- Meta-analysis of 13 RCTs: PS MBL 0.49 mm vs PM 1.01 mm (p<0.0001)
-- Qualitative: 13/15 RCTs and 3/7 PCCS show significantly less MBL for PS
-- Clear tendency favouring PS confirmed statistically
-- Limitation: unclear/high ROB in most studies; short follow-up periods
-- Search covers 2005 to June 2013
-
 ## 3. Methodology and Architecture
 SR+MA. Databases: PubMed, Web of Science, Journals@Ovid, Embase. Inclusion: RCTs and prospective controlled cohort studies comparing PS vs PM implant-abutment connections; published 2005–June 2013. Primary outcome: MBL changes. Meta-analysis: weighted mean difference; random-effects model. Quality assessment: ROB evaluation.
 
 ## 4. Key Results and Benchmarks
-- 22 publications eligible; 13 RCTs in meta-analysis
-- PS: weighted mean MBL 0.49 mm (95% CI 0.38–0.60)
-- PM: weighted mean MBL 1.01 mm (95% CI 0.62–1.40)
-- Difference: p<0.0001 favouring PS
-- Qualitative: 13/15 RCTs favoured PS significantly
-- Risk of bias: mostly unclear or high in included studies
+
+- **Pooled loss**: PS 0.49 mm (95% CI 0.38–0.60); PM 1.01 mm (0.62–1.40).
+- **Mean difference**: 0.49 mm (0.26–0.73), I² 96.2%.
+- **Individual RCTs**: most favoured PS significantly. The abstract counts 13 of 15; the tables and discussion add up to 12.
+- **Cohort studies**: 3 of 7 favoured PS.
 
 ## 5. Limitations and Future Work
-(See wiki page for details)
+
+Very high heterogeneity; mostly unclear or high risk of bias; short follow-up; funded by the Camlog Foundation.
 
 ## 6. Related Work
 - [[implants/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR+MA: 15 RCTs, 1439 implants, confirming PS benefit

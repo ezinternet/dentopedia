@@ -64,7 +64,7 @@ Retrospective case series of five patients referred to a private practice specif
 
 ## Related Papers
 
-- [[sinus-lift/lateral/mordenfeld-2010-msfa-dpbb-biopsies-11year]] — 11-year human histologic study showing deproteinized bovine bone particles unchanged in size, directly cited as the mechanistic basis for this paper's non-biodegradability thesis.
+- [[sinus-lift/lateral/mordenfeld-2010-msfa-dpbb-biopsies-11year]] — 11-year human histologic study showing no significant change in deproteinized bovine bone particle size, cited in support of this paper's non-biodegradability thesis.
 - [[sinus-lift/lateral/mordenfeld-2014-msfa-dpbb-autogenous-implants-10year]] — companion 10-year clinical/radiographic cohort (same source group) on implant survival and marginal bone loss after DPBB+autogenous MSFA; complements this paper's complication-focused perspective with long-term survival data on the same graft material class.
 - [[sinus-lift/lateral/sartori-2003-msfa-bio-oss-10year-case-report]] — contrasting 10-year Bio-Oss case report describing a progressive bone-to-graft ratio shift over time (wiki-flagged as `contradicts` Mordenfeld 2010) — relevant counterpoint on whether ABB truly remains inert long-term.
 - [[sinus-lift/lateral/nowzari-2022-migration-bovine-derived-xenograft-particles]] — companion/follow-up case series from the same author group, focused specifically on the migration subset of bovine xenograft complications documented here.

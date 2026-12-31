@@ -15,48 +15,41 @@ tags: [regenerative-endodontics, rep, microbiology, qpcr, naocl, edta, lprf, e-f
 
 ## Three-line Summary
 
-Prospective non-randomized controlled study (n=14 microbiology sub-study from n=29 cohort, KU Leuven) using qPCR at 4 time points to measure bacterial load reduction during REP for necrotic immature permanent teeth.
+Microbiology study (14 teeth from a non-randomized multicenter trial, KU Leuven) using qPCR at four time points during regenerative endodontic procedures (REP) in necrotic immature teeth.
 
-F. nucleatum, T. denticola, and E. faecalis were detected in 100% of cases; a single session of 1.5% NaOCl significantly reduced total bacterial load (p<0.05), and the LPRF scaffold group experienced retreatment failures and persistent apical periodontitis at 3-year recall.
+F. nucleatum, T. denticola and E. faecalis were found in every case. Irrigation with 1.5% NaOCl lowered total bacterial load significantly, but the fall in E. faecalis was not significant and it was the only abundant species at the end.
 
-LPRF is contraindicated as a REP scaffold; the standard 1.5% NaOCl + 17% EDTA disinfection protocol achieves adequate microbial reduction, with the blood clot (non-LPRF) group showing full clinical/radiographic healing.
+In the leukocyte- and platelet-rich fibrin (LPRF) group two teeth were retreated after early flare-ups and others had persistent apical periodontitis; blood clot cases healed. The authors advise against LPRF in REP, on a small non-randomized sample.
 
 ## 세줄요약
 
-전향적 비무작위 대조 연구(qPCR 미생물 하위연구, n=14; KU Leuven)로 미성숙 영구치 치수괴사 REP 중 4시점에서 세균 부하 변화를 측정.
+괴사한 미성숙 영구치의 재생 근관치료(Regenerative Endodontic Procedure, REP) 중 네 시점에서 qPCR로 세균을 잰 연구(비무작위 다기관 시험 중 14치, KU Leuven).
 
-F. nucleatum·T. denticola·E. faecalis가 모든 증례(100%)에서 검출됐고, 1.5% NaOCl 1회 세션에서 총 세균 부하가 유의하게 감소(p<0.05); LPRF 스캐폴드 군은 3년 추적에서 재치료 및 지속적 치근단 치주염이 발생.
+F. nucleatum, T. denticola, E. faecalis가 모든 치아에서 나왔다. 1.5% NaOCl 세척으로 총세균량은 유의하게 줄었지만 E. faecalis 감소는 유의하지 않았고, 마지막까지 많이 남은 유일한 균이었다.
 
-LPRF는 REP 스캐폴드로 금기이며, 표준 1.5% NaOCl + 17% EDTA 소독 프로토콜이 충분한 미생물 감소를 달성하고 비LPRF 군에서 완전 치유가 확인되었다.
+백혈구·혈소판 풍부 섬유소(Leukocyte- and Platelet-Rich Fibrin, LPRF)군에서는 2치가 조기 급성 악화로 재치료됐고 다른 증례에서 치근단염이 남았다. 혈병군은 치유됐다. 저자들은 REP에 LPRF를 권하지 않지만 작은 비무작위 표본의 결과다.
 
 ## Summary
-Prospective clinical microbiology sub-study (n=14) from a parent non-randomized controlled cohort (n=29) evaluating REP disinfection at KU Leuven. Published November 2023, Front Dent Med 4:1281337. qPCR measured bacterial load at 4 time points across 2 treatment sessions. Key finding: standard 1.5% NaOCl + 17% EDTA protocol effectively reduces bacterial load; LPRF (leukocyte and platelet-rich fibrin) as scaffold is associated with retreatment and persistent apical periodontitis at 3 years — LPRF NOT recommended.
 
-## Key Contributions
-- **Most prevalent species (100% of cases)**: Fusobacterium nucleatum, Treponema denticola, Enterococcus faecalis — all three present in every analyzed root canal
-- **Session 1 (1.5% NaOCl)**: significant (p<0.05) total bacterial load reduction; maintained through session 2
-- **17% EDTA (session 2)**: further maintained disinfection; smear layer removal component
-- **LPRF group adverse outcomes**: 2/14 required retreatment (early flare-up); 2 additional with persistent apical periodontitis at 3-year recall
-- **Control group** (no LPRF): all cases clinically asymptomatic; periapices healed radiographically
-- **Clinical conclusion**: LPRF should NOT be used as scaffold in REPs
+Microbiology study (14 teeth from a non-randomized multicenter trial, KU Leuven) using qPCR at four time points during regenerative endodontic procedures (REP) in necrotic immature teeth. F. nucleatum, T. denticola and E. faecalis were found in every case. Irrigation with 1.5% NaOCl lowered total bacterial load significantly, but the fall in E. faecalis was not significant and it was the only abundant species at the end.
 
 ## Methodology
-- Design: Non-randomized controlled; microbiology sub-study of 29-patient parent cohort
-- Sample collection: S1 (pre-irrigation session 1), S2 (post-1.5% NaOCl/saline), S3 (pre-EDTA session 2), S4 (post-17% EDTA)
-- Detection: qPCR with species-specific primers for 10 periodontopathogenic/endodontic species
-- Follow-up: 3-year clinical and radiographic recall
+
+qPCR at S1–S4. First session 1.5% NaOCl and EDTA, calcium hydroxide for 2–4 weeks, then LPRF or blood clot. Flare-ups received double antibiotic paste and systemic antibiotics. Recall 12–38 months.
 
 ## Results
-| Species | Prevalence (n=14) |
-|---|---|
-| Fusobacterium nucleatum | 100% |
-| Treponema denticola | 100% |
-| Enterococcus faecalis | 100% |
-| Prevotella intermedia | 42.9% |
-| Tannerella forsythia | 42.9% |
-| Parvimonas micra | 28.6% |
-| Actinomyces naeslundii | 14.3% |
-| Filifactor alocis / P. endodontalis / P. gingivalis | 7.1% each |
+
+- **Detected in 100%**: F. nucleatum, T. denticola, E. faecalis.
+- **Total bacterial load**: significant fall after 1.5% NaOCl; E. faecalis reduction not significant.
+- **LPRF group**: two retreatments for early flare-up; persistent apical periodontitis in two further cases (abstract) or three in total (text).
+- **Blood clot group**: recalled cases healed.
+
+## Limitations
+
+- 14 teeth, not randomized.
+- Operative field not disinfected, NaOCl not inactivated and no sterility sample, so false positives are possible.
+- qPCR counts DNA from dead bacteria; paper points under-detect.
+- Abstract and text differ on follow-up and on persistent lesions.
 
 ## Related Papers
 - [[endodontics/regenerative/zhou-2022-regenerative-endodontic-immature-teeth-trauma]] — REP approaches comparison; provides context for disinfection requirements

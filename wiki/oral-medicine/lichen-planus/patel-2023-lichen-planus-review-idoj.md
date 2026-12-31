@@ -1,6 +1,6 @@
 ---
-title: "Lichen planus: A chronic immune-mediated inflammatory disorder — review"
-authors: Patel, et al.
+title: "Oral Lichen Planus: An Updated Review of Etiopathogenesis, Clinical Presentation, and Management"
+authors: Manchanda Y, Rathi SK, Joshi A, Das S
 year: 2023
 date: 2023-01-01
 doi: 10.4103/idoj.idoj_652_22
@@ -15,33 +15,38 @@ tags: []
 
 ## Three-line Summary
 
-Narrative review (Indian Dermatology Online Journal 2023) of lichen planus (LP) as a chronic immune-mediated inflammatory disorder, covering all anatomical sites (skin, oral mucosa, nails, scalp) with immunopathogenesis centered on CD8+ cytotoxic T cell–mediated basal keratinocyte damage.
+Narrative review (Indian Dermatol Online J 2024;15:8–23, online December 2023) of the pathogenesis, presentation and management of oral lichen planus (OLP).
 
-Hallmark features include Wickham striae, Koebner phenomenon, and interface dermatitis; topical corticosteroids are first-line for symptomatic LP; tacrolimus is used for refractory oral LP; complete cure of oral LP is rare and long-term management is standard.
+OLP is chronic, relapsing and often treatment-resistant, whereas classic cutaneous disease resolves within two years in two-thirds of patients. Topical corticosteroids and topical calcineurin inhibitors are first-line; systemic drugs are for recalcitrant disease.
 
-Oral LP is chronic, relapsing, and not curable — the clinical implication is managing symptoms and monitoring malignant transformation risk rather than expecting resolution.
+Malignant transformation is below 1% overall. OLP is a WHO oral potentially malignant disorder, and follow-up at least once a year, preferably lifelong, is recommended.
 
 ## 세줄요약
 
-서술 리뷰(Indian Dermatology Online Journal, 2023) — 편평태선(Lichen Planus, LP)을 피부·구강점막·손발톱·두피 등 전 해부학적 부위를 포함한 만성 면역매개 염증질환으로 개괄; 면역병리는 CD8+ 세포독성 T세포의 기저 각질세포 손상이 핵심.
+구강 편평태선(Oral Lichen Planus, OLP)의 병인, 임상 양상, 관리를 다룬 서술적 고찰(Indian Dermatol Online J 2024;15:8–23, 온라인 2023년 12월).
 
-특징적 소견: 위컴 선조(Wickham striae)·쾨브너 현상(Koebner phenomenon)·경계부 피부염(interface dermatitis); 증상성 LP 1차 치료는 국소 스테로이드, 난치성 구강 LP에는 타크롤리무스(tacrolimus); 구강 LP는 완치 드물고 장기 관리가 표준.
+OLP는 만성이고 재발하며 치료에 잘 반응하지 않는 경우가 많다. 전형적 피부 편평태선은 3분의 2가 2년 안에 사라진다. 국소 스테로이드와 국소 칼시뉴린 억제제가 1차 치료이고, 전신 약제는 난치성에 쓴다.
 
-구강 편평태선(Oral LP)은 만성·재발성으로 완치 불가 — 증상 조절과 악성변화 위험 모니터링이 임상 목표.
+전체 악성 전환율은 1% 미만이다. WHO 구강 잠재적 악성 질환에 속하며, 최소 연 1회, 가능하면 평생 추적을 권한다.
 
 ## Summary
-Review of systemic lichen planus covering skin, oral mucosa, nails, and scalp manifestations; immunopathogenesis centered on CD8+ T cell cytotoxicity.
 
-## Key Contributions
-- T cell-mediated autoimmunity: CD8+ cytotoxic T cells damage basal keratinocytes
-- Wickham striae, Koebner phenomenon, interface dermatitis hallmarks
-- Topical corticosteroids first-line; tacrolimus for refractory cases
+Narrative review (Indian Dermatol Online J 2024;15:8–23, online December 2023) of the pathogenesis, presentation and management of oral lichen planus (OLP). OLP is chronic, relapsing and often treatment-resistant, whereas classic cutaneous disease resolves within two years in two-thirds of patients. Topical corticosteroids and topical calcineurin inhibitors are first-line; systemic drugs are for recalcitrant disease.
 
 ## Methodology
 Narrative review.
 
 ## Results
-LP is chronic and relapsing. Oral LP cannot be cured; long-term management required.
+
+- **First line**: topical corticosteroids and topical calcineurin inhibitors.
+- **Tacrolimus 0.1%**: short-term use in recalcitrant OLP.
+- **Systemic agents**: recalcitrant disease.
+- **Malignant transformation**: less than 1% overall.
+- **Follow-up**: at least yearly, preferably lifelong.
+
+## Limitations
+
+Narrative review. Larger and longer trials are called for on newer treatments and long-term topical calcineurin inhibitors.
 
 ## Related Papers
 - [[oral-medicine/lichen-planus/srivastava-2022-oral-lichen-planus-diagnosis-management-review]] — related

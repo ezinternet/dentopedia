@@ -15,7 +15,7 @@ text_filename: xiang-2026-continuous-interrupted-doac-minimal-bleeding-sr-ma.txt
 
 ## Why Ingested
 
-기존 [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]]과 [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]]은 발치·구강수술에서 DOAC을 중단하지 말라(continuation)고 권고하지만, 그 근거는 대부분 치과 단독 소규모 데이터다. 본 SR+MA (Xiang 2026)는 dental procedure를 포함한 minimal bleeding-risk surgery 전반(24 studies, n=8663)에서 continuous vs interrupted DOAC을 직접 비교하고, 특히 RCT data만 분리했을 때 두 전략 간 출혈·혈전 차이가 모두 사라짐을 보여 "continue가 우월"이라는 관찰연구 신호가 selection bias일 수 있음을 드러낸다. 치과 발치는 명시적으로 minimal bleeding-risk 카테고리(extractions/restorations/prosthetics/endodontics/cleanings/fillings)에 포함되어 직접적 임상 관련성이 있다.
+기존 [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]]은 발치·구강수술에서 DOAC을 중단하지 말라(continuation)고 권고하지만, 그 근거는 대부분 치과 단독 소규모 데이터다. 본 SR+MA (Xiang 2026)는 dental procedure를 포함한 minimal bleeding-risk surgery 전반(24 studies, n=8663)에서 continuous vs interrupted DOAC을 직접 비교하고, 특히 RCT data만 분리했을 때 두 전략 간 출혈·혈전 차이가 모두 사라짐을 보여 "continue가 우월"이라는 관찰연구 신호가 selection bias일 수 있음을 드러낸다. 치과 발치는 명시적으로 minimal bleeding-risk 카테고리(extractions/restorations/prosthetics/endodontics/cleanings/fillings)에 포함되어 직접적 임상 관련성이 있다.
 
 ## Three-line Summary
 

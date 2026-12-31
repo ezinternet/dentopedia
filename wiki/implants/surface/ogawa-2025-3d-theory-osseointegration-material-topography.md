@@ -14,34 +14,39 @@ tags: [osseointegration, UV-photofunctionalization, surface, biological-aging, t
 ---
 
 ## Three-line Summary
-Narrative review from the Ogawa group introducing the 3D Theory of Osseointegration, framing bone-implant integration as governed by three interdependent dimensions: material composition (D1), surface topography/roughness (D2), and time/biological aging via hydrocarbon accumulation (D3).
 
-UV photofunctionalization completely resolves D3 (biological aging), explaining why BIC never reaches 100% and why implant failure rates plateaued at ~8% despite decades of surface innovation focused on D1 and D2.
+Narrative review by the Ogawa group proposing a 3D theory of osseointegration: material (D1), surface topography (D2) and time, meaning biological aging of titanium by hydrocarbon build-up (D3).
 
-With D3 solved, surface topography engineering (D2) emerges as the primary remaining frontier; mechanism-driven topography design — rather than empirical trial-and-error — is advocated as the next step.
+The authors regard D1 and D3 as close to mature, the latter because UV photofunctionalization reverses aging, and D2 as underdeveloped for over three decades. They suggest that unrecognized aging may help explain why bone contact stays below 100% and failure near 8%.
+
+The review covers in vitro and animal work. Clinical studies and long-term outcomes were outside its scope.
 
 ## 세줄요약
-Ogawa 그룹의 서술적 고찰: 골유착 3차원 이론 제안 — 재료 조성(D1)·표면형상/조도(D2)·시간/생물학적 노화(D3, 탄화수소 축적)를 상호의존적 결정인자로 체계화.
 
-UV 광기능화 (UV Photofunctionalization)가 D3를 완전히 역전시킴으로써 BIC가 100%에 도달하지 못하고 실패율이 ~8%에서 정체된 이유를 설명.
+오가와 그룹의 서술적 고찰. 골유착을 재료(D1), 표면 형상(D2), 시간(D3, 탄화수소 축적에 따른 티타늄의 생물학적 노화)의 세 차원으로 보자고 제안한다.
 
-D3가 해결된 상황에서 표면형상 공학(D2)이 다음 핵심 프론티어로 부상; 경험적 시행착오 대신 기전 중심의 표면 설계가 필요.
+D1과 D3는 성숙 단계에 가깝고(D3는 자외선 광기능화가 노화를 되돌리므로), D2는 30년 넘게 큰 진전이 없다고 본다. 골 접촉이 100%에 못 미치고 실패율이 8% 안팎인 이유에 노화가 관여했을 수 있다고 제시한다.
+
+세포와 동물 연구를 중심으로 했고 임상 연구와 장기 결과는 다루지 않았다.
 
 ## Summary
-Narrative review introducing the 3D Theory of Osseointegration, which reframes implant integration as governed by three interdependent dimensions: material composition (Dimension 1), surface topography/roughness (Dimension 2), and time — specifically biological aging via hydrocarbon accumulation and loss of hydrophilicity (Dimension 3). UV photofunctionalization resolves Dimension 3, making topography (Dimension 2) the primary remaining frontier for innovation.
 
-## Key Contributions
-- Systematic framework unifying material, topography, and aging effects on osseointegration
-- Explains why BIC never reaches 100% and why failure rates plateaued at ~8%
-- UV photofunctionalization = reversible, predictable restoration of D3
-- Advocates mechanism-driven (not empirical) topography engineering
+Narrative review by the Ogawa group proposing a 3D theory of osseointegration: material (D1), surface topography (D2) and time, meaning biological aging of titanium by hydrocarbon build-up (D3). The authors regard D1 and D3 as close to mature, the latter because UV photofunctionalization reverses aging, and D2 as underdeveloped for over three decades. They suggest that unrecognized aging may help explain why bone contact stays below 100% and failure near 8%.
 
-## The 3D Framework
-| Dimension | Factor | Status |
-|-----------|--------|--------|
-| D1 | Material composition (cp Ti, Ti alloys) | Mature — titanium established as gold standard |
-| D2 | Surface topography/roughness | Underdeveloped — next frontier |
-| D3 | Time/biological aging (hydrocarbons, hydrophilicity loss) | Solved by UV photofunctionalization |
+## Results
+
+| Dimension | Factor | Authors' view |
+|---|---|---|
+| D1 | Material | Approaching maturity |
+| D2 | Topography | Underdeveloped; main remaining frontier |
+| D3 | Time (biological aging) | Approaching maturity; reversed by UV photofunctionalization in laboratory and animal studies |
+
+- Bone contact below 100% is attributed to slow cell proliferation on rough surfaces and possibly to aging.
+- The 98.2% bone contact cited for UV-treated surfaces comes from rats.
+
+## Limitations
+
+In vitro and animal evidence; clinical studies and long-term outcomes not reviewed.
 
 ## Related Papers
 - [[implants/surface/smeets-2016-implant-surface-modifications-osseointegration]] — overview of surface modification types

@@ -59,7 +59,7 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 핵심 명제 12개:
 1. **2017 새 분류 — Staging I-IV (중증도) + Grading A-C (진행속도/반응성). 모든 진단의 출발점** — Papapanou 2018 consensus. [확인]
 2. **EFP S3 guideline — 행동변화 → SRP ± 보조 → 외과 → SPT의 step-wise 표준** — Sanz 2020 (stage I-III), Herrera 2022 (stage IV). [확인]
-3. **SRP가 비수술 치료 강한 권고. 전신 doxycycline 추가 PPD 0.2-0.4 mm 감소 (효과 작음)** — Smiley 2015 가이드라인. [확인]
+3. **SRP가 비수술 치료 권고("in favor", CAL +0.49 mm). 저용량 doxycycline 20 mg 1일 2회 추가 시 CAL +0.35 mm (효과 작음)** — Smiley 2015 가이드라인. [확인]
 4. **골내 결손 재생술이 OFD보다 PPD·CAL 유의 우위** — Stavropoulos 2021 NMA (30 RCT, 3-20y). [확인] **단, 병용과 단독 사이에는 유의차가 없었고 뚜렷한 서열도 나오지 않았다(Stavropoulos 2021).** EMD 축의 직접 비교(RCT 메타분석)에서는 EMD + 골이식이 EMD 단독보다 CAL·PD를 개선하지 못했다(CAL +0.05 mm, PD +0.27 mm, 비유의; 방사선 충만만 +0.80 mm — Hasuike 2024; Miron 2026 전문은 CAL +0.33 mm로 미미·근거 확실성 매우 낮음). 장기(≥5년) OFD 대비 우위도 미확정(Wang 2025, 전문). [확인]
 5. **SPT 3-6개월 cadence는 관찰 연구에서 대체로 유리하나 결과가 엇갈린다. 일률적 권고 근거 부족 — 환자 위험 stratification 필요** — Manresa 2018 Cochrane, Farooqi 2015 SR. [확인]
 6. **급성 치주농양 — 배농·debridement 1차, 항생제는 전신증상·확산 시 보조; 괴사성 치주질환 — 숙주 면역상태로 분류; 치수치주복합병변 — 파절·천공 여부 + 치주염 동반 여부로 분류 (예후·치료 결정인자)** — Herrera 2018 (2017 World Workshop). [확인]
@@ -97,7 +97,7 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[periodontics/sanz-2020-treatment-stage-i-iii-periodontitis-efp]] | consensus (EFP S3) | Step-wise protocol — 행동변화 → SRP ± 보조 → 수술 → SPT |
-| [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]] | sr (가이드라인) | SRP 강력 권고. Doxycycline 추가 PPD 0.2-0.4 mm |
+| [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]] | sr (가이드라인) | SRP 권고(CAL +0.49 mm). 저용량 doxycycline 추가 CAL +0.35 mm; 전신 항균제는 약한 권고 |
 | [[periodontics/non-surgical-instrumentation/meseli-2016-probing-depth-srp-response-periodontitis]] | prospective (1,672 pocket) | IPD=3mm 제외 전 군 PD 감소 유의. IPD ≥ 7mm 다근치 AG 유의 |
 | [[periodontics/herrera-2022-treatment-stage-iv-periodontitis-efp]] | consensus (EFP S3) | Stage IV — 치주 + 교정·보철 다학제 + 집중 SPT |
 | [[periodontics/non-surgical-instrumentation/meng-2024-nspt-cardiovascular-risk-markers-sr-ma]] | sr+ma (21 RCT) | SRP 후 CRP·IL-6·SBP 유의 감소. Lipids·DBP NS |

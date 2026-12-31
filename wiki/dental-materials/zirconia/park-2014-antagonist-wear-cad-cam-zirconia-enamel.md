@@ -10,32 +10,43 @@ evidence_level: in-vitro
 pdf_path: /Users/oracleneo/llm-wiki/papers/park-2014-antagonist-wear-cad-cam-zirconia-enamel.pdf
 pdf_filename: park-2014-antagonist-wear-cad-cam-zirconia-enamel.pdf
 source_collection: external
+full_text: false
 tags: [zirconia, CAD-CAM, enamel-wear, antagonist-wear, glazing, polishing, Y-TZP, wear-testing]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-In vitro wear study (J Prosthet Dent 2014) compared 3 CAD/CAM Y-TZP ceramics (polished, stained, stained+glazed) and feldspathic ceramic against human enamel over 240,000 masticatory cycles.
 
-Polished zirconia caused the least antagonist enamel wear (1.11 mm³) while stained+glazed zirconia produced the most wear among zirconia groups (3.07 mm³); feldspathic ceramic caused the greatest overall enamel loss; surface roughness was the primary predictor of wear.
+In vitro two-body wear study (J Prosthet Dent 2014; six groups of 8 disks, 240,000 cycles) of three Y-TZP brands and one feldspathic porcelain against human premolar enamel. Zirkonzahn was tested polished, stained, and stained plus glazed; Acucera and Wieland were the other brands.
 
-Clinically, avoiding staining+glazing and instead polishing zirconia restorations minimizes antagonist enamel wear; SEM confirmed that staining+glazing increases surface roughness significantly (p<0.01).
+Polished Zirkonzahn caused the least antagonist wear (1.11 mm³) and stained plus glazed Zirkonzahn the most among zirconia groups (3.07 mm³). Feldspathic porcelain caused more wear than every zirconia group (P < .05).
+
+The authors attribute the difference to the more uniform surface of Y-TZP. Glazing was tested only with staining and only on one brand. Only the abstract is held.
 
 ## 세줄요약
-in-vitro 마모 연구(J Prosthet Dent 2014): CAD/CAM Y-TZP 3종(연마·착색·착색+유약) 및 장석도재를 사람 에나멜 대합치로 240,000사이클 마모 비교.
 
-연마 지르코니아 최소 대합치 마모(1.11 mm³), 착색+유약 지르코니아가 지르코니아군 중 최대(3.07 mm³), 장석도재가 전체 최대; 표면조도가 마모의 주요 예측인자.
+세 회사의 Y-TZP와 장석 도재가 사람 소구치 법랑질을 얼마나 마모시키는지 본 2체 마모 실험(J Prosthet Dent 2014; 6군, 군당 8개, 24만 회). Zirkonzahn은 연마, 착색, 착색+글레이징으로 나눴고 Acucera와 Wieland는 각 1군이다.
 
-착색+유약 처리는 표면조도를 유의하게 증가시키므로(p<0.01) 임상적으로 연마 마감을 선호해야 하며, 에나멜 보존을 위한 지르코니아 연마가 권장된다.
+대합치 마모는 연마한 Zirkonzahn에서 가장 적었고(1.11 mm³), 지르코니아 중에는 착색+글레이징 Zirkonzahn이 가장 많았다(3.07 mm³). 장석 도재는 모든 지르코니아 군보다 많았다(P < .05).
+
+저자들은 Y-TZP의 표면이 더 균일하기 때문으로 설명했다. 글레이징은 착색과 함께, 한 회사 제품에서만 시험했다. 초록만 보유.
 
 ## Summary
-In vitro wear study comparing 3 CAD/CAM Y-TZP ceramics (polished, stained, stained+glazed) and feldspathic ceramic against human enamel (240,000 masticatory cycles). Confirms polished zirconia causes minimal enamel wear; glazing significantly increases wear.
 
-## Key Contributions
-- Polished Zr: least enamel wear (1.11±0.51mm³)
-- Stained+glazed Zr: 3.07±0.98mm³ — highest among zirconia groups
-- Feldspathic ceramic: most overall enamel wear
-- Staining+glazing creates significantly greater roughness (p<0.01)
-- SEM: polished Zr smooth surface; feldspathic = fine bubbles + porous
+In vitro two-body wear study (J Prosthet Dent 2014; six groups of 8 disks, 240,000 cycles) of three Y-TZP brands and one feldspathic porcelain against human premolar enamel. Zirkonzahn was tested polished, stained, and stained plus glazed; Acucera and Wieland were the other brands. Polished Zirkonzahn caused the least antagonist wear (1.11 mm³) and stained plus glazed Zirkonzahn the most among zirconia groups (3.07 mm³). Feldspathic porcelain caused more wear than every zirconia group (P < .05).
+
+## Results
+
+- Polished Zirkonzahn: 1.11 ± 0.51 mm³ (least).
+- Stained + glazed Zirkonzahn: 3.07 ± 0.98 mm³ (most among zirconia groups).
+- Feldspathic porcelain: more than all other groups (P < .05).
+- Roughness was measured with a 3D optical profiler; stained + glazed was rougher (p < .01).
+
+## Limitations
+
+Abstract only; two-body laboratory test. Values for the other groups and any correlation between roughness and wear are not given.
 
 ## Related Papers
 - [[dental-materials/zirconia/janyavula-2013-wear-polished-glazed-zirconia-enamel]] — same conclusion, UAB lab

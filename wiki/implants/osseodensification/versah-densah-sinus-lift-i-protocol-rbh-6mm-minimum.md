@@ -1,12 +1,12 @@
 ---
 title: "Osseodensification-Facilitated Crestal Sinus Lift Protocol I (Densah® Lift I, REV09)"
 authors: Versah LLC
-year: 2024
+year: 2025
 date: 2026-05-28
 doi: (manufacturer document)
 source: versah-densah-sinus-lift-i-protocol-rbh-6mm-minimum.md
 category: [implants/osseodensification]
-evidence_level: narrative-review
+evidence_level: manual
 pdf_path: /Users/oracleneo/llm-wiki/papers/versah-densah-sinus-lift-i-protocol-rbh-6mm-minimum.pdf
 pdf_filename: versah-densah-sinus-lift-i-protocol-rbh-6mm-minimum.pdf
 source_collection: external
@@ -15,34 +15,38 @@ tags: []
 
 ## Three-line Summary
 
-Versah Densah manufacturer protocol card (2-page, REV09, narrative-review) for osseodensification (OD)-facilitated crestal sinus floor elevation when residual bone height (RBH) ≥6 mm and crestal width ≥4 mm.
+Versah manufacturer card (REV09, ©2025) for crestal sinus lift with Densah burs when residual bone height is at least 6 mm and alveolar width at least 4 mm.
 
-Five-step protocol: pilot drill to 1 mm below sinus floor → Densah 2.0 OD (CCW, 1000 rpm, irrigation) → staged bur expansion 3.0/4.0/5.0 mm up to 3 mm past the sinus floor, lifting the Schneiderian membrane via compaction autografting → implant placement.
+Drill with the pilot to about 1 mm short of the sinus floor, then run Densah burs in osseodensification mode. Advance past the floor in 1 mm steps with a gentle pumping motion and never more than 3 mm at any stage; 4.0 and 5.0 burs are used only if needed.
 
-Applicable when RBH ≥6 mm allows pilot drill access; maximum bur advancement past sinus floor is 3 mm per stage to limit perforation risk; Densah-specific, no quantitative outcomes — cross-reference peer-reviewed sinus-lift literature.
+The maximum membrane lift is 3 mm. The card reports no outcomes.
 
 ## 세줄요약
 
-Versah Densah® 골밀도화 (Osseodensification, OD) 경치조골 상악동 거상 (Crestal Sinus Lift) 프로토콜 I (2페이지 제조사 카드, REV09): 잔존 골높이 (Residual Bone Height, RBH) ≥6 mm, 치조정 폭 ≥4 mm 적응.
+잔존골 높이 6 mm 이상, 치조골 폭 4 mm 이상에서 Densah 버로 하는 경치조정 상악동 거상 Versah 제조사 카드(REV09, ©2025).
 
-5단계 프로토콜: 상악동 1 mm 아래까지 pilot drill → Densah 2.0 OD (CCW, 1000 rpm, 관주) → 3.0/4.0/5.0 mm 단계 확장(상악동 바닥 3 mm 초과 한도) — Compaction autografting으로 슈나이더막 점진 거상 → 임플란트 식립.
+파일럿 드릴로 상악동저 약 1 mm 앞까지 뚫고 Densah 버를 골밀도화 모드로 쓴다. 상악동저를 지나서는 가볍게 펌핑하며 1 mm씩 나아가고, 어느 단계에서도 3 mm를 넘기지 않는다. 4.0과 5.0 버는 필요할 때만 쓴다.
 
-RBH ≥6 mm에서 pilot drill 접근이 가능할 때 적용; 단계별 최대 3 mm 초과로 천공 위험 제한; Densah 전용 프로토콜로 정량적 결과 없음 — 동료심사 상악동 거상 문헌 병행 참조 필수.
+막 거상은 최대 3 mm다. 성적 자료는 없다.
 
 ## Summary
-Versah Densah® manufacturer-issued clinical protocol card (2-page, REV09) for crestal sinus floor elevation using osseodensification mode in residual bone height ≥6 mm.
 
-## Key Contributions
-Vendor reference protocol defining the bur sequence (2.0 → 3.0 → 4.0 → 5.0), rotation mode (CCW Densifying), and depth control (≤3 mm past sinus floor) for the Sinus Lift I scenario.
+Versah manufacturer card (REV09, ©2025) for crestal sinus lift with Densah burs when residual bone height is at least 6 mm and alveolar width at least 4 mm. Drill with the pilot to about 1 mm short of the sinus floor, then run Densah burs in osseodensification mode. Advance past the floor in 1 mm steps with a gentle pumping motion and never more than 3 mm at any stage; 4.0 and 5.0 burs are used only if needed.
 
 ## Methodology
-Step-by-step clinical protocol (5 steps). Not a research methodology — manufacturer-published technique guide synthesized from internal clinical experience and supporting peer-reviewed literature.
+
+Pilot drill to an approximate 1.0 mm safety zone; Densah 2.0 counterclockwise with irrigation to the sinus floor; larger burs according to implant type and diameter; implant placement.
 
 ## Results
-Protocol outcome: gentle sinus membrane lift via compaction autografting; suitable for cases where ≥6 mm of crestal bone allows pilot drill access. Maximum bur advancement past sinus floor 3 mm per stage to limit perforation risk.
+
+- **Criteria**: residual bone height ≥ 6 mm; alveolar width ≥ 4 mm.
+- **Advance past the floor**: 1 mm increments; not more than 3 mm at any stage.
+- **Maximum membrane lift**: 3 mm.
+- No outcome data.
 
 ## Limitations
-Manufacturer marketing document — not peer-reviewed. No quantitative outcomes. Use with cross-reference to peer-reviewed sinus-lift literature ([[mazor-2024-maxillary-sinus-membrane-perforation-osseodensification]], [[gaspar-2025-osseodensification-crestal-maxillary-sinus-elevation-narrative-review]]). Densah® burs proprietary — protocol non-generalizable to other bur systems.
+
+Manufacturer document, not peer-reviewed; specific to Densah burs. Read with [[mazor-2024-maxillary-sinus-membrane-perforation-osseodensification]] and [[gaspar-2025-osseodensification-crestal-maxillary-sinus-elevation-narrative-review]].
 
 ## Related Papers
 - [[sinus-lift/transcrestal/mazor-2024-maxillary-sinus-membrane-perforation-osseodensification]]

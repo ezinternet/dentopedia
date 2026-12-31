@@ -89,7 +89,7 @@ ARP는 차원 보존이지 골 질 향상이 아님 — 6개월 신생골 16%·�
 | [[bone-regeneration/ridge-preservation/cardaropoli-2003-bone-tissue-formation-extraction]] | animal (dog, 9-time-point) | **표준 timeline 확립**: 혈병 (D1-3) → 혈병 일부가 임시 기질로 대체 (D7) → 신생골 (D14) → 광화 정점 88% (D30) → 골수 85% (D180). 시점당 개 1마리. GBR·ARP·즉시식립 baseline reference |
 | [[bone-regeneration/ridge-preservation/schropp-2003-bone-healing-soft-tissue]] | prospective (인간 n=46, 12mo) | **인간 ridge 흡수 가장 인용도 높은 baseline** — 협설폭 ~50% 감소, 2/3 가 첫 3개월(본문 수치, 보유 자료는 초록뿐이라 직접 확인 못 함). ARP intervention 비교 spine |
 | [[bone-regeneration/ridge-preservation/tomlin-2014-ridge-preservation-implant-therapy-review]] | narrative-review | 자연치유 = 수직 ~1mm + 수평 4-6mm (50%) 손실. 모든 보존술 > 혈병 단독. 단일 최우수 기법 없음 |
-| [[bone-regeneration/sculean-2015-wound-models-periodontal-bone-regeneration]] | narrative-review (Perio 2000) | **연구 모델 총론** — 세포배양 → 동물 → 임상. GTR·EMD 근거 충분. BMP-2 수직증대 유효. PDGF RCT 지지. 동물→인체 번역 한계 |
+| [[bone-regeneration/sculean-2015-wound-models-periodontal-bone-regeneration]] | narrative-review (Perio 2000) | **연구 모델 총론** — 실험실·동물(쥐·개·영장류)·인체 창상 모델 개관. 사람에서 GTR·생물학적 제제·일부 이식재로 재생이 확인됐으나 정도가 다양하고 합성골 단독은 제한적. 혈병 보호와 창상 안정이 핵심 |
 | [[bone-regeneration/lee-2026-animal-models-bone-regeneration-review]] | narrative-review (JPIS 2026, SNU) | 골재생 전임상 동물모델 hierarchy — 설치류 (스크리닝) → 토끼 (중간) → 개 (인체유사) → 미니돼지 (최고유사). 번역 한계·표준화 강조 |
 | [[bone-regeneration/ridge-preservation/shin-2026-aging-socket-healing-rat-jeonbuk]] | animal (rat, 3 age groups, 전북대) | **노화(aging)가 socket 치유능을 저하** — 고령(18M) 군은 골용적·골소주 두께 감소·빈 소켓+염증세포 축적; 역설적으로 10M(중년)이 ALP 최대·최적 골재생, 2M(young) 능가. 자연 치유 baseline이 연령 의존적임을 보여줌 |
 

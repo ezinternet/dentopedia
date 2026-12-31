@@ -75,7 +75,7 @@ However, the clinical magnitude of the RRH effect is modest (MD only 0.89 mm), a
 | Risk factor | Best study | OR / Effect | Notes |
 |---|---|---|---|
 | Sinus septa presence | Yang 2024 (SR+MA) | OR 4.03 (95% CI 1.77–9.19) | Strongest single CBCT predictor |
-| Lateral wall thickness ≥1.25 mm | Monje 2016 | Protective threshold | Reamer technique |
+| Lateral wall thickness ≥1.25 mm | Monje 2016 | Considered safe by the authors (abstract) | Reamer technique |
 | Small RRH (< 3–4 mm) | Ye 2025 (this page) | OR 4.68 (outlier removed) | Primary analysis NS |
 | Sinus membrane thickness | Meta-analysis (cited) | Risk if thin | 11-study MA referenced |
 | CBCT multiparameter | Manor 2024 | Qualitative cluster | Only floor width statistically independent |

@@ -14,34 +14,34 @@ tags: [deep-learning, AI, osseointegration, radiograph, panoramic, periapical, b
 ---
 
 ## Three-line Summary
-Retrospective deep learning study (BMC Oral Health 2023;23:208, Gachon/Wonkwang University) training 7 models to classify implant osseointegration status (pre vs confirmed) from panoramic and periapical radiographs of 580 patients and 1,206 implants.
 
-All 7 DL models demonstrated reliable performance in distinguishing pre-osseointegration (338 patients, 591 implants) from confirmed osseointegration (242 patients, 615 implants) images.
+Retrospective deep learning study (BMC Oral Health 2023; 580 patients, 1,206 implants) in which seven models separated radiographs taken immediately after implant placement from radiographs taken after successful osseointegration was confirmed.
 
-Clinical potential lies in non-invasive osseointegration assessment to assist loading-timing decisions, but multicenter prospective validation is required before clinical deployment.
+Mean accuracy was 0.799–0.836 and AUROC 0.890–0.922. The authors conclude that osseointegration can be predicted to some extent.
+
+No failed or non-integrated implant was included at follow-up, so detection of failure was not tested. Nor was the method compared with ISQ or used to decide loading.
 
 ## 세줄요약
-retrospective 딥러닝 연구(BMC Oral Health 2023;23:208, 가천대/원광대): 580명 1,206개 임플란트의 파노라마·치근단 방사선으로 골유착 전/후를 분류하는 7개 DL 모델을 학습.
 
-7개 모델 모두 골유착 전(591개)과 골유착 확인(615개) 이미지 분류에서 신뢰할 만한 성능을 보임.
+식립 직후 방사선 사진과 골유착 성공을 확인한 뒤의 사진을 일곱 가지 딥러닝 모델로 구분한 후향 연구(BMC Oral Health 2023; 580명, 1,206개).
 
-비침습적으로 부하 시기를 결정하는 임상 보조 도구로 가능성이 있으나, 실제 임상 적용 전 다기관 전향적 검증이 필요함.
+평균 정확도는 0.799–0.836, AUROC는 0.890–0.922였다. 저자들은 골유착을 어느 정도 예측할 수 있다고 결론지었다.
+
+추적 시점에 실패하거나 골유착되지 않은 임플란트가 없어 실패를 잡아내는지는 시험하지 못했다. ISQ와 비교하거나 부하 시기를 정하는 데 써 보지도 않았다.
 
 ## Summary
-Retrospective deep learning study (Gachon/Wonkwang University) predicting osseointegration status from plain radiographs in 580 patients (1206 implants). Seven DL models trained to distinguish pre-osseointegration (Group 1) from confirmed osseointegration (Group 2) images — all showed reliable performance.
 
-## Key Contributions
-- **580 patients, 1206 implants**; panoramic + periapical radiographs
-- Group 1: 338 patients, 591 implants (pre-osseointegration)
-- Group 2: 242 patients, 615 implants (confirmed osseointegration)
-- **7 DL models** tested; 60:20:20 train/val/test; 10 experiments each
-- All models showed reliable osseointegration classification performance
-- **Clinical gap**: multicenter prospective validation required
+Retrospective deep learning study (BMC Oral Health 2023; 580 patients, 1,206 implants) in which seven models separated radiographs taken immediately after implant placement from radiographs taken after successful osseointegration was confirmed. Mean accuracy was 0.799–0.836 and AUROC 0.890–0.922. The authors conclude that osseointegration can be predicted to some extent.
 
-## Clinical Potential
-- Non-invasive osseointegration status check via routine radiograph
-- May assist clinicians in deciding loading timing without RFA/ISQ device
-- Complementary to ISQ measurement rather than replacement
+## Results
+
+- **Accuracy**: 0.799–0.836 (mean); single runs 0.702–0.896.
+- **Sensitivity / specificity**: 0.811–0.833 / 0.780–0.857.
+- **AUROC**: 0.890–0.922.
+
+## Limitations
+
+The two groups also differ in time since placement, and no failed implant was included, so the models may be recognising healing time. No ISQ comparison and no loading outcome.
 
 ## Related Papers
 - [[digital-workflow/revilla-leon-2021-artificial-intelligence-implant-dentistry-sr]] — SR: AI success prediction 62.4–80.5%; context for this study

@@ -83,6 +83,6 @@ The review argues that HbA1c has to be read at three levels at once: the **metho
 ## Related Papers
 - [[weykamp-2013-hba1c-review-analytical-clinical-aspects]] — earlier analytical methodology foundation; this paper extends it to hematology axis.
 - [[nathan-2008-translating-a1c-assay-estimated-average]] — eAG equation; Chen 2022 explains why the equation fails in ADAG-excluded populations (anemia, CKD, hemoglobinopathy).
-- [[wagner-2022-diabetes-mellitus-dental-implants-sr]] — clinical thresholds (HbA1c <9%) for implant decisions; this paper clarifies when those thresholds become unreliable.
+- [[wagner-2022-diabetes-mellitus-dental-implants-sr]] — diabetes and implant outcomes (no HbA1c cut-off given); this paper clarifies when HbA1c itself becomes unreliable.
 - [[al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] — meta-analytic context for HbA1c-stratified implant failure risk.
 - [[ghimire-2022-medically-compromised-prosthodontic-patients]] — broader medically-compromised framework that uses HbA1c as a key variable.

@@ -22,7 +22,7 @@ tags: [oral-lichen-planus, olp, corticosteroid, topical-corticosteroid, clobetas
 > - 진단: WHO 2003 대 Van der Meij 2003 진단기준; 6개 임상 아형 (그물형 reticular · 구진형 papular · 판형 plaque · 미란형 erosive · 위축형 atrophic · 수포형 bullous); **미란형·위축형이 가장 증상이 심하고 위험이 높음**. 병리 = CD8+ 세포독성 T세포 (CD8+ Cytotoxic T-cell) 의 기저각질세포 손상 (경계부 피부염, interface dermatitis), 위컴 선조 (Wickham striae) · 쾨브너 현상 (Koebner phenomenon).
 > - 최고 근거 — Lodi 2020 코크란 SR+MA (35 RCT, 1474명): 국소 스테로이드가 위약 대비 **통증 해소 RR 1.91 (95% CI 1.08–3.36, 낮은 근거)**; 임상적 병변 해소는 불확실 (RR 6.00, 95% CI 0.76–47.58, 매우 낮은 근거); **타크롤리무스 (Tacrolimus) 가 클로베타솔 (Clobetasol) 보다 통증 해소에 나을 수 있음** (매우 낮은 근거). 요지 — 1차 지위는 확립, 그러나 모든 결과가 low~very-low.
 > - 비용 축 — Sandhu 2022 PRISMA SR: 국소 스테로이드는 **낮은 비용 대비 양호한 효능 → 가치 (value) 기준으로도 1차**; 타크롤리무스는 효과적이나 고가; 연구 간 비용 보고 이질성으로 정량적 비용-효과비 (cost-effectiveness ratio) 산출은 불가.
-> - 치료 사다리 (서술 리뷰, Srivastava 2022 · Patel 2023): 국소 스테로이드 (clobetasol) → 불응 시 국소 칼시뉴린 억제제 (Calcineurin Inhibitor, tacrolimus) → 전신 면역억제. **무증상 그물형은 약물 불필요·관찰**. 완치는 드묾 → 목표는 증상 조절과 장기 관리.
+> - 치료 사다리 (서술 리뷰): 국소 스테로이드가 기본이고, 국소 칼시뉴린 억제제 (Calcineurin Inhibitor, tacrolimus) 도 1차 선택지다(Manchanda 2023). 난치성이면 전신 약제를 쓴다. Gururaj 2022는 광범위 유증상 병소에 프레드니손 10–20 mg/일을 제시하며 칼시뉴린 억제제는 다루지 않는다. **무증상 그물형은 약물 불필요·관찰**. 완치는 드묾 → 목표는 증상 조절과 장기 관리.
 > - 전신 파수꾼 — Warnakulasuriya 2025 (J Dent Res, 약 20개 질환 메타분석 종합): 정서장애가 가장 강함 — **우울 (Depression) OR 6.15 · 불안 (Anxiety) OR 3.51 · 스트레스 OR 3.64** (유병률도 최고, 불안 54.8%); **셀리악병 (Celiac Disease) OR 18.44** (광신뢰구간) · **C형 간염 (Hepatitis C) OR 4.09** · 간경변 OR 5.58 · 하시모토 갑상선염 (Hashimoto's Thyroiditis) OR 2.23 · 당뇨 (Diabetes) OR 1.64.
 > - 임상 함의 (sentinel): 다수 동반질환이 **무증상**이고 일부는 암 위험인자 (HCV → 구강암 위험 RR 3.67, 갑상선·간). 실행층 = **인식 + 증상 유발 검사 + 다학제 의뢰**이지 일괄 선별검사가 아니다 (인과방향 대부분 미확립, 루틴 스크리닝 근거 아직 부족).
 > - 약물 caveat: OLP 치료용 코르티코스테로이드가 **혈당·혈압을 악화** → 당뇨·고혈압 환자에서 특히 혈당·혈압 모니터링과 협진.
@@ -33,7 +33,7 @@ tags: [oral-lichen-planus, olp, corticosteroid, topical-corticosteroid, clobetas
 
 Synthesis of 5 wiki papers on oral lichen planus (OLP) organized across three axes — diagnosis/subtyping, treatment (ordered by evidence hierarchy), and systemic-disease association — while explicitly bounding malignant-transformation risk out to the `oral-medicine/opmd` subcategory and only cross-referencing it here.
 
-The best treatment evidence (Lodi 2020 Cochrane SR+MA, 35 RCTs/1474 patients) shows topical corticosteroids resolve pain better than placebo (RR 1.91, 95% CI 1.08–3.36, low certainty) with inconclusive clinical resolution (RR 6.00, very low) and a very-low-certainty signal that tacrolimus beats clobetasol; a cost SR (Sandhu 2022) confirms topical corticosteroids as the value first-line (favorable efficacy at low cost; tacrolimus effective but costlier; cost reporting too heterogeneous for cost-effectiveness ratios); narrative reviews (Srivastava 2022, Patel 2023) supply the six subtypes, the CD8+ T-cell interface pathology, and the topical-corticosteroid → tacrolimus → systemic-immunosuppression ladder; and a critical review (Warnakulasuriya 2025) reframes OLP as a sentinel for ~20 systemic comorbidities — depression OR 6.15, celiac OR 18.44, HCV OR 4.09, Hashimoto OR 2.23, diabetes OR 1.64.
+The best treatment evidence (Lodi 2020 Cochrane SR+MA, 35 RCTs/1474 patients) shows topical corticosteroids resolve pain better than placebo (RR 1.91, 95% CI 1.08–3.36, low certainty) with inconclusive clinical resolution (RR 6.00, very low) and a very-low-certainty signal that tacrolimus beats clobetasol; a cost SR (Sandhu 2022) confirms topical corticosteroids as the value first-line (favorable efficacy at low cost; tacrolimus effective but costlier; cost reporting too heterogeneous for cost-effectiveness ratios); narrative reviews (Gururaj 2022, Manchanda 2023) supply the clinical subtypes, the CD8+ T-cell interface pathology, and first-line topical treatment (corticosteroids; calcineurin inhibitors per Manchanda) with systemic drugs for recalcitrant disease; and a critical review (Warnakulasuriya 2025) reframes OLP as a sentinel for ~20 systemic comorbidities — depression OR 6.15, celiac OR 18.44, HCV OR 4.09, Hashimoto OR 2.23, diabetes OR 1.64.
 
 Clinically: topical corticosteroids are first-line but all treatment evidence is low-to-very-low certainty; OLP is chronic and not curable, so the goal is symptom control with subtype-calibrated follow-up (erosive/atrophic get the most attention); treat OLP as a marker for hidden systemic disease using symptom-triggered work-up and referral rather than blanket screening; monitor glycemia/blood pressure when prescribing corticosteroids in diabetic/hypertensive patients; and defer transformation-rate decisions to the opmd pages.
 
@@ -41,7 +41,7 @@ Clinically: topical corticosteroids are first-line but all treatment evidence is
 
 구강편평태선 (Oral Lichen Planus, OLP) 5편을 진단·치료·전신연관 3축으로 종합하되, 악성전환 위험은 `oral-medicine/opmd` 하위카테고리로 분리하고 여기서는 교차참조만 한다.
 
-최고 치료 근거 (Lodi 2020 코크란 SR+MA, 35 RCT/1474명) 는 국소 스테로이드가 위약 대비 통증 해소 RR 1.91 (95% CI 1.08–3.36, 낮은 근거) · 임상적 해소 불확실 (RR 6.00, 매우 낮은 근거) · 타크롤리무스가 클로베타솔보다 나을 수 있음 (매우 낮은 근거) 을 보이고; 비용 SR (Sandhu 2022) 은 국소 스테로이드를 가치 기준의 1차 (저비용·양호한 효능; 타크롤리무스는 효과적이나 고가; 비용 보고 이질성으로 비용-효과비 산출 불가) 로 확인하며; 서술 리뷰 (Srivastava 2022 · Patel 2023) 는 6개 아형 · CD8+ T세포 경계부 병리 · 국소 스테로이드→타크롤리무스→전신 면역억제 사다리를 제공하고; 비판적 고찰 (Warnakulasuriya 2025) 은 OLP를 약 20개 전신 동반질환의 파수꾼 (우울 OR 6.15 · 셀리악 OR 18.44 · C형간염 OR 4.09 · 하시모토 OR 2.23 · 당뇨 OR 1.64) 으로 재정의한다.
+최고 치료 근거 (Lodi 2020 코크란 SR+MA, 35 RCT/1474명) 는 국소 스테로이드가 위약 대비 통증 해소 RR 1.91 (95% CI 1.08–3.36, 낮은 근거) · 임상적 해소 불확실 (RR 6.00, 매우 낮은 근거) · 타크롤리무스가 클로베타솔보다 나을 수 있음 (매우 낮은 근거) 을 보이고; 비용 SR (Sandhu 2022) 은 국소 스테로이드를 가치 기준의 1차 (저비용·양호한 효능; 타크롤리무스는 효과적이나 고가; 비용 보고 이질성으로 비용-효과비 산출 불가) 로 확인하며; 서술 리뷰 (Gururaj 2022 · Manchanda 2023) 는 임상 아형 · CD8+ T세포 경계부 병리 · 국소 치료 1차(스테로이드, Manchanda는 칼시뉴린 억제제도 1차)와 난치성의 전신 약제를 제공하고; 비판적 고찰 (Warnakulasuriya 2025) 은 OLP를 약 20개 전신 동반질환의 파수꾼 (우울 OR 6.15 · 셀리악 OR 18.44 · C형간염 OR 4.09 · 하시모토 OR 2.23 · 당뇨 OR 1.64) 으로 재정의한다.
 
 임상: 국소 스테로이드가 1차이나 모든 치료 근거는 낮음~매우 낮음; OLP는 만성·비완치이므로 목표는 증상 조절과 아형별 추적 (미란·위축형에 집중); OLP를 숨은 전신질환의 표지로 삼아 일괄 선별 대신 증상 유발 검사·의뢰; 당뇨·고혈압 환자에게 코르티코스테로이드 처방 시 혈당·혈압 모니터링; 전환율 결정은 opmd 페이지에 위임.
 
@@ -53,9 +53,9 @@ Oral lichen planus (OLP, 구강편평태선) is a chronic, T-cell-mediated infla
 
 ## Diagnosis and subtyping — get the subtype right, because it drives everything downstream
 
-The two narrative reviews anchor the diagnostic picture. **Srivastava 2022** compares the two competing diagnostic criteria sets in use — **WHO 2003** and **Van der Meij 2003** — and lays out the **six clinical subtypes: reticular, papular, plaque, erosive, atrophic, and bullous.** The clinically load-bearing distinction is that **erosive and atrophic OLP are the most symptomatic subtypes and carry the highest malignant risk**, whereas reticular OLP is often asymptomatic. That single axis — symptomatic (erosive/atrophic) vs asymptomatic (reticular) — is what later determines whether the patient needs a drug at all and how closely they are followed.
+The two narrative reviews anchor the diagnostic picture. **Gururaj 2022** reviews the diagnostic criteria in use (WHO 1978, modified WHO 2003, Eisenberg, AAOMP 2016), with histopathology as the gold standard, and lays out the **six clinical subtypes: reticular, papular, plaque, erosive, atrophic, and bullous.** The clinically load-bearing distinction is that **erosive and atrophic OLP are usually symptomatic and longstanding erosive lesions need closer evaluation**, whereas reticular OLP is often asymptomatic (that review calls the malignant potential controversial). That single axis — symptomatic (erosive/atrophic) vs asymptomatic (reticular) — is what later determines whether the patient needs a drug at all and how closely they are followed.
 
-**Patel 2023** supplies the shared immunopathogenesis, situating oral LP within lichen planus across all sites (skin, oral mucosa, nails, scalp): **CD8+ cytotoxic T cells damage basal keratinocytes**, producing the interface (lichenoid) inflammation, with **Wickham striae, the Koebner phenomenon, and interface dermatitis** as hallmarks. Both reviews agree on the clinical consequence: **oral LP is chronic and relapsing and cannot be cured** — long-term management, not resolution, is the realistic frame.
+**Manchanda 2023** supplies the immunopathogenesis of oral LP: **CD8+ cytotoxic T cells damage basal keratinocytes**, producing the interface (lichenoid) inflammation, with **Wickham striae, the Koebner phenomenon, and interface dermatitis** as hallmarks. Both reviews agree on the clinical consequence: **oral LP is chronic and relapsing and cannot be cured** — long-term management, not resolution, is the realistic frame.
 
 Diagnostic rigor is not cosmetic here. Histopathologic confirmation is what separates *true* OLP from lichenoid mimics, and that same rigor is what corrects the historically inflated risk estimates discussed in the transformation-boundary section below.
 
@@ -80,14 +80,14 @@ The distinctive value of synthesizing these five papers is that they span the fu
 - **Inconsistent cost reporting across studies prevents formal cost-effectiveness modeling** — cost is surfaced as an under-reported decision variable rather than quantified into ratios.
 - This is the paper that keeps "first-line = topical corticosteroid" standing even once price enters the decision.
 
-### The practical ladder — Srivastava 2022 & Patel 2023 (narrative)
-Both narrative reviews articulate the same stepwise ladder that the SR evidence supports in direction:
-1. **Topical corticosteroids (e.g., clobetasol)** — first-line for symptomatic disease.
-2. **Topical tacrolimus (calcineurin inhibitor)** — for refractory disease.
-3. **Systemic immunosuppression** — for disease that fails topical control.
+### The practical ladder — Gururaj 2022 & Manchanda 2023 (narrative)
+The two reviews agree on topical corticosteroids first but differ on calcineurin inhibitors:
+1. **Topical corticosteroids** — first-line for symptomatic disease in both reviews (triamcinolone acetonide in Gururaj).
+2. **Topical calcineurin inhibitors** — also first-line in Manchanda, with short-term tacrolimus 0.1% for recalcitrant OLP; not discussed in Gururaj.
+3. **Systemic drugs** — for recalcitrant disease (Manchanda) or widespread symptomatic lesions (Gururaj: prednisone 10–20 mg/day).
 Asymptomatic reticular OLP generally needs **no drug** — risk-factor control and monitoring suffice. And because **complete cure is rare**, the entire ladder is framed as long-term symptom control, not a cure pathway.
 
-**Agreement across the hierarchy:** every paper that addresses treatment lands on topical corticosteroids first and tacrolimus second. **The disagreement is not about direction but about confidence** — the Cochrane review's low/very-low GRADE ratings are the honest ceiling on how strongly any of this can be asserted.
+**Agreement across the hierarchy:** every paper that addresses treatment puts topical corticosteroids first; where topical calcineurin inhibitors are discussed they are an effective alternative or, in Manchanda 2023, a co-first-line option. **The disagreement is not about direction but about confidence** — the Cochrane review's low/very-low GRADE ratings are the honest ceiling on how strongly any of this can be asserted.
 
 ---
 
@@ -133,7 +133,7 @@ OLP is classified as an oral potentially malignant disorder (OPMD), and Warnakul
 | First-line treatment? | Topical corticosteroids (e.g., clobetasol) | Cochrane SR+MA (Lodi 2020), low certainty |
 | How strong is the treatment evidence? | Modest pain benefit over placebo (RR 1.91); clinical resolution inconclusive; all outcomes low–very-low certainty | Cochrane SR+MA |
 | Does cost change the first choice? | No — topical corticosteroids are also the value choice; tacrolimus effective but costlier | cost SR (Sandhu 2022) |
-| What for refractory disease? | Topical calcineurin inhibitor (tacrolimus), then systemic immunosuppression | narrative reviews (Srivastava 2022, Patel 2023) |
+| What for refractory disease? | Topical calcineurin inhibitor (tacrolimus), then systemic immunosuppression | narrative review (Manchanda 2023); Gururaj 2022 supports systemic prednisone for widespread disease |
 | Can OLP be cured? | No — chronic/relapsing; goal is long-term symptom control | narrative reviews |
 | Which subtype needs the most attention? | Erosive/atrophic — most symptomatic, highest risk | narrative + SR |
 | Is OLP just a local disease? | No — sentinel for systemic comorbidity (depression OR 6.15, celiac OR 18.44, HCV OR 4.09, Hashimoto OR 2.23, diabetes OR 1.64) | critical review (Warnakulasuriya 2025) |
@@ -161,8 +161,8 @@ OLP is classified as an oral potentially malignant disorder (OPMD), and Warnakul
 - [[oral-medicine/lichen-planus/sandhu-2022-oral-lichen-planus-treatment-sr]] — PRISMA SR adding the cost axis: topical corticosteroids = favorable efficacy at low cost (value first-line); tacrolimus effective but costlier; cost reporting too heterogeneous for formal cost-effectiveness.
 
 **Narrative / critical reviews:**
-- [[oral-medicine/lichen-planus/srivastava-2022-oral-lichen-planus-diagnosis-management-review]] — diagnosis (WHO 2003 vs Van der Meij 2003), six subtypes, and the treatment ladder; erosive/atrophic most symptomatic.
-- [[oral-medicine/lichen-planus/patel-2023-lichen-planus-review-idoj]] — LP across all sites; CD8+ cytotoxic T-cell interface pathology; Wickham striae/Koebner; oral LP chronic and not curable.
+- [[oral-medicine/lichen-planus/srivastava-2022-oral-lichen-planus-diagnosis-management-review]] — (Gururaj 2022) diagnostic criteria with histopathology as gold standard, clinical subtypes, and corticosteroid treatment; no calcineurin inhibitors.
+- [[oral-medicine/lichen-planus/patel-2023-lichen-planus-review-idoj]] — (Manchanda 2023) oral LP pathogenesis and management: topical corticosteroids and calcineurin inhibitors first-line; malignant transformation < 1%; at least yearly follow-up.
 - [[oral-medicine/lichen-planus/warnakulasuriya-2025-oral-lichen-planus-systemic-diseases]] — reframes OLP as a sentinel for ~20 systemic comorbidities with pooled ORs; corticosteroid glycemia/BP caveat.
 
 ## Related overviews

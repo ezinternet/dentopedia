@@ -91,8 +91,8 @@ Individual clinical judgment governs as overall GRADE evidence is low to very lo
 | 위험인자 | 근거 |
 |---|---|
 | 나이 **>24세** | 치근 완성 → 신경과 더 가까워짐 (Sarikov 2014) |
-| 수평 매복 (horizontal impaction) | 가장 위험한 매복 각도 (Sarikov 2014) |
-| 수련의 시술 | 경험 많은 술자 대비 위험↑ (Sarikov 2014) |
+| 수평 매복 (horizontal impaction) | 결론에는 위험인자로 적혔으나 본문 자료에서는 유의차 없음 (Sarikov 2014) |
+| 수련의 시술 | 결론에는 위험인자로 적혔으나 본문 자료에서는 유의차 없음 (Sarikov 2014) |
 
 ### 2-2. 영상 요인 (OPG 위험 징후 — Rood & Shehab signs)
 

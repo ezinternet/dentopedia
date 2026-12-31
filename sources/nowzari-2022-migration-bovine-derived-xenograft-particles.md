@@ -84,7 +84,7 @@ Bovine bone xenograft is not biodegradable in humans; migrated/intact particles 
 
 - Seok et al. — animal (histology + energy-dispersive X-ray microanalysis) study demonstrating distant lymphatic migration of Bio-Oss particles, plus a human case of lymphatic-node foreign material morphologically consistent with xenograft.
 - Rodriguez & Nowzari — prior work on surgical resolution of xenograft-related complications by particle removal (companion/earlier paper in this wiki: [[sinus-lift/lateral/rodriguez-2019-long-term-risks-complications-bovine]]).
-- [[sinus-lift/lateral/mordenfeld-2010-msfa-dpbb-biopsies-11year]] — 11-year human biopsy evidence independently supporting non-resorption of DPBB (deproteinized bovine bone) particles.
+- [[sinus-lift/lateral/mordenfeld-2010-msfa-dpbb-biopsies-11year]] — 11-year human biopsies (n = 11) with no significant change in DPBB (deproteinized bovine bone) particle size.
 - [[sinus-lift/lateral/sartori-2003-msfa-bio-oss-10year-case-report]] — contrasting single-case biopsy trajectory suggesting progressive Bio-Oss resorption over 10 years (marked as `contradicts` on the Mordenfeld page).
 
 ## 7. Glossary

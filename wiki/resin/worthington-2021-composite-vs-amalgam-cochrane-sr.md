@@ -14,40 +14,43 @@ tags: [composite, amalgam, cochrane, posterior, survival, secondary-caries]
 ---
 
 ## Three-line Summary
-Cochrane systematic review (2021 update, pub3) of RCTs comparing direct composite resin with amalgam fillings in permanent posterior teeth; high methodological heterogeneity and inherently impossible blinding across included trials.
 
-Five-year survival was statistically comparable between composite and amalgam; composite showed a slightly higher trend toward secondary caries, but non-inferiority margin remains uncertain, and fracture risk was similar between materials.
+Cochrane review (2021) of direct composite resin versus amalgam in permanent posterior teeth. The main analysis covers 1,645 composite and 1,365 amalgam restorations in 921 children aged 6–12, followed for 5–7 years.
 
-Amalgam is declining due to mercury/environmental concerns; composite materials and techniques have substantially improved, but this Cochrane review highlights that current RCT evidence is mostly small and short-term.
+Composite had almost twice the risk of failure (RR 1.89, 95% CI 1.52–2.35) and more secondary caries (RR 2.14, 1.67–2.74). Fracture did not differ significantly.
+
+Certainty is low, and composites have improved since these trials. The evidence on harm suggests no clinically important difference, with very low certainty.
 
 ## 세줄요약
-Cochrane SR(2021 업데이트, pub3) — 구치부 영구치 직접 복합레진 vs 아말감 RCT 비교; 포함 연구들의 방법론적 이질성이 높고 눈가림 원천 불가.
 
-5년 생존율은 두 재료 간 통계적 차이 없음; 복합레진에서 이차우식 소폭 높은 경향이나 비열등성 마진 불확실, 파절 위험도 유사.
+영구 구치부의 직접 복합레진과 아말감을 비교한 코크란 고찰(2021). 주 분석은 6–12세 어린이 921명의 복합레진 1,645개와 아말감 1,365개이고 5–7년 추적했다.
 
-수은·환경 문제로 아말감 사용 감소 추세이나 현행 Cochrane 근거는 소규모·단기 RCT 위주로 장기 근거 부족이 핵심 한계.
+복합레진은 실패 위험이 거의 두 배였고(RR 1.89, 95% CI 1.52–2.35) 이차 우식도 많았다(RR 2.14, 1.67–2.74). 파절은 유의차가 없었다.
+
+근거 확실성은 낮고, 복합레진은 이 시험들 이후 많이 좋아졌다. 위해에는 임상적으로 중요한 차이가 없어 보이지만 확실성이 매우 낮다.
 
 ## Summary
-This Cochrane systematic review (2021 update) compared direct composite resin with amalgam fillings for permanent posterior teeth. It found comparable 5-year survival rates between materials, though composite restorations showed a slightly higher trend toward secondary caries. Study heterogeneity was high and blinding was inherently difficult. The amalgam decline trend continues due to environmental/health concerns (mercury), while composite materials and techniques have significantly improved.
 
-## Key Contributions
-- **5-year survival**: composite vs amalgam — no statistically significant difference
-- Secondary caries risk: composite somewhat higher but non-inferiority margin uncertain
-- High research heterogeneity; blinding not possible in clinical trials
-- Environmental/health pressure driving amalgam phase-out
-- Cochrane Collaboration standard; 2021 update (pub3)
+Cochrane review (2021) of direct composite resin versus amalgam in permanent posterior teeth. The main analysis covers 1,645 composite and 1,365 amalgam restorations in 921 children aged 6–12, followed for 5–7 years. Composite had almost twice the risk of failure (RR 1.89, 95% CI 1.52–2.35) and more secondary caries (RR 2.14, 1.67–2.74). Fracture did not differ significantly.
 
 ## Methodology
-- Cochrane systematic review methodology; RCTs only
-- Outcome: survival, secondary caries, fracture, patient preference
-- No language restriction
+
+Randomized trials (non-randomized studies were also sought for safety). Primary outcomes: restoration failure and harms. No trial gave data on participant satisfaction.
 
 ## Results
-- Survival at 5 years: similar between composite and amalgam
-- Secondary caries: composite slightly higher trend (uncertain non-inferiority)
-- Fracture risk: similar between materials
-- Amalgam declining: mercury concerns, cost, durability advantages diminishing
-- Included RCTs generally small and short-term
+
+| Outcome | RR, composite vs amalgam (95% CI) | Certainty |
+|---|---|---|
+| Failure, 5–7 years | 1.89 (1.52–2.35) | Low |
+| Secondary caries | 2.14 (1.67–2.74) | Low |
+| Fracture | No significant difference | Low |
+| Harms | No clinically important difference apparent | Very low |
+
+- Two trials found higher urinary mercury with amalgam, below toxic levels.
+
+## Limitations
+
+Main data come from children and older composite materials; risk of bias, inconsistency and imprecision; blinding not possible.
 
 ## Related Papers
 - [[resin/astvaldsdottir-2015-posterior-resin-composite-longevity-sr]] — posterior composite SR, 1.55/100 rest-yrs

@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA(6개 RCT): 측창 상악동 거상술 시 차폐막
+Systematic review and meta-analysis (6 RCTs and 1 controlled trial) of lateral-window sinus floor augmentation with and without a barrier membrane over the window.
 
-피개 vs 비피개 — 임플란트 생존율·골형성·합병증에서 통계적
+New bone was 6.4% higher with a membrane (95% CI 0 to 12.9) and non-mineralised tissue 1.1% lower (−2.7 to 0.5), neither significant in the pooled results (three trials). Survival and complications were not pooled. Without a membrane, graft was partly lost in 4 patients in one trial, and failures were more frequent with immediate placement.
 
-유의차 없음; 차폐막 일상적 사용의 근거 불충분.
+The authors still judge that a membrane seems beneficial and prevents graft displacement, but say the evidence is inadequate for clinical guidelines.
 
 ## 세줄요약
 
-SR+MA(6개 RCT): 측창 상악동 거상술 시 차폐막
+측방창 상악동저 거상에서 창을 차폐막으로 덮은 경우와 덮지 않은 경우의 체계적 문헌고찰·메타분석(RCT 6편, 비무작위 대조시험 1편).
 
-피개 vs 비피개 — 임플란트 생존율·골형성·합병증에서 통계적
+신생골은 차폐막군이 6.4% 많았고(95% CI 0 ~ 12.9) 비광화 조직은 1.1% 적었으나(−2.7 ~ 0.5), 통합 결과(3편)에서 모두 유의하지 않았다. 생존율과 합병증은 통합하지 않았다. 막을 쓰지 않은 한 시험에서 4명이 이식재 일부를 잃었고, 즉시 식립을 함께 한 경우 실패가 더 많았다.
 
-유의차 없음; 차폐막 일상적 사용의 근거 불충분.
+저자들은 그래도 차폐막이 이롭고 이식재 이탈을 막는 것 같다고 봤으나, 임상 지침을 내기에는 근거가 부족하다고 했다.
 
 ## 1. Document Information
 - **Journal**: Journal of Oral & Maxillofacial Research 2019;10(4):e1
@@ -32,22 +32,23 @@ SR+MA(6개 RCT): 측창 상악동 거상술 시 차폐막
 - **Type**: 체계적 고찰 + 메타분석
 - **Sample**: 6개 RCT
 
-## 2. Key Contributions
-- 측창 상악동 거상 후 차폐막 유무에 따른 결과 최초 SR+MA
-- 차폐막 피개 여부가 임플란트 생존율에 유의한 영향 없음
-- 차폐막 일상적 추가 사용의 근거 부족 → 술자 재량
-- 근거 수준 낮음(6개 RCT만 포함) → 추가 고품질 연구 필요
+## Results
 
-## 3. Key Results
-- **임플란트 생존율**: 차폐막 유/무 군 간 통계적 유의차 없음
-- **신생골 형성**: 유의차 없음
-- **합병증**: 유의차 없음
-- 포함 RCT 6개 — 이질성 높음, 결론 한계 있음
+| Outcome | With vs without membrane |
+|---|---|
+| Newly formed bone (3 trials) | +6.4% (95% CI 0 to 12.9); not significant; I² 0% |
+| Non-mineralised tissue (3 trials) | −1.1% (−2.7 to 0.5); not significant; I² 49% |
+| Implant survival | Not pooled; several trials had no statistical test |
+| Complications | Not tested; not reported in every study |
 
-## 4. Clinical Implications
-- 측창법 시 차폐막 피개는 선택사항 (routine 불필요)
-- 막 천공 발생 시: 차폐막 추가 피개 권장
-- 이식재의 선택이 차폐막 유무보다 결과에 더 중요할 수 있음
+- Graft displaced into subcutaneous tissue in 4 patients without a membrane (one trial).
+- More implant failures without a membrane when implants were placed immediately.
+- Membrane perforation occurred in both groups, was treated with collagen membrane in one trial, and did not seem to affect outcome.
+
+## Limitations
+
+- Abstract and conclusions say a membrane increases new bone, whereas the pooled result is not significant.
+- Small trials with varied designs, window sizes and grafts.
 
 ## 5. Related Work
 - Díaz-Olivares 2021 (this wiki): 천공 수복 후 임플란트 생존율

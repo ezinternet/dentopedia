@@ -15,46 +15,43 @@ tags: [regenerative-endodontics, rep, immature-permanent-tooth, ipt, dental-trau
 
 ## Three-line Summary
 
-Narrative review (Front Dent Med 2022, Huazhong University) comparing five REP approaches for traumatized immature permanent teeth: direct pulp capping, partial pulpotomy, Ca(OH)₂ apexification, MTA apical plug, and revascularization.
+Narrative review (Front Dent Med 2022) of treatment for traumatized immature permanent teeth: partial pulpotomy, regenerative endodontic procedures (REP) without added cells (revascularization), and REP with implanted stem cells.
 
-The key conceptual distinction is apexification (achieves apical barrier only, walls stay thin) versus revascularization/REP (resumes root development with continued dentin deposition); dental trauma affects 7.4–58% of children aged 8–11 years, creating high clinical relevance.
+Calcium hydroxide apexification gives limited mineralization and may not prevent root fracture. Revascularization can resume root development, but failures, recurrent lesions, arrested root growth and canal obliteration are reported, and the new tissue is often cementum, periodontal ligament or bone.
 
-High procedural heterogeneity across case reports means no standard protocol is established, and histological evidence shows regenerated tissue is predominantly cementum-/bone-like rather than true pulp-dentin complex.
+Stem cell trials have shown pulp-like tissue, but cells may malfunction, form abnormal tissue or cause cancer. The authors add five cases of their own.
 
 ## 세줄요약
 
-서술적 리뷰(Front Dent Med 2022, 화중과기대)로 외상 미성숙 영구치에서 직접 치수복조·부분치수절단술·Ca(OH)₂ 근단폐쇄·MTA 근단플러그·혈관재생 등 5가지 접근법을 비교.
+외상을 입은 미성숙 영구치의 치료를 다룬 서술적 고찰(Front Dent Med 2022). 부분 치수절단술, 세포를 넣지 않는 재생 근관치료(REP, 재혈관화), 줄기세포를 이식하는 REP를 다룬다.
 
-핵심 개념 구분: apexification(근단 장벽만 형성, 상아질벽 얇게 유지) vs 혈관재생/REP(치근 발육 재개, 상아질 침착 지속); 외상은 8–11세 소아의 7.4–58%에서 발생해 임상적 중요성이 높음.
+수산화칼슘 치근단형성술(apexification)은 제한된 광화만 유도하고 치근 파절을 막지 못할 수 있다. 재혈관화는 치근 발육을 다시 이끌 수 있으나 실패, 병소 재발, 발육 정지, 근관 폐쇄가 보고됐고, 새 조직은 백악질, 치주인대, 골인 경우가 많다.
 
-증례 보고 위주로 술식 이질성이 높아 표준 프로토콜이 없으며, 재생된 조직의 조직학적 실체는 진성 치수-상아질 복합체가 아닌 백악질·골 유사 조직인 경우가 많다.
+줄기세포 시험에서는 치수와 비슷한 조직이 생겼지만 세포 이상, 비정상 조직, 암 발생 위험이 있다고 했다. 저자들의 증례 5건도 실었다.
 
 ## Summary
-Narrative review comparing different REP approaches in immature permanent teeth (IPT) following dental trauma. Front Dent Med 2022, Huazhong University of Science and Technology, Wuhan. Focus on case reports of direct pulp capping, partial pulpotomy, Ca(OH)₂ apexification, MTA apexification, apexogenesis, and pulp revascularization.
 
-Key clinical distinction: apexification = apical barrier formation only (walls remain thin); REP/revascularization = resumed root development + continued dentin deposition → thicker, stronger walls. Dental trauma affects 7.4–58% of children 8–11 years; IPT with thin dentinal walls at high fracture risk if root development halted.
-
-## Key Contributions
-- **IPT vulnerability**: thin dentinal walls + large open apex + incomplete mineralization → fracture prone; loss likely if root development permanently arrested
-- **Traditional RCT failure for IPT**: removes necrotic pulp but cannot revitalize; walls remain thin; no further root development
-- **Goal hierarchy**: apexification → closure only; REP → development resumes
-- **Major approaches and comparative outcomes**:
-
-| Approach | Goal | Key Feature | Limitation |
-|---|---|---|---|
-| Ca(OH)₂ apexification | Apical barrier | Long established | Lengthy treatment; ↑ root fracture risk over time |
-| MTA apexification | Faster apical closure | 1–2 visits | No root elongation; thin walls persist |
-| Partial pulpotomy (MTA/Biodentine) | Preserve vital pulp base | Continued development if vital pulp remains | Requires some vital pulp present |
-| Pulp revascularization / REP | Root elongation + wall thickening | Potential full development | Unpredictable; tissue ≠ true pulp-dentin |
-| Apexogenesis | Full root development | Ideal outcome | Limited to partial necrosis |
-
-- **REP prerequisites**: adequate disinfection + scaffold (blood clot / PRP / PRF) + biocompatible coronal barrier (MTA / Biodentine)
-- Histological reality: "regenerated" tissue often cementum/bone-like, not true pulp-dentin complex
+Narrative review (Front Dent Med 2022) of treatment for traumatized immature permanent teeth: partial pulpotomy, regenerative endodontic procedures (REP) without added cells (revascularization), and REP with implanted stem cells. Calcium hydroxide apexification gives limited mineralization and may not prevent root fracture. Revascularization can resume root development, but failures, recurrent lesions, arrested root growth and canal obliteration are reported, and the new tissue is often cementum, periodontal ligament or bone.
 
 ## Methodology
 - Narrative review of case reports and small clinical studies
 - Comparison of advantages and limitations across REP approaches
 - Evidence level: predominantly case reports and small series (low)
 
+## Results
+
+| Approach | What the review says |
+|---|---|
+| Partial pulpotomy | Keeps vital pulp so root development can continue; three own cases |
+| Revascularization (no added cells) | Root development may resume; failures, recurrence, arrested growth and obliteration reported; two own cases |
+| REP with implanted stem cells | Trials show pulp-like tissue with vessels and nerves; safety concerns |
+| Calcium hydroxide apexification | Limited mineralization; may not prevent root fracture |
+
+- Discoloration: minocycline stains, and some MTA cases turned gray.
+
+## Limitations
+
+Mostly case reports and small series; protocols vary.
+
 ## Related Papers
-- [[endodontics/regenerative/sellami-2023-regenerative-endodontic-microbiology-outcome]] — clinical study on REP disinfection efficacy and LPRF scaffold; confirms disinfection sufficiency; LPRF not recommended
+- [[endodontics/regenerative/sellami-2023-regenerative-endodontic-microbiology-outcome]] — REP disinfection qPCR study (14 teeth): total load fell after 1.5% NaOCl but E. faecalis did not fall significantly; LPRF not recommended

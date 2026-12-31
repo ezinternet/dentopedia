@@ -1,5 +1,5 @@
 ---
-title: "Wound healing models for the regeneration of periodontal and bone defects"
+title: "Wound Models for Periodontal and Bone Regeneration: the role of biological research"
 authors: Anton Sculean, Iain L.C. Chapple, William V. Giannobile
 year: 2015
 date: 2015-01-01
@@ -15,41 +15,34 @@ tags: [wound-healing, GTR, bone-regeneration, research-models, EMD, PDGF, BMP-2,
 
 ## Three-line Summary
 
-Narrative review (Periodontology 2000, 2015) overviewing the research-model hierarchy used in periodontal and bone-regeneration science — from in vitro cell culture through animal models (rat, rabbit, dog, swine) to human RCTs — with a structured comparison of each tier's strengths and translational limitations.
+Overview (Periodontol 2000, 2015) of laboratory, animal and human wound models for periodontal and bone regeneration.
 
-GTR and EMD (enamel matrix derivative) have the broadest combined animal + human evidence; BMP-2 is effective for vertical ridge augmentation with dose/carrier (collagen sponge) issues remaining; PDGF (GEM 21S) is RCT-supported for infrabony and furcation defects.
+Animal work has used rats, dogs and non-human primates; the tables compare rat, dog and monkey defect models. Periodontal regeneration in humans has been achieved to a variable extent with several materials, but alloplasts alone gave limited or often no regeneration.
 
-Animal models do not reliably predict human outcomes — bundle bone/PDL-dependent bone is lost after extraction and is not restored by implants alone, underscoring the irreplaceable need for human RCT validation before clinical translation.
+The review does not rank materials or assess BMP-2 or PDGF. Blood clot protection and wound stability are named as key factors.
 
 ## 세줄요약
 
-서사적 고찰(Periodontology 2000, 2015): 치주·골 재생 연구모델 위계 — 세포배양 → 동물모델(rat, rabbit, dog, swine) → 인체 무작위대조시험(RCT) — 각 단계의 강점과 번역 한계를 체계적으로 비교.
+치주와 골 재생 연구에 쓰는 실험실, 동물, 인체 상처 모델을 개관한 고찰(Periodontol 2000, 2015).
 
-근거 강도: GTR·에나멜 기질 단백질(Enamel Matrix Derivative, EMD) — 동물+인체 근거 충분; 뼈형성단백질-2(BMP-2) — 수직 증대 유효하나 용량·담체(콜라겐 스펀지) 문제; 혈소판유래성장인자(Platelet-Derived Growth Factor, PDGF, GEM 21S) — 골내 결손·분지 결손 RCT 지지.
+동물은 쥐, 개, 영장류를 써 왔고 표에서 쥐, 개, 원숭이의 결손 모델을 비교했다. 사람의 치주 재생은 여러 재료로 정도의 차이를 두고 이루어졌지만, 합성골만 쓴 경우에는 제한적이거나 재생이 없는 경우가 많았다.
 
-동물모델은 인체 결과를 예측하지 못하는 경우가 있음; 치조골과 치주인대 의존 골은 발치 후 소실되며 임플란트만으로 회복되지 않아 인체 RCT 검증이 필수.
+재료의 우열을 매기지 않았고 BMP-2나 PDGF의 효과도 평가하지 않았다. 혈병 보호와 창상 안정성을 핵심 요인으로 들었다.
 
 ## Summary
-Periodontol 2000 series review covering research models used in periodontal and bone regeneration research (in vitro cell culture, animal models, human trials). Discusses translational challenges and summarizes evidence for key regenerative modalities: GTR, EMD (enamel matrix derivative), PDGF, BMP-2, and scaffolds.
 
-## Key Contributions
-- Three-tier model hierarchy: in vitro → animal → human RCT
-- Bundle bone/PDL-dependent bone: lost after extraction, not restored by implant alone
-- GTR: best-supported by combined animal + human evidence
-- EMD: well-supported; promotes periodontal regeneration via PDL progenitor cells
-- BMP-2: effective for vertical ridge augmentation; dose/carrier (collagen sponge) issues remain
-- PDGF (GEM 21S): RCT-supported for infrabony and furcation defects
-- Translational gap: animal models (rat, rabbit, dog, swine) do not always predict human outcomes
+Overview (Periodontol 2000, 2015) of laboratory, animal and human wound models for periodontal and bone regeneration. Animal work has used rats, dogs and non-human primates; the tables compare rat, dog and monkey defect models. Periodontal regeneration in humans has been achieved to a variable extent with several materials, but alloplasts alone gave limited or often no regeneration.
 
-## Research Models Overview
-| Model | Strengths | Limitations |
-|-------|-----------|-------------|
-| Cell culture | Mechanism study, rapid | No vascularization, 3D context lacking |
-| Rat/mouse calvaria | Cost-effective, transgenic possible | Non-load-bearing, thin bone |
-| Rabbit calvaria | Larger defect, cartilaginous healing | Faster healing than humans |
-| Beagle dog | Periodontal anatomy close to human | Cost, ethical constraints |
-| Swine | Bone quality similar to human | High cost, limited labs |
-| Human RCT | Definitive evidence | Ethical limits, cost, heterogeneity |
+## Results
+
+- Tables compare rat models (fenestration, capsule, alveolar socket, infrabony peri-implant) and dog and monkey defect models.
+- Non-human primates are described as very close to humans.
+- Human regeneration has been shown to a variable extent with guided tissue regeneration, biological factors, some grafts and combinations; alloplasts alone were limited.
+- Key wound factors: blood clot protection and wound stability.
+
+## Limitations
+
+Narrative overview; no grading of evidence and no ranking of materials.
 
 ## Related Papers
 - [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] — beagle dog model used for ridge remodeling

@@ -11,32 +11,35 @@ source_collection: external
 
 ## Three-line Summary
 
-Review introducing the "3D Theory of Osseointegration"
+Narrative review by the Ogawa group proposing a 3D theory of osseointegration: material (D1), surface topography (D2) and time, meaning biological aging of titanium by hydrocarbon build-up (D3).
 
-three interdependent dimensions (material, topography, time/aging)
+The authors regard D1 and D3 as close to mature, the latter because UV photofunctionalization reverses aging, and D2 as underdeveloped for over three decades. They suggest that unrecognized aging may help explain why bone contact stays below 100% and failure near 8%.
 
-UV photofunctionalization resolves time-dependent biological aging of titanium to restore osteoconductivity.
+The review covers in vitro and animal work. Clinical studies and long-term outcomes were outside its scope.
 
 ## 세줄요약
 
-Review introducing the "3D Theory of Osseointegration"
+오가와 그룹의 서술적 고찰. 골유착을 재료(D1), 표면 형상(D2), 시간(D3, 탄화수소 축적에 따른 티타늄의 생물학적 노화)의 세 차원으로 보자고 제안한다.
 
-three interdependent dimensions (material, topography, time/aging)
+D1과 D3는 성숙 단계에 가깝고(D3는 자외선 광기능화가 노화를 되돌리므로), D2는 30년 넘게 큰 진전이 없다고 본다. 골 접촉이 100%에 못 미치고 실패율이 8% 안팎인 이유에 노화가 관여했을 수 있다고 제시한다.
 
-UV photofunctionalization resolves time-dependent biological aging of titanium to restore osteoconductivity.
+세포와 동물 연구를 중심으로 했고 임상 연구와 장기 결과는 다루지 않았다.
 
 ## 1. Document Information
 - **Journal**: International Journal of Implant Dentistry 2025; 11:49
 - **Study type**: Narrative review
 
-## 2. Key Contributions
-- Proposes the 3D Theory of Osseointegration: Dimension 1 (material), Dimension 2 (topography), Dimension 3 (time/aging)
-- Identifies biological aging of titanium (hydrocarbon accumulation, loss of hydrophilicity) as the critical unresolved factor
-- UV photofunctionalization fully reverses time-dependent degradation
-- Dimensions 1 and 3 approaching maturity; Dimension 2 (topography) identified as next frontier
+## Results
 
-## 3. Key Concepts
-- **Biological aging**: titanium surfaces lose hydrophilicity and accumulate hydrocarbons under sterile storage
-- **UV photofunctionalization**: UV light removes hydrocarbons, restores super-hydrophilicity → enhanced osseointegration
-- **Why BIC never reaches 100%**: partially explained by biological aging at implant surface
-- **8% failure plateau**: suggests material/chemistry factors largely exhausted; topography innovation needed
+| Dimension | Factor | Authors' view |
+|---|---|---|
+| D1 | Material | Approaching maturity |
+| D2 | Topography | Underdeveloped; main remaining frontier |
+| D3 | Time (biological aging) | Approaching maturity; reversed by UV photofunctionalization in laboratory and animal studies |
+
+- Bone contact below 100% is attributed to slow cell proliferation on rough surfaces and possibly to aging.
+- The 98.2% bone contact cited for UV-treated surfaces comes from rats.
+
+## Limitations
+
+In vitro and animal evidence; clinical studies and long-term outcomes not reviewed.

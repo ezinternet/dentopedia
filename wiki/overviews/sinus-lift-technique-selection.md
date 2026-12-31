@@ -108,7 +108,7 @@ source: synthesis
 > - 비이식 (graft-free) TSFE: 잔존골이 임플란트 길이의 약 50% 이상 확보되면 이식재 불요 — 혈병/PRF만으로 생존율 97.9%, 수직 골증대 (VBG) 3.8mm (Duan 2017 SR+MA). [확인]
 > - **단, 저 잔존골(RBH ≤5mm)에서는 반대 신호**: Shahood 2024(전향, 126 임플란트)는 이종골+농축성장인자(Concentrated Growth Factor, CGF) 이식이 무이식보다 골증대·통증에서 우위, 이식량이 생존 예측인자 — Sansupakorn 2024 RCT(무이식 동등)와 RBH·이식재·설계가 달라 무용론은 "RBH 충분 + 일차 안정성 확보" TSFE에 한정. [확인]
 > - 비이식 경치조골 거상의 천공 안전성은 **술식 의존적** — 통합 슈나이더막 천공률 1% (95% CI 0–6%)로 낮으나(Huang 2026 SR+MA, 14편/2,119부위), 천공 이질성의 66.9%를 잔존골 높이가 아닌 술식이 설명: 전통 오스테오톰 (OSFE) 0% vs 모터구동 골밀도화 (motor-driven Osseodensification, OD) 34% — graftless 자체보다 *어떤* 경치조골 술식인지가 천공을 좌우 (GRADE 매우 낮음). [근거중간]
-> - 차폐막 (barrier membrane) 루틴 사용은 근거 부족 — 생존·골형성·합병증 모두 유의차 없어 천공 봉합·연조직 차단 시에만 선택적 사용 (Starch-Jensen 2019). [확인]
+> - 차폐막 (barrier membrane) 루틴 사용은 근거가 갈린다 — 신생골 +6.4%(95% CI 0–12.9)로 통합 결과는 유의하지 않고 생존·합병증은 통합 분석되지 않았으나, 저자들은 막이 이롭다고 결론 (Starch-Jensen 2019). 루틴이 아닌 선택적 사용은 위키의 판단. [확인]
 > - **근거 반전 사례**: 2003년 메타회귀(Wallace)는 "막 피개 시 생존율↑"였으나, 2019년 RCT-only SR+MA(Starch-Jensen)가 같은 변수만 떼어 재검증하자 유의차 소멸 — 오래된 이질적 메타회귀가 이후 엄밀한 RCT-only 분석에서 미재현된 사례로 읽는다. [확인]
 > - 신규(Schiavon 2022 SR+MA): 측창 폐쇄에 **골개(Bone Lid)**라는 세 번째 옵션 — 절제한 골창을 되돌려 덮는 술식. 동물실험은 신생골형성 유의 우수(2·8주)하나 임상(122 임플란트)은 막·자가골이식과 무차이; 소규모(2편)라 routine 권고는 이름. [확인]
 > - 술전 콘빔CT (CBCT) 체크리스트 6항목: RBH·격벽·측벽 두께·협구개 폭·막 상태(부종/낭종)·상악동 저형성 (Hypoplasia, MSH); 수술 당일 통증은 TSFE가 더 크고, 이후 부종·멍은 LSA가 더 많음 (Farina 2018, 덱사메타손은 LSA군만) — 환자 설명 시 분리 안내.
@@ -244,7 +244,7 @@ CBCT RBH 측정
 | **technical note / case** | [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] | **대천공(>10mm) "구출" 옵션**: 고정핀(Tack)으로 고정한 콜라겐 차폐막으로 대천공을 막고 동시 이식하는 기법 소개 (결과 자료 없음) — "2단계 전환" 기본 권고는 유지 |
 | **case-report** | [[sinus-lift/lateral/kim-2026-collagen-membrane-fibrin-sinus-perforation]] | 콜라겐막+피브린 글루 "핸들" 기법으로 골다공증 환자(데노수맙 투여 중) 5–7mm 천공 처리 — 면역억제·골취약 환자에서의 봉합 가능성 사례 |
 | **retrospective(n=430)** | [[sinus-lift/transcrestal/stacchi-2022-transcrestal-sinus-complications-low-rbh]] | **협구개 상악동 폭 >12mm가 천공·조기실패 양쪽의 독립 위험인자** (천공 좁은 동 1.1% vs 넓은 동 16.1%, OR 15.5; 조기실패 OR 8.5) |
-| **narrative-review** | [[sinus-lift/lateral/park-2025-maxillary-sinus-hypoplasia-implant-review]] | 상악동 저형성 (MSH) 3가지 변형 — CBCT 3D 진단 필수 |
+| **narrative-review** | [[sinus-lift/lateral/park-2025-maxillary-sinus-hypoplasia-implant-review]] | 상악동 저형성 (MSH) — 대부분 임플란트에 지장 없음, 일부 변형만 술식에 영향; CBCT 권장 |
 
 **결론** [확인]:
 - 천공 자체는 결과를 결정하지 않는다. **봉합 가능 여부**가 결정.
@@ -297,7 +297,7 @@ CBCT에서 반드시 확인할 항목 (기존 6항목 → 8항목으로 확장, 
 
 **[2026-11-21] 반대 신호 — 저 RBH에서는 이식이 이길 수 있다**: Shahood 2024(전향 3군, 임플란트 126개, **RBH ≤5mm** OSFE)에서는 Bio-Oss Collagen+CGF가 무이식·Bio-Oss 단독보다 동내 골증대가 크고 총 골흡수·통증(VAS)이 적었으며, **이식량이 생존의 독립 예측인자**였다 — Sansupakorn 2024(RCT, 단일 소구치·대구치 부위, BCP vs 무이식 무차이)와 정면으로 갈린다. 두 연구는 ① RBH 적응 범위(≤5mm vs 단일치 일반 부위) ② 이식재(이종골+자가 성장인자 vs 합성 BCP) ③ 설계(전향 비무작위 vs RCT)가 모두 달라 같은 질문에 대한 반대 답으로 읽을 수 없다. **결론**: "graft 무용론"은 RBH가 충분하고 일차 안정성이 확보되는 TSFE에 한정하고, RBH ≤5mm에서는 이식(특히 이종골+CGF)을 배제하지 말 것. 저 RBH 근거는 단일기관 비무작위 1편이라 확실성은 낮다. [확인]
 
-**[2026-11-21] DBBM 장기 흡수 — 불일치 유지**: Mordenfeld 2010(전향, 11.5년 재진입 생검 11개, DBBM 80%+자가골 20%)은 입자 크기·면적이 6개월 생검·미사용 입자와 같아 **임상적으로 의미 있는 흡수 없음**(잔존 DBBM 17.3%)을 보였고, Sartori 2003(증례 1례, Bio-Oss 단독)은 입자 비율이 ~70%→~30%→~13%(8개월→2년→10년)로 **점진 흡수**를 보였다. 이식재 조성·측정법·개인차가 달라 어느 쪽도 일반화 근거가 아니며, 근거 무게는 Mordenfeld(전향 다수 생검)가 더 크다. 임상 함의: DBBM은 "영구 골전도 지지체"에 가깝게 행동한다고 보되 "전혀 흡수 안 됨"으로 단정하지 말 것 — 생존율 중립 결론(§4.1 상단)과는 독립된 조직학 축이다. [확인]
+**[2026-11-21] DBBM 장기 흡수 — 불일치 유지**: Mordenfeld 2010(전향, 11.5년 재진입 생검 11개, DBBM 80%+자가골 20%)은 입자 크기·면적이 6개월 생검·미사용 입자와 **유의차가 없었고**(잔존 DBBM 17.3%), Sartori 2003(증례 1례, Bio-Oss 단독)은 입자 비율이 ~70%→~30%→~13%(8개월→2년→10년)로 **점진 흡수**를 보였다. 이식재 조성·측정법·개인차가 달라 어느 쪽도 일반화 근거가 아니며, 근거 무게는 Mordenfeld(전향 다수 생검)가 더 크다. 임상 함의: DBBM은 오래 남는다고 보되 "영구적"이나 "전혀 흡수 안 됨"으로 단정하지 말 것 — 생존율 중립 결론(§4.1 상단)과는 독립된 조직학 축이다. [확인]
 
 **[2026-11-22] 무이식 측방창 — 수직은 안전, 수평은 ~2 mm 소실**: [[sinus-lift/lateral/wu-2026-the-influence-of-maxillary-lateral]](후향 CBCT, 35상동, 콜라겐 스펀지만 사용, 동시 식립, 6개월)에서 생존율은 100%였고 합병증은 없었다. 그러나 치조골 폭은 10.97 → 8.85 mm로 줄었다(2.08 ± 1.06 mm). 측벽 두께 (Lateral Wall Thickness, LWT)가 1 mm 미만이면 2.45 mm, 1 mm 초과면 1.54 mm가 줄었다(p=0.01). LWT는 폭 변화와 r=−0.47, RBH는 r=−0.36의 상관을 보였다. 무이식 근거(Duan 2017, Fettouh 2026 등)는 주로 수직 골증대와 ISQ를 보기 때문에 이 수평 소실을 측정하지 않는다. **임상 함의 [미검증]**: 측벽이 얇고 RBH가 낮은 부위에서 무이식 측방창을 쓰면 협측 폭이 줄어든다. 이 폭 손실이 보철 출현 윤곽에 미치는 영향을 미리 고려해야 한다. n=35 후향 연구이고 검정력 계산이 없다.
 
@@ -305,7 +305,7 @@ CBCT에서 반드시 확인할 항목 (기존 6항목 → 8항목으로 확장, 
 
 | Confidence | 출처 | 결론 |
 |---|---|---|
-| **sr+ma (6 RCTs)** | [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]] | **차폐막 사용 vs 미사용 — 생존·골형성·합병증 모두 유의차 없음** |
+| **sr+ma (6 RCTs)** | [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]] | **차폐막 사용 vs 미사용 — 신생골 +6.4%(0–12.9), 비유의; 생존·합병증은 통합 분석 없음; 저자는 막이 이롭다고 결론** |
 | **sr+ma (43편 메타회귀, 2003, abstract-only)** | [[sinus-lift/lateral/wallace-2003-effect-maxillary-sinus-augmentation-survival]] | 역사적으로는 반대 결론 — **측창 막 피개 시 생존율이 유의하게 높았음**(당시 91.8% 평균의 하위 변수 중 하나) |
 
 **[2026-09-14 신규] 자가유래 e-PRF를 측창 차폐막으로 단독 사용 — 첫 임상 시리즈**: Estrin 2025(전향 다기관 케이스 시리즈, 22례/31 임플란트, 6mo): 열처리 확장형 PRF(extended PRF, e-PRF)를 단독 차폐막으로 사용 — 31개 임플란트 전원 2차 수술 생존, 동굴 내 평균 골증대 8.0mm, 연조직 침입 0건; 천공 1건도 단층 e-PRF로 처리. 콜라겐막 대체 완전 자가유래 저비용 옵션 — 케이스 시리즈 근거, routine 권고 단계 아님.
@@ -319,9 +319,9 @@ CBCT에서 반드시 확인할 항목 (기존 6항목 → 8항목으로 확장, 
 | **retrospective (105명/131상동/266 임플란트, CBCT 4.3 ± 1.4년)** | [[sinus-lift/lateral/park-2024-comparison-of-three-approaches-for]] | 콜라겐 차폐막 vs 골편 재위치 vs 무처치 — 창 형태·피질화, 골높이 감소(1.3–1.4 mm), 변연골 변화(0.1 ± 0.5 mm) 모두 유의차 없음; 생존 100 / 96.9 / 100%. 흡연은 막 천공 OR 6.84(천공률 41.2%) |
 | **rct (30명, 동종골, 6개월 생검)** | [[sinus-lift/lateral/jabbari-2024-does-collagen-membrane-coverage-offer]] | 막 피개 시 신생골 면적↑(100.47 vs 85.27, p<0.001)·결합조직↓, 그러나 잔존 자연골은 무피개군이 더 많음(100.27 vs 79.33) — 구성 이동이지 일괄 증가 아님 |
 
-두 연구는 엄밀히 충돌하지 않는다. Jabbari는 **조직 구성**을 재고(µm² 면적, 비정규화, 이식재=동종골), Park은 **임상·방사선 결과**를 장기간 재며 막 천공이 없는 창을 대상으로 한다. Starch-Jensen 2019의 결론(생존·골형성·합병증 무차이)은 Park 2024로 4년 이상 영상 추적까지 연장된다. Jabbari의 조직학적 이득은 빨리 흡수되는 동종골에 한정된 신호로 읽는 것이 합리적이다. [미검증]
+두 연구는 엄밀히 충돌하지 않는다. Jabbari는 **조직 구성**을 재고(µm² 면적, 비정규화, 이식재=동종골), Park은 **임상·방사선 결과**를 장기간 재며 막 천공이 없는 창을 대상으로 한다. Starch-Jensen 2019의 신생골 차이는 유의하지 않았고(생존·합병증은 통합하지 않음), Park 2024는 4년 이상 영상 추적에서 차이를 찾지 못했다. Jabbari의 조직학적 이득은 빨리 흡수되는 동종골에 한정된 신호로 읽는 것이 합리적이다. [미검증]
 
-[확인] **루틴 차폐막 사용은 근거 부족.** 천공 봉합용·연조직 차단용으로 선택적 사용. **근거의 시간적 반전에 유의**: Wallace 2003의 메타회귀(43편, 대부분 후향적·증례군, RCT 3편뿐)는 막 피개가 생존율을 높인다고 봤으나, Starch-Jensen 2019가 이 변수 하나만 떼어 RCT 6편으로 다시 검증하자 유의차가 사라졌다 — 오래되고 이질적인 메타회귀 신호가 이후 좁고 엄밀한 RCT-only SR+MA에서 재현되지 않은 사례(relations: contradicts, 양쪽 페이지에 상호 typed edge 설정됨). **현재 근거는 후자(routine 사용 근거 없음)를 우선한다** — 표본 크기가 아니라 설계 엄밀성 차이(관찰연구 혼합 vs RCT-only)로 읽는다.
+[확인] **루틴 차폐막 사용은 근거 부족.** 천공 봉합용·연조직 차단용으로 선택적 사용. **근거의 시간적 반전에 유의**: Wallace 2003의 메타회귀(43편, 대부분 후향적·증례군, RCT 3편뿐)는 막 피개가 생존율을 높인다고 봤으나, Starch-Jensen 2019가 이 변수만 떼어 RCT 6편과 대조시험 1편을 모았을 때 신생골 차이는 유의하지 않았고 생존율은 통합 분석할 수 없었다 — 오래되고 이질적인 메타회귀 신호가 이후 RCT 중심 SR+MA에서 확인되지 않은 사례(relations: contradicts, 양쪽 페이지에 상호 typed edge 설정됨). **현재 근거는 후자(routine 사용 근거 없음)를 우선한다** — 표본 크기가 아니라 설계 엄밀성 차이(관찰연구 혼합 vs RCT-only)로 읽는다.
 
 ### 4.3 측창 폐쇄 대안 — 골개(Bone Lid) 술식
 
@@ -358,8 +358,8 @@ Molnar 2022는 골개(bone lid) 계열을 콜라겐 막과 무작위로 직접 �
 | RBH 기준 술식 선택 | 5mm는 관용적 기준(Sirinirund 2025는 이 기준을 검증하지 않음); **직접 vs 간접 head-to-head 생존율 무차이 96.9% vs 97.0%** (Shah 2022 SR+MA, 17편/1,259개); **장기 생존 >97% 재확인** (Derbishi 2026 SR+MA; 경치조골 실패 적음은 환자선택 편향) | OD로 4mm까지 TSFE 가능 (Shalash 2023) | 3–4mm 회색지대 RCT |
 | TSFE 술기 선택 | **OD > 오스테오톰** (Starch-Jensen 2025 SR+MA) | 풍선·수압·내시경 = 모두 유효 (Sirinirund 2025) | OD vs 풍선 직접 비교 |
 | 이식재 종류 | **뚜렷한 차이 없음** (Del Fabbro 2025 SR; Jelusic 2014) | 우골 유래골이 돈골 유래골보다 3개월 ISQ 높음 (Ramirez-Fernandez 2017) | 장기(>5년) 데이터 |
-| 차폐막 사용 | **루틴 사용 근거 없음** (Starch-Jensen 2019 SR+MA, RCT-only); 4.3년 CBCT 코호트도 무차이 (Park 2024) | ~~Wallace 2003 메타회귀는 반대(막 피개→생존율↑)였으나 RCT-only 재검증에서 미재현~~ — 근거 반전 사례 | — |
-| 측창 폐쇄 방식 | 막 vs 무피개 무차이 (Starch-Jensen 2019); **골벽 재위치 = 콜라겐 막 조직학** (Molnar 2022 RCT) | 동종골에서 막 피개 시 신생골 면적↑ (Jabbari 2024 RCT, 구성 이동); **골개(Bone Lid) 3rd option** — 동물 신생골형성 우위, 임상은 막·자가골과 무차이 (Schiavon 2022 SR+MA) | 골개 인체 RCT 데이터 |
+| 차폐막 사용 | **루틴 사용 근거 불충분** (Starch-Jensen 2019 SR+MA: 신생골 +6.4%, 비유의); 4.3년 CBCT 코호트도 무차이 (Park 2024) | ~~Wallace 2003 메타회귀는 반대(막 피개→생존율↑)였으나 RCT-only 재검증에서 미재현~~ — 근거 반전 사례 | — |
+| 측창 폐쇄 방식 | 막 vs 무피개 신생골 유의차 없음 (Starch-Jensen 2019); **골벽 재위치 = 콜라겐 막 조직학** (Molnar 2022 RCT) | 동종골에서 막 피개 시 신생골 면적↑ (Jabbari 2024 RCT, 구성 이동); **골개(Bone Lid) 3rd option** — 동물 신생골형성 우위, 임상은 막·자가골과 무차이 (Schiavon 2022 SR+MA) | 골개 인체 RCT 데이터 |
 | 천공 관리 | **봉합 시 생존율 유의차 없음, 단 천공이 클수록 실패율 상승** (Diaz-Olivares 2021 SR+MA); **RRH <4mm 독립 위험인자** (Ye 2025 SR+MA, OR 4.68) | 격벽·RRH 사전 평가 (Yang 2024, Ye 2025 SR+MA); 측벽 두께는 연구마다 엇갈림 (Yang 2024) | 대천공 재시도 timing |
 | 비이식 TSFE | **1년 생존 97%, RBH <4 mm에서도 97%** (Guo 2020 SR+MA; 99%는 혈소판 농축물 병용군) | PRF 단독 + 동시 식립 가능 (Liu 2018 case) | RBH 컷오프 정량화 |
 | 골창 기구·가이드 | 가이드 피에조·정적 가이드 = 시간·시야만 개선, PROM 무차이 (Ozyalcin 2025, Narongchai 2025 RCT) | 가이드 2일째 부종↑ | 피에조 천공 감소 RCT |
@@ -491,7 +491,7 @@ Papers that cite this overview but were not yet covered above.
 ### 신규 추가 (2026-07-23)
 
 - [[sinus-lift/lateral/shah-2022-survival-rate-dental-implant-placed]] — SR+MA (17편, 1998–2020, 임플란트 1,259개): 직접법(측방창) vs 간접법(치조정/골절단기·풍선·피에조) 생존율 formal head-to-head — 96.9%(337개) vs 97.0%(922개), 유의차 없음; RBH 기준 기법선택 재확인. (sr+ma, 2022)
-- [[sinus-lift/lateral/wallace-2003-effect-maxillary-sinus-augmentation-survival]] — SR+MA (43편 메타회귀, abstract-only): lateral window 생존율 평균 91.8%(61.7–100%); 거친표면·입자형이식재·측창막피개 시 생존율↑ — 막피개 결론은 이후 Starch-Jensen 2019(RCT-only SR+MA)에서 반박됨(relations: contradicts). (sr+ma, 2003)
+- [[sinus-lift/lateral/wallace-2003-effect-maxillary-sinus-augmentation-survival]] — SR+MA (43편 메타회귀, abstract-only): lateral window 생존율 평균 91.8%(61.7–100%); 거친표면·입자형이식재·측창막피개 시 생존율↑ — 막피개 결론은 이후 Starch-Jensen 2019(SR+MA)에서 확인되지 않음(relations: contradicts). (sr+ma, 2003)
 - [[sinus-lift/lateral/schiavon-2022-bone-lid-technique-lateral-sinus]] — SR+MA (동물 5편+임상 2편, PROSPERO CRD42020184317): 측창 폐쇄 3번째 옵션 골개(Bone Lid) — 동물 신생골형성 유의 우수(P=0.04·0.03), 임상(122 임플란트)은 막·자가골이식과 무차이. (sr+ma, 2022)
 
 ### 신규 추가 (2026-06)

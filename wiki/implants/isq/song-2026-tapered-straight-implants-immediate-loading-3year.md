@@ -101,6 +101,6 @@ Observed (raw) MBL at the last visit was 0.61 ± 1.70 mm (TI) vs 0.53 ± 0.53 mm
 
 - [[implants/isq/bavetta-2019-insertion-torque-isq-immediate-loading-extraction-socket]] — ITV ≥35 Ncm threshold for immediate loading in extraction sockets; this study applies ITV ≥30 Ncm criterion
 - [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] — SR+MA confirming ISQ-IT moderate correlation (r=0.44); Song 2026 RCT is consistent with ITV (not ISQ alone) as the operative primary stability criterion
-- [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]] — tapered vs cylindrical ISQ comparison; convergent evidence for tapered primary stability advantage
+- [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]] — tapered vs cylindrical ISQ comparison; tapered higher at placement (66.9 vs 62.7), 3 and 6 months; cylindrical higher at 1 month
 - [[implants/isq/lages-2018-isq-insertion-torque-correlation-sr]] — SR on ISQ-IT correlation; contextualizes why IT threshold was used as the immediate loading gate here
 - [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]] — RCT on osteotomy protocols and ISQ; both studies confirm that primary stability (IT/ISQ) is the critical early determinant, with surface driving secondary stability

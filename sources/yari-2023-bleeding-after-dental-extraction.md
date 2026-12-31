@@ -15,7 +15,7 @@ text_filename: yari-2023-bleeding-after-dental-extraction.txt
 
 ## Why Ingested
 
-Adds a post-PCI (percutaneous coronary intervention) clinical dataset directly on point with the perioperative-antiplatelet bleeding question — 100 patients within 1 year of coronary stenting, extracted on uninterrupted single (aspirin) vs dual (aspirin + clopidogrel) antiplatelet therapy. Reinforces the continue-antiplatelet recommendation in [[drug/anticoagulants/shah-2022-perioperative-antiplatelet-therapy-sr-ma]] by supplying a high-risk recent-stent population where interruption fear is greatest yet all bleeding was locally controllable. (abstract-only — full text not retrieved)
+Adds a post-PCI (percutaneous coronary intervention) clinical dataset directly on point with the perioperative-antiplatelet bleeding question — 100 patients within 1 year of coronary stenting, extracted on uninterrupted single (aspirin) vs dual (aspirin + clopidogrel) antiplatelet therapy. Complements the non-cardiac surgery data in [[drug/anticoagulants/shah-2022-perioperative-antiplatelet-therapy-sr-ma]] by supplying a high-risk recent-stent population where interruption fear is greatest yet all bleeding was locally controllable. (abstract-only — full text not retrieved)
 
 ## Three-line Summary
 

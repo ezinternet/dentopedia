@@ -10,18 +10,20 @@ source_collection: external
 ---
 
 ## Three-line Summary
-Evidence-based clinical practice guideline (systematic review + meta-analysis + expert panel, JADA 2015) on nonsurgical treatment of chronic periodontitis: SRP with or without systemic antibiotics, local antimicrobials, subantimicrobial-dose doxycycline (SDD), and antimicrobial rinses.
 
-SRP alone is strongly recommended as first-line treatment, achieving 1–2 mm probing pocket depth (PPD) reduction and 0.5–1 mm clinical attachment gain; systemic doxycycline adjunct adds approximately 0.2–0.4 mm additional PPD reduction and 0.3 mm attachment improvement; local antimicrobials (minocycline microspheres, CHX chip) provide additional benefit at PPD ≥5 mm sites.
+ADA guideline (JADA 2015) on nonsurgical treatment of chronic periodontitis, with systematic review and meta-analysis. The primary outcome was clinical attachment level (CAL).
 
-SRP remains the cornerstone of nonsurgical periodontitis management; adjunctive antibiotics should be reserved for select cases given heterogeneity across studies, and the guideline did not include esthetic or cost outcomes.
+Scaling and root planing (SRP) gained 0.49 mm of CAL (95% CI 0.36–0.62) and is recommended "in favor". Added to SRP, subantimicrobial-dose doxycycline 20 mg twice daily gained 0.35 mm (in favor); systemic antimicrobials 0.35 mm and chlorhexidine chips 0.40 mm were graded weak.
+
+Doxycycline gel and minocycline microspheres rest on expert opinion, with uncertain net benefit. Photodynamic diode laser is weak; other lasers are advised against. No analysis by pocket depth was made.
 
 ## 세줄요약
-만성 치주염 비수술적 치료(SRP ± 보조제) 근거 기반 임상 가이드라인(체계적 문헌고찰+메타분석+전문가 패널, JADA 2015): 전신 항생제·국소 항균제·아항균용량 독시사이클린(SDD)·항균 구강세정제 효과 평가.
 
-SRP 단독은 1차 치료로 강력 권고 — PPD 1–2 mm 감소, 부착 획득 0.5–1 mm; 전신 독시사이클린 보조 시 PPD 0.2–0.4 mm 추가 감소·부착 0.3 mm 추가 개선; 국소 항생제(미노사이클린·CHX칩)는 PPD ≥5 mm 부위에서 추가 효과.
+만성 치주염의 비외과 치료에 관한 ADA 지침(JADA 2015, 체계적 문헌고찰·메타분석 포함). 1차 결과는 임상 부착 수준(Clinical Attachment Level, CAL)이다.
 
-SRP는 만성 치주염 비수술 치료의 근간이며, 보조 항생제는 선택적으로 적용해야 한다 — 연구 간 이질성이 높고 심미·비용 결과는 포함되지 않았음.
+치석제거·치근활택술(Scaling and Root Planing, SRP)의 CAL 이득은 0.49 mm(95% CI 0.36–0.62)이고 '권고(in favor)' 등급이다. SRP에 더했을 때 저용량 독시사이클린 20 mg 1일 2회는 0.35 mm(권고), 전신 항균제 0.35 mm와 클로르헥시딘 칩 0.40 mm는 약한 권고다.
+
+독시사이클린 겔과 미노사이클린 마이크로스피어는 순이득이 불확실해 전문가 의견에 근거한다. 광역동 다이오드 레이저는 약한 권고, 다른 레이저는 권하지 않는다. 치주낭 깊이별 분석은 없다.
 
 ## 1. Document Information
 - **Title**: Evidence-based clinical practice guideline on the nonsurgical treatment of chronic periodontitis by means of scaling and root planing with or without adjuncts
@@ -32,19 +34,25 @@ SRP는 만성 치주염 비수술 치료의 근간이며, 보조 항생제는 �
 - **Study Type**: sr+ma
 - **Category**: periodontics
 
-## 2. Key Contributions
-- SRP 단독: 탐침 깊이 1–2mm 감소, 부착 획득 0.5–1mm
-- 전신 독시사이클린 보조: PPD 추가 감소 0.2–0.4mm, 부착 개선 0.3mm
-- Subantimicrobial-dose doxycycline(SDD) 보조의 근거 정리
-
 ## 3. Methodology and Architecture
 체계적 문헌 검색 + 메타분석 + 전문가 합의 패널.
 
 ## 4. Key Results and Benchmarks
-SRP는 만성 치주염 1차 치료로 강력 권고. 국소 항생제(minocycline, chlorhexidine chip) 보조는 PPD ≥5mm 부위에서 추가 효과.
+
+| Treatment | CAL gain (95% CI) | Recommendation |
+|---|---|---|
+| SRP alone | 0.49 mm (0.36–0.62) | In favor |
+| + Subantimicrobial-dose doxycycline 20 mg twice daily | 0.35 mm (0.15–0.56) | In favor |
+| + Systemic antimicrobials | 0.35 mm | Weak (adverse effects, resistance) |
+| + Chlorhexidine chip | 0.40 mm | Weak |
+| + Doxycycline hyclate gel | 0.64 mm (0.00–1.28) | Expert opinion for |
+| + Minocycline microspheres | 0.24 mm (−0.06 to 0.55) | Expert opinion for; net benefit uncertain |
+| + Photodynamic therapy, diode laser | — | Weak |
+| + Other diode, Nd:YAG, erbium lasers | — | Expert opinion against |
 
 ## 5. Limitations and Future Work
-연구 이질성; 심미적 결과·비용 포함 안 됨.
+
+CAL is a surrogate outcome; site, tooth and mouth data were mixed; baseline severity was not analysed.
 
 ## 6. Related Work
 - [[periodontics/papapanou-2018-periodontitis-classification-consensus-2017]] — related

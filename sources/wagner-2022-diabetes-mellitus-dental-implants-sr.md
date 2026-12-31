@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR (40 clinical studies + 16 aggregated publications): poorly controlled DM → ↑ peri-implantitis + long-term implant loss
+Systematic review (Int J Implant Dent 2022; 56 publications, no meta-analysis) of diabetes and dental implant complications.
 
-controlled DM = similar success to healthy controls
+Under controlled conditions diabetes is not a contraindication and success is similar to healthy patients. Results conflict: 7 of 8 aggregated publications found no significant effect on survival, while 12 studies showed no added peri-implantitis risk and 6 did. Risk seems to rise with time and with poor control.
 
-perioperative antibiotics + CHX improve outcomes; no contraindication for controlled DM.
+The review sets no HbA1c cut-off and gives no antibiotic or chlorhexidine regimen; no study tested such therapy in diabetic patients. It advises caution with immediate and early loading, above all when control is poor.
 
 ## 세줄요약
 
-SR (40 임상적 (Clinical) studies + 16 aggregated publications): poorly controlled DM → ↑ peri-implantitis + long-term implant loss
+당뇨와 치과 임플란트 합병증의 체계적 문헌고찰(Int J Implant Dent 2022; 56편, 메타분석 없음).
 
-controlled DM = similar success to healthy controls
+혈당이 조절되면 당뇨는 금기가 아니고 성공률도 건강한 환자와 비슷하다. 결과는 엇갈린다. 종합 문헌 8편 중 7편은 생존율에 유의한 영향이 없었고, 임플란트 주위염 위험은 12편이 늘지 않았다고, 6편이 늘었다고 했다. 위험은 시간이 지나거나 조절이 나쁠수록 커지는 것으로 보인다.
 
-perioperative antibiotics + CHX improve outcomes; no contraindication for controlled DM.
+당화혈색소(HbA1c) 기준값이나 항생제·클로르헥시딘 용법은 제시하지 않았고, 당뇨 환자에서 그 효과를 시험한 연구도 없다. 즉시·조기 부하는 특히 조절이 나쁠 때 신중하라고 했다.
 
 ## 1. Document Information
 - Journal: International Journal of Implant Dentistry 8:1 (2022)
@@ -32,24 +32,27 @@ perioperative antibiotics + CHX improve outcomes; no contraindication for contro
 - Design: Systematic review (PRISMA), 40 clinical + 16 aggregated studies
 
 ## 2. Key Results
-- Poorly controlled DM: ↑ peri-implantitis (especially early post-implantation), ↑ long-term implant loss
-- Controlled DM: success rates comparable to healthy controls
-- Prediabetes: possible negative effect on peri-implant disease, no effect on implant survival (limited data)
-- Perioperative anti-infective therapy (antibiotics + CHX): recommended as standard → improves implant success
+
+| Status | Peri-implantitis | Implant survival |
+|---|---|---|
+| Diabetes overall | 12 studies no increase, 6 increase | 7 of 8 aggregated publications: no significant effect |
+| Poor control | Risk seems higher, heterogeneous evidence | Heterogeneous |
+| Prediabetes | Possible increase in peri-implant disease | No clear effect |
+
+- Two cited meta-analyses on failure: RR 1.43 (0.54–3.82) and 1.39 (0.58–3.30).
+- Included studies used different cut-offs for poor control, for example HbA1c above 8%.
+- Immediate and delayed loading both reached 100% survival in one cohort of 108 patients.
 
 ## 3. Methodology
 - PICO: diabetic vs healthy patients with implants; complication rate endpoint
 - 56 total publications included
 - HbA1c threshold: ≥6.5% = DM; poorly controlled = HbA1c ≥9% (various study definitions)
 
-## 4. Clinical Recommendations
-- DM is NOT a contraindication for implants if controlled (HbA1c <8% recommended in most studies)
-- Check HbA1c before treatment planning
-- Perioperative antibiotics standard
-- Chlorhexidine irrigation/mouthwash recommended
-- Prolonged healing time expected; later loading protocols considered
-
 ## 5. Limitations
-- Variable HbA1c thresholds across included studies
-- Heterogeneous follow-up periods
-- Prediabetes data very limited
+
+Mostly low or very low GRADE certainty; no statistical pooling; varying HbA1c thresholds and follow-up. The abstract says antibiotics and chlorhexidine seem to help, but the results note that no study tested this in diabetic patients.
+
+## Clinical Relevance
+
+- HbA1c bands used elsewhere in this wiki do not come from this review. For cut-offs see [[implants/survival/james-2024-success-rates-of-dental-implants]] (below 8%) and [[drug/mronj/ghimire-2022-medically-compromised-prosthodontic-patients]] (delay at 9% or above).
+- For preoperative antibiotic dosing see [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] and [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]]; those are not diabetes-specific.

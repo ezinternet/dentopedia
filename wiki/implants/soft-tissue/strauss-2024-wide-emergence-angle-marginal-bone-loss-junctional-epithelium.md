@@ -72,6 +72,6 @@ This dog-model study isolates a variable that clinical cross-sectional data coul
 ## Related Papers
 
 - [[implants/soft-tissue/sanz-martin-2022-buccal-soft-tissue-dehiscence-implants-sr-ma]] — extends: gives a histological mechanism (impaired junctional-epithelium seal under wide emergence angle) for the buccal soft-tissue dehiscence outcomes summarized in that SR/MA.
-- [[implants/soft-tissue/tavelli-2025-soft-tissue-dehiscences-implant-sites-ao-aap]] — reinforces: prosthetic over-contour/wide emergence profile as a modifiable iatrogenic driver of peri-implant soft-tissue dehiscence/recession.
+- [[implants/soft-tissue/tavelli-2025-soft-tissue-dehiscences-implant-sites-ao-aap]] — lists a convex emergence profile only as a possible factor from single studies; this animal study adds histologic support.
 - [[implants/soft-tissue/kim-2009-blood-vessels-peri-implant-mucosa]] — supracrestal soft-tissue (mucosal seal) biology context.
 - [[implants/soft-tissue/thoma-2018-soft-tissue-augmentation-periimplant-health]] — soft-tissue determinants of peri-implant health (same Zurich group).

@@ -75,6 +75,6 @@ The finishing protocol mattered for **both** optical outcomes, but brushing itse
 - [[dental-materials/zirconia/steiner-2024-zirconia-conditioning-glazing-enamel-wear]] — same polished/glazed/rough±glaze framing, antagonist enamel wear as the outcome; glaze did not rescue a rough substrate
 - [[dental-materials/zirconia/aflatoonian-2025-deglazing-hydrothermal-aging-high-translucent-zirconia]] — glaze layer as barrier (LTD there, optical shift here) and the consequence of losing it
 - [[dental-materials/zirconia/janyavula-2013-wear-polished-glazed-zirconia-enamel]] — established polished-vs-glazed zirconia wear ranking that this paper's optical ranking partly inverts
-- [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] — polishing dominates surface behavior regardless of contact mode
+- [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] — polishing did not change antagonist wear in repetitive contact without sliding
 - [[dental-materials/zirconia/cokic-2024-coloring-multilayer-zirconia-pigment-agglomerates-ltd]] — chroma pigments alter local microstructure/LTD, a mechanistic caution for the stain+glaze protocol
 - [[dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia]] — grinding then polishing vs overglazing: mechanical counterpart to this optical comparison

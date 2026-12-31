@@ -22,7 +22,7 @@ tags: [overview, canal-shaping, glide-path, niti-file, cyclic-fatigue, canal-tra
 > - 결론 한 줄: "곡률이 복잡한 근관에서 어떤 file을, 몇 번까지, 어떤 kinematics로 쓸 것인가"로 수렴.
 > - 축1 글라이드패스(glide path) 기하: 수동 SS K-file이 어떤 rotary pathfinder보다 transportation(이송)이 크고(Aflaki 2020, Aminsobhani 2022, p<0.001), rotary 시스템끼리는 유의차 없음(Aflaki는 치근단 3·9 mm에서만 차이, 6 mm는 비유의) → 선택 기준은 비용·가용성. 곡관에서 수동 K-file은 1차 선택에서 배제.
 > - **[2026-12-13 추가] 근관 탐색 (Canal Scouting)·글라이드패스·사전 확대 (Preflaring)는 세 단계다**: Plotino 2020 체계적 문헌고찰 (Systematic Review, SR; 98편, 대부분 bench) 메타분석에서 글라이드패스는 근관 이동을 줄이고(3D 치근단 표준화평균차 (Standardized Mean Difference, SMD) −0.65), 기계식이 수동보다 적었다(마이크로CT 치근단 SMD −1.01) — 축1의 개별 연구 결론이 통합 수준에서 재현. 다만 글라이드패스는 **기구 파절을 줄이지 못했고**, 파절을 줄인 것은 치관부 사전 확대(전향 임상 1편 + in vitro 2편)였다. 치관부 사전 확대는 작업장 (Working Length, WL) 판정 정확도도 높였다. 시판 rotary pathfinder는 수동 #08–10 탐색 뒤에 쓰는 '사전 확대 파일'일 뿐 탐색 자체를 대신하지 못한다(Plotino 2020, De-Deus 2026 사설 — 탐색 없이 쓰면 만곡 대구치 전 WL 도달 ScoutRace 68.3%·ProDesign 38.3%). 근거 수준: bench 위주 SR(비뚤림 위험 평가 없음) + 의견.
-> - 축2 생물학적 비용: 수동·연속회전·왕복 세 kinematics 모두 근첨공 너머로 세균을 압출(bacterial extrusion)(Pui-Yii 2021) — transportation을 줄여도 압출은 0이 안 됨.
+> - 축2 생물학적 비용: 수동·연속회전·왕복 모두 근첨공 너머로 세균을 압출(bacterial extrusion)하며, 수동 K-file이 유의하게 많음(Pui-Yii 2021) — transportation을 줄여도 압출은 0이 안 됨.
 > - 축3 본 성형 곡관 보존: low-taper 트루나토미(TruNatomy)가 3·5mm 레벨 이송·삭제량·시간 모두 최소(Kim 2021), 프로테이퍼 골드(ProTaper Gold, PTG)는 apical curve에서 이송 최대.
 > - 축4 순환 피로(cyclic fatigue): 곡률 복잡도(double curve·S-shape)가 file 수명을 결정하는 1차 stressor(p<0.05); EdgeEvolve·EdgeTaper Platinum > PTG ≈ TruNatomy. PTG가 여러 연구에서 비교군 하한.
 > - 축5 멸균: 오토클레이브(autoclave) 멸균은 heat-treated NiTi의 피로를 약화시키지 않고 일부는 강화(Özyürek 2017, Almohareb 2023, 두 독립 trial 수렴) — R-phase 재배열 추정.
@@ -33,7 +33,7 @@ tags: [overview, canal-shaping, glide-path, niti-file, cyclic-fatigue, canal-tra
 
 ## Three-line Summary
 
-Synthesis of 17 canal-shaping papers (9 in-vitro/ex-vivo bench studies + 5 clinical fracture-incidence studies added 2026-11-24 + 1 narrative review on irrigant chemistry + 1 bench-dominated SR and 1 editorial on negotiation/glide path/preflaring added 2026-12-13): manual stainless-steel K-files cause significantly greater glide-path transportation than any rotary pathfinder (rotary systems did not differ significantly from each other — Aflaki 2020, at 3 and 9 mm but not 6 mm; Aminsobhani 2022), yet no kinematics avoids apical bacterial extrusion (Pui-Yii 2021); for main shaping, low-taper TruNatomy best preserves curved canals (transportation, volume removed, time all minimized; Kim 2021), while ProTaper Gold is the comparator floor for both transportation and cyclic fatigue. The Plotino 2020 SR (98 mostly bench studies) pools the glide-path result (glide path vs none apical SMD −0.65; automated vs hand micro-CT apical SMD −1.01) but finds that a glide path does not reduce instrument separation whereas coronal preflaring does, and — with the De-Deus 2026 editorial — that rotary pathfinders follow, rather than replace, manual #08–10 scouting.
+Synthesis of 17 canal-shaping papers (9 in-vitro/ex-vivo bench studies + 5 clinical fracture-incidence studies added 2026-11-24 + 1 narrative review on irrigant chemistry + 1 bench-dominated SR and 1 editorial on negotiation/glide path/preflaring added 2026-12-13): manual stainless-steel K-files cause significantly greater glide-path transportation than any rotary pathfinder (rotary systems did not differ significantly from each other — Aflaki 2020, at 3 and 9 mm but not 6 mm; Aminsobhani 2022), and extrude significantly more bacteria apically, though no technique avoids extrusion (Pui-Yii 2021); for main shaping, low-taper TruNatomy best preserves curved canals (transportation, volume removed, time all minimized; Kim 2021), while ProTaper Gold is the comparator floor for both transportation and cyclic fatigue. The Plotino 2020 SR (98 mostly bench studies) pools the glide-path result (glide path vs none apical SMD −0.65; automated vs hand micro-CT apical SMD −1.01) but finds that a glide path does not reduce instrument separation whereas coronal preflaring does, and — with the De-Deus 2026 editorial — that rotary pathfinders follow, rather than replace, manual #08–10 scouting.
 
 Autoclave sterilization does not weaken heat-treated NiTi and may strengthen it (two independent trials: Özyürek 2017, Almohareb 2023 — attributed to R-phase rearrangement), with the sole caveat that ProTaper Gold showed inconsistent autoclave effects across studies (size/taper/cycle differences); curvature complexity (double/S-curve) is the primary cyclic-fatigue stressor, and EdgeEvolve/EdgeTaper Platinum outperform ProTaper Gold ≈ TruNatomy in fatigue resistance.
 
@@ -41,7 +41,7 @@ Clinical fracture data now corroborate the bench stressor: pooled NiTi fracture 
 
 ## 세줄요약
 
-근관 성형(canal shaping) 17편 종합(bench 9 + 2026-11-24 추가 임상 파절률 5 + 세척제 서술 리뷰 1 + 2026-12-13 추가 탐색·글라이드패스·사전 확대 SR 1·사설 1): 글라이드패스(glide path) 단계에서 수동 SS K-file이 어떤 rotary pathfinder보다 transportation이 크고, rotary 시스템끼리는 유의차 없음(Aflaki 2020, Aminsobhani 2022; Plotino 2020 SR 메타분석으로 재현) — 단 어떤 kinematics도 apical 세균 압출(bacterial extrusion)을 피하지 못함(Pui-Yii 2021); 글라이드패스는 파절을 줄이지 못하고 치관부 사전 확대가 줄임(Plotino 2020).
+근관 성형(canal shaping) 17편 종합(bench 9 + 2026-11-24 추가 임상 파절률 5 + 세척제 서술 리뷰 1 + 2026-12-13 추가 탐색·글라이드패스·사전 확대 SR 1·사설 1): 글라이드패스(glide path) 단계에서 수동 SS K-file이 어떤 rotary pathfinder보다 transportation이 크고, rotary 시스템끼리는 유의차 없음(Aflaki 2020, Aminsobhani 2022; Plotino 2020 SR 메타분석으로 재현) — 수동 K-file은 apical 세균 압출(bacterial extrusion)도 유의하게 많았고, 어떤 방식도 압출을 0으로 만들지는 못함(Pui-Yii 2021); 글라이드패스는 파절을 줄이지 못하고 치관부 사전 확대가 줄임(Plotino 2020).
 
 본 성형 단계에서 low-taper 트루나토미(TruNatomy)가 곡관 보존·시간·삭제량 모두 최소이고 프로테이퍼 골드(ProTaper Gold, PTG)는 transportation·cyclic fatigue 양쪽에서 비교군 하한(Kim 2021); 오토클레이브(autoclave) 멸균은 heat-treated NiTi의 피로를 약화시키지 않고 일부 강화(Özyürek 2017, Almohareb 2023, R-phase 재배열 추정); 곡률 복잡도(double curve·S-shape)가 file 수명의 1차 stressor.
 
@@ -62,7 +62,7 @@ Clinical fracture data now corroborate the bench stressor: pooled NiTi fracture 
 함의: glide-path rotary pathfinder 간 transportation 차이는 무시 가능 → 선택 기준은 비용·가용성. 수동 K-file은 곡관에서 1차 선택에서 배제. [확인] (bench 일관성 기반)
 
 ### 축 2 — Glide Path의 생물학적 비용
-Pui-Yii 2021 (발치 단근치, E. faecalis 접종)은 기하 연구가 무시하는 차원을 측정한다: 수동 K-file·One G 연속회전·WaveOne Gold Glider 왕복 — 세 kinematics 모두 apical foramen 너머로 측정 가능한 세균을 압출했다. 즉 rotary로 transportation을 줄여도 생물학적 압출은 0이 되지 않는다. flare-up 위험군에서는 file 선택과 무관하게 apical patency 관리와 압출 최소화 술기가 필요. [미검증]
+Pui-Yii 2021 (발치 하악 제1대구치 근심협측 근관 40개, E. faecalis 접종)은 기하 연구가 무시하는 차원을 측정한다: 수동 K-file·One G 연속회전·WaveOne Gold Glider 왕복 — 세 방식 모두 apical foramen 너머로 세균을 압출했고, 수동 K-file(3.14 × 10⁷ CFU/mL)이 rotary(1.92 × 10⁶)·왕복(1.84 × 10⁶)보다 유의하게 많았다. 즉 엔진 파일은 압출을 줄이지만 0으로 만들지는 못한다. flare-up은 이 연구에서 재지 않았다.
 
 통합 근거 (2026-12-13): Plotino 2020 SR의 서술 종합에서는 글라이드패스가 잔사·세균 압출을 줄였고(NiTi 글라이드패스 < 수동 SS 파일), 치관부 사전 확대도 압출을 줄였다(Reciproc·WaveOne; OneShape는 무영향) — 치관부 공간이 세척액 저장소가 되어 잔사를 치관 쪽으로 씻어낸다는 설명. Pui-Yii와 합치면 '줄일 수는 있으나 0은 아니다'로 읽는다.
 

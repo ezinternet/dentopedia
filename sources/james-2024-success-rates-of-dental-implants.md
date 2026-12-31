@@ -72,7 +72,7 @@ Abstract-level pooled framing: survival 96.1–97.3% at 1 year and 87.3–96.1% 
 - Future: standardized outcome reporting, subgroup analyses at finer glycemic thresholds (<7%, 7–8%, >8%), long-term MBL and survival follow-up.
 
 ## 6. Related Work
-- [[wiki/implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] — independent SR reaching the same bottom line (HbA1c <8% → proceed; ≥9% → defer with perioperative amoxicillin + CHX).
+- [[wiki/implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] — independent SR reaching the same bottom line for controlled diabetes; it gives no HbA1c cut-off and no antibiotic or CHX regimen.
 - [[wiki/implants/survival/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] — larger primary-level SR+MA (89 studies, 68,290 implants): DM failure OR 1.777, significant in maxilla only; MBL +0.776 mm.
 - [[wiki/implants/survival/andrade-2021-survival-rate-peri-implant-evaluation]] — the "Andrade 2022" study synthesized here (same DOI 10.1007/s00784-021-04154-6; immediate-loading RR 1.00, MBL MD −0.08 mm).
 - [[wiki/implants/survival/shahi-2026-implant-outcomes-diabetes-mellitus-sr]] — more recent SR on the same question.

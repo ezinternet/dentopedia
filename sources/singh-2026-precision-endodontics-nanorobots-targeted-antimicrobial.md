@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-근관 disinfection의 미래로 nanorobot/nanozyme/biodegradable nanoparticle을 제시하는
+Editorial (J Conserv Dent Endod 2026) on nanorobots and nanoparticles for targeted disinfection and regeneration in endodontics. It reports no data of its own.
 
-J Conserv Dent Endod 2026 editorial.
+It says conventional instrumentation and irrigants often fail to eliminate biofilm in complex canals, and that nanobots can move within dentinal tubules under rotating magnetic fields. Nanoparticle carriers might also deliver growth factors for regenerative treatment.
 
-임상 단계 미도달, 실험실 evidence + 안전성·biocompatibility 미해결.
+Clinical use remains aspirational: precise control in the body, biocompatibility, long-term safety, cost and regulation are unresolved.
 
 ## 세줄요약
 
-근관 disinfection의 미래로 nanorobot/nanozyme/biodegradable nanoparticle을 제시하는
+근관치료에서 표적 소독과 재생에 나노로봇과 나노입자를 쓰는 전망을 다룬 사설(J Conserv Dent Endod 2026). 자체 자료는 없다.
 
-J Conserv Dent Endod 2026 editorial.
+기존 기구와 세척액은 복잡한 근관의 생물막을 없애지 못할 때가 많고, 나노봇은 회전 자기장에서 상아세관 안을 움직일 수 있다고 소개한다. 나노입자로 성장인자를 전달해 재생 치료에 쓰는 방안도 다룬다.
 
-임상 단계 미도달, 실험실 evidence + 안전성·biocompatibility 미해결.
+임상 적용은 아직 희망 단계다. 체내 정밀 제어, 생체적합성, 장기 안전성, 비용, 규제가 해결되지 않았다.
 
 ## 1. Document Information
 
@@ -36,13 +36,6 @@ J Conserv Dent Endod 2026 editorial.
 - **Author**: Shishir Singh (Editor in Chief, JCDE / Terna Dental College), Minu Koshy (Section Editor)
 - **Length**: 짧은 editorial (2 페이지 + reference)
 - **Submission/Acceptance**: 2026-03-17 / Published 2026-04-30
-
-## 2. Key Contributions
-
-- Precision endodontics 개념 정의: nanotechnology + microrobotics 통합으로 dentinal tubule·apical ramification·isthmus 등 conventional irrigation이 도달 못 하는 영역의 targeted disinfection
-- 후보 nanoagent: silver (AgNPs), zinc oxide (ZnO), chitosan, bioactive glass, polymer-based carrier
-- 작용 양식: magnetically steered nanorobot, biofilm-disrupting nanozyme, controlled drug delivery (PLGA, chitosan)
-- 통합 platform: nanoagent를 irrigation solution / intracanal medicament / sealer / scaffold에 탑재 가능
 
 ## 3. Methodology and Architecture
 

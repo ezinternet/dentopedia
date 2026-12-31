@@ -10,38 +10,47 @@ evidence_level: consensus
 pdf_path: /Users/oracleneo/llm-wiki/papers/warnakulasuriya-2021-opmd-consensus-nomenclature-who.pdf
 pdf_filename: warnakulasuriya-2021-opmd-consensus-nomenclature-who.pdf
 source_collection: external
+full_text: false
 tags: []
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-WHO Collaborating Centre international consensus report (expert seminar + Delphi + literature review) standardizing nomenclature and classification of oral potentially malignant disorders (OPMDs) to reduce diagnostic heterogeneity across research and clinical practice.
+Consensus report from an international seminar convened by the WHO Collaborating Centre for Oral Cancer, updating the 2005 classification of oral potentially malignant disorders (OPMDs).
 
-The consensus formally adopts 'potentially malignant disorder' over 'pre-malignant', recognizes 9 OPMDs including OLP, leukoplakia, erythroplakia, OSF, and actinic cheilitis, and applies three-tier malignant-transformation risk stratification; proliferative verrucous leukoplakia (PVL) is flagged as high-risk.
+Oral lichenoid lesions and oral chronic graft-versus-host disease were added. Epidermolysis bullosa moved to the category with limited evidence. Chronic hyperplastic candidosis and oral exophytic verrucous hyperplasia were not accepted for lack of evidence.
 
-Standardized OPMD terminology enables valid cross-study comparison of malignant transformation rates and risk factors — the foundational document underpinning all subsequent OPMD epidemiology and clinical research in this wiki.
+Most other 2005 entities were retained. Risk stratification is left to future multicenter studies. Only the abstract is held.
 
 ## 세줄요약
 
-WHO 구강암 협력센터 국제 전문가 세미나+Delphi+문헌고찰로 구강잠재악성질환(Oral Potentially Malignant Disorder, OPMD) 명칭·분류를 표준화한 합의문 — 연구·임상 전반의 진단 이질성 해소 목적.
+WHO 구강암 협력센터가 주최한 국제 세미나의 합의 보고서. 2005년 구강 잠재적 악성 질환(Oral Potentially Malignant Disorders, OPMD) 분류를 개정했다.
 
-'잠재적 악성 장애(potentially malignant disorder)' 용어를 '전암성(pre-malignant)' 대신 공식 채택; OLP·백반증·홍반증·OSF·광선구순염 포함 9개 OPMD 인정; 악성전환 위험 3단계 계층화; 증식성 우모상 백반증(PVL) 고위험군 지정.
+구강 태선양 병소와 만성 이식편대숙주병의 구강 병소를 새로 넣었다. 수포성 표피박리증은 근거가 제한된 범주로 옮겼고, 만성 증식성 칸디다증과 구강 외장성 사마귀양 증식증은 근거 부족으로 넣지 않았다.
 
-표준화된 OPMD 용어로 악성전환율·위험인자 연구 간 유효한 비교 가능 — 이 위키의 모든 OPMD 역학·임상 연구의 기반 문헌.
+2005년의 나머지 질환은 대부분 유지했다. 암 위험도 분류는 앞으로의 다기관 연구 과제로 남겼다. 초록만 보유.
 
 ## Summary
-WHO-convened international consensus establishing standardized nomenclature and classification for OPMDs, replacing older pre-malignant terminology.
 
-## Key Contributions
-- Official adoption of 'potentially malignant disorder' over 'pre-malignant'
-- Nine conditions recognized as OPMDs including OLP, leukoplakia, erythroplakia, OSF, actinic cheilitis
-- Three-tier risk stratification (low/moderate/high malignant transformation risk)
+Consensus report from an international seminar convened by the WHO Collaborating Centre for Oral Cancer, updating the 2005 classification of oral potentially malignant disorders (OPMDs). Oral lichenoid lesions and oral chronic graft-versus-host disease were added. Epidermolysis bullosa moved to the category with limited evidence. Chronic hyperplastic candidosis and oral exophytic verrucous hyperplasia were not accepted for lack of evidence.
 
 ## Methodology
-International expert seminar + Delphi consensus + literature review.
+
+Expert group discussion at a workshop, considering evidence published since 2005.
 
 ## Results
-Consensus: 9 OPMDs recognized. PVL identified as high-risk. Standardized terminology reduces diagnostic heterogeneity across studies.
+
+- **Listed in 2005**: leukoplakia, erythroplakia, proliferative verrucous leukoplakia, oral lichen planus, oral submucous fibrosis, palatal lesions in reverse smokers, lupus erythematosus, epidermolysis bullosa, dyskeratosis congenita. Most were retained.
+- **Added**: oral lichenoid lesions; oral manifestations of chronic graft-versus-host disease.
+- **Moved to limited evidence**: epidermolysis bullosa.
+- **Insufficient evidence**: chronic hyperplastic candidosis; oral exophytic verrucous hyperplasia.
+
+## Limitations
+
+Abstract only: the full list, definitions and any risk grading in the body are not available here.
 
 ## Related Papers
 - [[oral-medicine/opmd/warnakulasuriya-2020-opmd-comprehensive-review]] — related

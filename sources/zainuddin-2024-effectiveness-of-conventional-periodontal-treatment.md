@@ -86,7 +86,7 @@ Mean (SD); tetracycline / minocycline / control (Tables 2-4):
 
 - Ramanauskaite 2020 ([[periodontics/non-surgical-instrumentation/ramanauskaite-2020-antiseptics-adjuncts-scaling-root-planing]]): SR+MA favouring sustained-release antiseptic adjuncts over SRP alone; this pilot did not detect an adjunct benefit.
 - Annisa 2023 ([[periodontics/non-surgical-instrumentation/annisa-2023-chx-gel-chip-srp-sr-ma]]): SR+MA of CHX chip/gel vs other local antimicrobials after SRP; tetracycline/minocycline-type agents showed better PD reduction than CHX.
-- Smiley 2015 ([[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]]): ADA guideline listing local minocycline among effective SRP adjuncts at PD 5 mm or more.
+- Smiley 2015 ([[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]]): ADA guideline rating the net benefit of minocycline microspheres as uncertain (expert opinion); no analysis by pocket depth.
 - Milinkovic 2025 ([[periodontics/host-modulation/milinkovic-2025-local-systemic-antibiotics-periodontal-rct]]): local vs systemic antibiotic adjuncts in NSPT (stage III).
 
 ## 7. Glossary

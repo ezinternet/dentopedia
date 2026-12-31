@@ -16,36 +16,37 @@ tags: [smoking, dental-implant, SR-MA, marginal-bone-loss, MBL, implant-failure,
 
 ## Three-line Summary
 
-SR+MA (Malmö University, Medicina 2022) comprehensively evaluating the effect of smoking on both implant survival/failure rates and marginal bone loss (MBL) in smokers vs non-smokers.
+Systematic review and meta-analysis (Medicina 2022; 292 publications, 35,511 implants in smokers and 114,597 in non-smokers) of implant failure and marginal bone loss.
 
-Smokers showed significantly higher implant failure rates and significantly greater MBL than non-smokers, confirming a negative effect of smoking on both primary endpoints.
+Smokers had higher odds of failure (OR 2.402, 95% CI 2.176–2.652) and more bone loss (mean difference 0.580 mm, 95% CI 0.330–0.831; I² 99%).
 
-Smoking is a confirmed independent risk factor for both implant failure and bone loss — part of the convergent 2020–2024 SR+MA cluster (Naseri 2020, Mustapha 2022, Fan 2024) that forms the modern evidence base for smoking–implant counseling.
+The estimates are not adjusted for confounders, and the authors say the results are not robust: many studies were retrospective, small or short, with diabetes, periodontal status and irradiation uncontrolled.
 
 ## 세줄요약
 
-SR+MA (Malmö Univ, Medicina 2022) — 흡연이 임플란트 실패율과 변연골소실 (Marginal Bone Loss, MBL) 모두에 미치는 영향 종합 평가.
+흡연과 임플란트 실패·변연골 소실의 체계적 문헌고찰·메타분석(Medicina 2022; 292편, 흡연자 35,511개·비흡연자 114,597개).
 
-흡연자에서 임플란트 실패율과 MBL 모두 비흡연자 대비 유의하게 높음 — 두 주요 결과에서 흡연의 부정적 영향 확정.
+흡연자는 실패 오즈가 높았고(OR 2.402, 95% CI 2.176–2.652) 골소실도 많았다(평균차 0.580 mm, 95% CI 0.330–0.831; I² 99%).
 
-흡연은 임플란트 실패·골소실 독립 위험인자 — 2020–2024년 SR+MA 군집 (Naseri 2020, Mustapha 2022, Fan 2024)의 일원으로 현대 흡연-임플란트 상담 근거의 핵심.
+교란을 보정하지 않은 값이다. 저자들은 후향·소규모·단기 연구가 많고 당뇨, 치주 상태, 방사선 조사 등을 통제하지 못해 결과가 견고하지 않다고 했다.
 
 ## Summary
-SR+MA from Malmö University on smoking effect across implant outcomes (survival/failure + marginal bone loss). Confirms negative smoking effect on both endpoints. Part of the cluster of 2020-2024 smoking-implant SR+MAs (Naseri 2020, Mustapha 2022, Fan 2024) that collectively define the modern evidence base.
 
-## Key Contributions
-- Covers both failure and MBL outcomes (not just one).
-- Adds to the convergent 2020-2024 SR+MA evidence cluster.
+Systematic review and meta-analysis (Medicina 2022; 292 publications, 35,511 implants in smokers and 114,597 in non-smokers) of implant failure and marginal bone loss. Smokers had higher odds of failure (OR 2.402, 95% CI 2.176–2.652) and more bone loss (mean difference 0.580 mm, 95% CI 0.330–0.831; I² 99%).
 
 ## Methodology
-PRISMA SR+MA; pooled effect sizes for smoker vs non-smoker.
+
+PRISMA; pairwise meta-analysis of smokers (at least one cigarette a day) vs non-smokers. 54 randomized trials, 64 prospective and 174 retrospective studies; smoking itself was not randomized.
 
 ## Results
-[확인] Smokers: higher implant failure and greater MBL vs non-smokers.
+
+- **Failure**: OR 2.402 (95% CI 2.176–2.652), p < 0.001.
+- **Marginal bone loss**: 0.580 mm more in smokers (0.330–0.831); I² 99.4%.
 
 ## Limitations
-- Observational data, no RCT possible
-- Smoking definition heterogeneity
+
+- No adjustment for confounders; the authors call the results not robust.
+- Many retrospective, small or short studies.
 
 ## Related Papers
 - [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] — early failure OR 2.59.

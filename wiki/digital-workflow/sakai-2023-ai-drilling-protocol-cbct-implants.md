@@ -14,35 +14,38 @@ tags: [artificial-intelligence, AI, CBCT, drilling-protocol, bone-quality, prima
 ---
 
 ## Three-line Summary
-Retrospective AI model development study (J Prosthodont Res 2023;67:360–365, Osaka University) training a LeNet-5 deep learning model on 1,200 CBCT slices from 60 patients to predict one of three implant drilling protocols (A/B/C) based on bone density gray values.
 
-Overall accuracy was 93.8% and AUC ranged from 98.6–99.4% across protocols, with Protocol A achieving the highest sensitivity (97.5%) and Protocol C the lowest (85.0%), indicating the model is most reliable for straightforward bone but less certain for D3/D4 cases.
+Study (J Prosthodont Res, online 2022) training a LeNet-5 network on 1,200 CBCT slices from 60 patients to classify which drilling protocol dentists had used: A, conventional with tapping; B, conventional without tapping; C, undersized.
 
-The model offers decision-support potential — particularly for less experienced clinicians selecting drilling protocols to optimize primary stability — but requires prospective multi-site validation before clinical deployment.
+Accuracy was about 93–94% and AUC 98.6–99.4%. The paper's text and table disagree on sensitivity (B 95.0 and C 85.0% in the text; both 91.3% in the table).
+
+The images were taken after placement, and test slices came from the same 60 patients as training slices, which the authors say raised accuracy. Prediction before surgery has not been shown, and bone quality classes were not analysed.
 
 ## 세줄요약
-retrospective AI 모델 개발 연구(J Prosthodont Res 2023;67:360–365, 오사카대): 환자 60명의 CBCT 슬라이스 1,200장으로 LeNet-5 딥러닝 모델을 학습해 임플란트 드릴링 프로토콜(A/B/C)을 예측.
 
-전체 정확도 93.8%, AUC 98.6–99.4%; 프로토콜 A 민감도 97.5%·C 85.0%로, 일반 골밀도에서 가장 신뢰성이 높고 D3/D4 골에서 불확실성 증가.
+60명의 CBCT 단면 1,200장으로 LeNet-5를 학습시켜 술자가 쓴 드릴링 방식을 분류한 연구(J Prosthodont Res, 온라인 2022). A는 탭 드릴을 쓴 통상 방식, B는 탭 없는 통상 방식, C는 언더사이즈 드릴링이다.
 
-경험이 부족한 술자의 드릴링 프로토콜 선택 의사결정 지원에 잠재적 유용성이 있으나, 임상 적용 전 다기관 전향적 검증 필요.
+정확도는 93–94%, AUC는 98.6–99.4%였다. 민감도는 본문(B 95.0%, C 85.0%)과 표(둘 다 91.3%)가 다르다.
+
+영상은 식립한 뒤의 것이고, 시험 단면이 학습에 쓴 같은 60명에서 나와 정확도가 높게 나왔다고 저자들도 적었다. 술전 예측은 입증되지 않았고 골질 등급별 분석도 없다.
 
 ## Summary
-AI model development study (Osaka University) using LeNet-5 deep learning to predict appropriate implant drilling protocol (A, B, or C) from CBCT gray value images. 93.8% accuracy achieved — potential as decision-support tool for primary stability optimization, especially for less experienced clinicians.
 
-## Key Contributions
-- **n=60 patients, 1200 CBCT slices** (20/patient); 3 drilling protocols based on actual case
-- **AI model**: LeNet-5; 80% training/validation, 20% test
-- **Overall accuracy: 93.8%**
-- **Sensitivity** by protocol: A=97.5%, B=95.0%, C=85.0%
-- **AUC**: A=98.6%, B=98.6%, C=99.4%
-- CBCT gray values (not HU) used as proxy for bone quality
-- Prospective clinical validation and multi-site testing needed
+Study (J Prosthodont Res, online 2022) training a LeNet-5 network on 1,200 CBCT slices from 60 patients to classify which drilling protocol dentists had used: A, conventional with tapping; B, conventional without tapping; C, undersized. Accuracy was about 93–94% and AUC 98.6–99.4%. The paper's text and table disagree on sensitivity (B 95.0 and C 85.0% in the text; both 91.3% in the table).
 
-## Clinical Application
-- CBCT-based AI drilling guidance particularly useful for D3/D4 bone where protocol choice is critical
-- Reduces surgeon experience-dependency in drilling protocol selection
-- Decision-support (not autonomous) system concept
+## Results
+
+| Protocol | AUC | Sensitivity (text) | Sensitivity (Table 2) |
+|---|---|---|---|
+| A | 98.6% | 97.5% | 97.5% |
+| B | 98.6% | 95.0% | 91.3% |
+| C | 99.4% | 85.0% | 91.3% |
+
+## Limitations
+
+- Post-placement images; no patient-level independent test set.
+- Only successful cases; no comparison with clinicians.
+- Bone density was not measured.
 
 ## Related Papers
 - [[digital-workflow/revilla-leon-2021-artificial-intelligence-implant-dentistry-sr]] — SR on AI in implant dentistry

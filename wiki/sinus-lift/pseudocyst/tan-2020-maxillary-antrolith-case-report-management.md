@@ -89,4 +89,4 @@ This case: 67-year-old pre-Denosumab dental clearance → panoramic radiograph s
 
 - [[sinus-lift/pseudocyst/shenoy-2013-maxillary-antrolith-recurrent-sinusitis-case]] — large (2×1cm) symptomatic antrolith with oroantral fistula; prior Caldwell-Luc as nidus source
 - [[sinus-lift/pseudocyst/yeung-2022-cbct-maxillary-sinus-pathology-review]] — CBCT sinus pathology review including antrolith DDx
-- [[sinus-lift/pseudocyst/nosaka-2024-sinus-elevation-radiopaque-lesions-review]] — DDx framework for well-defined faintly radiopaque sinus lesions
+- [[sinus-lift/pseudocyst/nosaka-2024-sinus-elevation-radiopaque-lesions-review]] — management of faintly radiopaque sinus lesions before sinus elevation; antrolith not covered.

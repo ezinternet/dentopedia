@@ -15,53 +15,43 @@ tags: []
 
 ## Three-line Summary
 
-Umbrella review (PRISMA, AMSTAR 2; PubMed/MEDLINE, Embase, Cochrane, WOS; University of Coimbra) synthesizing systematic reviews comparing bulk-fill versus conventional resin composites for posterior direct restorations.
+Umbrella review of eight systematic reviews (203 RCTs and 75 in vitro studies by one count) comparing bulk-fill with conventional resin composites; three entered the meta-analysis.
 
-The pooled meta-analysis directionally favored conventional resin (~5× odds) but was not statistically significant; abrasion, microleakage, modulus of elasticity, and polymerization shrinkage were similar between groups.
+The forest plot shows no significant difference (total OR 1.11, 95% CI 0.95–1.30, p = 0.19), although the abstract and text claim about five times the odds in favour of conventional resin. The figure does not support that claim.
 
-AMSTAR 2 quality of included SRs was low to moderate, limiting certainty; the practical clinical interpretation is equivalence, with bulk-fill offering procedural simplification as its main advantage.
+The authors conclude that performance is similar and more long-term studies are needed. Shrinkage stress was lower with bulk-fill, and microhardness was higher with conventional resin above 2 mm. Abrasion, fatigue and modulus were not evaluated.
 
 ## 세줄요약
 
-우산형 리뷰(PRISMA, AMSTAR 2; PubMed/MEDLINE·Embase·Cochrane·WOS; Coimbra대): 구치부 직접수복에서 벌크필 vs 기존 복합레진을 비교한 체계적 문헌고찰들을 종합.
+벌크필(bulk-fill)과 일반 복합레진을 비교한 체계적 문헌고찰 8편의 우산 고찰(한 집계로 RCT 203편, in vitro 75편). 메타분석에는 3편이 들어갔다.
 
-전체 메타분석은 통계적 비유의(non-significant) 범위 내에서 기존 레진 쪽으로 약 5배 유리한 방향; 마모·미세누출·탄성계수·중합수축은 두 재료 유사한 거동.
+숲 그림에서는 유의차가 없었다(전체 OR 1.11, 95% CI 0.95–1.30, p = 0.19). 초록과 본문은 일반 레진이 약 5배 유리하다고 적었지만 그림이 뒷받침하지 않는다.
 
-포함 SR의 AMSTAR 2 질 낮음~보통 수준으로 근거 불확실성 높음; 실용적 임상 해석은 동등, 벌크필의 주요 장점은 임상 절차 단순화.
+저자들은 성적이 비슷하고 장기 연구가 더 필요하다고 결론지었다. 중합 수축 응력은 벌크필이 낮았고, 2 mm를 넘는 두께의 미세경도는 일반 레진이 높았다. 마모, 피로, 탄성계수는 평가하지 못했다.
 
 ## Summary
-This umbrella review (University of Coimbra, PRISMA standards, AMSTAR 2) synthesized evidence from multiple systematic reviews comparing bulk-fill versus conventional resin composites for posterior direct restorations, searching PubMed/MEDLINE, Embase, Cochrane Library, and WOS. AMSTAR 2 quality assessment rated included SRs as low to moderate quality. The pooled meta-analysis, though without statistical significance, favored conventional resin with approximately 5× greater likelihood of a favorable result. Despite this directional finding, bulk-fill and conventional resins showed similar behavior across multiple specific properties: abrasion resistance, microleakage, modulus of elasticity, and polymerization shrinkage. The review acknowledged bulk-fill's key advantage: simplification of the clinical process for posterior direct restorations.
 
-## Key Contributions
-- Highest-level evidence synthesis for this question (umbrella review over individual SR+MAs)
-- Applied AMSTAR 2 to all included SRs — quality rated low to moderate, limiting certainty
-- The "5× more likely favorable result for conventional resin" is NOT statistically significant — the practical interpretation is clinical equivalence
-- Contextualized polymerization shrinkage reduction strategies: incremental technique, curing intensity modulation, flowable liner, indirect restorations, and material modification (bulk-fill)
-- C-factor management: incremental placement (2 mm oblique layers) reduces bonded-to-free surface ratio; bulk-fill addresses this via material chemistry rather than technique modification
+Umbrella review of eight systematic reviews (203 RCTs and 75 in vitro studies by one count) comparing bulk-fill with conventional resin composites; three entered the meta-analysis. The forest plot shows no significant difference (total OR 1.11, 95% CI 0.95–1.30, p = 0.19), although the abstract and text claim about five times the odds in favour of conventional resin. The figure does not support that claim.
 
 ## Methodology
-- **Design**: Umbrella review (review of systematic reviews); PRISMA standards
-- **Databases**: PubMed/MEDLINE, Embase, Cochrane Library, WOS
-- **Quality assessment**: AMSTAR 2 (Assessing the Methodological Quality of Systematic Reviews)
-- **Quality result**: Low to moderate for included SRs
-- **Meta-analysis**: Overall pooled analysis (direction: conventional resin favored, ~5× odds; not statistically significant)
-- **Properties evaluated**: Abrasion, microleakage, modulus of elasticity, polymerization shrinkage, clinical performance
+
+PubMed and other databases, Epistemonikos and grey literature. AMSTAR 2: one very low, four low, three moderate.
 
 ## Results
-| Domain | Finding |
-|---|---|
-| Overall meta-analysis | Favors conventional resin ~5× (NOT statistically significant) |
-| Abrasion | Similar behavior |
-| Microleakage | Similar behavior |
-| Modulus of elasticity | Similar behavior |
-| Polymerization shrinkage | Similar behavior |
-| Clinical simplification | Bulk-fill advantage (fewer steps, faster placement) |
-| Included SR quality (AMSTAR 2) | Low to moderate |
 
-The non-significance of the overall meta-analysis finding means the clinical interpretation is equivalence, not conventional resin superiority.
+- **Pooled clinical outcomes** (marginal discoloration, marginal adaptation, secondary caries, integrity, clinical performance): total OR 1.11 (0.95–1.30), I² 14%.
+- **Shrinkage**: similar for full-body bulk-fill, less for flowable bulk-fill; stress lower with all bulk-fill.
+- **Microhardness**: higher with conventional resin when thickness exceeds 2 mm.
+- **Chair time**: shorter for full-body bulk-fill; not shown for flowable.
+
+## Limitations
+
+- Text and forest plot disagree, and the direction of the plot is unclear.
+- Clinical performance rests on one review; abrasion, friction, fatigue and modulus were not evaluated; bulk-fill types were not separated.
+- No equivalence test.
 
 ## Related Papers
 - [[resin/boaro-2019-bulk-fill-composites-clinical-properties-sr-ma]] — earlier SR+MA included in or comparable to the underlying SRs of this umbrella review
-- [[resin/zailai-2025-bulk-fill-vs-conventional-composites-clinical-sr-ma]] — post-umbrella-review SR+MA confirming equivalence with updated RCT data
+- [[resin/zailai-2025-bulk-fill-vs-conventional-composites-clinical-sr-ma]] — SR+MA (9 RCTs): failure not significantly different (RR 0.82, 95% CI 0.33–2.01); equivalence not tested.
 - [[resin/chaple-gil-2026-bulk-fill-incremental-class-ii-sr-nma]] — NMA approach for Class II restorations; highest-resolution evidence for that indication
 - [[resin/parra-gatica-2023-flowable-bulk-fill-composites-sr]] — in vitro SR on property heterogeneity among flowable BF-RBCs

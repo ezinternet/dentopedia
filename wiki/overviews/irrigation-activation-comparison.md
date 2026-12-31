@@ -54,7 +54,7 @@ source: synthesis
 > [!summary] 한국어 핵심요약
 > - 근관세정·소독 36편 종합. 출발점: 기구는 근관벽의 10–80%를 못 건드리고 형성 후 30–60%가 세균 양성(Siqueira 2018) — 이것이 활성화·화학 소독이 필요한 근본 이유.
 > - 모든 활성화 기법(수동초음파세정 PUI·음파·근첨음압 ANP·XP-endo·레이저·멀티소닉)이 일반 주사기 세정(CNI)보다 우수 — CNI 단독은 비권장.
-> - 임상 근거는 PUI가 최강(Orozco-Gallego 2025 umbrella: 미생물 RD −0.15, 치유 RD −0.09); 근첨 도달은 ANP(EndoVac)가 최선(Kumar 2023 SR+MA) — 단 도달 1위 ≠ 치유 1위.
+> - PUI는 일반 세정보다 미생물 감소(RD −0.15)와 치유(RD −0.09, 3편)에서 유리하나 다른 활성화 기법과는 대체로 유의차 없음(Orozco-Gallego 2025 umbrella); 근첨 도달은 ANP(EndoVac)가 최선(Kumar 2023 SR+MA) — 단 도달 1위 ≠ 치유 1위.
 > - 고가 멀티소닉(GentleWave)은 PUI 대비 일관된 우위 없음(Varadan 2025·Usta 2026) — 내독소(LPS/LTA) 감소만 유의하게 앞섬, 비용 정당화 약함.
 > - 레이저(Er:YAG PIPS/SWEEPS)는 15편 전원 대리지표 우위·NaOCl 농도↓·술후 불편↓(Fiegler-Rudol 2025)로 '보류→유망' 격상 — 단 outcome RCT는 여전히 부재(Doğan 2024서 12개월 치유 PUI 대비 NS).
 > - 세정액 분업: 차아염소산나트륨(NaOCl)=유기질 용해(무기질 제거 불가) + 킬레이트제=무기질 제거. 표준 EDTA 17%, NaOCl 양립 HEDP, 근첨 도말층엔 7% 말레산(1–3분 한정).
@@ -67,7 +67,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of 36 root canal irrigation/disinfection papers: instruments leave 10–80% of canal walls untouched after shaping (Siqueira 2018), making chemical activation necessary; every activation method (PUI, sonic, ANP/EndoVac, XP-endo Finisher, Er:YAG laser, GentleWave multisonic) beats conventional needle irrigation (CNI), with PUI carrying the strongest clinical evidence (Orozco-Gallego 2025 umbrella: microbial RD −0.15, healing RD −0.09) and ANP providing the best working-length irrigant reach (Kumar 2023 SR+MA); GentleWave is not consistently superior to PUI (Varadan 2025, Usta 2026), while Er:YAG laser activation consistently improves disinfection and permits lower NaOCl concentrations across all 15 identified studies (Fiegler-Rudol 2025 SR).
+Synthesis of 36 root canal irrigation/disinfection papers: instruments leave 10–80% of canal walls untouched after shaping (Siqueira 2018), making chemical activation necessary; every activation method (PUI, sonic, ANP/EndoVac, XP-endo Finisher, Er:YAG laser, GentleWave multisonic) beats conventional needle irrigation (CNI), with pooled clinical data available for PUI versus conventional irrigation (Orozco-Gallego 2025 umbrella: microbial RD −0.15, healing RD −0.09; mostly no difference versus other activation techniques, evidence called inconclusive) and ANP providing the best working-length irrigant reach (Kumar 2023 SR+MA); GentleWave is not consistently superior to PUI (Varadan 2025, Usta 2026), while Er:YAG laser activation consistently improves disinfection and permits lower NaOCl concentrations across all 15 identified studies (Fiegler-Rudol 2025 SR).
 
 Irrigant chemistry follows a division-of-labor principle: NaOCl dissolves organics (cannot remove mineral smear), chelating agents remove inorganics (EDTA 17% standard; HEDP for NaOCl-compatibility; 7% maleic acid 1–3 min for apical smear layer); an intermediate distilled-water flush is mandatory between NaOCl and EDTA/CHX/QMix to prevent para-chloroaniline (PCA) precipitate; all irrigants measurably soften and chemically alter dentin (Agarwal 2024 SR+MA, 44 studies) — concentration and contact time must be minimized.
 
@@ -75,7 +75,7 @@ Between-visit medicaments are a distinct axis: CH gives ~99.5% microbial reducti
 
 ## 세줄요약
 
-세정·소독 36편 종합: 기구는 근관벽의 10–80%를 건드리지 못해(Siqueira 2018) **애초에 활성화가 필요한 근본 이유**가 됨; 모든 활성화 기법(PUI·Sonic·ANP·XP-endo·레이저·멀티소닉)이 일반 주사기 세정(CNI)보다 우수하며 **임상 근거는 PUI가 최강**(Orozco-Gallego 2025 umbrella), **근첨 도달은 ANP(EndoVac)가 최선**(Kumar 2023); 고가 GentleWave 멀티소닉은 PUI 대비 **일관된 우위 없음**(Varadan 2025·Usta 2026), Er:YAG 레이저만이 소독을 **일관되게 향상**시키고 NaOCl 농도를 낮춰줌(Fiegler-Rudol 2025); 세정액은 NaOCl(유기질 용해) + 킬레이트제(표준 EDTA 17%, NaOCl 양립 HEDP, 근첨 도말층 7% 말레산) 병용에 중간세정 필수, 단 **모든 세정제가 상아질을 연화·화학변성**시킴; 별개의 내원간 약제 축에서는 항생제 페이스트/TAP가 E. faecalis에 최강·CH는 변동적(Ardila 2026)이고 CH 미생물 ~99.5% 감소·통증은 TAPC/나노가 우수(Shunmugavelu 2025); 치료 결과 수준에서는 어떤 활성화·신규 세정제도 **임상 치유 이득을 아직 입증 못함**(Gupta 2025), **단회·다회 내원 치유율은 동등**하며 최종 보철(coronal restoration) 적합도가 주요 예후 인자.
+세정·소독 36편 종합: 기구는 근관벽의 10–80%를 건드리지 못해(Siqueira 2018) **애초에 활성화가 필요한 근본 이유**가 됨; 모든 활성화 기법(PUI·Sonic·ANP·XP-endo·레이저·멀티소닉)이 일반 주사기 세정(CNI)보다 우수하며 **PUI는 일반 세정 대비 통합 임상 근거가 있으나 다른 활성화보다 낫다는 근거는 없음**(Orozco-Gallego 2025 umbrella), **근첨 도달은 ANP(EndoVac)가 최선**(Kumar 2023); 고가 GentleWave 멀티소닉은 PUI 대비 **일관된 우위 없음**(Varadan 2025·Usta 2026), Er:YAG 레이저만이 소독을 **일관되게 향상**시키고 NaOCl 농도를 낮춰줌(Fiegler-Rudol 2025); 세정액은 NaOCl(유기질 용해) + 킬레이트제(표준 EDTA 17%, NaOCl 양립 HEDP, 근첨 도말층 7% 말레산) 병용에 중간세정 필수, 단 **모든 세정제가 상아질을 연화·화학변성**시킴; 별개의 내원간 약제 축에서는 항생제 페이스트/TAP가 E. faecalis에 최강·CH는 변동적(Ardila 2026)이고 CH 미생물 ~99.5% 감소·통증은 TAPC/나노가 우수(Shunmugavelu 2025); 치료 결과 수준에서는 어떤 활성화·신규 세정제도 **임상 치유 이득을 아직 입증 못함**(Gupta 2025), **단회·다회 내원 치유율은 동등**하며 최종 보철(coronal restoration) 적합도가 주요 예후 인자.
 
 ---
 
@@ -117,7 +117,7 @@ LLM-Wiki 세정·소독 **36편 합성** (2026-07-11 refresh — 34편 버전에
 
 | Confidence | 출처 | 결론 | 핵심 수치 |
 |---|---|---|---|
-| **sr+ma (umbrella, 4 SR + 9 MA)** | [[endodontics/irrigation/orozco-gallego-2025-irrigation-protocols-endodontic-umbrella]] | **PUI가 가장 강한 근거** | 미생물 RD −0.15 (p=0.03), 치유 RD −0.09 (p=0.01) |
+| **sr+ma (umbrella, 4 SR + 9 MA)** | [[endodontics/irrigation/orozco-gallego-2025-irrigation-protocols-endodontic-umbrella]] | **PUI > 일반 세정**; 다른 활성화와는 대체로 유의차 없음 | 미생물 RD −0.15 (p=0.03), 치유 RD −0.09 (p=0.01, 3편) |
 | **sr (7 RCTs)** | [[endodontics/irrigation/tonini-2022-irrigating-solutions-activation-methods-sr]] | 활성화 (PUI/XP-endo/EndoVac) > CNI; NaOCl+HEDP/MTAD 병용은 항균 추가 이점 없음 | — |
 | **narrative-review** | [[endodontics/irrigation/cheung-2021-irrigant-activation-methods-clinical-review]] | 모든 활성화 기법이 CNI 우위; 레이저 임상 근거 부족 | — |
 
@@ -371,7 +371,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 
 ## 7. 미해결 쟁점·기술 지평 [미검증]
 
-1. **PUI vs ANP 직접 임상 비교 부족** — 도달은 ANP(Kumar 2023), 치유는 PUI(Orozco-Gallego 2025). 어느 기법이 실제 임상 치유율에서 우위인지 head-to-head RCT 없음.
+1. **PUI vs ANP 직접 임상 비교 부족** — 도달은 ANP(Kumar 2023), PUI의 치유 이득은 일반 세정과의 비교에서만 확인(Orozco-Gallego 2025). 어느 기법이 실제 임상 치유율에서 우위인지 head-to-head RCT 없음.
 2. **레이저 활성화 — 대리지표 일관, 임상 RCT 여전히 부재** — Fiegler-Rudol 2025서 15편 전원 Er:YAG 우위로 '보류→유망' 격상됐으나, Doğan 2024 RCT의 12개월 치유는 PUI 대비 NS(Gupta 2025). 파라미터 이질성으로 가이드라인 확정 불가.
 3. **멀티소닉(GentleWave) 비용효과 미확정** — Varadan 2025·Usta 2026 모두 PUI 대비 일관된 우위 없음(내독소 제외). 고비용 시스템의 임상 outcome·비용효과 RCT 부재.
 4. **신규 세정제·활성화의 outcome 격차** — Gupta 2025: 나노입자·herbal·광활성·오존수가 in-vitro 우월하나 12개월 치유·통증 RCT 신호가 유의 미달. 대리지표↔치유 갭이 핵심 미해결.
@@ -389,7 +389,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 
 0. **활성화가 필요한 이유 = 미준비 표면** — 기구가 근관벽 10–80%를 못 건드림, 형성 후 30–60% 세균 양성; recess 소독은 화학·보조 활성화가 전담 (Siqueira 2018)
 1. **CNI 단독 금지** — 모든 단계에서 활성화 기법 적용 (Orozco-Gallego 2025, Tonini 2022)
-2. **PUI 1순위** — 미생물·치유 양면 최강 근거 (Orozco-Gallego 2025 umbrella)
+2. **PUI 1순위** — 일반 세정 대비 미생물·치유 통합 근거 보유 (Orozco-Gallego 2025 umbrella). 다른 활성화 기법보다 우월하다는 뜻은 아님
 3. **ANP 동등 1순위** — 근첨 도달 강조 시 (Kumar 2023)
 4. **멀티소닉(GW)은 PUI 동등·고비용** — 일관된 우위 없음(내독소 제외), 비용 정당화 약함 (Varadan 2025, Usta 2026)
 5. **레이저(Er:YAG)는 유망** — 대리지표 일관 우위·NaOCl 농도↓, 단 outcome RCT 부재 (Fiegler-Rudol 2025)

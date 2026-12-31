@@ -11,29 +11,26 @@ source_collection: external
 
 ## Three-line Summary
 
-BMC Oral Health 2023;23:208 (Gachon/Wonkwang): DL model on 580 patients/1206 implant radiographs — 7 models predict osseointegration status (pre vs post)
+Retrospective deep learning study (BMC Oral Health 2023; 580 patients, 1,206 implants) in which seven models separated radiographs taken immediately after implant placement from radiographs taken after successful osseointegration was confirmed.
 
-reliable classification performance
+Mean accuracy was 0.799–0.836 and AUROC 0.890–0.922. The authors conclude that osseointegration can be predicted to some extent.
 
-multicenter validation needed for clinical deployment.
+No failed or non-integrated implant was included at follow-up, so detection of failure was not tested. Nor was the method compared with ISQ or used to decide loading.
 
 ## 세줄요약
 
-BMC Oral Health 2023;23:208 (Gachon/Wonkwang): DL model on 580 patients/1206 implant radiographs — 7 models predict osseointegration status (pre vs post)
+식립 직후 방사선 사진과 골유착 성공을 확인한 뒤의 사진을 일곱 가지 딥러닝 모델로 구분한 후향 연구(BMC Oral Health 2023; 580명, 1,206개).
 
-reliable classification performance
+평균 정확도는 0.799–0.836, AUROC는 0.890–0.922였다. 저자들은 골유착을 어느 정도 예측할 수 있다고 결론지었다.
 
-multicenter validation needed for 임상적 (Clinical) deployment.
+추적 시점에 실패하거나 골유착되지 않은 임플란트가 없어 실패를 잡아내는지는 시험하지 못했다. ISQ와 비교하거나 부하 시기를 정하는 데 써 보지도 않았다.
 
 ## 1. Key Results
-- 580 patients, 1206 implants; panoramic + periapical radiographs
-- Group 1 (pre-osseointegration, 591 implants) vs Group 2 (confirmed osseointegration, 615 implants)
-- 7 deep learning models tested; random 60:20:20 train/val/test split; 10 experiments
-- Reliable classification performance achieved across models
-- Multicenter validation required before clinical use
 
-## 2. Clinical Implications
-- Plain radiographs can serve as AI input for osseointegration status detection
-- May assist in loading timing decisions (assess bone integration non-invasively)
-- Model diversity (7 architectures) enables robustness comparison
-- Real-world deployment requires prospective multicenter validation
+- **Accuracy**: 0.799–0.836 (mean); single runs 0.702–0.896.
+- **Sensitivity / specificity**: 0.811–0.833 / 0.780–0.857.
+- **AUROC**: 0.890–0.922.
+
+## Limitations
+
+The two groups also differ in time since placement, and no failed implant was included, so the models may be recognising healing time. No ISQ comparison and no loading outcome.

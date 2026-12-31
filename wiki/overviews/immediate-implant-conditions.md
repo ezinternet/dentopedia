@@ -128,7 +128,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 |---|---|---|---|
 | **narrative-review (ITI)** | [[immediate-implant/thoma-2026-timing-dental-implant-placement-past]] | Type 1: 95–98% / Type 2 (4–8주): 96–99% / Type 3 (12–16주): 97–99% / Type 4 (>6mo): >95% | Type 1 최고 |
 | **narrative-review (ITI 2017)** | [[immediate-implant/esthetic-soft-tissue/buser-2017-implant-placement-timing-post-extraction-esthetic]] | Type 1: **20–30% 점막 퇴축 위험**; 선택기준 충족 시 감소; Type 2/3 더 예측 가능 | Type 1 위험 최대 |
-| **narrative-review** | [[immediate-implant/esthetic-soft-tissue/peitsinis-2025-implant-placement-timing-loading-protocols]] | 즉시 93.8–100%; **단일 최우수 타이밍 없음**; 환자 선택이 결정 | — |
+| **narrative-review** | [[immediate-implant/esthetic-soft-tissue/peitsinis-2025-implant-placement-timing-loading-protocols]] | 즉시 87.5–100%(표; 초록은 93.8–100%), 지연(4개월 초과) 92–100%; 즉시군 성공률은 66.7–100%로 가장 낮음; 시기는 환자별로 결정 | — |
 
 [확인] **생존은 어느 타이밍이든 95% 이상, 차이는 심미.** Type 1은 치료기간 단축의 이득 vs 심미 위험의 trade-off.
 

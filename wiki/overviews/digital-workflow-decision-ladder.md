@@ -134,7 +134,7 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 | [[digital-workflow/revilla-leon-2021-artificial-intelligence-implant-dentistry-sr]] | sr (17편) | 임플란트 AI — 종류인식 93.8-98%, 성공예측 62.4-80.5% |
 | [[digital-workflow/sakai-2023-ai-drilling-protocol-cbct-implants]] | retrospective | CBCT 기반 drilling protocol 예측 — 93.8% 정확도 |
 | [[digital-workflow/park-2023-deep-learning-implant-size-classification]] | retrospective | 임플란트 직경·길이 9그룹 — 정확도 > 0.994 |
-| [[digital-workflow/oh-2023-deep-learning-osseointegration-prediction-radiographs]] | retrospective (580명) | 파노라마+PA로 골유착 예측 — 신뢰성 있음. 다기관 검증 필요 |
+| [[digital-workflow/oh-2023-deep-learning-osseointegration-prediction-radiographs]] | retrospective (580명) | 식립 직후 영상과 골유착 확인 후 영상을 구분, 정확도 0.799–0.836. 실패 증례가 없어 실패 예측은 미검증 |
 | [[digital-workflow/chi-2026-deep-learning-periapical-radiograph-quality]] | retrospective (3594 PA) | PA 품질 평가 — AUC 0.924-1.000. 재촬영 감소 |
 | [[digital-workflow/aminoshariae-2024-ai-endodontic-education-scoping]] | sr (35편) | 근관치료 교육 AI 10영역 |
 | [[digital-workflow/gao-2025-ai-dentistry-narrative-review]] | narrative-review | 6대 전공 AI 진단·치료 적용 총론 |
@@ -144,7 +144,7 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 | [[digital-workflow/faiyazuddin-2025-ai-healthcare-comprehensive-review]] | narrative-review | 의료 AI 광역 리뷰 |
 | [[digital-workflow/mizna-2025-ai-healthcare-practice-review]] | narrative-review | 의료 AI 실무 — 로봇 보조 수술·재활·영상 |
 | [[digital-workflow/altalhi-2023-artificial-intelligence-impact-dental-implantology]] | narrative-review | 임플란트 AI 임상 주의 (표준화 부재) |
-| [[digital-workflow/saeed-2023-robotic-artificial-intelligence-implant-dentistry]] | narrative-review | 로보틱스+AI 임플란트 — 윤리·비용·책임 과제 |
+| [[digital-workflow/saeed-2023-robotic-artificial-intelligence-implant-dentistry]] | editorial | 로보틱스+AI 임플란트 — 윤리·비용·책임 과제 |
 
 **임상 ladder (AI 적응)**:
 1. **AI 우식 검출** — 판독 보조로 활용. 최종 판단 술자.

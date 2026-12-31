@@ -24,7 +24,7 @@ tags: [REP, regenerative-endodontics, revitalization, apexification, MTA-apical-
 > - 치근 발육은 REP > MAP: Stefanidou 2024는 치근 길이·상아질 벽 두께 모두 revitalization 우위로 보고했으나, Panda 2022에서는 치근 길이 차이가 유의하지 않았고(MD 1.98, 95% CI −0.36–4.32, I² 98%) 벽 두께는 통합하지 않았다.
 > - 임상 함의: 외상·우식으로 괴사된 미성숙 영구치 소아에서 구조적 치근 완성이 목표라면 REP가 생물학적으로 우월한 선택.
 > - 치근단치주염(apical periodontitis)이 있어도 REP의 12개월 생존·성공은 기존 치료와 차이가 없었음(RR 1.00·1.06, 확실성 낮음~매우 낮음). 저자들은 효과적이라는 견고한 근거가 없다며 적응증이 분명한 경우로 제한함(Meschi 2023).
-> - 소독 프로토콜: 1.5% NaOCl(1세션, 세균량 유의 감소)+17% EDTA(2세션, smear layer 제거). 공통 세균총 — Fusobacterium nucleatum, Treponema denticola, Enterococcus faecalis(Sellami 2023).
+> - 소독 프로토콜: 1.5% NaOCl(1세션, 총세균량 유의 감소, E. faecalis 감소는 비유의)+17% EDTA(2세션, smear layer 제거). 공통 세균총 — Fusobacterium nucleatum, Treponema denticola, Enterococcus faecalis(Sellami 2023).
 > - 약제 선택(Alovisi 2026 SR+MA, 24편 n=791): 삼제항생제 페이스트(Triple Antibiotic Paste, TAP, 96.7%)와 수산화칼슘(Calcium Hydroxide, CH, 97.4%)이 1년 성공률 동등(GRADE high), 둘 다 이제항생제 페이스트(Double Antibiotic Paste, DAP, 84.2%)보다 우월 — 동등 효능이면 변색 없는 CH가 유리; 스캐폴드 종류(혈병 vs PRP/PRF)는 성공률에 유의한 영향 없음.
 > - LPRF(백혈구·혈소판풍부 피브린) 스캐폴드는 비권장: 14례 중 2례 재치료·2례 3년 추적 시 치근단치주염 지속 vs 대조군(LPRF 없음)은 완전 치유. 표준 스캐폴드는 혈병(blood clot), 관상 차단재는 MTA 또는 Biodentine.
 > - 조직학적 현실: REP 재생 조직은 진정한 치수-상아질 복합체가 아니라 백악질·골 유사 조직(Zhou 2022) → 성공 후에도 vitality test 음성 가능, 구조적 이득은 있으나 치수 감각 회복은 아님(환자 기대치 관리 필요).
@@ -161,7 +161,7 @@ Papers that cite this overview but were not yet covered above.
 - [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — root development SR+MA
 - [[endodontics/regenerative/stefanidou-2024-revitalization-apexification-immature-sr-ma]] — corroborating SR+MA 2024
 - [[endodontics/regenerative/meschi-2023-revitalization-apical-periodontitis-sr-ma]] — apical periodontitis context
-- [[endodontics/regenerative/sellami-2023-regenerative-endodontic-microbiology-outcome]] — disinfection + LPRF warning
+- [[endodontics/regenerative/sellami-2023-regenerative-endodontic-microbiology-outcome]] — 1.5% NaOCl lowered total bacterial load but not E. faecalis significantly; LPRF not recommended by the authors (14 teeth, not randomized)
 - [[endodontics/regenerative/alovisi-2026-intracanal-medicaments-regenerative-endo-sr-ma]] — SR+MA quantifying medicament choice: TAP ≈ CH (both ~97%) > DAP (84.2%); scaffold type non-significant
 - [[endodontics/regenerative/zhou-2022-regenerative-endodontic-immature-teeth-trauma]] — trauma context + approach comparison
 - [[overviews/vital-pulp-therapy-decision-ladder]] — VPT for vital pulp preservation

@@ -61,6 +61,6 @@ This pilot does not show that BoNT/A reduces pain or headache more than saline. 
 
 ## Related Papers
 - [[botulinum-toxin/minston-2025-effect-pain-following-botulinum-toxin]] — concurrent pilot RCT in jaw myalgia with null primary outcome.
-- [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] — 4-arm RCT showing alternative therapies match BoNT-A.
+- [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] — 4-arm RCT with no significant difference between BoNT-A, dry needling, manual therapy and medication.
 - [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] — umbrella review framing BoNT-A as last-line.
 - [[botulinum-toxin/gonzalez-perez-2023-botulinum-toxin-percutaneous-needle-electrolysis]] — RCT in chronic masticatory myalgia with PNE comparator.

@@ -64,7 +64,7 @@ Overall framing: well-managed diabetes (HbA1c <8%) → survival 96.1–97.3% (1 
 
 ## Related Papers
 
-- [[implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] — independent SR, same bottom line (controlled HbA1c <8% → no survival penalty; ≥9% → defer). Reinforces.
+- [[implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] — independent SR, same bottom line for controlled diabetes, without an HbA1c cut-off. Reinforces.
 - [[implants/survival/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] — larger primary-level SR+MA (89 studies, 68,290 implants) reporting DM failure OR 1.777 (maxilla-only, MBL +0.776 mm). Independent confirmation of the "survival holds, peri-implant health degrades" pattern. Reinforces.
 - [[implants/survival/andrade-2021-survival-rate-peri-implant-evaluation]] — the "Andrade 2022" study this review synthesizes (same DOI 10.1007/s00784-021-04154-6): immediate-loading RR 1.00, MBL MD −0.08 mm. One of the four pooled sources.
 - [[implants/survival/shahi-2026-implant-outcomes-diabetes-mellitus-sr]] — more recent SR on the same question.

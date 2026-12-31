@@ -74,6 +74,6 @@ The A1C-Derived Average Glucose (ADAG) study enrolled 507 adults across 10 inter
 ## Related Papers
 - [[weykamp-2013-hba1c-review-analytical-clinical-aspects]] — analytical methodology framework (IEC/CE/AC/IA/enzymatic).
 - [[chen-2022-interpretation-hba1c-analytical-methodology-hematology]] — three-axis interference framework, expands on conditions where eAG equation fails.
-- [[wagner-2022-diabetes-mellitus-dental-implants-sr]] — HbA1c ≥9% as implant failure threshold.
+- [[wagner-2022-diabetes-mellitus-dental-implants-sr]] — controlled diabetes is not a contraindication to implants; no HbA1c cut-off given.
 - [[al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] — diabetes meta-analysis (OR 1.78 for implant failure).
 - [[galarraga-vinueza-2025-peri-implant-disease-risk-factors]] — diabetes as peri-implantitis risk indicator.

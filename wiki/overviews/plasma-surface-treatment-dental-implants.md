@@ -149,7 +149,7 @@ Plasma is a chairside surface re-activation tool, not a new implant class. Titan
 Reviews / SR / MA (6):
 - [[implants/surface/plasma/dai-2025-cold-atmospheric-plasma-prosthodontics]] — 2025 umbrella (bonding/antibacterial/implant; 154 pubs).
 - [[implants/surface/plasma/hui-2020-cold-atmospheric-plasma-implantology-review]] — implantology review (dual rationale, chairside).
-- [[implants/surface/plasma/pesce-2020-photo-plasma-activation-titanium-sr-ma]] — SR+MA (BIC ↑; MA on UV-rabbit; I²>75%).
+- [[implants/surface/plasma/pesce-2020-photo-plasma-activation-titanium-sr-ma]] — SR+MA: only UV in rabbits was pooled (BIC ↑ in 2 of 4 models, I²>75%); no pooled plasma estimate.
 - [[implants/surface/plasma/jungbauer-2021-cold-atmospheric-plasma-antimicrobial-sr]] — antimicrobial SR (55 studies, time-dependent).
 - [[implants/surface/plasma/alqutaibi-2023-cap-bacterial-reduction-implants-sr]] — implant-surface decontamination SR (15 studies).
 - [[implants/surface/plasma/shahraki-2026-cold-atmospheric-plasma-peri-implantitis-scoping-review]] — **2026-11 신규**: PRISMA-ScR scoping review (77편, 탈오염 31+골유착 46, 2025.07까지): 가장 광범위한 최신 쌍두 도메인 종합; BIC >300% 동물(Coelho), 표면에너지 6배(Han), 치유 4주 최대→8주 감소(Jang); 임상 RCT·표준 프로토콜 없음.

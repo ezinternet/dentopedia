@@ -15,38 +15,35 @@ tags: [meta-analysis, systematic-review, critical-appraisal, korean, biostatisti
 
 ## Three-line Summary
 
-Korean-language invited-lecture tutorial (Korean Association for the Study of the Liver 2009) on critically interpreting meta-analysis: defines MA as valid only when the upstream systematic review has identified high-quality comparable studies via PICO and reproducible search, then distinguishes continuous (standardized mean difference) vs categorical (OR/RR/rate difference) effect-size pathways.
+Korean lecture handout (2009, 7 pages) introducing meta-analysis: systematic review first, then effect sizes for continuous outcomes (standardized mean difference) and categorical outcomes (OR, RR, rate difference).
 
-Three diagnostics that every clinician should check are identified: homogeneity (Cochran Q, conventional alpha 0.10), publication bias (funnel plot including language/database bias), and effect-direction consistency across studies — illustrated with a 17-trial hypothetical showing why naive vote-counting fails.
+It lists publication bias and a homogeneity test (Q statistic) as checks, with forest and funnel plots.
 
-This lecture-style handout is a low-cost Korean-language orientation for clinicians new to meta-analysis, but predates I² conventions, PRISMA 2020, GRADE, and network meta-analysis — use Shin WJ 2015 for the updated methodology treatment.
+The 17-trial example is posed as a question and the tables are filled for one study only, so it is an outline. It does not cover I², GRADE or network meta-analysis.
 
 ## 세줄요약
 
-대한간학회 2009 추계학술대회 초청강의 (한국어): PICO·재현 가능 검색으로 고질 연구를 선별한 상류 SR이 선행되어야만 MA가 유효함을 전제로, 연속형(표준화 평균차)·범주형(OR/RR/율차) 효과크기 산정 경로를 구분.
+메타분석을 소개하는 국내 강의 자료(2009, 7쪽). 체계적 문헌고찰을 먼저 하고, 연속형은 표준화 평균차, 범주형은 OR·RR·비율차로 효과 크기를 구한다고 정리한다.
 
-임상의가 반드시 확인해야 할 세 가지 진단 지표: 동질성(Cochran Q, alpha 0.10 관례)·출판편향(funnel plot, 언어/데이터베이스 편향 포함)·효과방향 일관성 — 17편 가상 예시로 단순 투표 계산의 실패를 시연.
+출판 비뚤림과 동질성 검정(Q 통계량)을 확인 항목으로 들고 숲 그림과 깔때기 그림을 보여 준다.
 
-메타분석에 처음 입문하는 한국어 임상의용 저비용 개론이나, I² 관례·PRISMA 2020·GRADE·네트워크 메타분석 이전 기준 — 방법론 심화는 Shin WJ 2015 참조.
+17개 시험 예시는 질문으로만 제시했고 표도 연구 한 편만 채워져 있어 개요에 가깝다. I², GRADE, 네트워크 메타분석은 다루지 않는다.
 
 ## Summary
-A Korean-language tutorial that grounds meta-analysis (MA) in the prior step of a well-conducted systematic review (SR), then walks through how clinicians should read a forest plot. It is conceptually a precursor to Shin WJ 2015 in this wiki — same language, similar coverage, earlier and more lecture-style.
 
-## Key Contributions
-- States the precondition: MA is only meaningful when the upstream SR has identified high-quality, comparable studies via PICO and reproducible search.
-- Distinguishes the two main effect-size pathways: continuous outcomes (mean, SD, n → standardized mean difference) vs. categorical outcomes (OR / RR / rate difference).
-- Names the three diagnostics every clinician should look for: homogeneity (Cochran Q), publication bias (funnel plot, plus language/database bias), and effect-size direction consistency across studies.
+Korean lecture handout (2009, 7 pages) introducing meta-analysis: systematic review first, then effect sizes for continuous outcomes (standardized mean difference) and categorical outcomes (OR, RR, rate difference). It lists publication bias and a homogeneity test (Q statistic) as checks, with forest and funnel plots.
 
 ## Methodology
-- Educational, not empirical. Uses 17-trial hypothetical with mixed direction and significance to motivate why naive vote-counting fails and pooled estimates are needed.
-- Demonstrates 5-study pooling table (n, mean, SD, effect-size direction, d, SD of d).
+
+Teaching handout; not empirical. A 17-trial scenario is posed as a question; effect-size tables are templates with one filled row.
 
 ## Results
-- No original results. The take-home claim is that p-value pooling alone is insufficient — effect size pooling with weights is the correct frame.
 
-## Clinical Applicability
-- For a Korean-speaking clinician new to MA, this is a low-cost orientation before opening any Cochrane review or PROSPERO-registered SR.
-- Apply with caution: predates PRISMA 2020, GRADE, network meta-analysis, and the now-standard I² statistic conventions — these are covered better in Shin WJ 2015 and D'Arrigo 2024 in this wiki.
+No original results.
+
+## Limitations
+
+Not peer reviewed; outline only; no I², GRADE or network meta-analysis.
 
 ## Related Papers
 - [[evidence-appraisal/shin-wj-2015-systematic-review-meta-analysis-introduction]] — 같은 한국어 SR/MA 입문, 2015 갱신판.

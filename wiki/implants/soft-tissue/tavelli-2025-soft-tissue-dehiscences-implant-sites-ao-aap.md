@@ -14,38 +14,42 @@ tags: ['peri-implant soft tissue dehiscence', 'PSTD', 'mucosal recession', 'meta
 ---
 
 ## Three-line Summary
-AO/AAP systematic review and meta-regression including 221 studies to evaluate prevalence, incidence, and risk/protective factors for soft tissue dehiscences at implant sites in the absence of peri-implant disease.
 
-Mean peri-implant soft tissue dehiscence (PSTD) prevalence was 46.2% and mucosal recession (MREC) 23.1%; risk factors included thin biotype, lack of keratinized mucosa, buccal implant position, immediate placement, and smoking.
+AO/AAP systematic review (221 studies) with multilevel meta-regression of soft tissue dehiscence at implants without peri-implant disease.
 
-Protective factors were ≥2 mm keratinized tissue, CTG augmentation, adequate emergence profile, and soft tissue volume augmentation — supporting routine pre-implant risk assessment and prophylactic soft tissue management.
+In cross-sectional studies, peri-implant soft tissue dehiscence (PSTD) affected 46.2% (5 studies, 396 implants) and mucosal recession 23.1% (4 studies, 1,012 implants). Within 5 years of loading, incidence reached up to 38.3% and 47.8%.
+
+PSTD risk factors were limited mucosal thickness, immediate implant therapy and no soft tissue augmentation; for recession, lack of keratinized mucosa and interproximal bone loss. Guided surgery, bone grafting at placement, soft tissue augmentation and adequate mucosa protected the margin level.
 
 ## 세줄요약
-질환이 없는 임플란트 부위의 연조직 dehiscence 유병률·발생률 및 위험·보호인자 평가를 위한 AO/AAP SR+메타회귀 분석(221편).
 
-peri-implant soft tissue dehiscence(PSTD) 평균 유병률 46.2%, mucosal recession(MREC) 23.1%; 위험인자는 얇은 생물형·각화점막 부족·협측 식립 위치·즉시식립·흡연.
+임플란트 주위 질환이 없는 임플란트의 연조직 열개를 다룬 AO/AAP 체계적 문헌고찰(221편, 다수준 메타회귀).
 
-보호인자는 각화점막 ≥2 mm·CTG·적절한 emergence profile·연조직 부피증대 — 식립 전 위험평가와 예방적 연조직 처치를 지지.
+단면 연구에서 임플란트 주위 연조직 열개(Peri-implant Soft Tissue Dehiscence, PSTD)는 46.2%(5편, 396개), 점막 퇴축은 23.1%(4편, 1,012개)였다. 부하 후 5년 안의 발생률은 각각 최대 38.3%, 47.8%였다.
+
+PSTD의 위험 인자는 얇은 점막, 즉시 임플란트 치료, 연조직 증대를 하지 않은 경우였다. 퇴축은 각화점막 부족과 인접면 골소실이었다. 유도 수술, 식립 시 골이식, 연조직 증대, 충분한 각화점막과 점막 두께는 점막 변연 유지에 보호적이었다.
 
 ## Summary
-To evaluate prevalence and incidence of soft tissue dehiscences at implant sites in absence of disease, with risk/protective factors. Cross-sectional and prospective studies. Mixed-effects uni-/multi-level regression to identify predictive factors.
 
-## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+AO/AAP systematic review (221 studies) with multilevel meta-regression of soft tissue dehiscence at implants without peri-implant disease. In cross-sectional studies, peri-implant soft tissue dehiscence (PSTD) affected 46.2% (5 studies, 396 implants) and mucosal recession 23.1% (4 studies, 1,012 implants). Within 5 years of loading, incidence reached up to 38.3% and 47.8%.
 
 ## Methodology
 Systematic search per AO/AAP standards. 221 eligible studies included. Mixed-effects meta-regression. Subtypes defined: PSTD (peri-implant soft tissue dehiscence), ML apical shift, MREC.
 
 ## Results
-- 221 studies included.
-- Mean PSTD prevalence 46.2%; MREC 23.1%.
-- Incidence of PSTD, MREC, ML shift quantified.
-- Risk factors: thin biotype, lack of keratinized mucosa, buccal implant position, immediate placement, smoking, lack of CTG.
-- Protective factors: ≥2 mm KT, CTG, adequate emergence profile, soft tissue volume augmentation.
 
-## Clinical Relevance
-임플란트 주위 연조직 dehiscence는 'disease 없음'에도 매우 흔함 (PSTD ~46%). 식립 전 risk assessment + 필요 시 CTG·SCTG·KT 증대 술식 적용으로 예방. AO/AAP consensus급 reference.
+| | PSTD | Mucosal recession | Apical shift of margin |
+|---|---|---|---|
+| Prevalence (cross-sectional) | 46.2% | 23.1% | — |
+| Incidence within 5 years | up to 38.3% | up to 47.8% | up to 23.6% |
+| Risk factors (meta-regression) | Limited mucosal thickness, immediate implant therapy, no soft tissue augmentation | Limited keratinized mucosa, interproximal bone loss | Limited keratinized mucosa |
+
+- **Protective for margin stability**: guided surgery, bone grafting at placement, soft tissue augmentation, adequate keratinized mucosa and mucosal thickness.
+- Buccal position, smoking and convex emergence profile appear only as possible factors from single studies.
+
+## Limitations
+
+Few cross-sectional studies; little information on implant position, bone dimensions and prosthesis contour.
 
 ## Related Papers
 - [[implants/soft-tissue/thoma-2018-soft-tissue-augmentation-periimplant-health]] — soft tissue augmentation 효과 SR+MA

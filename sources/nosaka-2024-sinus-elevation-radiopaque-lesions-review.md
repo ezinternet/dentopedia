@@ -16,41 +16,44 @@ source_collection: external
 
 ## Three-line Summary
 
-Clinical review (Nosaka Oral Surgery Clinic + Showa University,
+Clinical review from Japanese practice (J Clin Med 2024) with four cases, on sinus floor elevation when CT shows a well-defined, faintly radiopaque antral lesion.
 
-JCM 2024): 상악동 내 well-defined faintly radiopaque lesion이 있는
+The authors first rule out and treat odontogenic disease. Lesions over 8 mm or multiple lesions are enucleated and examined histologically; elevation follows 4 months after an antral pseudocyst is confirmed. A single lesion under 8 mm is left in place, with consent for CT follow-up.
 
-환자의 sinus floor elevation — 영상 진단·감별·술식 결정의 종합 review.
+Bone destruction calls for referral to oral and maxillofacial surgery, though early malignancy may not show it: one case was gingival carcinoma. These thresholds rest on the authors' experience.
 
 ## 세줄요약
 
-Clinical review (Nosaka Oral Surgery Clinic + Showa University,
+CT에서 경계가 뚜렷하고 옅게 불투과성인 상악동 병소가 보일 때의 상악동 거상을 다룬 임상 고찰(J Clin Med 2024, 일본, 증례 4건).
 
-JCM 2024): 상악동 내 well-defined faintly radiopaque lesion이 있는
+먼저 치성 질환을 배제하고 치료한다. 8 mm를 넘거나 여러 개면 적출해 조직검사하고, 상악동 가성낭으로 확인되면 4개월 뒤 거상한다. 8 mm 미만 단일 병소는 CT 추적에 동의를 받고 적출 없이 거상한다.
 
-환자의 sinus floor elevation — 영상 진단·감별·술식 결정의 종합 review.
+골 파괴가 보이면 구강악안면외과로 의뢰한다. 다만 초기 악성은 골 파괴가 없을 수 있고 증례 하나는 치은암이었다. 기준은 저자들의 임상 경험에 바탕을 둔다.
 
 ## 1. Document Information
 저자: 노사카 그룹 (일본). Showa University Department of Implant Dentistry. JCM open access. 임상 review로 광범위한 radiopaque lesion의 sinus lift 결정 다룸.
 
-## 2. Key Contributions
-- "Faintly radiopaque" 모호한 lesion의 임상 결정 framework
-- AP·MRC·odontogenic cyst·이물질 등 감별진단
-- Sinus elevation 가능성·금기·주의사항 정리
-
 ## 3. Methodology
-- Comprehensive clinical review
-- Pathology + 영상 + 술식 결정의 통합
+
+Narrative review with four clinical cases and clinic data (86 antral pseudocysts in 52 sinuses).
 
 ## 4. Key Results
-- Faint radiopacity는 광범위한 pathology 의미 가능 — 단순 AP 가정 위험
-- CBCT, MRI, ENT consultation 필요 시점 명확화
-- Sinus elevation 시 차등 접근 가이드
+
+| Finding | Authors' management |
+|---|---|
+| Periodontal or periapical disease | Treat first, then elevate |
+| Lesion > 8 mm, or multiple | Enucleate, histology; elevate 4 months later if antral pseudocyst |
+| Single lesion < 8 mm | Elevate without enucleation; consent and long-term CT follow-up |
+| Bone destruction | Refer to oral and maxillofacial surgery |
+
+- 25 of 86 pseudocysts (29.1%) had viscous contents.
+- Cases included antral lymphangioma and gingival squamous cell carcinoma (died of metastasis after 6 years).
+- When a lesion is retained, β-TCP granules seem preferable to non-absorbable particles.
+- Mucous retention cyst and mucocele are separated histologically by their lining.
 
 ## 5. Limitations
-- Review — primary data 부재
-- Faint radiopacity 정량적 기준 모호
-- 일본 임상 표준 반영 — 한국 임상에 직접 적용 시 주의
+
+Authors' experience and few cases; thresholds not tested in a comparative study.
 
 ## 6. Related Work
 - Yeung 2022 — CBCT pathology review (광범위)

@@ -3,8 +3,8 @@ title: "Perioperative Management of Antiplatelet Therapy: A Systematic Review an
 authors: Shah S, Urtecho M, Firwana M, Nayfeh T, Hasan B, et al.
 year: 2022
 date: 2022-01-01
-doi: ""
-journal: Mayo Clinic Proceedings
+doi: "10.1016/j.mayocpiqo.2022.09.006"
+journal: "Mayo Clinic Proceedings: Innovations, Quality & Outcomes"
 source: shah-2022-perioperative-antiplatelet-therapy-sr-ma.md
 category: [drug/anticoagulants]
 evidence_level: sr+ma
@@ -15,47 +15,46 @@ tags: [antiplatelet, aspirin, perioperative, SR-MA, bleeding, thromboembolism, A
 ---
 
 ## Three-line Summary
-SR+MA commissioned to support the ACCP CHEST guideline on perioperative antiplatelet therapy management in non-cardiac surgery patients on long-term antiplatelet therapy; literature search through July 2020.
 
-Continuing aspirin vs placebo: major bleeding RR 1.31 (95% CI 1.15–1.50, high certainty) with major thromboembolism RR 0.74 (high certainty) — quantifying the bilateral trade-off; short vs long interruption: no significant bleeding difference (low certainty evidence).
+Systematic review and meta-analysis (Mayo Clin Proc Innov Qual Outcomes 2022; 38 studies to July 2020) of perioperative antiplatelet management in noncardiac surgery and CABG, done for the ACCP guideline.
 
-The aspirin continuation decision is patient-specific (secondary-prevention indication, surgical bleeding risk, stent timing); for dental extraction specifically, cohort data consistently support non-interruption with local hemostasis since dental bleeding is recoverable.
+Aspirin versus placebo in noncardiac surgery raised major bleeding (RR 1.31, 95% CI 1.15–1.50, high certainty) and lowered major thromboembolism (RR 0.75, 0.59–0.95, high certainty in the results; the abstract gives 0.74, moderate). Stopping aspirin for 7 days or less versus longer made no significant difference, on very low certainty.
+
+For minor dental procedures (3 RCTs, 155 patients) continuing versus stopping gave major bleeding RR 0.95 (0.27–3.38), also very low certainty. The authors say the evidence does not allow strong practice recommendations.
 
 ## 세줄요약
-ACCP CHEST 가이드라인 지원 SR+MA: 비심장 수술 장기 항혈소판제 환자 수술 전후 관리; 2020년 7월까지 문헌 검색.
 
-아스피린 지속 vs 위약: 주요 출혈 RR 1.31(95% CI 1.15–1.50, 높은 근거확실성), 주요 혈전색전증 RR 0.74(높은 근거확실성) — 양방향 trade-off 정량화; 단기/장기 중단 비교: 주요 출혈 차이 없음(낮은 근거확실성).
+비심장 수술과 관상동맥우회술(CABG) 전후 항혈소판제 관리의 체계적 문헌고찰·메타분석(Mayo Clin Proc Innov Qual Outcomes 2022; 2020년 7월까지 38편). ACCP 지침을 위해 수행했다.
 
-아스피린 지속 결정은 환자별(2차예방 여부·수술 출혈 위험·스텐트 시술 기간)로 개별화; 치과 발치는 출혈 회복 가능하므로 코호트 근거상 비중단+국소 지혈 지지.
+비심장 수술에서 아스피린은 위약보다 주요 출혈을 늘리고(RR 1.31, 95% CI 1.15–1.50, 확실성 높음) 주요 혈전색전증을 줄였다(본문 RR 0.75, 0.59–0.95, 확실성 높음; 초록은 0.74, 중등도). 아스피린을 7일 이내로 끊은 경우와 더 오래 끊은 경우는 유의차가 없었고 확실성은 매우 낮았다.
+
+치과 소수술(RCT 3편, 155명)에서 유지 대 중단의 주요 출혈은 RR 0.95(0.27–3.38)였고 역시 확실성이 매우 낮다. 저자들은 강한 진료 권고를 만들기 어렵다고 했다.
 
 ## Summary
-Systematic review + meta-analysis commissioned to support the ACCP CHEST guideline on perioperative APT management. Literature search through July 2020 across MEDLINE, EMBASE, Scopus, and Cochrane.
 
-The key finding for clinicians: continuing aspirin perioperatively increases major bleeding by ~31% (RR 1.31, 95% CI 1.15-1.50, high COE) while reducing major thromboembolism by ~26% (RR 0.74). The trade-off is patient-specific and depends on which side of the balance dominates for the individual — secondary prevention indication, surgical bleeding risk, time since stent placement, etc.
-
-For comparing short vs long APT interruption windows specifically, the evidence was low certainty with no significant differences detected — meaning the optimal interruption duration in patients where interruption *is* chosen remains unclear.
-
-[미검증] Dental extraction-specific extrapolation: the Shah SR is dominated by non-cardiac, non-dental surgical literature. For dental extraction in particular, the cohort and RCT data (Lu 2018, Krishnan 2024, Guardieiro 2023) consistently support non-interruption with local hemostasis — the dental bleeding setting is recoverable in ways that abdominal or neurosurgical bleeding is not.
-
-## Key Contributions
-- Provides the GRADE-rated quantitative basis for the modern "continue if you can, control locally" position.
-- Pins down the aspirin continuation trade-off with high COE.
-- Identifies the optimal-interruption-window question as still open (low COE).
+Systematic review and meta-analysis (Mayo Clin Proc Innov Qual Outcomes 2022; 38 studies to July 2020) of perioperative antiplatelet management in noncardiac surgery and CABG, done for the ACCP guideline. Aspirin versus placebo in noncardiac surgery raised major bleeding (RR 1.31, 95% CI 1.15–1.50, high certainty) and lowered major thromboembolism (RR 0.75, 0.59–0.95, high certainty in the results; the abstract gives 0.74, moderate). Stopping aspirin for 7 days or less versus longer made no significant difference, on very low certainty.
 
 ## Methodology
 SR+MA per ACCP guideline development protocol; databases MEDLINE/EMBASE/Scopus/Cochrane; data through July 16, 2020.
 
 ## Results
-| Comparison | Outcome | Effect | COE |
+
+| Comparison | Outcome | RR (95% CI) | Certainty |
 |---|---|---|---|
-| Shorter vs longer APT interruption | Major bleeding | NS | low |
-| Aspirin continued vs placebo | Major bleeding | RR 1.31 (1.15-1.50) | high |
-| Aspirin continued vs placebo | Major thromboembolism | RR 0.74 | high (favors continuation) |
+| Aspirin vs placebo, noncardiac surgery | Major bleeding | 1.31 (1.15–1.50) | High |
+| Aspirin vs placebo, noncardiac surgery | Major thromboembolism | 0.75 (0.59–0.95); abstract 0.74 (0.58–0.94) | High; abstract says moderate |
+| Aspirin stopped ≤7 vs >7 days | Bleeding, thromboembolism | Not significant | Very low |
+| Minor dental procedure, continue vs stop 7–10 days | Major bleeding | 0.95 (0.27–3.38) | Very low |
+| Minor dental procedure, continue vs stop | Minor bleeding (1 RCT, n = 39) | 2.1 (0.88–5.00) | Very low |
+| CABG, continue antiplatelets | Major bleeding | 1.68 (1.29–2.18) | Moderate |
+| Coronary stent, LMWH bridging | Major bleeding | 1.86 (1.24–2.79) | Very low |
+| Coronary stent, LMWH bridging | Thromboembolism | 26.2 (1.56–441.6) | Very low |
 
 ## Limitations
-- Heavily weighted to general surgery / non-cardiac surgery; dental extraction specifically not well represented
-- DOAC interactions with APT not the focus
-- Pre-DOAC-era literature dominates
+
+- Limited evidence base and low certainty for most questions; strong recommendations were not possible.
+- Some placebo trials started aspirin before surgery rather than continuing it.
+- Dental data are 155 patients.
 
 ## Related Papers
 - [[drug/anticoagulants/lu-2018-warfarin-antiplatelet-dental-extraction-management]] — dental-specific Taiwanese cohort.

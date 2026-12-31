@@ -15,63 +15,41 @@ tags: [bone-level-implant, tissue-level-implant, MBL, marginal-bone-loss, platfo
 
 ## Three-line Summary
 
-Systematic review (38 clinical trials) comparing marginal bone loss (MBL) around bone-level (BL) vs tissue-level (TL) implants across multiple designs, connections, and surfaces.
+Systematic review (38 clinical trials; J Korean Assoc Oral Maxillofac Surg 2021) of factors related to bone loss around tissue-level (TL) and bone-level (BL) implants: 18 studied BL, 10 TL and 10 both.
 
-High heterogeneity prevents a definitive BL-vs-TL verdict; platform-switching reduced MBL from 0.7–2.5 mm to 0.12–0.29 mm; Morse taper connection showed the lowest bacterial leakage; SLActive surface was associated with minimal early bone loss; most total MBL occurred within the first year.
+Differences in method made direct comparison impossible, and the head-to-head studies disagree. Platform-switched implants lost less than conventional connections in two cited studies (0.7 vs 2.5 mm at 6 months; 0.12 vs 0.29 mm at 1 year), but the authors call the long-term effect controversial.
 
-Platform-switching, Morse taper/internal conical connection, and SLActive surface are the three modifiable design choices most strongly associated with reduced MBL — choose BL in esthetic zones, apply these modifiers when possible.
+All connections leak to some extent, less so conical and mixed ones. No design is ranked or recommended from pooled data.
 
 ## 세줄요약
 
-체계적 고찰 (SR, 38개 임상시험) — 골수준 (Bone-Level, BL) vs 조직수준 (Tissue-Level, TL) 임플란트의 변연골소실 (Marginal Bone Loss, MBL) 비교.
+조직 수준(Tissue-Level, TL)과 골 수준(Bone-Level, BL) 임플란트의 골소실 관련 요인을 본 체계적 문헌고찰(임상시험 38편; BL 18편, TL 10편, 둘 다 10편).
 
-높은 이질성으로 BL-TL 직접 판정 불가; 플랫폼 스위칭 (Platform Switching)이 MBL을 0.7–2.5 mm → 0.12–0.29 mm로 감소; 모스 테이퍼 연결이 세균 침투 최소; SLActive 표면이 초기 골소실 최소; 전체 MBL의 대부분이 1년 내 발생.
+연구 방법이 너무 달라 직접 비교가 불가능했고 맞비교 연구의 결과도 엇갈린다. 인용한 두 연구에서 플랫폼 스위칭의 골소실이 일반 연결보다 적었지만(6개월 0.7 대 2.5 mm, 1년 0.12 대 0.29 mm), 저자들은 장기 효과를 논란 중이라고 했다.
 
-플랫폼 스위칭·모스 테이퍼/내부 원추형 연결·SLActive 표면이 MBL 감소 3대 수정 가능 인자 — 심미 부위는 BL 선택 후 이들 요소를 가능하면 적용.
+모든 연결부에 미세누출이 있고 원추형과 혼합형에서 덜하다. 통합 자료로 우열을 매기거나 권고한 설계는 없다.
 
 ## Summary
-Systematic review of 38 clinical trials examining marginal bone loss (MBL) around bone-level (BL) and tissue-level (TL) implants. High heterogeneity prevents definitive BL vs TL comparison, but key modifiers are clear: **platform-switching**, **Morse taper connection**, and **SLActive surface** all significantly reduce MBL.
 
-## BL vs TL: Core Concepts
+Systematic review (38 clinical trials; J Korean Assoc Oral Maxillofac Surg 2021) of factors related to bone loss around tissue-level (TL) and bone-level (BL) implants: 18 studied BL, 10 TL and 10 both. Differences in method made direct comparison impossible, and the head-to-head studies disagree. Platform-switched implants lost less than conventional connections in two cited studies (0.7 vs 2.5 mm at 6 months; 0.12 vs 0.29 mm at 1 year), but the authors call the long-term effect controversial.
 
-| | BL (Bone-Level) | TL (Tissue-Level) |
+## Results
+
+| Head-to-head study | BL | TL |
 |---|---|---|
-| Platform position | At crestal bone | At soft tissue |
-| Microgap location | Crestal (bone level) | Supracrestal (tissue level) |
-| Esthetic zone | Preferred | Gray metallic shadow risk |
-| MBL mechanism | Bacterial contamination at crestal microgap | Microgap above bone → less crestal inflammation |
+| Fernandez-Formoso | 0.01 mm | 0.42 mm (significant) |
+| Lago 2018, 5 years | −0.20 mm | 0.61 mm |
+| Lago 2019 | 0.18 mm | 0.15 mm |
+| Vianna, 24 months | 0.70 mm | 0.75 mm (not significant) |
+| Hadzik | 0.19 / 0.29 mm | 0.53 / 0.57 mm |
 
-## Key MBL Data Points
+- **Platform switching**: 0.7 vs 2.5 mm at 6 months and 0.12 vs 0.29 mm at 1 year against conventional connections (two cited studies). Elsewhere the review says platform-switched BL implants had a negative influence on crestal bone compared with TL implants.
+- **Leakage**: present in all connections; fewer in conical and mixed; minimal with Morse taper.
+- **Timing**: one retrospective study (Wu 2018) found most loss in the first year (1.2 mm, then 0.78 mm to year 5).
 
-| Study | Design | MBL | Follow-up |
-|---|---|---|---|
-| Filippi 2013 | BL, SLActive, 908 implants | >1mm in <5% | 1–3 yr |
-| Wu 2018 | BL, 114 implants | 1.2mm (yr 1) + 0.78mm (yr 1–5) | 5 yr |
-| Lago 2017 | BL, platform-switched | 0.28mm total | 5 yr |
-| Vanlıoğlu 2014 | BL, platform-switched | 0.12mm final | 4 yr |
-| Buser 2009 | BL, GBR+SLActive, maxilla ant | 0.18mm | 12 mo |
+## Limitations
 
-## Platform-Switching: Key Modifier
-
-- Conventional connection: **0.7–2.5 mm** bone loss at 6 months
-- Platform-switched: **0.12–0.29 mm** at 1 year
-- Mechanism: shifts stress and bacterial interface inward → away from crestal bone
-
-## Abutment-Fixture Connection and Bacterial Leakage
-
-```
-External hex > Internal hex > Conical > Morse taper
-(most leakage)                          (least leakage)
-```
-→ Morse taper = best seal, but dynamic loading can increase bacterial penetration
-
-## Clinical Takeaways
-- **BL preferred in esthetic zones**: placed more apically, better emergence profile
-- **TL advantage**: microgap above bone → less crestal inflammation risk
-- **Platform-switching**: use whenever possible in BL implants to protect crestal bone
-- **Connection choice**: Morse taper or internal conical for lowest MBL risk
-- **SLActive**: reduces osseointegration time, associated with minimal early bone loss
-- **First-year MBL is critical**: majority of total MBL occurs in year 1 (Wu 2018: ~1.2mm yr1 vs 0.78mm over next 4 years)
+Vast differences in methods and implant systems; no pooled estimate; results cannot be turned into clinical indications, according to the authors.
 
 ## Related Papers
 - [[implants/isq/di-stefano-2021-stability-dental-implants-cortical-bone]] — cortical bone and primary stability

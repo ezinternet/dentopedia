@@ -79,7 +79,7 @@ This 69-slide clinical lecture, presented in Busan on April 12, 2026, outlines a
 
 ## Related Papers
 - [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — SR+MA on capping materials (MTA > calcium hydroxide); it does not compare pulpotomy with direct capping
-- [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — MTA pulpotomy RCT data referenced as evidence base
+- [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — single-arm study of 52 mature permanent molars (44 with signs of irreversible pulpitis): 97.5% radiographic success in the first year, 92.7% at 3 years.
 - [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — ESE position on pulp exposure management; foundational guideline
 - [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] — AAPD 2025 guideline: international consensus on VPT in permanent teeth
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — CBCT confirmation of tertiary dentin after bioceramic capping

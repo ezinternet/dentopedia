@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 9 RCTs (632 restorations) finding no significant difference in failure rates between bulk-fill and incremental resin composites in posterior permanent teeth (RR = 0.82
+Systematic review and meta-analysis (9 RCTs, at least 12 months) of failure of bulk-fill versus incrementally placed composites in posterior permanent teeth; one trial was on non-carious cervical lesions.
 
-95% CI: 0.33–2.01
+Failure did not differ significantly (RR 0.82, 95% CI 0.33–2.01, p = 0.67), nor before 24 months (1.60, 0.20–12.76) or later (0.70, 0.26–1.90).
 
-p = 0.67).
+The authors call the materials equivalent, but the intervals are wide, subgroups were underpowered and three trials had high risk of bias. No trial tested a self-adhesive bulk-fill.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) of 9 무작위 대조 시험 (RCT)s (632 restorations) finding no significant difference in failure rates between bulk-fill and incremental resin composites in posterior permanent teeth (RR = 0.82
+영구 구치부에서 벌크필과 적층 충전 복합레진의 실패를 비교한 체계적 문헌고찰·메타분석(RCT 9편, 12개월 이상). 한 편은 비우식성 치경부 병소를 다뤘다.
 
-95% CI: 0.33–2.01
+실패율은 유의차가 없었다(RR 0.82, 95% CI 0.33–2.01, p = 0.67). 24개월 미만(1.60, 0.20–12.76)과 이후(0.70, 0.26–1.90)도 마찬가지였다.
 
-p = 0.67).
+저자들은 동등하다고 표현했지만 신뢰구간이 넓고 하위군 검정력이 부족하며 3편은 비뚤림 위험이 높았다. 자가접착 벌크필을 시험한 연구는 없다.
 
 ## 1. Document Information
 - **Type**: Systematic Review and Meta-analysis
@@ -32,33 +32,25 @@ p = 0.67).
 - **Search cutoff**: November 2025
 - **Protocol**: PRISMA guidelines; Cochrane RoB 2 risk-of-bias tool; random-effects model
 
-## 2. Key Contributions
-- Updated SR+MA including RCTs up to November 2025, capturing newer bulk-fill formulations including self-adhesive variants
-- Primary outcome: restoration failure (RR); secondary outcomes: marginal adaptation, discoloration, postoperative sensitivity
-- Subgroup analysis by follow-up duration (<24 months vs. ≥24 months) showed no significant group differences
-- Confirmed that bulk-fill composites' simplified single-increment placement (up to 4–5 mm) does not compromise clinical quality vs. incremental technique
-
 ## 3. Methodology and Architecture
-- **PICO**: Permanent posterior teeth with Class I/II restorations (P); bulk-fill composite (I); incremental composite (C); clinical performance/survival over ≥12 months follow-up
-- **Databases**: Comprehensive search across multiple databases
-- **Inclusion**: RCTs with ≥12 months follow-up comparing direct Class I and II restorations
-- **Risk of bias**: Cochrane RoB 2 tool
-- **Statistical synthesis**: Random-effects model; risk ratios (RR) with 95% CI
-- **Studies included**: 9 RCTs, 632 restorations
+
+PRISMA; random-effects model; Cochrane RoB 2. Materials were full-body and flowable bulk-fill.
 
 ## 4. Key Results and Benchmarks
-- **Failure rate RR = 0.82** (95% CI: 0.33–2.01; p = 0.67): no statistically significant difference
-- Subgroup analysis (<24 months vs. ≥24 months follow-up): no significant between-group variation
-- Secondary outcomes (marginal adaptation, discoloration, postoperative sensitivity): comparable across most studies
-- Bulk-fill categories: low-viscosity (flowable) requiring a capping layer; high-viscosity (full-body); self-adhesive (eliminates bonding step)
-- Conventional incremental technique remains challenged by air voids, time cost, and bond failure risk between increments; bulk-fill addresses these operationally
+
+| Outcome | RR (95% CI) | p |
+|---|---|---|
+| Failure, all | 0.82 (0.33–2.01) | 0.67 |
+| Under 24 months | 1.60 (0.20–12.76) | 0.66 |
+| 24 months or more | 0.70 (0.26–1.90) | 0.49 |
+
+- Marginal adaptation, discoloration and sensitivity were described as comparable in most studies; not pooled.
 
 ## 5. Limitations and Future Work
-- Limited number of eligible RCTs (n = 9) reduces statistical power
-- Short-to-medium follow-up duration limits conclusions about very long-term survival
-- Heterogeneity in bulk-fill material types (flowable vs. full-body vs. self-adhesive) may mask material-specific differences
-- Need for more RCTs specifically evaluating self-adhesive bulk-fill restoratives
-- Larger cavities and endodontically treated teeth require dedicated study
+
+- Three trials at high risk of bias; subgroups underpowered; no equivalence test.
+- Restoration counts disagree: 632 in the text, 697 in the analysis table.
+- Trials were published 2010–2024.
 
 ## 6. Related Work
 - Prior SR+MAs have reached similar conclusions (Veloso et al. 2019; Boaro et al. 2019); this review updates with post-2022 RCTs

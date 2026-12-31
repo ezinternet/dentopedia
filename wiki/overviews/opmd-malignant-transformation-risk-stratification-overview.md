@@ -26,7 +26,7 @@ source: synthesis
 
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 구강잠재악성질환(Oral Potentially Malignant Disorder, OPMD)은 단일 실체가 아니다 — 악성전환율(Malignant Transformation Rate, MTR)이 병소 유형별로 <1%에서 ~33%까지 분포하며, **유형이 추적 강도와 개입 역치를 결정**한다.
-> - **WHO 분류 (Warnakulasuriya 2021)**: 9개 OPMD 공식 인정 — 백반증(Leukoplakia)·홍반증(Erythroplakia)·구강편평태선(OLP)·구강점막하섬유증(OSF)·광선구순염(Actinic Cheilitis) 포함; 용어 'potentially malignant'가 'pre-malignant' 대체.
+> - **WHO 분류 (Warnakulasuriya 2021)**: 2005년 분류를 갱신해 구강 태선양 병소와 구강 만성 이식편대숙주병을 추가하고, 수포성 표피박리증은 근거가 제한적인 범주로 옮김. 위험도 층화는 향후 연구 과제로 남김(초록만 보유).
 > - **홍반증(Erythroplakia)**: MTR ~33%; 단독 또는 백반증과 혼합 발현 — 발견 즉시 생검 필수, 외과적 절제 1차.
 > - **백반증(Oral Leukoplakia, OLK)** — 가장 흔한 OPMD: 최신 SR+MA (Pimenta-Barros 2025, n=41,231, 55편): **풀링 MTR 6.64%** (95% CI 5.21–8.21); 비균질형(NHOL) RR=4.23 (가장 강한 임상 예측인자), 이형성 RR=2.75, 설측연 부위 절대 MTR=12.71%, 흡연 RR=1.64. MTR은 90년간 역사적으로 불변(p=0.75) — 치료 발전에도 자연경과는 변하지 않는다.
 > - **재발 OLK (Sapkota 2024)**: 재발성 OLK MTR RR=7.39 — 절제 후 재발하면 악성전환 위험이 7배 이상; 수술 후 재발률 22%(풀링).
@@ -57,9 +57,9 @@ Surveillance intensity and intervention thresholds are driven by lesion type and
 
 ## 1. WHO OPMD 분류 체계 (Warnakulasuriya 2021)
 
-WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-malignant'보다 정확한 용어로 채택하고 9개 OPMD를 공식 인정했다 — 모든 OPMD가 반드시 악성 전환하는 것이 아니라는 확률론적 관점을 명시한다.
+WHO 협력센터 국제 합의문(초록만 보유)은 2005년 분류의 대부분을 유지하면서 구강 태선양 병소와 구강 만성 이식편대숙주병을 추가했다. 수포성 표피박리증은 근거가 제한적인 범주로 옮겼고, 만성 증식성 칸디다증과 외장성 우췌성 증식증은 근거 부족으로 받아들이지 않았다. 초록에는 전체 목록과 개수가 없다.
 
-**공식 9개 OPMD:**
+**이 위키가 다루는 주요 OPMD (위키 정리, 합의문의 공식 목록 아님):**
 1. Leukoplakia (백반증)
 2. Erythroplakia (홍반증)
 3. Erythroleukoplakia (혼합형)
@@ -70,7 +70,7 @@ WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-ma
 8. Discoid Lupus Erythematosus (입술)
 9. Palatal lesions associated with reverse smoking
 
-**3단계 악성전환 위험 층화 (WHO 2021):**
+**3단계 악성전환 위험 층화 (위키 운영 기준; 합의문은 위험도 층화를 향후 연구로 남김):**
 | 등급 | 병소 | 추적 권고 |
 |---|---|---|
 | **고위험 (High)** | 홍반증, PVL, 고도이형성 OLK | 즉시 생검·절제; ≤3개월 추적 |
@@ -202,7 +202,7 @@ WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-ma
 | OLP MTR 8%, 절반이 4년 이후; 혀 변연 OR 3.55 | 낮음 (단일기관 후향, 전환 8건) | Zotti 2021 |
 | 홍반증 MTR ~33% | 낮음 (내러티브) | Kumari 2022 |
 | OSF MTR 7–30% | 낮음 (내러티브) | Lorini 2021 |
-| WHO 9개 OPMD 분류 | 전문가 합의 | Warnakulasuriya 2021 |
+| OPMD 분류 갱신(태선양 병소·만성 GVHD 추가) | 전문가 합의 | Warnakulasuriya 2021 (초록) |
 
 ---
 
@@ -219,7 +219,7 @@ WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-ma
 - [[oral-medicine/opmd/chiang-2021-lichen-planus-malignant-transformation-review]] — Zotti 2021 후향 코호트(n=100): 악성전환 8%, 유의 인자는 혀 변연뿐 (2026-12-27 정정)
 
 ### OPMD 분류·병인
-- [[oral-medicine/opmd/warnakulasuriya-2021-opmd-consensus-nomenclature-who]] — WHO 합의, 9개 OPMD, 3단계 위험 — **분류체계 기반**
+- [[oral-medicine/opmd/warnakulasuriya-2021-opmd-consensus-nomenclature-who]] — WHO 협력센터 합의: 태선양 병소·만성 GVHD 추가 (초록만 보유) — **분류체계 기반**
 - [[oral-medicine/opmd/warnakulasuriya-2020-opmd-comprehensive-review]] — OPMD 전 스펙트럼 포괄 내러티브 (위험인자·MTR·관리)
 - [[oral-medicine/opmd/lorini-2021-opmd-overview-risk-factors-therapies]] — OPMD별 위험인자·치료 알고리즘 매핑
 - [[oral-medicine/opmd/kumari-2022-opmd-etiology-pathogenesis-transformation]] — 이형성 등급과 악성전환 기전

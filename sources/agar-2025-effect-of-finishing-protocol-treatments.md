@@ -93,7 +93,7 @@ In-vitro 연구: ST 지르코니아 (super translucent zirconia) 60개(Vita YZ S
 - [[dental-materials/zirconia/steiner-2024-zirconia-conditioning-glazing-enamel-wear]] — glaze over a rough surface does not restore polished-level behavior; same finishing-protocol question, antagonist-wear outcome instead of optical
 - [[dental-materials/zirconia/aflatoonian-2025-deglazing-hydrothermal-aging-high-translucent-zirconia]] — glaze as a surface barrier (against LTD there, against optical shift here), and what deglazing costs
 - [[dental-materials/zirconia/janyavula-2013-wear-polished-glazed-zirconia-enamel]] — polished vs glazed zirconia wear paradigm this paper's esthetic argument extends
-- [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] — polishing as dominant surface variable
+- [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] — polishing effect depended on contact condition
 - [[dental-materials/zirconia/cokic-2024-coloring-multilayer-zirconia-pigment-agglomerates-ltd]] — pigments/stains alter local zirconia microstructure and LTD initiation, relevant to the chroma layer in CG
 
 ## 7. Glossary

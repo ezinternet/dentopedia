@@ -11,12 +11,12 @@
       "q": "임플란트 주위 연조직 dehiscence(PSTD)를 어떻게 인식해야 하는가?",
       "opts": [
         "질환이 있을 때만 드물게 발생하는 예외적 합병증",
-        "질환 없는 상태에서도 평균 46.2% 발생(Tavelli 2025, 221편) — '예외적 합병증'이 아니라 기대 가능한 자연 진행으로 봐야 함",
+        "질환 없는 상태에서도 유병률 46.2%(Tavelli 2025, 단면 연구 5편) — 드문 합병증이 아님",
         "발생률 5% 미만의 드문 사건",
         "임플란트 실패와 동의어"
       ],
       "ans": 1,
-      "rat": "PSTD는 질환 없는 상태에서도 평균 46.2% 발생(Tavelli 2025 AO/AAP SR+meta-regression, 221편) → '예외적 합병증'이 아니라 기대 가능한 자연 진행. 점막퇴축(MREC) 23.1%. 위험인자(식립 전 식별 가능): thin biotype(≤1mm), KT 폭 <2mm, 협측 위치, 즉시식립, 흡연, CTG 미시행.",
+      "rat": "PSTD는 질환 없는 상태에서도 유병률 46.2%(Tavelli 2025 AO/AAP SR+meta-regression, 단면 연구 5편 396개) → 드문 합병증이 아니다. 점막퇴축(MREC) 23.1%. 위험인자(식립 전 식별 가능): thin biotype(≤1mm), KT 폭 <2mm, 협측 위치, 즉시식립, 흡연, CTG 미시행.",
       "cite": "overviews/peri-implant-soft-tissue-dehiscence-prevention"
     },
     {
@@ -24,12 +24,12 @@
       "q": "PSTD 예방의 각화조직(KT) 임계값과 즉시식립 CTG의 효과가 최대인 대상은?",
       "opts": [
         "KT는 무관, CTG는 모든 환자에서 효과 동일",
-        "KT 2mm가 임계값(<2mm면 plaque/BoP/MBL 증가); 즉시식립 CTG는 midfacial 퇴축을 0.41 mm 줄이며 thin biotype 등 고위험에서 우선 고려(Seyssens 2021)",
+        "KT 2mm가 운영 기준(<2mm면 치태·퇴축·MBL 증가와 연관); 즉시식립 CTG는 midfacial 퇴축을 0.41 mm 줄이며 thin biotype 등 고위험에서 우선 고려(Seyssens 2021)",
         "KT ≥5mm 필요, CTG는 thick biotype에서 최대",
         "CTG는 효과가 없다"
       ],
       "ans": 1,
-      "rat": "KT 2mm가 임계값 — <2mm면 plaque/BoP/MBL 증가, 식립 전·후 KT 평가·증대가 1차 예방(Thoma 2018). 즉시식립 CTG는 midfacial 퇴축을 0.41 mm 줄이고(95% CI 0.21–0.61), 저자는 thin biotype 등 고위험에서 고려하라고 권고한다(Seyssens 2021). CTG vs 이종 콜라겐 매트릭스 우위는 marginal(Azadi 2025) → thin biotype 아니면 콜라겐 매트릭스 대체 가능.",
+      "rat": "KT 2mm는 운영 기준 — <2mm는 치태·퇴축·MBL 증가와 연관, BoP는 비유의(Sabri 2025). 즉시식립 CTG는 midfacial 퇴축을 0.41 mm 줄이고(95% CI 0.21–0.61), 저자는 thin biotype 등 고위험에서 고려하라고 권고한다(Seyssens 2021). CTG vs 이종 콜라겐 매트릭스 우위는 marginal(Azadi 2025) → thin biotype 아니면 콜라겐 매트릭스 대체 가능.",
       "cite": "overviews/peri-implant-soft-tissue-dehiscence-prevention"
     },
     {

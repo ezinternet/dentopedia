@@ -17,7 +17,7 @@ source: synthesis
 > [!summary] 한국어 핵심요약
 > - 핵심: 상악동 점액낭종(Antral Pseudocyst, AP)·점액저류낭종(Mucous Retention Cyst, MRC) 동반 상악동거상술 + 임플란트 의사결정 통합 framework(16편: 2 SR + 1 RCT + 4 cohort + 7 case + 2 review).
 > - 4단계 결정 트리: (0) 진단·감별 → (1) 위험 자체 평가 → (2) 처치 옵션 결정 → (3) 장기 trajectory 모니터링.
-> - Step 0 진단: 모든 dome-shaped radiolucency를 AP/MRC로 가정 금지 — odontogenic cyst·antrolith·mucocele·tumor 감별(Nosaka 2024); CBCT로 SMT·base·septa·ostium 평가(Yeung 2022).
+> - Step 0 진단: 모든 dome-shaped radiolucency를 AP/MRC로 가정 금지 — 치성 질환을 먼저 배제·치료하고, 8 mm 초과이거나 여러 개인 병소는 적출해 조직검사(Nosaka 2024); CBCT로 막 두께·격벽·자연공 평가(Yeung 2022).
 > - AP(가성낭종, 상피 없음, 염증 삼출액 골막하 축적) vs MRC(진성낭종, 상피 있음, 점액선 관 폐쇄) — 영상 구분 어렵고 조직학적; 임상은 size·증상·sinusitis 신호가 더 중요한 결정 인자.
 > - Step 1 위험: 낭종 자체는 implant 절대 금기 아님 — 임상적 유의 위험 미입증, survival 높게 유지(Anitua 2021 SR, 근거강함).
 > - Step 2 처치(subtype·size 기반): Type 1 PsC → untreated/흡인/제거 옵션, Type 2 MRC <20mm → 흡인 + 즉시 거상, Type 3 MRC >20mm → enucleation(Croco Eye) + 즉시 거상(Lee 2024).
@@ -55,7 +55,7 @@ AP/MRC는 임플란트 절대 금기가 아님(Anitua 2021 SR: 유의 위험 미
 **의사결정의 시작은 정확한 진단** — 모든 dome-shaped radiolucency를 AP/MRC로 가정하면 misdiagnosis 위험.
 
 ### CBCT 평가 standard
-[[sinus-lift/pseudocyst/yeung-2022-cbct-maxillary-sinus-pathology-review]] (HKU OMFS, Diagnostics 2022)는 CBCT를 통한 sinus pathology 평가 standard 정리:
+[[sinus-lift/pseudocyst/yeung-2022-cbct-maxillary-sinus-pathology-review]] (HKU OMFS, Diagnostics 2022)는 CBCT의 상악동 해부·병리 소견을 정리한 서술 리뷰다. 격벽 빈도(27.1–59.7%)와 막 비후 자료는 이 리뷰에서, 나머지 판정 기준은 위키의 다른 논문을 합친 운영 표다:
 
 | 항목 | 정상 | 병리 시사 |
 |---|---|---|
@@ -63,11 +63,11 @@ AP/MRC는 임플란트 절대 금기가 아님(Anitua 2021 SR: 유의 위험 미
 | **Antral Pseudocyst (AP)** | 없음 | Dome-shaped, base on sinus floor |
 | **MRC** | 없음 | 비슷한 dome — size 추적 필요 |
 | **Mucocele** | 없음 | Sinus 전체 침범 가능 (ENT 협진 강제) |
-| **Septa** | 47-58% (population 의존) | 술식 위험 (Yang 2024 OR 4.03) |
+| **Septa** | 27.1–59.7% (Yeung 2022) | 술식 위험 (Yang 2024 OR 4.03) |
 | **Ostium patency** | 개방 | 폐쇄 → sinusitis 위험 |
 
 ### 감별 framework
-[[sinus-lift/pseudocyst/nosaka-2024-sinus-elevation-radiopaque-lesions-review]] (Showa Univ Japan, JCM 2024)는 "Faintly radiopaque lesion"이 단순 AP가 아닐 수 있음 경계:
+[[sinus-lift/pseudocyst/nosaka-2024-sinus-elevation-radiopaque-lesions-review]] (JCM 2024, 증례 4건)는 희미한 방사선 불투과 병소가 단순 AP가 아닐 수 있음을 경계한다. 저자들은 치성 질환을 먼저 치료하고, 8 mm 초과·다발 병소는 적출해 조직검사한 뒤 AP로 확인되면 4개월 후 거상하며, 8 mm 미만 단일 병소는 동의 후 그대로 두고 거상한다. 골 파괴가 있으면 구강악안면외과에 의뢰한다. 아래 표는 위키의 운영 정리이며 antrolith·MRI 항목은 이 논문에 없다:
 
 | 가능성 | 영상 특징 | 추가 검사 | Sinus elevation |
 |---|---|---|---|
@@ -243,7 +243,7 @@ AP/MRC는 임플란트 절대 금기가 아님(Anitua 2021 SR: 유의 위험 미
    - Lesion (있다면) size·position·base
    - Septa, ostium patency
    - 동반 sinusitis 신호 (mucosal thickening 광범위)
-2. 감별진단 (Nosaka 2024 framework):
+2. 감별진단 (위키 운영 정리; Nosaka 2024는 8 mm 초과·다발이면 적출과 조직검사):
    - 단순 AP/MRC vs odontogenic cyst vs mucocele vs tumor
 3. ENT 협진 trigger 평가:
    - Lesion >20mm + ostium 근처

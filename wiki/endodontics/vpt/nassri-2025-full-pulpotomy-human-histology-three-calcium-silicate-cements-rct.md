@@ -107,5 +107,5 @@ Reasoning from this trial: it supports using any of the three cements as far as 
 - [[endodontics/vpt/komora-2024-comparison-bioactive-material-failure-rates]] — network meta-analysis of clinical failure; Biodentine and TotalFill not significantly different from MTA. This trial adds a histological layer.
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — CBCT after direct capping of sound third molars: Biodentine had the largest bridge volume, MTA the highest density; different model and procedure, so the null result here is not a direct contradiction.
 - [[endodontics/vpt/mtalsi-2026-pulpotomy-symptomatic-irreversible-pulpitis-mature-umbrella]] — clinical outcomes of pulpotomy for the same diagnosis in mature teeth.
-- [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — clinical MTA full pulpotomy in mature molars with reversible pulpitis.
+- [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — single-arm study of 52 mature permanent molars (44 with signs of irreversible pulpitis): 97.5% radiographic success in the first year, 92.7% at 3 years.
 - [[endodontics/anatomy/lee-2023-physiologic-dentin-regeneration-review]] — a bridge is not necessarily tubular physiologic dentin; tubularity was not assessed here.

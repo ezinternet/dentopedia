@@ -11,30 +11,26 @@ source_collection: external
 
 ## Three-line Summary
 
-Cureus 2023: Narrative review — robotics + AI in implant dentistry
+Editorial (Cureus 2023, Saudi Arabia) on robotics and artificial intelligence in implant dentistry. It has no search method, data or accuracy figures.
 
-robotic accuracy in placement, AI for diagnosis/treatment planning
+The authors expect robots to improve placement accuracy and reduce human error, and AI to help diagnosis, planning and implant choice. They mention better survival and satisfaction in case studies without giving numbers.
 
-ethical considerations; integration with digital workflows; case studies show improved survival rates and patient satisfaction.
+They name high initial cost, ethics and the balance between human expertise and technology as concerns, and propose oversight and regulatory frameworks.
 
 ## 세줄요약
 
-Cureus 2023: Narrative review — robotics + AI in implant dentistry
+임플란트 분야의 로봇과 인공지능을 다룬 사설(Cureus 2023, 사우디아라비아). 검색 방법, 자료, 정확도 수치가 없다.
 
-robotic accuracy in placement, AI for diagnosis/treatment planning
+저자들은 로봇이 식립 정확도를 높이고 사람의 실수를 줄이며, 인공지능이 진단, 계획, 임플란트 선택을 도울 것으로 기대한다. 증례 연구에서 생존율과 만족도가 좋아졌다고 언급하지만 수치는 없다.
 
-ethical considerations; integration with digital workflows; case studies show improved survival rates and patient satisfaction.
+높은 초기 비용, 윤리, 사람의 전문성과 기술 의존 사이의 균형을 과제로 들고, 감독과 규제 틀을 제안한다.
 
 ## 1. Key Results
-- Narrative review (Ministry of Health, Saudi Arabia)
-- Robotic systems: unparalleled accuracy in implant placement; reduces human error
-- AI algorithms: analyze patient data for diagnosis, treatment planning, implant design
-- Case studies demonstrate improved implant survival rates and patient satisfaction
-- Challenges: ethical considerations, human expertise balance, cost, technology reliability
-- Future: integration with digital workflows; collaborative development across disciplines
 
-## 2. Clinical Implications
-- Robotic guidance reduces surgeon-dependent variability in implant placement
-- AI diagnosis tools can flag high-risk cases for enhanced planning
-- Implementation barriers: cost, learning curve, regulatory framework
-- Responsible implementation requires interdisciplinary collaboration
+- Robots: expected gains in accuracy and fewer human errors.
+- AI: analysis of patient data for diagnosis, planning and implant design.
+- Concerns: initial investment, ethics, over-reliance on technology.
+
+## Limitations
+
+Opinion piece; claims are unquantified and cite secondary sources.

@@ -71,6 +71,6 @@ Column order in the extracted tables carried no printed group headers. Column 1 
 ## Related Papers
 
 - [[sinus-lift/lateral/lee-2023-impact-sinus-floor-elevation-techniques]] — network meta-analysis ranking lateral-window instruments by membrane perforation risk, where rotary burs rank worst and piezosurgery favourably; this RCT supplies the same directional perforation gradient (3 vs 2 vs 1) from primary data.
-- [[sinus-lift/lateral/monje-2016-sinus-membrane-perforation-reamer-drilling]] — retrospective case series of the dedicated reamer-drilling lateral window (12.5% perforation, lateral wall ≥1.25 mm safety threshold), the technique that constitutes this trial's "reamer" arm.
+- [[sinus-lift/lateral/monje-2016-sinus-membrane-perforation-reamer-drilling]] — abstract-only study of the dedicated reamer-drilling lateral window (12.5% perforation; authors consider it safe at lateral wall ≥1.25 mm), the technique that constitutes this trial's "reamer" arm.
 - [[sinus-lift/lateral/alalshaikh-2024-membrane-perforation-risk-factors-lateral-sinus-sr-ma]] — SR+MA quantifying septa, thin membrane and smoking as perforation risks and finding only a marginal piezosurgery advantage (p = 0.05), consistent with this trial's non-significant perforation difference.
 - [[sinus-lift/lateral/lim-2011-sinus-membrane-perforation-techniques-review]] — narrative review framing perforation prevention (piezo, CT planning, rounded window corners) as the primary strategy, the rationale behind the guided-piezo arm tested here.

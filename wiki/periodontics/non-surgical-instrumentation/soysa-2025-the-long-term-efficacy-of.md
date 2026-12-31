@@ -76,6 +76,6 @@ Adverse effects were rarely reported (gingival redness/tingling, headache, root 
 - [[periodontics/non-surgical-instrumentation/annisa-2023-chx-gel-chip-srp-sr-ma]] — CHX chips inferior to other local antimicrobials (tetracycline, minocycline) for PPD; consistent with Soysa's PPD benefit
 - [[periodontics/john-2017-network-meta-analysis-studies-included]] — NMA of SRP adjuncts: ~0.3 mm CAL gain and ~20% publication-bias inflation; overlapping trial pool, similar magnitude to Soysa's CAL 0.310 mm
 - [[periodontics/host-modulation/milinkovic-2025-local-systemic-antibiotics-periodontal-rct]] — single-session local antibiotic vs 7-day systemic AMX/MET: no difference at 6 months
-- [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]] — ADA guideline: local minocycline/CHX effective at PPD ≥5 mm sites
+- [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]] — ADA guideline: minocycline microspheres net benefit uncertain (CAL +0.24 mm, −0.06 to 0.55); chlorhexidine chip weak recommendation
 - [[periodontics/sanz-2020-treatment-stage-i-iii-periodontitis-efp]] — EFP stepwise guideline: local antibiotics of limited, site-specific use
 - [[periodontics/apatzidou-2022-cigarette-smoking-periodontal-implant-review]] — mechanisms of impaired healing in smokers

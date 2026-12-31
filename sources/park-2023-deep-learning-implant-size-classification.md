@@ -11,29 +11,30 @@ source_collection: external
 
 ## Three-line Summary
 
-Sci Rep 2023;13:16856: DL (VGG16) + clustering (k-means++) for
+Study (Sci Rep 2023) of VGG16 deep learning and k-means++ clustering for classifying the diameter (3.3, 4.1, 4.8 mm) and length (8, 10, 12 mm) of implants on periapical radiographs. All were Straumann Bone Level implants.
 
-implant diameter/length classification from periapical radiographs — DL accuracy
+Per-class accuracy exceeded 0.994 for deep learning and 0.983 for clustering. Tuning improved AUC significantly in 6 of 9 classes for deep learning and 4 of 9 for clustering; this is before versus after tuning, not one method against the other.
 
->0.994, AUC >0.975; clustering accuracy >0.983 across 9 implant size groups.
+The same 180 test images were used to pick and report the final model. Other systems were not tested, and the authors say comparison with dental professionals is still needed.
 
 ## 세줄요약
 
-Sci Rep 2023;13:16856: DL (VGG16) + clustering (k-means++) for
+치근단 방사선 사진에서 임플란트 직경(3.3, 4.1, 4.8 mm)과 길이(8, 10, 12 mm)를 VGG16 딥러닝과 k-means++ 군집으로 분류한 연구(Sci Rep 2023). 모두 Straumann Bone Level 임플란트다.
 
-implant diameter/length classification from periapical radiographs — DL accuracy
+군별 정확도는 딥러닝 0.994 초과, 군집 0.983 초과였다. 튜닝 뒤 AUC가 딥러닝은 9군 중 6군, 군집은 4군에서 유의하게 올랐는데, 이는 튜닝 전후 비교이지 두 방법을 견준 결과가 아니다.
 
->0.994, AUC >0.975; clustering accuracy >0.983 across 9 implant size groups.
+같은 시험 사진 180장으로 최종 모델을 고르고 성능도 보고했다. 다른 시스템은 시험하지 않았고, 저자들도 치과 의료인과의 비교가 더 필요하다고 했다.
 
 ## 1. Key Results
-- Periapical radiographs; 9 implant size groups (diameter × length combinations)
-- DL (VGG16, fine-tuned): accuracy >0.994; AUC-ROC >0.975; sensitivity >0.950
-- Clustering (k-means++ on 3 landmark coordinates): accuracy >0.983; AUC >0.947
-- Statistically significant improvement after model tuning vs baseline
-- Both models showed reliable performance; multicenter validation needed
 
-## 2. Clinical Implications
-- AI can identify implant size from routine periapical radiographs — useful for maintenance/complication management
-- Critical when patient records are unavailable (implant manufacturer identification)
-- DL outperforms clustering but both exceed clinical usefulness threshold
-- Prerequisite for AI-assisted complication management systems
+| Method | Per-class accuracy | AUC | Classes improved by tuning |
+|---|---|---|---|
+| VGG16 | > 0.994 | > 0.975 | 6 of 9 |
+| k-means++ | > 0.983 | > 0.947 | 4 of 9 |
+
+- Final VGG16 model classified 178 of 180 test images correctly.
+- No statistical comparison between the two methods.
+
+## Limitations
+
+One implant line and nine sizes; no independent external validation; no comparison with clinicians.

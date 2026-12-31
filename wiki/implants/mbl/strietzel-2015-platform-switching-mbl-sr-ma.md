@@ -20,41 +20,37 @@ tags: [platform-switching, marginal-bone-loss, implant, systematic-review, meta-
 
 ## Three-line Summary
 
-SR+MA (22 publications: 15 RCTs + 7 prospective controlled cohort studies; meta-analysis of 13 RCTs; PubMed/Web of Science/Embase, 2005–June 2013) comparing platform switching (PS) vs platform matching (PM) on marginal peri-implant bone levels.
+Systematic review and meta-analysis (22 publications to June 2013; 13 RCTs pooled) of marginal bone loss with platform switching (PS) and platform matching (PM).
 
-Platform switching significantly reduced marginal bone loss versus platform matching: weighted mean MBL 0.49 mm (95% CI 0.38–0.60) for PS vs 1.01 mm (95% CI 0.62–1.40) for PM (p<0.0001); 13/15 RCTs and 3/7 PCCS qualitatively favored PS.
+Pooled loss was 0.49 mm with PS and 1.01 mm with PM; the mean difference was 0.49 mm (95% CI 0.26–0.73), with very high heterogeneity (I² 96%).
 
-Platform switching is supported as a bone-preserving strategy, but most included studies had unclear or high risk of bias and short follow-up periods, warranting cautious interpretation of the magnitude of benefit.
+The authors describe a tendency favouring PS and say the question remains controversial, since most studies were short with unclear or high risk of bias. The Camlog Foundation funded the work.
 
 ## 세줄요약
 
-SR+MA (22편: RCT 15 + 전향적 대조 코호트 7; 메타분석 13 RCT; PubMed/Web of Science/Embase, 2005–2013년 6월) — 플랫폼 스위칭 (Platform Switching, PS) vs 플랫폼 매칭 (Platform Matching, PM)의 변연골 수준 비교.
+플랫폼 스위칭(PS)과 플랫폼 매칭(PM)의 변연골 소실을 비교한 체계적 문헌고찰·메타분석(2013년 6월까지 22편, RCT 13편 통합).
 
-PS가 PM 대비 변연골소실을 유의하게 감소: 가중 평균 MBL PS 0.49 mm (95% CI 0.38–0.60) vs PM 1.01 mm (95% CI 0.62–1.40), p<0.0001; RCT 15편 중 13편이 질적으로 PS 지지.
+통합 소실량은 PS 0.49 mm, PM 1.01 mm였고 평균차는 0.49 mm(95% CI 0.26–0.73)였다. 이질성이 매우 컸다(I² 96%).
 
-PS는 골보존 전략으로 지지되나, 대부분 연구에서 비뚤림 위험 불명확/높고 추적기간 짧아 효과 크기 해석 시 주의 필요.
+저자들은 PS에 유리한 경향이라고 하면서도 논란이 남는다고 했다. 대부분 추적이 짧고 비뚤림 위험이 불분명하거나 높았다. Camlog 재단이 연구비를 지원했다.
 
 ## Summary
-SR+MA (22 publications: 15 RCTs + 7 prospective controlled cohort studies) examining impact of platform switching on marginal bone levels. Meta-analysis of 13 RCTs: PS MBL 0.49 mm (CI 0.38–0.60) vs PM MBL 1.01 mm (CI 0.62–1.40), p<0.0001. Clear tendency favouring PS technique despite heterogeneity and unclear/high risk of bias in most included studies.
 
-## Key Contributions
-- 22 publications included (15 RCTs + 7 PCCS)
-- Meta-analysis of 13 RCTs: PS MBL 0.49 mm vs PM 1.01 mm (p<0.0001)
-- Qualitative: 13/15 RCTs and 3/7 PCCS show significantly less MBL for PS
-- Clear tendency favouring PS confirmed statistically
-- Limitation: unclear/high ROB in most studies; short follow-up periods
-- Search covers 2005 to June 2013
+Systematic review and meta-analysis (22 publications to June 2013; 13 RCTs pooled) of marginal bone loss with platform switching (PS) and platform matching (PM). Pooled loss was 0.49 mm with PS and 1.01 mm with PM; the mean difference was 0.49 mm (95% CI 0.26–0.73), with very high heterogeneity (I² 96%).
 
 ## Methodology
 SR+MA. Databases: PubMed, Web of Science, Journals@Ovid, Embase. Inclusion: RCTs and prospective controlled cohort studies comparing PS vs PM implant-abutment connections; published 2005–June 2013. Primary outcome: MBL changes. Meta-analysis: weighted mean difference; random-effects model. Quality assessment: ROB evaluation.
 
 ## Results
-- 22 publications eligible; 13 RCTs in meta-analysis
-- PS: weighted mean MBL 0.49 mm (95% CI 0.38–0.60)
-- PM: weighted mean MBL 1.01 mm (95% CI 0.62–1.40)
-- Difference: p<0.0001 favouring PS
-- Qualitative: 13/15 RCTs favoured PS significantly
-- Risk of bias: mostly unclear or high in included studies
+
+- **Pooled loss**: PS 0.49 mm (95% CI 0.38–0.60); PM 1.01 mm (0.62–1.40).
+- **Mean difference**: 0.49 mm (0.26–0.73), I² 96.2%.
+- **Individual RCTs**: most favoured PS significantly. The abstract counts 13 of 15; the tables and discussion add up to 12.
+- **Cohort studies**: 3 of 7 favoured PS.
+
+## Limitations
+
+Very high heterogeneity; mostly unclear or high risk of bias; short follow-up; funded by the Camlog Foundation.
 
 ## Related Papers
 - [[implants/mbl/di-girolamo-2016-platform-switching-matching-sr-ma]] — SR+MA: 15 RCTs, 1439 implants, confirming PS benefit

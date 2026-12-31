@@ -15,40 +15,38 @@ tags: [soft-tissue, keratinized-tissue, fgg, ctg, peri-implant, mucositis, mbl, 
 ---
 
 ## Three-line Summary
-SR+MA (Clin Oral Implants Res 2018) evaluating the effects of soft tissue augmentation procedures (FGG, CTG) on peri-implant health outcomes around dental implants.
 
-FGG and CTG significantly increased keratinized tissue (KT) width by 3–4 mm; sites with KT <2 mm showed higher plaque accumulation, bleeding on probing, and marginal bone loss compared to sites with ≥2 mm KT.
+Systematic review and meta-analysis (Clin Oral Implants Res 2018; 10 studies, 4 RCTs) of soft tissue grafting and peri-implant health.
 
-Maintaining ≥2 mm peri-implant KT is favorable for long-term implant health; this SR+MA established the foundational KT threshold used in subsequent consensus documents.
+Grafts to gain keratinized tissue improved gingival index versus maintenance (WMD 0.863, 95% CI 0.658–1.067) and gave less bone loss (−0.175 mm, p = 0.013), but final bleeding did not differ (p = 0.95). Connective tissue grafts to thicken mucosa did not improve bleeding, though bone loss was lower (WMD 0.110 mm, 0.067–0.154).
+
+The review did not test a 2 mm threshold or report the width gained. The authors say thickening grafts may not be recommended for biologic benefit alone, and evidence is scarce.
 
 ## 세줄요약
-임플란트 주위 연조직 증대술(FGG, CTG)이 건강에 미치는 영향을 평가한 SR+MA(Clin Oral Implants Res 2018).
 
-FGG·CTG는 각화조직(KT) 폭을 3–4 mm 유의하게 증가; KT <2 mm 부위는 ≥2 mm 대비 플라크·출혈·변연골소실(MBL) 모두 높음.
+연조직 이식이 임플란트 주위 건강에 미치는 영향의 체계적 문헌고찰·메타분석(Clin Oral Implants Res 2018; 10편, RCT 4편).
 
-임플란트 장기 건강을 위해 KT ≥2 mm 유지가 필요하며, 이 기준치는 이후 다수 컨센서스 문헌의 근거로 활용됨.
+각화조직을 늘리는 이식은 유지 관리만 한 경우보다 치은 지수가 좋았고(WMD 0.863, 95% CI 0.658–1.067) 골소실이 적었으나(−0.175 mm, p = 0.013), 최종 출혈은 차이가 없었다(p = 0.95). 점막을 두껍게 하는 결합조직이식(Connective Tissue Graft, CTG)은 출혈을 줄이지 못했지만 골소실은 적었다(WMD 0.110 mm, 0.067–0.154).
+
+2 mm 기준을 검증하거나 늘어난 폭을 보고하지는 않았다. 저자들은 생물학적 이점만을 이유로 점막 두께 증대를 권하기는 어렵다고 했고 근거가 매우 적다고 했다.
 
 ## Summary
-SR+MA: 임플란트 주위 연조직 이식술(FGG/CTG)이 각화조직 폭 **3-4mm 유의하게 증가**. 각화조직 <2mm → 점막염·MBL↑. **각화조직 ≥2mm 유지**가 임플란트 장기 건강에 유리.
 
-## 임계값: 각화조직 ≥2mm
+Systematic review and meta-analysis (Clin Oral Implants Res 2018; 10 studies, 4 RCTs) of soft tissue grafting and peri-implant health. Grafts to gain keratinized tissue improved gingival index versus maintenance (WMD 0.863, 95% CI 0.658–1.067) and gave less bone loss (−0.175 mm, p = 0.013), but final bleeding did not differ (p = 0.95). Connective tissue grafts to thicken mucosa did not improve bleeding, though bone loss was lower (WMD 0.110 mm, 0.067–0.154).
 
-| 각화조직 폭 | 임플란트 주위 건강 |
-|---|---|
-| <2mm | 플라크↑, 출혈↑, MBL↑ |
-| ≥2mm | 위생 관리 용이, 건강 유지 |
+## Results
 
-## 이식술 효과
+| Graft for | Bleeding | Other pooled results |
+|---|---|---|
+| Keratinized tissue | No difference at endpoint (p = 0.95) | Gingival index better (WMD 0.863, 0.658–1.067); bone loss less with apically positioned flap + autogenous graft (−0.175 mm, p = 0.013) |
+| Mucosal thickness (subepithelial CTG, 6 studies) | No significant improvement | Less marginal bone loss (WMD 0.110 mm, 0.067–0.154; p < 0.001) |
 
-| 술식 | 주요 효과 |
-|---|---|
-| FGG (유리치은이식) | 각화조직 폭 3-4mm 증가 |
-| CTG (결합조직이식) | 폭 증가 + 부피·심미 보완 |
+- Keratinized tissue grafts were done after the final restoration; the best timing could not be assessed.
+- The sentence on sites below 2 mm having more plaque and discomfort cites an outside study (Souza 2016).
 
-## Clinical Relevance
-- 임플란트 주위 각화조직 <2mm → 이식술 고려
-- 식립 전 또는 2차 수술 시 시행 권장
-- FGG: 폭 확보 목적 / CTG: 부피·심미 목적
+## Limitations
+
+Ten studies, high risk of bias in controlled trials, few studies per analysis, implant-level pooling, MEDLINE only.
 
 ## Related Papers
 - [[implants/mbl/mortazavi-2021-bone-loss-tissue-bone-level-implants]] — 임플란트 MBL에 영향하는 인자

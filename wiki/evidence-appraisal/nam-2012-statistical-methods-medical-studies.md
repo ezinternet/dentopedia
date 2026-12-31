@@ -19,7 +19,7 @@ Korean-language statistical test-selection guide (J Korean Med Assoc 2012, Yonse
 
 Covers the canonical clinician toolkit: t-test/ANOVA families with non-parametric analogues (Wilcoxon, Mann-Whitney, Kruskal-Wallis), chi-square family, survival analysis (log-rank test, Cox proportional-hazards), and multivariable regression (linear, logistic, mixed, Cox) — each illustrated with hypothetical clinical scenarios.
 
-A paired comparison reported with an unpaired t-test, or a survival outcome analyzed with chi-square, is a methodology red flag detectable by this flowchart; the 2012 date means it predates the modern emphasis on effect sizes, confidence intervals, and causal inference frameworks (DAGs, propensity scores).
+A paired comparison reported with an unpaired t-test, or a survival outcome analyzed with chi-square, is a methodology red flag detectable by this flowchart.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ A paired comparison reported with an unpaired t-test, or a survival outcome anal
 
 임상의 핵심 도구 모음 망라: t-test/ANOVA 계열 + 비모수 대응(Wilcoxon·Mann-Whitney·Kruskal-Wallis)·카이제곱 계열·생존분석(log-rank·Cox 비례위험)·다변량 회귀(선형·로지스틱·혼합·Cox) — 각 시나리오 예시 포함.
 
-대응 비교를 독립표본 t-test로 분석하거나 생존 결과를 카이제곱으로 처리하는 방법론 적신호를 이 flowchart로 감지 가능; 2012년 기준이라 효과크기·신뢰구간 우선 및 인과추론 프레임워크(DAG·성향점수) 이전임.
+대응 비교를 독립표본 t-test로 분석하거나 생존 결과를 카이제곱으로 처리하는 방법론 적신호를 이 flowchart로 감지할 수 있다.
 
 ## Summary
 The "which test do I use?" reference for clinicians who didn't take graduate-level biostatistics. Bridges the gap between Flechner/Monaghan (what does this number mean?) and Shin WJ 2015 (how do I pool across studies?).

@@ -11,30 +11,24 @@ source_collection: external
 
 ## Three-line Summary
 
-SR of 16 papers covering 2176 coronectomies: IAN injury 0.59%,
+Systematic review (PROSPERO-registered; 16 studies, 2,176 coronectomies) of complications after coronectomy of mandibular third molars close to the inferior alveolar nerve.
 
-lingual nerve injury 0.22%, infection 3.95%, root extraction 5.28% —
+Inferior alveolar nerve injury 0.59%, lingual nerve injury 0.22%, infection 3.95%, dry socket 1.12%, pain 22.04%. About half of the roots migrated, and 5.28% needed root removal; a further 1.13% needed another procedure for retained enamel or root exposure.
 
-coronectomy is a low-risk, feasible alternative to third molar extraction.
+The authors call coronectomy a low-risk option when roots contact the canal. There was no comparison group in the review question and only 5 of 16 studies were methodologically sound.
 
 ## 세줄요약
 
-SR of 16 papers covering 2176 coronectomies: IAN injury 0.59%,
+하치조신경에 가까운 하악 제3대구치 치관절제술(coronectomy)의 합병증을 본 체계적 문헌고찰(PROSPERO 등록; 16편, 2,176건).
 
-lingual nerve injury 0.22%, infection 3.95%, root extraction 5.28% —
+하치조신경 손상 0.59%, 설신경 손상 0.22%, 감염 3.95%, 건성 발치와 1.12%, 통증 22.04%였다. 치근은 약 절반에서 이동했고 5.28%는 잔존 치근을 발거했다. 법랑질 잔존이나 치근 노출로 다시 처치한 경우는 별도로 1.13%였다.
 
-coronectomy is a low-risk, feasible alternative to third molar extraction.
+저자들은 치근이 하악관에 닿을 때 위험이 낮은 선택지라고 했다. 완전 발치와 직접 비교한 고찰은 아니며, 방법론이 적절한 연구는 16편 중 5편뿐이다.
 
 ## 1. Document Information
 - **Journal**: Healthcare 2021, 9, 750
 - **DOI**: 10.3390/healthcare9060750
 - **PROSPERO**: CRD42020135485
-
-## 2. Key Contributions
-- Comprehensive SR on coronectomy feasibility and complication rates
-- 16 papers, 2176 coronectomies analyzed
-- Confirms coronectomy as a low-risk alternative when IAN proximity is a concern
-- Only 5 studies judged methodologically appropriate (quality assessment)
 
 ## 3. Methodology and Architecture
 - Systematic review; PROSPERO-registered
@@ -42,23 +36,24 @@ coronectomy is a low-risk, feasible alternative to third molar extraction.
 - Outcomes extracted: IAN injury, lingual nerve (LN) injury, infection, dry socket, root migration, extraction of remaining root, reintervention, pain
 
 ## 4. Key Results and Benchmarks
-| Complication | Rate |
+
+| Outcome | Rate |
 |---|---|
-| IAN injury | 0.59% |
+| Inferior alveolar nerve injury | 0.59% |
 | Lingual nerve injury | 0.22% |
 | Infection | 3.95% |
 | Dry socket | 1.12% |
-| Root extraction (reintervention) | 5.28% |
-| Any reintervention | 1.13% |
-| Pain | 22.04% (most reported complication) |
+| Pain | 22.04% |
+| Root migration | about 50% |
+| Removal of the remaining root | 5.28% |
+| Other reintervention (retained enamel, root exposure; six studies) | 1.13% |
 
-- IAN injury rate of 0.59% far lower than complete extraction (0.5–8%)
-- Root migration occurs over time but rarely requires re-extraction
+The 0.5–8% nerve injury range for complete extraction comes from the paper's introduction, not from this review's data.
 
 ## 5. Limitations and Future Work
-- Only 5 of 16 included studies were methodologically appropriate
-- Heterogeneous study designs and follow-up periods
-- No meta-analysis; descriptive SR only
+
+- No meta-analysis and no comparison with complete extraction.
+- Only 5 of 16 studies were methodologically appropriate; follow-up varied.
 
 ## 6. Related Work
 - Complements cervera-espert-2016 (SR+MA showing root migrates ~2mm/2yr)

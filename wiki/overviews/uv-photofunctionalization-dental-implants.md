@@ -78,7 +78,7 @@ The same single surface change acts across three interfaces — bone/osseointegr
 - **UV reverses aging without altering topography/composition.** Restores contact angle ≈0°, low carbon, electropositivity (Iwasa 2011; Park 2025; Ogawa 2025; Seol 2017 reports <20% carbon and positive charge post-UV).
 - **Tri-interface action from one change.** Bone, soft tissue, and bacteria all respond to the same superhydrophilic restoration (Park 2025; Komatsu 2026).
 - **Acceleration of stability development is the most consistent clinical signal.** OSI significantly higher (Lang 2022, MD=2.13, p=0.007); ISQ +21.9 in complex cases over healing (Hirota 2020); mixed early ISQ courses in uncontrolled cases (Seol 2017: 69→81 but also 82→76 and 85→79); accelerated stability is the most consistent clinical theme across 13 clinical studies (Komatsu 2026).
-- **Animal-level osseointegration benefit.** Pooled BIC significantly increased in bio-activated (UV) groups when follow-up was homogeneous (Pesce 2020).
+- **Animal-level osseointegration benefit.** In rabbits, BIC was significantly higher with UV in two of four pooled models and not significant in the other two (Pesce 2020).
 - **Benefit largest in compromised hosts.** Controlled diabetics gained more stability and lost less crestal bone (Krishna 2025); anatomically complex/atrophied cases reached 100% success and the largest ISQ gain (Hirota 2020); benefit qualitatively greatest in poor-quality bone and complex/staged cases (Lang 2022).
 - **Anti-bacterial / biofilm reduction.** Reduced early bacterial attachment and biofilm via anti-adhesion (Dorigatti 2015); reduced early bacterial attachment/biofilm was the most consistent finding across 9 bacterial studies (Komatsu 2026).
 
@@ -120,12 +120,12 @@ Dorigatti 2015 (in vitro, polymicrobial oral biofilm under saliva + blood) estab
 | Minamikawa | 2016 | in-vitro | acid-etched cpTi (0/1/3/6 mo) | Aging persists to 6 months; carbon not measured, its role is the authors' hypothesis |
 | Seol | 2017 | case-report | case series | Mixed early ISQ (69→81; also 82→76, 85→79); loading 1 wk–2 mo; no control |
 | Wagstaffe | 2019 | in-vitro | XPS/STM, single-crystal TiO2 + SLA/SLActive | Identifies hydrocarbon contamination as small organic acids (carboxylate-cation bridging), not oil; SLActive's thinner layer → higher RGD uptake at every pH |
-| Pesce | 2020 | sr+ma | 518→10 studies (MA 4 UV-rabbit) | UV/plasma may improve osseointegration; BIC significantly ↑ (homogeneous follow-up), I²>75%; quantitative signal rests on UV |
+| Pesce | 2020 | sr+ma | 518→10 studies (MA 4 UV-rabbit) | UV: BIC ↑ in 2 of 4 pooled models, other 2 NS; I²>75% in all; plasma not pooled |
 | Hirota | 2020 | prospective | 16 patients / 70 implants, 7-yr | Regular & complex 100% success, cancer-resection 22.2%; ISQ +21.9 in complex cases (15-min UV) |
 | Lang | 2022 | sr+ma | 7 studies, 430 pt / 734 implants | OSI MD=2.13 (p=0.007); 2-mo stability MD=3.48 (p=0.04); other timepoints & all MBL NS; I² up to 99%, high RoB |
 | Houshmand | 2023 | in-vitro | EDS, 24 SLA disks (UVC/UVB/control) | UVC sig ↓ carbon/nitrogen (p<0.001); UVB improves wettability only (contact angle 129.9°→58.9°) without sig carbon/nitrogen change — wavelength-dependent decontamination |
 | Park | 2025 | narrative-review | review | Tri-interface (bone/soft-tissue/bacteria) synthesis; hydrocarbon pellicle universal adversary; 1-min VUV removed more organic material than three comparators (laboratory) |
-| Ogawa | 2025 | narrative-review | review | 3D theory: material (D1), topography (D2), time/aging (D3); UV-PF resolves D3, topography is the remaining frontier |
+| Ogawa | 2025 | narrative-review | review | 3D theory: material (D1), topography (D2), time/aging (D3); UV-PF proposed to address D3 (cell and animal evidence); topography is the remaining frontier |
 | Krishna | 2025 | rct | split-mouth, controlled diabetics (abstract-only) | UV (20 s): ISQ gain 4.40 vs 2.60 (P<.029), OSI 1.42 vs 0.84 (P=.032), 9-mo distal CBL 0.35 vs 0.64 mm (P=.003) |
 | Farsiani | 2025 | rct | 21 patients / 42 implants | FD ↑ only at PF sites 1.075→1.103 (p=0.044) vs control no change (p=0.794); 100% survival; ISQ not measured (10-s UV) |
 | Komatsu | 2026 | sr | 34 studies (9 bacterial + 13 soft-tissue + 13 clinical) (abstract-only) | Surface-agnostic, positive-sum reframing; most consistent = ↓ early biofilm & accelerated stability; Ti strong, zirconia emerging |
@@ -160,11 +160,11 @@ Dorigatti 2015 (in vitro, polymicrobial oral biofilm under saliva + blood) estab
 - [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — human stability: case reports without a control group: early ISQ rose in some sites and fell in others; loading at 1 week to 2 months
 - [[implants/surface/wagstaffe-2019-rgd-tripeptide-adsorption-titania-surfaces]] — mechanism: hydrocarbon contamination identified as small organic acids (carboxylate-cation bridging), not oil; SLActive's thinner layer explains higher peptide uptake
 - [[implants/surface/houshmand-2023-uv-photofunctionalization-sla-titanium-disks]] — UVB-vs-UVC EDS comparison: UVC actually decontaminates, UVB only improves wettability
-- [[implants/surface/plasma/pesce-2020-photo-plasma-activation-titanium-sr-ma]] — pre-clinical SR+MA: BIC ↑ (quantitative signal rests on UV-rabbit), I²>75%
+- [[implants/surface/plasma/pesce-2020-photo-plasma-activation-titanium-sr-ma]] — pre-clinical SR+MA: UV in rabbits, BIC ↑ in 2 of 4 models, I²>75%; plasma not pooled
 - [[implants/surface/hirota-2020-uv-photofunctionalization-dental-implant-7year]] — longest human follow-up (7-yr); complex 100%, cancer-resection 22.2%, ISQ +21.9
 - [[implants/surface/lang-2022-photofunctionalization-implant-stability-marginal-bone-loss-sr-ma]] — clinical SR+MA: OSI/2-mo ISQ significant, MBL NS — the central quantitative anchor
 - [[implants/surface/park-2025-uv-photofunctionalization-osseointegration-soft-tissue]] — tri-interface narrative review; VUV 1-min; soft-tissue framing
-- [[implants/surface/ogawa-2025-3d-theory-osseointegration-material-topography]] — 3D theory: UV-PF resolves the time/aging dimension (D3)
+- [[implants/surface/ogawa-2025-3d-theory-osseointegration-material-topography]] — 3D theory: UV-PF is proposed to address the time/aging dimension (D3), from cell and animal data
 - [[implants/surface/krishna-2025-uv-photofunctionalization-diabetic-implant-stability-rct]] — RCT (abstract-only): UV benefit in controlled diabetics (ISQ/OSI/CBL)
 - [[implants/surface/farsiani-2025-photofunctionalized-implants-fractal-bone-analysis-rct]] — RCT: fractal-dimension imaging surrogate; PF sites gain, controls don't
 - [[implants/surface/komatsu-2026-uv-photofunctionalization-surface-agnostic-biofilm-soft-tissue-sr]] — newest/broadest SR (abstract-only): surface-agnostic, positive-sum reframe; Ti+zirconia

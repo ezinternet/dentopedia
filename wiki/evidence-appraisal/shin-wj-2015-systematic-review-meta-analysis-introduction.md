@@ -15,44 +15,41 @@ tags: [systematic-review, meta-analysis, heterogeneity, i-squared, publication-b
 
 ## Three-line Summary
 
-Korean-language SR/MA methodology primer (Hanyang Med Rev 2015) covering the full pipeline: systematic search/selection, quality assessment (Cochrane Risk of Bias tool), effect-size pooling (weighted inverse-variance), heterogeneity evaluation (I² 25/50/75 low/moderate/high heuristic; Cochran Q), fixed- vs random-effects model choice, and publication bias (funnel plot asymmetry + Egger's test).
+Korean primer on systematic review and meta-analysis (Hanyang Med Rev 2015): search and selection, quality assessment, effect sizes (mean difference, RR, OR), heterogeneity, model choice and publication bias.
 
-The I² heuristic (25/50/75) gives a defensible model-choice rule: I²>75% means pooled estimate is borderline meaningless — subgroup analyses should be read instead; pooling weights are inverse of within-study variance (fixed effects) vs within + between-study variance (random effects).
+The paper links model choice to Cochran's Q: fixed effect when P ≥ 0.10, random effects considered below that, and it adds that using random effects always, or both models, is the best approach. I² of 25/50/75% only grades heterogeneity.
 
-This is the most complete Korean-language SR/MA methodology paper in this wiki and the recommended single-source Korean read before tackling Cochrane or PROSPERO-registered SRs; limitations are pre-PRISMA 2020, no network meta-analysis coverage, and no GRADE certainty assessment.
+Subgroup analysis is for finding sources of heterogeneity and new hypotheses, not for conclusions. Funnel plots are judged by eye, and asymmetry does not always mean publication bias.
 
 ## 세줄요약
 
-한국어 SR/MA 방법론 입문 (Hanyang Med Rev 2015, 한양의대 신우종): 체계적 검색/선정·Cochrane Risk of Bias 질평가·효과크기 통합(가중 역분산)·이질성(I² 25/50/75 저/중/고 기준; Cochran Q)·고정/랜덤 효과모형 선택·출판편향(funnel plot 비대칭 + Egger) 전 과정 망라.
+체계적 문헌고찰과 메타분석을 소개한 국내 입문 논문(Hanyang Med Rev 2015). 검색과 선정, 질 평가, 효과 크기(평균차, RR, OR), 이질성, 모형 선택, 출판 비뚤림을 다룬다.
 
-I² 기준(25/50/75)은 모형 선택의 방어 가능한 규칙 제공: I²>75% 시 통합 효과추정은 무의미 — 소집단 분석을 대신 읽어야; 통합 가중치는 고정효과(연구 내 분산 역수)·랜덤효과(연구 내+간 분산 역수)로 구분.
+모형 선택은 Cochran Q로 설명한다. P ≥ 0.10이면 고정효과, 그 미만이면 변량효과를 고려하되, 항상 변량효과를 쓰거나 두 모형을 모두 쓰는 것이 가장 좋다고 했다. I² 25/50/75%는 이질성의 크기를 나눌 뿐이다.
 
-위키 증거평가 툴킷 중 가장 완결된 한국어 SR/MA 방법론 문헌으로, Cochrane·PROSPERO 등록 SR을 읽기 전 단일 한국어 필독 권장; 한계: PRISMA 2020 이전·네트워크 메타분석 미포함·GRADE 확실성 평가 미포함.
+하위군 분석은 결론이 아니라 이질성의 원인과 새 가설을 찾는 용도다. 깔때기 그림은 눈으로 판단하며, 비대칭이라고 모두 출판 비뚤림은 아니다.
 
 ## Summary
-The most complete Korean-language SR/MA methodology paper in this wiki. Shin IH 2009 is the lecture-style precursor; this is the journal-paper-level treatment. If you read only one Korean methodology source before tackling our Cochrane and PROSPERO-registered SRs, this is it.
 
-## Key Contributions
-- SR vs. MA distinction is sharp and operational: SR can exist without MA when heterogeneity is too high to pool.
-- I² heuristic (25/50/75 low/moderate/high) gives a defensible model-choice rule between fixed and random effects.
-- Funnel plot + Egger's test as the standard publication bias diagnostic; flags small-study effects.
+Korean primer on systematic review and meta-analysis (Hanyang Med Rev 2015): search and selection, quality assessment, effect sizes (mean difference, RR, OR), heterogeneity, model choice and publication bias. The paper links model choice to Cochran's Q: fixed effect when P ≥ 0.10, random effects considered below that, and it adds that using random effects always, or both models, is the best approach. I² of 25/50/75% only grades heterogeneity.
 
 ## Methodology
-- Narrative methodological review.
-- Maps the full SR/MA pipeline including quality assessment via Cochrane Risk of Bias tool.
-- Explains pooling weights as inverse of within-study variance (fixed effects) vs. within + between-study variance (random effects).
+
+Narrative methods review. AMSTAR is named for appraising systematic reviews; checklists and scales are compared.
 
 ## Results
+
 No original results.
 
 ## Clinical Applicability
-- When reading an SR+MA in our `implants/`, `bone-regeneration/`, `sinus-lift/`, etc. folders: first check the I². If I² > 75%, the pooled effect estimate is borderline meaningless — read the subgroup analyses instead.
-- Funnel plot inspection is a 30-second check that catches publication bias. Look for asymmetry, especially missing small studies on the "negative effect" side.
+
+- Read I² together with the direction and size of effects and the strength of evidence, not as a cut-off.
+- Do not draw conclusions from subgroup results: power is low and false positives and negatives are common.
+- Funnel asymmetry can also come from selection bias, poor study quality or heterogeneity, and needs many studies of varied size.
 
 ## Caveats
-- Pre-PRISMA 2020 — uses 2009 reporting items.
-- Does not cover network meta-analysis (NMA), which now appears in our dental SR+NMA pages (e.g., Azadi 2025, Camps-Font 2024).
-- Does not cover GRADE certainty assessment, which D'Arrigo 2024 implicitly assumes.
+
+Uses 2009-era reporting items; does not cover network meta-analysis or GRADE.
 
 ## Related Papers
 - [[evidence-appraisal/shin-ih-2009-meta-analysis-critical-interpretation]] — 같은 한국어, 강의 형식의 선행판.

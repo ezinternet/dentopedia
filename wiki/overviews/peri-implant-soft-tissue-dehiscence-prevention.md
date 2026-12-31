@@ -16,11 +16,11 @@ source: synthesis
 
 > [!summary] 한국어 핵심요약
 > - 핵심: 임플란트 주위 연조직 dehiscence(Peri-implant Soft Tissue Dehiscence, PSTD)의 예방·관리를 식립 전 평가 → 술식 → 유지관리 3단계 알고리즘으로 종합(15편).
-> - PSTD는 질환 없는 상태에서도 평균 46.2% 발생 — "예외적 합병증"이 아니라 기대 가능한 자연 진행으로 봐야 함(Tavelli 2025 AO/AAP SR+meta-regression, 221편).
+> - PSTD는 임플란트주위 질환이 없는 부위에서도 유병률 46.2%(단면 연구 5편, 396개 임플란트)로 흔하다(Tavelli 2025 AO/AAP SR+meta-regression).
 > - 점막퇴축(Mucosal Recession, MREC)은 23.1%; Galarraga-Vinueza 2025·Derks 2015도 유사 prevalence로 수렴.
 > - 위험인자(식립 전 식별 가능): thin biotype(≤1mm), 각화조직(Keratinized Tissue, KT) 폭 <2mm, 협측 위치, 즉시식립, 흡연, CTG 미시행.
 > - 보호인자: KT ≥2mm, CTG 동반, 적절한 emergence profile, 연조직 volume 증대, 비흡연.
-> - KT 2mm가 임상 임계값 — KT <2mm면 plaque/BoP/MBL 증가; 식립 전·후 KT 평가·증대가 1차 예방 술식(Thoma 2018 SR+MA).
+> - KT 2mm는 흔히 쓰는 운영 기준 — KMW <2mm는 치태·퇴축·MBL 증가와 연관되나 BoP는 유의하지 않음(Sabri 2025). KT 이식은 유지관리만 한 경우보다 치은지수와 골소실을 개선했으나 최종 출혈은 차이가 없었음(Thoma 2018 SR+MA).
 > - 2025 우산리뷰(Umbrella Review) 2편이 2mm 역치를 재확인: 각화점막 폭(Keratinized Mucosa Width, KMW) <2mm → 점막퇴축(Mucosal Recession) 동등오즈비(Equivalent Odds Ratio, eOR) 4.05·치태지수 eOR 5.34·치은지수 eOR 3.131·변연골소실(Marginal Bone Loss, MBL) eOR 1.852(Sabri 2025 메타-메타분석, 10 SR); Fathi 2025(10 SR)는 치태·염증·퇴축·MBL·환자 불편감 증가를 서술 종합.
 > - 정밀화: 탐침출혈(Bleeding on Probing, BoP)·탐침깊이(PD)는 umbrella 수준에서 비유의(Sabri 2025) → "KT <2mm면 BoP 증가"는 약화; PSTD에 직결되는 지표는 퇴축(eOR 4.05, p=0.03)이며 추적기간과 무관하게 지속.
 > - 두 우산리뷰는 독립 확증 2건이 아니다: 동일한 KM SR 풀(Ravidà 2022·Mahardawi 2023 등)을 재종합 — Fathi의 10편 중 최대 8편이 Sabri 기간(2012–2023)과 겹칠 수 있고, 둘 다 원발연구 중복(overlap) 보정 없음 → 근거 1줄로 계산.
@@ -37,7 +37,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of 15 wiki entries on peri-implant soft tissue dehiscence (PSTD) as a 3-stage prevention-to-management algorithm: PSTD averages 46.2% even in disease-free sites (Tavelli 2025 AO/AAP SR+meta-regression, 221 studies) — it is an expected natural progression, not an exceptional complication.
+Synthesis of 15 wiki entries on peri-implant soft tissue dehiscence (PSTD) as a 3-stage prevention-to-management algorithm: PSTD prevalence is 46.2% at implants without peri-implant disease (5 cross-sectional studies, 396 implants; Tavelli 2025 AO/AAP SR+meta-regression), so it is common rather than exceptional.
 
 Risk factors identifiable before placement: thin biotype (≤1 mm), keratinized tissue (KT) <2 mm, buccal malposition, immediate placement, smoking, no CTG; protective interventions (CTG/SCTG, KT ≥2 mm augmentation, soft-tissue volume) roughly halve prevalence; a thinner facial bone wall carries a higher risk of recession or resorption (Martins 2024, which sets no thickness cut-off).
 
@@ -45,7 +45,7 @@ Clinical algorithm: LOW risk → standard placement ± CTG; MOD → CTG or xenog
 
 ## 세줄요약
 
-임플란트 주위 연조직 열개(Peri-implant Soft Tissue Dehiscence, PSTD)는 질환 없는 상태에서도 평균 46.2% 발생(Tavelli 2025 AO/AAP SR+meta-regression, 221편) — 예외적 합병증이 아닌 기대 가능한 자연 진행.
+임플란트 주위 연조직 열개(Peri-implant Soft Tissue Dehiscence, PSTD)는 임플란트주위 질환이 없는 부위에서도 유병률 46.2%(단면 연구 5편, 396개; Tavelli 2025 AO/AAP SR+meta-regression)로 흔하다.
 
 위험인자(thin biotype·각화점막(Keratinized Tissue, KT) <2mm·협측 위치·즉시식립·흡연)는 식립 전 risk assessment로 식별 가능; 보호 술식(CTG/SCTG·KT 증대·연조직 두께 증대)으로 prevalence ~50% 감소; 협측 골판(Facial Bone Wall)이 얇을수록 위험이 높음(Martins 2024, 두께 기준값 없음).
 
@@ -56,7 +56,7 @@ Clinical algorithm: LOW risk → standard placement ± CTG; MOD → CTG or xenog
 | Stem | Type | Anchor 역할 |
 |---|---|---|
 | implants/tavelli-2025-soft-tissue-dehiscences-implant-sites-ao-aap | sr+ma | **AO/AAP 2025 — PSTD prevalence·incidence·위험·보호인자 정량 anchor** |
-| implants/thoma-2018-soft-tissue-augmentation-periimplant-health | sr+ma | FGG/CTG로 KT 3–4 mm 증가; KT <2 mm 시 plaque/BoP/MBL 증가 |
+| implants/thoma-2018-soft-tissue-augmentation-periimplant-health | sr+ma | KT 이식: 치은지수 개선(WMD 0.863)·골소실 0.175 mm 적음, 출혈 유의차 없음; CTG 두께 증대: 골소실 0.11 mm 적음 |
 | immediate-implant/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma | sr+ma | IIP+CTG midfacial 퇴축 0.41 mm 감소 |
 | immediate-implant/azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma | sr+ma (NMA) | CTG vs PRF·이종·동종 collagen matrix |
 | implants/peri-implantitis/derks-2015-peri-implant-health-disease-epidemiology | sr+ma | 점막염 43%·임플란트 주위염 22% prevalence |
@@ -79,24 +79,21 @@ Clinical algorithm: LOW risk → standard placement ± CTG; MOD → CTG or xenog
 |---|---|---|
 | PSTD (peri-implant soft tissue dehiscence) | **46.2%** | midfacial mucosa가 인접 자연치 또는 보철 종단점 대비 apical |
 | MREC (mucosal recession) | **23.1%** | 임플란트 platform/abutment margin 노출 |
-| ML apical shift (mucosal level) | 정량값 변동 | follow-up에 따라 |
+| ML apical shift (mucosal level) | 유병률 없음 | 5년 내 발생률 최대 23.6% |
 
-핵심: *질환이 없는* (disease-free) 코호트에서도 절반 가까이 dehiscence 발생. PSTD를 "예외적 합병증"이 아니라 *기대 가능한 자연 진행*으로 봐야 함. [확인]
+유병률은 단면 연구만의 값이다(PSTD 5편 396개, MREC 4편 1,012개). 부하 후 5년 내 발생률은 PSTD 최대 38.3%, MREC 최대 47.8%. [확인]
 
 **위험인자 (multi-level mixed-effects regression)**:
-1. Thin biotype (≤1 mm)
-2. Keratinized tissue width (KTW) <2 mm
-3. 협측 implant position (buccal malposition)
-4. 즉시식립 (vs 지연)
-5. 흡연
-6. CTG 미시행
+1. PSTD: 얇은 점막, 즉시식립, 연조직 증대 미시행
+2. 점막퇴축(MREC): 부족한 각화점막, 인접면 골소실
+3. 변연 하방 이동: 부족한 각화점막
+4. 협측 위치·흡연·볼록한 출현 형태는 개별 연구에서 나온 가능 인자일 뿐, 메타회귀 결과가 아님
 
 **보호인자**:
-1. KT ≥2 mm
-2. CTG 동반 (식립 시 또는 보철 단계)
-3. 적절한 emergence profile
-4. 연조직 volume augmentation
-5. 비흡연
+1. 가이드 수술
+2. 식립 시 골이식
+3. 연조직 증대
+4. 충분한 각화점막과 점막 두께
 
 **Galarraga-Vinueza 2025 (sr+ma, 102편, 13030명)** — Tavelli와 거의 동일한 prevalence (점막염 46%, 임플란트 주위염 21%). 위험인자도 일치 (치주염·흡연·당뇨·비만). 두 SR이 *수렴된 결론*을 제시. [확인]
 
@@ -106,14 +103,14 @@ Clinical algorithm: LOW risk → standard placement ± CTG; MOD → CTG or xenog
 
 ## Cluster 2 — KT/soft tissue 양이 결정적인 이유
 
-**Thoma 2018 (sr+ma)** — Free gingival graft (FGG)/CTG로 KT 3–4 mm 증가; KT <2 mm 시 plaque/BoP/MBL 증가. *KT 2 mm가 임상 임계값*. [확인]
+**Thoma 2018 (sr+ma)** — 10편(RCT 4편). KT를 늘리는 이식은 유지관리보다 치은지수가 낫고(WMD 0.863) 골소실이 0.175 mm 적었으나 최종 출혈은 차이가 없었다(p=0.95). 점막 두께를 늘리는 CTG도 출혈은 개선하지 못했고 골소실은 0.11 mm 적었다. 2 mm 기준을 직접 비교하지는 않았다. [확인]
 
 KT가 PSTD prevention의 핵심인 이유:
 - KT 부족 → 자기 위생 관리 어려움 → plaque 축적 → 점막염 → MBL → mucosal recession → PSTD
 - KT 부족 → 협측 mobile mucosa가 임플란트로 견인 → mechanical recession
 - Thin biotype + thin KT → buccal bone resorption 노출 → dehiscence
 
-Thoma 2018은 *식립 전·후 KT 평가와 증대가 PSTD 예방의 1차 술식*임을 SR+MA로 입증. [확인] *(Refined 2026-11-25 — see Cluster 2b: the BoP component is not significant at umbrella level, and "1차 술식" rests on association + short-term augmentation-efficacy evidence, not on trials showing augmentation prevents PSTD.)*
+KT 평가와 증대를 PSTD 예방의 1차 술식으로 두는 것은 위키의 운영 판단이다. Thoma 2018은 PSTD 예방이나 시행 시기를 평가하지 않았다. [확인] *(Refined 2026-11-25 — see Cluster 2b: the BoP component is not significant at umbrella level, and "1차 술식" rests on association + short-term augmentation-efficacy evidence, not on trials showing augmentation prevents PSTD.)*
 
 ---
 
@@ -141,8 +138,8 @@ Follow-up time was not a significant moderator — the KM-related risk is persis
 **Where they disagree** — peri-implantitis: Fathi concludes KM deficiency raises peri-implantitis risk (via Mahardawi OR 2.78); Sabri finds insufficient evidence / no significant association for disease prevalence. This is a method difference on overlapping inputs (narrative re-citation of one SR vs pooled Hedges' g across SRs), not new contradictory data. For PSTD the disagreement is moot: both agree on recession, plaque, inflammation and MBL. [확인]
 
 **Refinement of held claims**:
-- Cluster 2 / Thoma 2018 "KT <2 mm → plaque/BoP/MBL ↑": plaque and MBL are confirmed at umbrella level; **BoP is not** (Sabri NS; Fathi reports Longoni 2019's bleeding difference as a non-significant trend). [확인]
-- Tavelli 2025 risk factor "KTW <2 mm" (Cluster 1) is consistent with the umbrella recession eOR 4.05 — but note the outcome is *mucosal recession*, not the broader PSTD definition Tavelli uses. [확인]
+- Cluster 2 "KT <2 mm → plaque/BoP/MBL ↑" (an earlier wiki statement, not a Thoma 2018 result): plaque and MBL are confirmed at umbrella level; **BoP is not** (Sabri NS; Fathi reports Longoni 2019's bleeding difference as a non-significant trend). [확인]
+- Tavelli 2025 (Cluster 1) links limited keratinized mucosa to *mucosal recession* and apical margin shift, not to PSTD, which is consistent with the umbrella recession eOR 4.05. [확인]
 
 **Is augmentation indicated?** Fathi's indication mapping: FGG = first-line for KMW gain and bleeding-index improvement; CTG = superior to XCM for gingival thickness; XCM = viable alternative at esthetic or low-morbidity sites (comparable to CTG for KMW and PAS). Both umbrellas are **association** evidence; Fathi explicitly states long-term interventional data are insufficient and causality is unproven. So the defensible indication is: KMW <2 mm is a modifiable risk marker for recession, and augmentation reliably adds KM — but no RCT shows that augmenting KM prevents PSTD over time. Reserve "mandatory pre-placement FGG" language for sites where KM <2 mm coexists with other PSTD risk factors (thin phenotype, buccal position, immediate placement) — the HIGH tier of the algorithm below. [미검증 — Claude 해석]
 
@@ -322,9 +319,9 @@ Papers that cite this overview but were not yet covered above.
 
 > **모범답안**: Thin biotype + 즉시식립 = **Moderate risk tier** → 이 오버뷰는 **CTG(결합조직이식) 또는 이종 콜라겐 매트릭스 필수 + 소켓 이식 + 구개측 위치**를 권고한다. Seyssens 2021(SR+MA)에서 IIP+CTG는 midfacial 퇴축을 평균 0.41mm 줄였고, 저자는 thin biotype 같은 고위험 증례에서 CTG를 고려하라고 권고했다. 해부학적 근거: Martins 2024에서 협측 골판(Facial Bone Wall)이 얇을수록 퇴축·흡수 위험이 높았고, 간극 이식과 연조직 증대의 병용이 가장 예측 가능해 보이나 필수는 아니라고 했다. CTG vs 이종 콜라겐 매트릭스의 우위는 통계적으로 marginal(Azadi 2025 NMA)이므로 thin biotype이 아닌 경우 콜라겐 매트릭스 대체도 가능하다.
 
-**Q2.** 유지관리 중인 임플란트 환자에서 임플란트 주위 연조직 열개(PSTD)가 46.2% 발생률이라는 사실은 환자 설명과 recall 계획에 어떤 의미입니까? *(근거: Tavelli 2025 AO/AAP SR+MA)*
+**Q2.** 유지관리 중인 임플란트 환자에서 임플란트 주위 연조직 열개(PSTD)가 46.2% 유병률이라는 사실은 환자 설명과 recall 계획에 어떤 의미입니까? *(근거: Tavelli 2025 AO/AAP SR+MA)*
 
-> **모범답안**: Tavelli 2025(AO/AAP SR+meta-regression, 221편)는 "질환 없는 상태에서도 평균 46.2%의 PSTD 발생"을 보고한다. 이는 PSTD를 **예외적 합병증이 아니라 기대 가능한 자연 진행**으로 재분류해야 함을 의미한다. 환자 설명: "임플란트 시술 후 협측 점막이 약간 내려가는 것은 일부 환자에서 기대되는 과정입니다 — 그래서 정기 검진이 중요합니다." Recall 계획: 모든 임플란트 환자에서 매 내원 시 midfacial 점막 수준을 측정·기록하고, ≥1mm 퇴축 + 심미 불만족 시 CTG 보강 시점을 결정한다.
+> **모범답안**: Tavelli 2025(AO/AAP SR+meta-regression, 221편)는 "질환 없는 상태에서도 PSTD 유병률 46.2%"을 보고한다(단면 연구 5편, 396개 임플란트의 유병률). 즉 PSTD는 **드문 합병증이 아니다**. 환자 설명: "임플란트 시술 후 협측 점막이 약간 내려가는 것은 일부 환자에서 기대되는 과정입니다 — 그래서 정기 검진이 중요합니다." Recall 계획: 모든 임플란트 환자에서 매 내원 시 midfacial 점막 수준을 측정·기록하고, ≥1mm 퇴축 + 심미 불만족 시 CTG 보강 시점을 결정한다.
 
 **Q3.** 기존 임플란트 환자에서 PSTD 3mm + 협측 골 결손이 발견됐습니다. 이 오버뷰의 관리 알고리즘을 적용하세요. *(근거: 기존 PSTD 관리 사다리)*
 

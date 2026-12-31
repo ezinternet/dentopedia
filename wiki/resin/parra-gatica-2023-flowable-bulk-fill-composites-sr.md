@@ -60,5 +60,5 @@ Key strategies for stress reduction: modified monomer chemistry, improved monome
 ## Related Papers
 - [[resin/boaro-2019-bulk-fill-composites-clinical-properties-sr-ma]] — SR+MA on bulk-fill clinical + physicochemical properties; confirms flowable DC superior to conventional at >2 mm
 - [[resin/meereis-2018-polymerization-shrinkage-stress-resin-sr-ma]] — in vitro SR+MA on composition strategies for shrinkage stress; resin matrix modification most effective
-- [[resin/silva-2023-bulk-fill-vs-conventional-resins-umbrella]] — umbrella review on bulk-fill vs. conventional; similar behavior across properties
-- [[resin/zailai-2025-bulk-fill-vs-conventional-composites-clinical-sr-ma]] — clinical RCT evidence showing equivalent survival rates
+- [[resin/silva-2023-bulk-fill-vs-conventional-resins-umbrella]] — umbrella review on bulk-fill vs. conventional; pooled clinical outcomes not significantly different
+- [[resin/zailai-2025-bulk-fill-vs-conventional-composites-clinical-sr-ma]] — SR+MA (9 RCTs): failure not significantly different (RR 0.82, 95% CI 0.33–2.01); equivalence not tested.

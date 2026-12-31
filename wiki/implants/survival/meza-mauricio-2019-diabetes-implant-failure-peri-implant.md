@@ -69,5 +69,5 @@ The abstract also flags a recurring methodological gap across the underlying evi
 ## Related Papers
 
 - [[implants/survival/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] — larger, later (89-study) SR+MA finding 77.7% higher failure odds in DM overall, but localized to the maxilla; illustrates how a bigger, more granular later analysis can surface a failure signal that this 2019 umbrella review's constituent (pre-2018) meta-analyses did not detect.
-- [[implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] — SR concluding well-controlled DM (HbA1c <8%) performs comparably to healthy patients; consistent with this umbrella review's "no significant failure difference" finding, while adding the glycemic-control stratification this umbrella review notes is generally missing from the underlying evidence.
+- [[implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] — SR concluding controlled DM performs similarly (no HbA1c cut-off given) to healthy patients; consistent with this umbrella review's "no significant failure difference" finding.
 - [[overviews/diabetic-patient-immediate-implant-decision]] — cross-paper synthesis of DM and implant-timing decisions; this umbrella review's AMSTAR-2 caution is relevant context for weighing how much confidence to place in any single constituent SR cited there.

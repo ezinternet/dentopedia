@@ -61,5 +61,5 @@ Lingual IAC position (canal on tongue side of roots) is significantly associated
 | Meta-analysis result | Lingual vs buccal: OR 4.96 (95% CI 2.11–11.62; p=0.0002; I²=65%) |
 
 ## Related Papers
-- [[oral-surgery/nerve-injury/sarikov-2014-ian-injury-third-molar-review]] — IAN paresthesia 0.35–8.4%; additional risk factors (age, impaction type, surgeon experience)
+- [[oral-surgery/nerve-injury/sarikov-2014-ian-injury-third-molar-review]] — IAN paresthesia 0.35–8.4%; age over 24 and panoramic signs as risk factors; impaction type and surgeon seniority not significant in the body text
 - [[oral-surgery/third-molar/damico-2025-third-molar-surgical-indications-guidelines]] — coronectomy as option for high IAC-risk cases

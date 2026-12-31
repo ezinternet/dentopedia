@@ -71,7 +71,7 @@ The paper's argument is material matching: polishing kits are formulated against
 - [[dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia]] — same grind-then-polish question on Y-TZP but with flexural strength; agrees that polishing, not overglazing, remediates grinding damage.
 - [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] — converts surface finish into antagonist enamel wear across three contact modes; supplies the wear endpoint this roughness study omits.
 - [[dental-materials/zirconia/janyavula-2013-wear-polished-glazed-zirconia-enamel]] — polished zirconia caused the least enamel wear and glazed the most; same "polish instead of glaze" conclusion.
-- [[dental-materials/zirconia/park-2014-antagonist-wear-cad-cam-zirconia-enamel]] — surface roughness was the primary predictor of antagonist wear on polished CAD/CAM zirconia.
+- [[dental-materials/zirconia/park-2014-antagonist-wear-cad-cam-zirconia-enamel]] — polished Zirkonzahn zirconia wore enamel less than stained and glazed (1.11 vs 3.07 mm³); roughness was not analysed as a predictor.
 - [[dental-materials/zirconia/sarabi-2024-grinding-ltd-flexural-strength-zirconia]] — extends the grinding/polishing variables to strength after hydrothermal and mechanical degradation (LTD).
 - [[dental-materials/zirconia/ramos-2016-grinding-heat-treatment-zirconia-flexural]] — grinding did increase monoclinic content there, a contrast that sharpens the cooling/time explanation offered here.
 - [[dental-materials/zirconia/kosmac-1999-grinding-sandblasting-flexural-strength-zirconia]] — foundational evidence that grinding lowers Y-TZP strength, the risk this polishing protocol is meant to contain.

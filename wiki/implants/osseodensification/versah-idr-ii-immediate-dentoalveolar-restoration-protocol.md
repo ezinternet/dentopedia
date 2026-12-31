@@ -1,12 +1,12 @@
 ---
 title: "Osseodensification Immediate Dentoalveolar Restoration (IDR) II Technique (REV06)"
 authors: Versah LLC
-year: 2024
+year: 2025
 date: 2026-05-28
 doi: (manufacturer document)
 source: versah-idr-ii-immediate-dentoalveolar-restoration-protocol.md
 category: [implants/osseodensification]
-evidence_level: narrative-review
+evidence_level: manual
 pdf_path: /Users/oracleneo/llm-wiki/papers/versah-idr-ii-immediate-dentoalveolar-restoration-protocol.pdf
 pdf_filename: versah-idr-ii-immediate-dentoalveolar-restoration-protocol.pdf
 source_collection: external
@@ -15,34 +15,35 @@ tags: []
 
 ## Three-line Summary
 
-Versah IDR II manufacturer protocol (2-page, REV06, narrative-review) for severely compromised sockets with full buccal-wall loss and thin biotype/gingival recession: atraumatic extraction → Densah OD prep → palatal-wall implant anchorage → triple graft from maxillary tuberosity → screw-retained provisional.
+Versah manufacturer protocol IDR II (REV06, ©2025) for sockets with total loss of the buccal wall together with a thin biotype or gingival recession.
 
-Outcome is single-stage rehabilitation of a high-risk esthetic socket relying on palatal-wall primary stability and the combined bone + soft-tissue (triple) graft for buccal-wall reconstruction; cemented restorations are explicitly contraindicated.
+After atraumatic extraction and Densah preparation, the implant is anchored in the remaining palatal bone. A triple graft from the maxillary tuberosity rebuilds the buccal wall, and particulate autogenous bone from the same site fills the gap, especially buccally.
 
-Operator-dependent technique (tuberosity harvest, sole palatal anchorage); not peer-reviewed and outcome variance is unquantified in the protocol document.
+The provisional and final crowns are screw-retained; cemented restorations are contraindicated. The document gives no outcome data.
 
 ## 세줄요약
 
-Versah IDR II 프로토콜(2페이지, REV06) — 협측골 완전 소실 + 얇은 biotype/치은퇴축 증례에 대한 즉시 임플란트 식립 적응증의 제조사 프로토콜.
+협측 골벽이 모두 없고 얇은 치은 또는 치은 퇴축이 함께 있는 발치와를 위한 Versah 제조사 프로토콜 IDR II(REV06, ©2025).
 
-무외상 발치 + Densah OD 버 준비 → **구개벽(palatal wall)에서만 1차 안정성 확보** → 상악 결절에서 골+연조직 합성 triple graft 채취·충전 → 즉시 스크루 유지 임시보철(cement 방식 금지) → 최소 4개월 치유 후 최종 screw-retained 크라운.
+비외상성 발치와 Densah 형성 뒤 남은 구개측 골에 임플란트를 고정한다. 상악 결절에서 얻은 삼중 이식편으로 협측 벽을 재건하고, 같은 부위의 입자형 자가골로 간격, 특히 협측을 채운다.
 
-제조사 마케팅 문서로 동료 심사 미통과; 결절 채취 및 구개벽 단독 고정이 술자 의존적이며 임상 결과 수치 미제시로 근거 수준이 낮다.
+임시와 최종 보철 모두 나사 유지형이며 시멘트 유지는 금기다. 성적 자료는 없다.
 
 ## Summary
-Versah Immediate Dentoalveolar Restoration II manufacturer protocol (2-page, REV06) for severely compromised sockets with full buccal wall loss and thin/recessed soft tissue — single-procedure implant + bone/soft-tissue graft + provisional.
 
-## Key Contributions
-Vendor reference protocol for the IDR II indication: severe socket compromise (no buccal wall + thin biotype + recession). Differs from IDR I by harvesting a combined bone + soft tissue (triple) graft from maxillary tuberosity, with mandatory screw-retained provisional (cemented contraindicated).
+Versah manufacturer protocol IDR II (REV06, ©2025) for sockets with total loss of the buccal wall together with a thin biotype or gingival recession. After atraumatic extraction and Densah preparation, the implant is anchored in the remaining palatal bone. A triple graft from the maxillary tuberosity rebuilds the buccal wall, and particulate autogenous bone from the same site fills the gap, especially buccally.
 
 ## Methodology
-Six-step clinical protocol: atraumatic extraction + degranulation → Densah OD prep → palatal wall anchorage → triple graft harvest → screw-retained provisional → 4-month healing → screw-retained final crown.
+
+Seven steps: atraumatic extraction and degranulation, Densah preparation, implant anchored in palatal bone, triple graft, compaction of particulate tuberosity bone into the gap, screw-retained provisional, 4-month healing and final screw-retained crown.
 
 ## Results
-Protocol outcome: single-stage rehabilitation of high-risk esthetic socket; relies on palatal wall implant anchorage and triple graft for buccal wall reconstruction. Cemented restorations explicitly contraindicated.
+
+No outcome data. Cemented restorations are contraindicated.
 
 ## Limitations
-Manufacturer marketing document — not peer-reviewed. Highly operator-dependent (triple graft harvest from tuberosity, primary stability solely from palatal wall). Outcome variance not quantified in protocol. Cross-reference [[darosa-2019-immediate-dentoalveolar-restoration-osseodensification-periodontal]] for the peer-reviewed clinical IDR rationale.
+
+Manufacturer document, not peer-reviewed. For the published rationale see [[darosa-2019-immediate-dentoalveolar-restoration-osseodensification-periodontal]].
 
 ## Related Papers
 - [[immediate-implant/gap-grafting/darosa-2019-immediate-dentoalveolar-restoration-osseodensification-periodontal]]

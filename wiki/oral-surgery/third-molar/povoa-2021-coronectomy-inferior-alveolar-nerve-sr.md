@@ -15,42 +15,47 @@ tags: [coronectomy, third-molar, IAN, nerve-injury, oral-surgery]
 
 ## Three-line Summary
 
-PROSPERO-registered systematic review (16 studies, 2,176 coronectomy cases) documenting the full complication profile of mandibular third molar coronectomy including IAN injury, lingual nerve injury, infection, dry socket, root migration, and reintervention rates.
+Systematic review (PROSPERO-registered; 16 studies, 2,176 coronectomies) of complications after coronectomy of mandibular third molars close to the inferior alveolar nerve.
 
-IAN injury rate was only 0.59% (versus 0.5–8% for complete extraction); lingual nerve injury 0.22%; infection 3.95%; dry socket 1.12%; root re-extraction required in 5.28%; pain was the most commonly reported complication (22.04%); only 5/16 studies met high methodological quality standards.
+Inferior alveolar nerve injury 0.59%, lingual nerve injury 0.22%, infection 3.95%, dry socket 1.12%, pain 22.04%. About half of the roots migrated, and 5.28% needed root removal; a further 1.13% needed another procedure for retained enamel or root exposure.
 
-Coronectomy is confirmed as a safe and feasible alternative when third molar roots contact the inferior alveolar canal, but the evidence base is hampered by low study quality — higher-quality RCTs are needed for definitive recommendations.
+The authors call coronectomy a low-risk option when roots contact the canal. There was no comparison group in the review question and only 5 of 16 studies were methodologically sound.
 
 ## 세줄요약
 
-PROSPERO 등록 체계적 문헌고찰(16편, 2,176례): 하악 제3대구치 치관절제술의 하치조신경 손상, 설신경 손상, 감염, 건성치조염, 치근 이동, 재수술 포함 전체 합병증 프로파일 기술.
+하치조신경에 가까운 하악 제3대구치 치관절제술(coronectomy)의 합병증을 본 체계적 문헌고찰(PROSPERO 등록; 16편, 2,176건).
 
-하치조신경(IAN) 손상 0.59%(완전 발치 0.5–8% 대비); 설신경 손상 0.22%; 감염 3.95%; 건성치조염 1.12%; 치근 재발치 필요 5.28%; 통증이 가장 흔한 합병증(22.04%); 고방법론 질 연구는 16편 중 5편뿐.
+하치조신경 손상 0.59%, 설신경 손상 0.22%, 감염 3.95%, 건성 발치와 1.12%, 통증 22.04%였다. 치근은 약 절반에서 이동했고 5.28%는 잔존 치근을 발거했다. 법랑질 잔존이나 치근 노출로 다시 처치한 경우는 별도로 1.13%였다.
 
-하치조신경관 접촉 증례에서 치관절제술의 안전성·실행 가능성 확인 — 단 연구 질 저하로 확정적 권고를 위한 고품질 RCT 추가 필요.
+저자들은 치근이 하악관에 닿을 때 위험이 낮은 선택지라고 했다. 완전 발치와 직접 비교한 고찰은 아니며, 방법론이 적절한 연구는 16편 중 5편뿐이다.
 
 ## Summary
-Systematic review of 16 studies covering 2,176 관상절제술 (coronectomy, intentional partial odontectomy) cases. The 하치조신경 (Inferior Alveolar Nerve, IAN) injury rate was only 0.59%, compared to 0.5–8% for complete third molar extraction. Lingual nerve injury occurred in 0.22%. Infection rate was 3.95%, dry socket 1.12%, and root re-extraction required in 5.28% of cases. Pain was the most commonly reported complication (22.04%). Only 5 of 16 studies met high methodological quality standards; PROSPERO-registered.
 
-## Key Contributions
-- Confirms coronectomy as a low-risk alternative when third molar roots are in contact with the IAC
-- Documents full complication profile across 16 studies
-- Highlights poor study quality overall — calls for higher-quality RCTs
+Systematic review (PROSPERO-registered; 16 studies, 2,176 coronectomies) of complications after coronectomy of mandibular third molars close to the inferior alveolar nerve. Inferior alveolar nerve injury 0.59%, lingual nerve injury 0.22%, infection 3.95%, dry socket 1.12%, pain 22.04%. About half of the roots migrated, and 5.28% needed root removal; a further 1.13% needed another procedure for retained enamel or root exposure.
 
 ## Methodology
 - Prospero-registered SR; RCTs, CCTs, prospective/retrospective studies with/without control groups
 - Outcomes: IAN injury, lingual nerve injury, infection, dry socket, root migration, reintervention, pain
 
 ## Results
-| Complication | Rate |
+
+| Outcome | Rate |
 |---|---|
-| IAN injury | 0.59% |
+| Inferior alveolar nerve injury | 0.59% |
 | Lingual nerve injury | 0.22% |
 | Infection | 3.95% |
 | Dry socket | 1.12% |
-| Root extraction needed | 5.28% |
-| Reintervention | 1.13% |
-| Pain reported | 22.04% |
+| Pain | 22.04% |
+| Root migration | about 50% |
+| Removal of the remaining root | 5.28% |
+| Other reintervention (retained enamel, root exposure; six studies) | 1.13% |
+
+The 0.5–8% nerve injury range for complete extraction comes from the paper's introduction, not from this review's data.
+
+## Limitations
+
+- No meta-analysis and no comparison with complete extraction.
+- Only 5 of 16 studies were methodologically appropriate; follow-up varied.
 
 ## Related Papers
 - [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] — SR+MA: root migrates ~2mm/2yr, less IAN injury vs extraction
