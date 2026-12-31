@@ -17,7 +17,7 @@ tags: [overdenture, attachment, locator, bar, telescopic, magnet, prosthodontic-
 
 SR+MA of 14 RCTs/crossover trials (2010–2020, all low risk of bias via Cochrane RoB tool) compared bar, locator, ball, telescopic, and magnet attachments for mandibular implant overdentures on retention, tissue response, patient satisfaction, and implant survival.
 
-Bar attachments achieved the highest retention, telescopic attachments the highest patient satisfaction, locator attachments were advantageous with limited interarch space (<10 mm) or angulated implants (up to ~40°), and magnet attachments performed worst on both retention and soft-tissue response.
+Bar attachments achieved the highest retention, telescopic attachments the highest patient satisfaction, locator attachments were advantageous with limited interarch space or angulated implants (up to 50°), and magnet attachments performed worst on both retention and soft-tissue response.
 
 Implant survival did not differ significantly across attachment types, meaning attachment choice should be driven by anatomical constraints, hygiene access, and patient expectations rather than fear of implant failure.
 
@@ -25,7 +25,7 @@ Implant survival did not differ significantly across attachment types, meaning a
 
 SR+MA(RCT/크로스오버 14편, 2010–2020, Cochrane RoB 저위험)로 하악 임플란트 오버덴처 어태치먼트 5가지(바·로케이터·볼·텔레스코픽·자석)를 유지력·연조직 반응·환자만족도·임플란트 생존율 측면에서 비교하였다.
 
-바 어태치먼트가 유지력 최고, 텔레스코픽이 환자만족도 최고, 로케이터는 협소한 악간공간(<10 mm)이나 경사 임플란트(최대 ~40°)에 유리하였으며, 자석은 유지력과 연조직 반응 모두 열위였다.
+바 어태치먼트가 유지력 최고, 텔레스코픽이 환자만족도 최고, 로케이터는 협소한 악간공간이나 경사 임플란트(최대 50°)에 유리하였으며, 자석은 유지력과 연조직 반응 모두 열위였다.
 
 임플란트 생존율은 어태치먼트 종류와 무관하여, 어태치먼트 선택은 해부학적 제약·위생관리 접근성·환자 기대치에 따라 결정해야 한다.
 
@@ -50,14 +50,14 @@ Bar attachments produced the highest retention values, while telescopic attachme
 |---|---|---|---|---|
 | Bar | **Highest** | High | Plaque-prone (cleansability ↓) | No diff |
 | Telescopic | High | **Highest** | Good | No diff |
-| Locator | Moderate–high | Good | Good; flexible for angulation up to ~40° | No diff |
+| Locator | Moderate–high | Good | Good; flexible for angulation up to 50° | No diff |
 | Ball | Moderate | Moderate | Moderate; matrix wear → maintenance | No diff |
 | Magnet | **Lowest** | Lower | **Worst** (more soft-tissue change) | No diff |
 
 Take-aways:
 - Bar for maximum retention or stress distribution across implants.
 - Telescopic for patient-reported outcomes (perceived denture quality).
-- Locator for limited interarch space (<10 mm) or divergent implants.
+- Locator for limited interarch space or angulated implants (up to 50°); the paper gives no mm cut-off for locators (it states >15 mm for bars).
 - Magnets are rarely first-line under current evidence.
 
 ## Related Papers
