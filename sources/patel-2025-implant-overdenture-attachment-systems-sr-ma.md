@@ -48,8 +48,8 @@ space / angulated 임플란트 (Implant)s, magnets the worst; 임플란트 (Impl
 ## 4. Key Results and Benchmarks
 - **Bar attachments**: superior retention values overall.
 - **Telescopic (double-crown) attachments**: highest patient satisfaction scores.
-- **Locator attachments**: most flexible for limited interarch space (≤10 mm) and angulated implants (up to ~40°); easy retentive insert change.
-- **Magnetic attachments**: lowest retention values; more soft-tissue changes (likely related to corrosion / housing wear).
+- **Locator attachments**: most flexible for limited interarch space (no mm cut-off given) and angulated implants (up to 50°); easy retentive insert change.
+- **Magnetic attachments**: lowest retention values; more soft-tissue changes, associated with increased plaque accumulation and soft-tissue inflammation.
 - **Implant survival rate**: no significant association with attachment type.
 - **Ball attachments**: intermediate retention but high prosthetic maintenance (matrix change).
 
