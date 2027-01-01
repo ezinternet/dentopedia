@@ -11,28 +11,28 @@ tags: [local-anesthesia, lidocaine, articaine, IANB, symptomatic-irreversible-pu
 >
 > - **기전**: 리도카인은 아미드계 국소마취제로, 비이온형(B, 지질 용해)이 신경막을 통과한 뒤 세포 내에서 이온형(BH⁺)으로 전환되어 Na⁺ 채널을 차단한다.
 > - **pKa 원칙**: 리도카인 pKa 7.9 → 정상 조직 pH 7.4에서 약 76%가 이온형(BH⁺) → 25% 비이온형만 막 투과 가능.
-> - **염증조직의 핵심 문제**: 불가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP) 조직 pH 5.5–6.5로 저하 → 비이온형 비율 더 낮아짐 → 막 투과 불량 → 하악 치조신경 차단 (Inferior Alveolar Nerve Block, IANB) 실패.
+> - **염증조직의 핵심 문제**: 불가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP)에서는 조직 pH가 낮아져 비이온형 비율이 줄고 막 투과가 나빠진다. 하악 치조신경 차단 (Inferior Alveolar Nerve Block, IANB) 실패의 **여러 설명 중 하나**이며(Becker 2012), 이 근거로 인용한 논문들에는 염증 조직 pH의 구체적 수치가 없다. 통각수용기 감작과 테트로도톡신 저항성 (Tetrodotoxin-resistant, TTX-R) Na⁺ 통로 등도 함께 제시된다(Gandhi 2022, Karunakar 2024).
 > - **실패율 데이터**: SIP에서 표준 2% 리도카인 IANB 실패율 12–65% (Li 2025 SR+MA); 개별 RCT에서 85% 실패(Ghosh 2025), 33% 실패(Kanaa 2012; 1차 성공 67%).
-> - **약제 간 차이 없음**: 리도카인 vs 메피바카인 vs 아티카인 — IANB 성공률은 세 약제 모두 비슷하게 낮음 (Habib 2022: ~35–41%); 약제를 바꿔도 실패 메커니즘이 해결되지 않음.
+> - **메피바카인 vs 아티카인 차이 없음**: 2% 메피바카인 35.8% vs 4% 아티카인 41.2% — IANB 성공률은 두 약제 모두 낮고 유의한 차이가 없음 (Habib 2022, n=330, 초록만 보유). 이 연구에 리도카인군은 없음.
 > - **보조마취 성공 위계**: 아티카인 협측침윤 (Articaine Buccal Infiltration, ABI) 84% > 골내주사 (Intraosseous Injection, IO) 68% > 치주인대주사 (Periodontal Ligament Injection, PDL) 48% > 재차 IANB 32% (Kanaa 2012).
 > - **최선 프로토콜**: 아세클로페낙 (Aceclofenac) 100 mg 전처치 + 4% 아티카인 치주인대주사 → 87.1% 성공 (Ghosh 2025 RCT).
-> - **완충 리도카인**: pH 조정(NaHCO₃)으로 비이온형 비율 증가 → 버퍼드 리도카인 IANB 84% vs 표준 37% (Karunakar 2024).
+> - **완충 리도카인**: pH 조정(NaHCO₃)으로 비이온형 비율 증가 → 버퍼드 리도카인 IANB 84.2% vs 표준 36.8% (Karunakar 2024 표 2, 군당 15명). 단 같은 표의 인원수는 12/15 vs 5/15(80.0% vs 33.3%)이고 본문은 38.6%, 초록은 38.9%로 서로 달라 정확한 수치는 근사치로만 볼 것.
 > - **임상 의사결정**: SIP에서 처음부터 보조마취 계획 필요 — IANB 단독을 "충분한 시도"로 여기지 말 것.
 > - **해결 불가능한 갭**: 부신경지배(accessory innervation), 중심핵 이론(central core theory), 불안(anxiety)에 의한 실패는 약제·기법 변경으로도 완전 극복 불가 — 이 비율이 잔여 15–30% 실패를 설명.
 
 ## Three-line Summary
 
-Local anesthetics (LAs) are weak bases that cross nerve membranes only in their unionized free-base form; in inflamed pulpal tissue, pH drops to 5.5–6.5, dramatically reducing the unionized fraction and impairing membrane penetration — this is the primary biochemical explanation for IANB failure rates of 12–85% in symptomatic irreversible pulpitis (SIP).
+Local anesthetics (LAs) are weak bases that cross nerve membranes only in their unionized free-base form; inflamed tissue is more acidic, which reduces the unionized fraction and impairs membrane penetration — one of several proposed explanations, alongside nociceptor sensitization and tetrodotoxin-resistant sodium channels, for IANB failure rates of 12–85% in symptomatic irreversible pulpitis (SIP).
 
-Switching agents (lidocaine → mepivacaine → articaine) does not solve the problem: all three show similarly low IANB success rates (~35–41%) in SIP (Habib 2022 RCT); success requires circumventing the failed block via supplemental articaine buccal infiltration (84%), intraosseous injection (68%), or intraligamentary injection combined with NSAID premedication (87.1%).
+Choosing articaine over mepivacaine for the IANB does not solve the problem: success in SIP was similarly low with both (mepivacaine 35.8% vs articaine 41.2%, not significant; Habib 2022 RCT, which had no lidocaine arm); success requires circumventing the failed block via supplemental articaine buccal infiltration (84%), intraosseous injection (68%), or intraligamentary injection combined with NSAID premedication (87.1%).
 
 The clinical implication is that IANB alone must not be assumed sufficient for SIP mandibular molars — a supplemental technique protocol should be built into the treatment plan from the outset.
 
 ## 세줄요약
 
-국소마취제 (Local Anesthetic, LA)는 비이온형만 신경막을 통과하며, 불가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP) 조직의 저 pH(5.5–6.5)가 비이온형 비율을 급격히 낮춰 하악 치조신경 차단 (Inferior Alveolar Nerve Block, IANB) 실패율 12–85%의 주된 생화학적 원인이 된다.
+국소마취제 (Local Anesthetic, LA)는 비이온형만 신경막을 통과하며, 불가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP)에서는 조직이 산성으로 변해 비이온형 비율이 줄어든다. 이는 통각수용기 감작, 테트로도톡신 저항성 나트륨 통로와 함께 하악 치조신경 차단 (Inferior Alveolar Nerve Block, IANB) 실패율 12–85%를 설명하는 여러 가설 중 하나다.
 
-약제 교체(리도카인→메피바카인→아티카인)는 해결책이 아님 — SIP에서 세 약제 모두 IANB 성공률 35–41%로 유사(Habib 2022); 성공은 아티카인 협측침윤 84%, 골내주사 68%, 비스테로이드 항염증제(Non-Steroidal Anti-Inflammatory Drug, NSAID) 전처치 + 치주인대주사 87.1% 같은 보조마취를 통해 달성된다.
+메피바카인 대신 아티카인을 써도 IANB 문제는 해결되지 않음 — SIP에서 성공률이 메피바카인 35.8% vs 아티카인 41.2%로 둘 다 낮고 유의한 차이가 없음(Habib 2022, 리도카인군 없음); 성공은 아티카인 협측침윤 84%, 골내주사 68%, 비스테로이드 항염증제(Non-Steroidal Anti-Inflammatory Drug, NSAID) 전처치 + 치주인대주사 87.1% 같은 보조마취를 통해 달성된다.
 
 임상 결론: SIP 하악 대구치에서 IANB 단독은 처음부터 불충분하다 — 보조마취 프로토콜을 치료 계획에 통합해야 한다.
 
@@ -80,17 +80,17 @@ Lidocaine (pKa 7.9) in a cartridge at pH 3.5–4.5 (acidified by epinephrine sta
 
 ### 2.1 Mechanism 1 — pH-Mediated Reduction of Unionized Fraction
 
-In **symptomatic irreversible pulpitis (SIP)**, bacterial metabolites and inflammatory mediators lower tissue pH from the normal 7.4 to approximately **5.5–6.5**. [확인] (Li 2025 cites this mechanism)
+Inflamed tissue has a pH below the normal 7.4, which favors the cationic form and leaves less unionized base to cross the membrane. [확인] (Becker 2012: pH "well below 7.4"; Li 2025: "decreased local pH"). **None of the papers cited for this mechanism gives a pH value for inflamed pulp.**
 
-Re-applying the Henderson-Hasselbalch equation to lidocaine (pKa 7.9):
+Applying the Henderson-Hasselbalch equation to lidocaine (pKa 7.9) at illustrative pH values — a calculation, not a measurement:
 
-| Tissue pH | Unionized B fraction | ΔMembrane-crossing ability |
+| Assumed tissue pH | Unionized B fraction | Change vs pH 7.4 |
 |---|---|---|
-| 7.4 (normal) | ~25% | Baseline |
-| 6.5 (mild inflammation) | ~8% | ↓ 68% |
-| 5.5 (severe pulpitis) | ~1% | ↓ 96% |
+| 7.4 (physiologic) | ~24% | Baseline |
+| 7.0 | ~11% | ↓ 53% |
+| 6.5 | ~4% | ↓ 84% |
 
-This is the **primary biochemical explanation** for the hot tooth phenomenon — the drug cannot reach its target. No change in dose or injection technique can overcome a ~96% reduction in the drug's membrane-crossing fraction. [확인]
+This is **one proposed explanation, not the established primary cause**. [확인] Becker 2012 describes it as "one explanation" for difficulty anesthetizing inflamed or infected tissue. Karunakar 2024 (discussion) presents acidosis-related ion trapping as the initial view and states that inflammation is now understood to activate nociceptors and sensitize nerve endings. Gandhi 2022 (introduction, secondary citation) calls tetrodotoxin-resistant sodium channels the most widely accepted theory (see §2.3).
 
 ### 2.2 Mechanism 2 — Buffering of Injected Anesthetic
 
@@ -132,7 +132,7 @@ The wide range (33–85%) reflects differences in SIP severity inclusion criteri
 
 ### 3.3 Agent Comparison (IANB Route, SIP Only)
 
-[확인] Habib 2022 (n=330, double-blind RCT): **mepivacaine 35.8% vs articaine 41.2%** IANB success in SIP mandibular molars — difference not statistically significant (P > 0.05). Switching from lidocaine to mepivacaine or articaine for the IANB itself does not solve the problem.
+[확인] Habib 2022 (n=330, double-blind RCT): **mepivacaine 35.8% vs articaine 41.2%** IANB success in SIP mandibular molars — difference not statistically significant (P > 0.05). Choosing one of these two agents over the other for the IANB itself does not solve the problem. The trial had no lidocaine arm, so it does not show how either compares with lidocaine.
 
 ---
 
@@ -168,7 +168,7 @@ Aceclofenac's benefit was statistically significant only in the articaine group 
 
 ### 4.3 Buffered Lidocaine (Modifying the Primary IANB)
 
-[확인] Karunakar 2024 (SIP mandibular molar IANB RCT): buffered lidocaine (sodium bicarbonate added to raise cartridge pH) achieved **84% success vs 37% conventional** IANB — an approximate doubling. Mechanism: raising cartridge pH from 3.5 to ~6.5 shifts equilibrium toward more unionized B form at injection, increasing the fraction immediately available for membrane crossing.
+[확인] Karunakar 2024 (SIP mandibular molar IANB RCT): buffered lidocaine (sodium bicarbonate added to raise cartridge pH) achieved **84.2% success vs 36.8% conventional** IANB (Table 2, 15 per group) — an approximate doubling. The paper is internally inconsistent: the Table 2 counts (12/15 vs 5/15) equal 80.0% vs 33.3%, the results text gives 38.6% for conventional, and the abstract gives 86.2% vs 38.9%; treat the exact percentages as approximate. Mechanism: raising the solution's pH closer to that of natural tissue shifts equilibrium toward more unionized B form at injection, increasing the fraction immediately available for membrane crossing.
 
 ### 4.4 Modified Protocol Success vs Conventional IANB
 
@@ -185,7 +185,8 @@ Aceclofenac's benefit was statistically significant only in the articaine group 
 | Mepivacaine vs articaine IANB (SIP) | RCT n=330 | 35.8% vs 41.2% (NS) | [[local-anesthesia/habib-2022-ianb-mepivacaine-articaine-symptomatic-irreversible-pulpitis]] |
 | ABI vs IO vs PDL vs rIANB | RCT n=182 | 84% > 68% > 48% > 32% | [[local-anesthesia/kanaa-2012-supplementary-techniques-failed-ianb-irreversible-pulpitis]] |
 | Aceclofenac + articaine IL (best protocol) | RCT n=126 | 87.1% | [[local-anesthesia/ghosh-2025-aceclofenac-intraligamentary-failed-ianb]] |
-| Buffered lidocaine IANB in SIP | RCT | 84% vs 37% | [[local-anesthesia/karunakar-2024-buffered-precooled-lidocaine-ianb-pulpitis]] |
+| Buffered lidocaine IANB in SIP | RCT n=45 | 84.2% vs 36.8% (Table 2; internally inconsistent) | [[local-anesthesia/karunakar-2024-buffered-precooled-lidocaine-ianb-pulpitis]] |
+| TTX-resistant Na⁺ channels as leading failure theory | Introduction statement (secondary citation) | — | [[local-anesthesia/gandhi-2022-preheated-buffered-lignocaine-ianb-pulpitis-rct]] |
 | LA mechanism (pKa, pH, protein binding) | Narrative review | — | [[local-anesthesia/becker-2012-local-anesthetics-pharmacological-considerations]] |
 
 ---
