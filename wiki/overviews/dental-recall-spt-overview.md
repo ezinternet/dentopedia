@@ -93,10 +93,12 @@ Jung et al. (2019) synthesized 14 independent investigations (n=964, 5–15 year
 
 #### The RCT Gap in SPT
 
-Manresa et al. (2018) — the Cochrane SR specifically on SPT — found **zero eligible RCTs** comparing:
+Manresa et al. (2018) — the Cochrane SR specifically on SPT — included four RCTs (specialist vs non-specialist SPT, adjunctive antimicrobials or photodynamic therapy) and found **no eligible RCT** comparing:
 - SPT versus monitoring only
 - SPT at different time intervals
 - Different mechanical debridement approaches
+
+None of the included trials measured tooth loss, and adjunctive antimicrobials showed no demonstrable extra benefit.
 
 The current 3–6 month periodontal maintenance standard rests on observational cohort consensus and EFP guideline synthesis from indirect evidence — not direct RCT comparison of intervals ([[periodontics/manresa-2018-supportive-periodontal-therapy-cochrane-sr]]).
 

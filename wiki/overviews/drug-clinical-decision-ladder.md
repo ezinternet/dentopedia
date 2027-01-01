@@ -65,7 +65,7 @@ drug 카테고리 75편을 5개 임상 결정축별 sub-overview로 분할한 �
 각 명제는 해당 sub-overview에서 SR-MA·Network MA·Cochrane 우선 근거로 상세 전개.
 
 ### 1. 항응고·항혈소판
-**VKA·DOAC·항혈소판 단독·DAPT 복용 환자 루틴 치과 처치 시 중단 불필요. 국소 지혈(TXA 양치액)이 1차 대응.** [확인] — Inchingolo 2024 SR (25편), Moldovan 2023 SR, Shah 2022 SR-MA, Krishnan 2024 RCT.
+**VKA·DOAC·항혈소판 단독·DAPT 복용 환자 루틴 치과 처치 시 중단 불필요. 국소 지혈(TXA 양치액)이 1차 대응.** [확인] — Inchingolo 2024 SR (25편), Moldovan 2023 SR, Shah 2022 SR-MA. 아스피린+티카그렐러 병용은 지혈이 오래 걸릴 수 있다 (Krishnan 2024 관찰연구).
 
 → 상세: [[drug-anticoagulant-antiplatelet-perioperative-overview]]
 
@@ -80,7 +80,7 @@ drug 카테고리 75편을 5개 임상 결정축별 sub-overview로 분할한 �
 → 상세: [[drug-antibiotic-stewardship-overview]]
 
 ### 4. 진통제
-**Ibuprofen 400 + Acetaminophen 1000 병용이 최저 NNT(~1.5). Opioid는 비-opioid 대비 우월하지 않음. Alternate 투약 > Concurrent.** [확인] — Miroshnychenko 2023 Network MA (82 RCT), Feldman 2024 RCT (n=1,815), Gaballah 2025 RCT.
+**Ibuprofen 400 + Acetaminophen 1000 병용이 최저 NNT(~1.5). Opioid는 비-opioid 대비 우월하지 않음. Alternate 투약 > Concurrent.** [확인] — NNT는 Moore 2015 Cochrane, 통증 완화 순위는 Miroshnychenko 2023 Network MA (82편), Feldman 2024 RCT (n=1,815), Gaballah 2025 RCT.
 
 → 상세: [[drug-analgesics-postop-pain-overview]]
 

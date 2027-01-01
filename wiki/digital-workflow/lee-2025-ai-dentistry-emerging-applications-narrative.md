@@ -10,57 +10,47 @@ evidence_level: narrative-review
 pdf_path: /Users/oracleneo/llm-wiki/papers/lee-2025-ai-dentistry-emerging-applications-narrative.pdf
 pdf_filename: lee-2025-ai-dentistry-emerging-applications-narrative.pdf
 source_collection: external
+full_text: false
 tags: [AI, dental-education, patient-care, practice-management, adaptive-learning, VR-simulation, workflow]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-Narrative review (J Dent 2025;155:105648, 120 English-language articles divided among 4 reviewers) proposing a 3-pillar framework for AI in dentistry: (1) education — adaptive learning and VR simulation; (2) patient care — diagnosis, prediction, treatment decision support; (3) practice management — operational workflow and administrative efficiency.
 
-The practice management pillar is the most underrepresented in current dental AI discourse, yet offers near-term value in claims processing, scheduling, and patient-administrative interfaces; VR/simulation for dental training and AI-driven diagnostic decision support across all specialties are the most evidenced applications.
+Narrative review (J Dent 2025) of 120 English-language articles on artificial intelligence in dental education, patient care and practice management, with subtopics divided among four reviewers.
 
-Data privacy regulations and the need for large, representative datasets remain the key challenges for implementation, with practice-management AI also requiring integration with existing dental practice management software ecosystems.
+Education topics include adaptive learning and virtual-reality simulation; patient-care topics include diagnosis, prediction and treatment support across specialties. The review makes no formal assessment of evidence quality and does not rank applications.
+
+Concerns are data privacy, the need for large training datasets and the perpetuation of existing biases. Only the abstract and truncated section previews are held.
 
 ## 세줄요약
-서사 리뷰 (J Dent 2025;155:105648, 120편 영문 문헌, 4명 검토): 치과 AI 3축 프레임워크 제안 — (1) 교육: 적응형 학습·VR 시뮬레이션, (2) 환자 진료: 진단·예측·치료 결정 지원, (3) 진료실 관리: 운영 워크플로우 및 행정 효율화.
 
-진료실 관리 축은 현재 치과 AI 논의에서 가장 과소 대표되나, 보험 청구·예약·환자-행정 인터페이스에서 즉시 가치 제공 가능; VR/시뮬레이션 교육과 AI 기반 진단 결정 지원이 가장 근거가 충실한 적용 분야.
+치의학 교육, 환자 진료, 병원 운영에서의 인공지능(Artificial Intelligence, AI)을 다룬 영어 논문 120편의 서술적 고찰(J Dent 2025). 세부 주제를 네 명이 나눠 검토했다.
 
-개인정보 보호 규정과 대용량 대표 데이터셋 확보가 구현의 핵심 장벽이며, 진료실 관리 AI는 기존 치과 진료 관리 소프트웨어 생태계와의 통합도 선행되어야 한다.
+교육은 적응형 학습과 가상현실 시뮬레이션, 진료는 진단·예측·치료 지원을 다룬다. 근거 수준은 평가하지 않았고 활용 분야의 우열도 매기지 않았다.
+
+우려는 개인정보, 대규모 학습자료의 필요, 기존 편향의 고착이다. 초록과 잘린 본문 미리보기만 보유.
 
 ## Summary
-Narrative review (Journal of Dentistry April 2025) organising AI applications around three pillars — dental education, patient care, and practice management. 120 articles divided among 4 reviewers; English-language. Frames AI deployment as bridging theoretical knowledge and clinical practice across specialties.
 
-## Key Contributions
-- **Three-pillar framework**: education / patient care / practice management
-- Adaptive learning systems and VR simulation as emerging educational deployments
-- Practice-management AI explicitly addressed (claims processing, scheduling, communication) — underrepresented in other reviews
+Narrative review (J Dent 2025) of 120 English-language articles on artificial intelligence in dental education, patient care and practice management, with subtopics divided among four reviewers. Education topics include adaptive learning and virtual-reality simulation; patient-care topics include diagnosis, prediction and treatment support across specialties. The review makes no formal assessment of evidence quality and does not rank applications.
 
 ## Methodology
-- Narrative review (4 reviewers, divided topics)
-- Electronic search across multiple databases
-- 120 articles included; English-only
-- No PRISMA, no formal quality grading
+
+Narrative review; electronic searches; English-language articles; no formal quality assessment.
 
 ## Results
-**Education pillar**
-- Adaptive learning systems
-- Simulation and VR for dental training
-- Administrative efficiency in academic settings
 
-**Patient care pillar**
-- Improved diagnosis, disease prediction, prognosis classification
-- Clinical decision-making support
-- Treatment execution across specialties (restorative, prosthodontics, periodontics, endodontics, oral surgery, oral pathology, oral medicine, implant dentistry)
+- **Education**: adaptive learning systems, simulation and virtual reality.
+- **Patient care**: diagnosis, disease prediction, decision support and treatment across specialties.
+- **Practice management**: reviewed, but the held preview does not list the applications.
 
-**Practice management pillar**
-- AI-driven operational tools
-- Workflow optimisation
-- Patient-administrative interface improvements
+## Limitations
 
-## Clinical Implications [미검증]
-- The practice-management pillar is the most underleveraged in Korean clinics — most AI conversation focuses on diagnostic AI
-- VR/simulation deployment maturity hinges on hardware cost curves and integrated curriculum design
-- Data privacy under Korean PIPA (개인정보 보호법) requires explicit consent flows for AI training data — implementation gap
+- Data privacy, large datasets and possible perpetuation of bias (from the preview).
+- Only the abstract and truncated previews are held.
 
 ## Related Papers
 - [[digital-workflow/gao-2025-ai-dentistry-narrative-review]] — parallel 2025 multi-specialty review

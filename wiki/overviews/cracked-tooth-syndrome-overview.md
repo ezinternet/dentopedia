@@ -188,9 +188,9 @@ CTS overview의 가장 임상적으로 중요한 부분 — **endo 진입 여부
 
 [[endodontics/diagnosis/kwak-2024-endodontic-treatment-cracked-tooth-management]] (Kwak, JKDA 2024, Yonsei Nature 치과의원, 균열치 특집 3번):
 - **균열치 발견 = 자동 endo 아니다** 강조
-- 많은 case는 endo 없이 cuspal coverage·crown만으로 해결
+- 모든 균열치가 endo를 필요로 하지는 않지만 크라운은 필요하다는 입장. 증상이 가라앉았던 1례는 2년 3개월 뒤 endo가 필요했음
 - Endo trigger 명확화: spontaneous pain, periapical 반응, deep crack with pulp 침범
-- 모호 case: temporary crown + 4-8주 관찰 → 재평가
+- 균열을 가능한 만큼 제거하고 코어를 만든 뒤 **최종 크라운을 임시 접착해 보통 2–4주 관찰** → 증상이 가라앉으면 최종 접착, 남으면 endo
 - **Pulp 생명 보존 우선**
 
 [미검증] Private practice perspective — overtreatment 경계가 핵심 메시지
@@ -279,7 +279,7 @@ Two 2026 J Endod papers (both abstract-only) extend the Chan 2025 anchor in oppo
 | Pulpitis 진행, deep crack | Endo + crown | Endo + crown | **Endo + crown** (일치) |
 | Bite-only pain, vital pulp, shallow crack | Cuspal coverage (full crown) | Conservative restoration + observation | **갈라짐** — 환자 선호·risk tolerance |
 | Cuspal mobility | Endo + crown | Crown 우선, endo 모호 시 보류 | **Cuspal coverage 최소** — endo는 case-by-case |
-| 모호 통증, vital pulp | Cuspal coverage | Temporary crown + 4-8주 관찰 | **임시 처치 후 재평가** (Kwak 입장 우위) |
+| 모호 통증, vital pulp | Cuspal coverage | 최종 크라운 임시 접착 + 2–4주 관찰 | **임시 처치 후 재평가** (Kwak 입장 우위) |
 
 **일반 개원가 실측 데이터 (Renner 2025) — 보수적 입장의 경험적 근거:** [[cracked-tooth/renner-2025-cracks-posterior-teeth-symptoms-cross-sectional]] (cross-sectional, 호주 일반치과 1곳, 147 균열 후방치, 외부 가시 균열을 inclusion 조건에서 제외)는 Kwak의 보수적 framework이 어느 모집단에서 합리적인지를 정량화한다 — **균열치의 55.1%가 무증상, 55.1%는 수복물 제거 전엔 보이지 않았으며, 51.7%가 bite test 음성**. cold sensitivity는 비수복 변연융선(OR 2.89)·제거 전 가시 균열(OR 3.04)·body+cusp 복합균열(OR 3.11)과 연관, 착색 균열은 역연관(OR 0.30). 이는 Ferracane NDPBRN registry(외부 가시 균열만 포함 → 편향)를 직접 보완하며, **전문진료 문헌의 symptomatic·complex 양상과 일반 개원가의 asymptomatic·incidental 양상이 다른 모집단임을 실측으로 보여준다** — 진단·치료 입장 차이가 sample population에서 비롯된다는 본 overview의 핵심 가설을 강화한다. [확인 — cross-sectional]
 
@@ -350,10 +350,10 @@ Cluster 3의 합의("cuspal coverage는 standard")는 *무엇으로* 덮을지�
 ### 외래 2회차 (분기 결정)
 | 상황 | 결정 |
 |---|---|
-| 무자발통 + bite-only pain + vital pulp | **Temporary crown + 4-8주 관찰** (Kwak) |
+| 무자발통 + bite-only pain + vital pulp | **크라운 임시 접착 + 2–4주 관찰** (Kwak) |
 | 자발통 + periapical pathology | **Endo + crown** (Kaur/Ferracane) |
 | Pulp 침범 의심 | CBCT + endo 진입 결정 |
-| 진단 모호 | 4-8주 관찰 후 재평가 |
+| 진단 모호 | 관찰 후 재평가 (기간은 위키 운영 판단) |
 
 ### 외래 3회차+ (재평가)
 - 통증 개선 → cuspal coverage (onlay or crown) 진행, endo 보류

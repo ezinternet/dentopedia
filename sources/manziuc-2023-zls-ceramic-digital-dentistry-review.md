@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Literature review on Zirconia-Reinforced Lithium Silicate (ZLS) ceramics (Vita Suprinity,
+Systematic literature review (71 publications; PRISMA, PROSPERO CRD42023469828) of zirconia-reinforced lithium silicate (ZLS) ceramics: color, mechanical behavior and cementation.
 
-Celtra Duo/Press) — higher fracture toughness than lithium disilicate but
+The conclusion ranks ZLS above feldspathic, lithium disilicate, hybrid and nanoceramic materials and below zirconia, but the discussion also cites studies finding lithium disilicate similar or stronger. Translucency is lower than lithium disilicate.
 
-lower than zirconia; bonding requires acid etching, sandblasting, or laser etching.
+Failure risk rises as ZLS gets thinner, and 0.5 mm or less compromises survival, particularly on molars. Clinical data are limited: 5-year survival was 100% on premolars but 69% on molars in the study cited.
 
 ## 세줄요약
 
-Literature review on Zirconia-Reinforced Lithium Silicate (ZLS) ceramics (Vita Suprinity,
+지르코니아 강화 리튬실리케이트(Zirconia-reinforced Lithium Silicate, ZLS) 세라믹의 색, 기계적 특성, 접착을 다룬 체계적 문헌 검토(71편; PRISMA, PROSPERO CRD42023469828).
 
-Celtra Duo/Press) — higher fracture toughness than lithium disilicate but
+결론은 ZLS가 장석도재, 리튬디실리케이트, 하이브리드, 나노세라믹보다 강하고 지르코니아보다 약하다고 하지만, 고찰에는 리튬디실리케이트가 비슷하거나 더 강하다는 연구도 있다. 투명도는 리튬디실리케이트보다 낮다.
 
-lower than zirconia; bonding requires acid etching, sandblasting, or laser etching.
+ZLS는 얇아질수록 파절 위험이 커지고, 0.5 mm 이하는 특히 대구치에서 생존을 떨어뜨린다. 임상 자료는 적으며 인용된 연구의 5년 생존율은 소구치 100%, 대구치 69%였다.
 
 ## 1. Document Information
 - **Journal**: Medicina 2023, 59, 2135 (MDPI)
@@ -32,54 +32,30 @@ lower than zirconia; bonding requires acid etching, sandblasting, or laser etchi
 - **Search**: PubMed, Web of Science, Cochrane Library
 - **Inclusion**: English clinical + in vitro studies on ZLS color, mechanical behavior, cementation
 
-## 2. Key Contributions
-- Consolidated reference on ZLS ceramic system — chemical composition (Li₂O-ZrO₂-SiO₂), microstructure, properties, cementation
-- Maps commercial products to fabrication mode: Vita Suprinity PC, Celtra Duo (CAD/CAM milling); Vita Ambria, Celtra Press (heat-pressing)
-- Mechanical hierarchy: ZLS > feldspathic > lithium disilicate > hybrid ceramic > nanoceramic; but ZLS < translucent/high-translucency zirconia
-- Translucency reduced by tetragonal zirconia content vs pure lithium disilicate
-- Bonding strategies: HF etching, air abrasion, laser etching (Er:YAG/Er,Cr:YSGG) followed by silanization + resin cement
-
 ## 3. Methodology and Architecture
-- **Design**: Comprehensive narrative literature review
-- **Eligibility**: English clinical and in vitro studies on ZLS color, mechanical, cementation
-- **Exclusion**: abstracts, questionnaires, case reports, narrative reviews, non-English
-- **Structure**: chemical composition → microstructure → optical properties → mechanical properties → cementation procedures → clinical outcomes
+
+PubMed, Web of Science and Cochrane; English in vitro and clinical studies; case reports and narrative reviews excluded; 71 publications.
 
 ## 4. Key Results and Benchmarks
-**Composition**:
-- Lithium metasilicate (Li₂SiO₃) glass-ceramic matrix + 8–12% ZrO₂ grains
-- Fine-grained microstructure after crystallization (Li₂O-ZrO₂-SiO₂)
 
-**Mechanical properties (relative ranking)**:
-- ZLS fracture toughness, flexural strength, elastic modulus, hardness HIGHER than:
-  - Feldspathic ceramic
-  - Lithium disilicate
-  - Hybrid ceramic
-  - Resin nanoceramic
-- ZLS LOWER than translucent / high-translucency zirconia
+- **Composition**: lithium metasilicate glass-ceramic with 8–12% zirconia.
+- **Indications listed**: inlays, onlays, partial crowns, veneers, anterior and posterior crowns, single implant crowns.
+- **Strength**: below translucent and high-translucency zirconia. Against lithium disilicate the studies conflict: higher in the authors' conclusion, similar toughness or lower strength in studies cited in the discussion.
+- **Thickness**: failure risk rises with thinner restorations; 0.5 mm or less compromises survival, particularly for molars.
+- **Clinical**: 94% survival at 2 years, 98% success at 3 years, and 5-year survival of 100% on premolars and 69% on molars, each from a separate cited study.
+- **Color**: depends on thickness, underlying tooth color and cement shade.
+- **Cementation**: hydrofluoric acid, air abrasion or laser (Er:YAG or Nd:YAG), then silane; self-adhesive or dual-cure resin cements are commonly chosen.
 
-**Optical properties**:
-- Reduced translucency vs lithium disilicate (zirconia content)
-- Final shade affected by: material thickness, underlying tooth color, resin cement shade
-
-**Bonding/cementation**:
-- Surface preparation: HF etching (most common), air abrasion, or laser etching
-- Silane coupling agent application before resin cement
-- Adhesive resin cementation preferred
-
-**Commercial products**:
 | Product | Manufacturer | Mode |
 |---|---|---|
-| Vita Suprinity PC | Vita Zahnfabrik | CAD/CAM milling (pre-crystallized) |
+| Vita Suprinity PC | Vita Zahnfabrik | CAD/CAM milling |
 | Celtra Duo | Dentsply Sirona | CAD/CAM milling |
 | Vita Ambria | Vita Zahnfabrik | Heat-press |
 | Celtra Press | Dentsply Sirona | Heat-press |
 
 ## 5. Limitations and Future Work
-- No consensus on optimal fabrication protocol
-- Long-term clinical data still limited
-- Mechanical behavior literature inconsistent across studies
-- Comparative RCTs vs lithium disilicate and zirconia needed
+
+Few clinical studies; mechanical results are inconsistent between studies.
 
 ## 6. Related Work
 - Adjacent to Pjetursson 2026 (metal-ceramic vs all-ceramic crown survival SR/MA)

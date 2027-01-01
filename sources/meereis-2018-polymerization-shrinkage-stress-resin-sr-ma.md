@@ -7,23 +7,27 @@ category: [resin]
 pdf_path: /Users/oracleneo/llm-wiki/papers/meereis-2018-polymerization-shrinkage-stress-resin-sr-ma.pdf
 pdf_filename: meereis-2018-polymerization-shrinkage-stress-resin-sr-ma.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-SR+MA of 62 in vitro studies on composition strategies for reducing polymerization shrinkage
+Systematic review and meta-analysis of 62 in vitro studies (58 pooled; search to December 2016) of ways to lower polymerization shrinkage stress by changing resin composition.
 
-stress in resin-based dental materials; resin matrix modification (including SDR-type chemistry and low-shrinkage
+Changes to the filler phase, coupling agent and resin matrix all lowered stress, and the resin matrix contributed most. Alternative photoinitiators showed no significant difference (p = 0.29).
 
-monomers) is the most effective strategy, while alternative photoinitiators alone show no significant benefit.
+The authors call the technology in low-shrinkage and bulk-fill materials promising. They did not rank specific products such as SDR. Only the abstract and section previews are held, and all data are in vitro.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) of 62 시험관내 (In vitro) studies on composition strategies for reducing polymerization shrinkage
+레진 조성을 바꿔 중합수축 응력을 줄이는 방법을 다룬 시험관 연구 62편의 체계적 문헌고찰·메타분석(통합 58편; 2016년 12월까지 검색).
 
-stress in resin-based dental materials; resin matrix modification (including SDR-type chemistry and low-shrinkage
+필러, 커플링제, 레진 기질의 변경이 모두 응력을 줄였고 레진 기질의 기여가 가장 컸다. 대체 광개시제는 유의차가 없었다(p = 0.29).
 
-monomers) is the most effective strategy, while alternative photoinitiators alone show no 유의미한 (Significant) benefit.
+저자들은 저수축·벌크필 재료에 쓰인 기술을 유망하다고 했으나 SDR 같은 제품의 우열을 매기지는 않았다. 초록과 본문 미리보기만 보유했고 모두 시험관 자료다.
 
 ## 1. Document Information
 - **Type**: Systematic Review and Meta-analyses (multiple meta-analyses by composition strategy subgroup)
@@ -32,38 +36,22 @@ monomers) is the most effective strategy, while alternative photoinitiators alon
 - **Search cutoff**: December 2016; no restriction on year of publication
 - **Protocol**: PRISMA Statement; two independent reviewers
 
-## 2. Key Contributions
-- First SR+MA systematically evaluating composition strategies (not placement technique) for reducing polymerization shrinkage stress
-- Three composition strategy subgroups analyzed: (1) filler phase modification, (2) coupling agent modification, (3) resin matrix modification
-- Identified that **resin matrix modification** made the largest contribution to stress reduction
-- Only subgroup NOT showing significant improvement over control: alternative photoinitiators (p = 0.29)
-- SDR (Stress Decreasing Resin) chemistry validated as effective — optimizes both organic matrix and filler phase
-- Demonstrated applicability to both low-shrinkage and bulk-fill formulation strategies
-
 ## 3. Methodology and Architecture
-- **Databases**: 7 databases (PubMed, Web of Science, Scopus, SciELO, LILACS, IBECS, BBO)
-- **Study type**: Laboratory studies evaluating polymerization shrinkage stress by DIRECT testing only
-- **Exclusions**: Pilot studies, reviews, indirect measurement methods (microleakage, cuspal deflection, FEA), theoretical/mathematical models
-- **Eligible**: 6,113 articles → 62 qualitative analysis → 58 for meta-analysis
-- **Composition strategy subgroups**: Filler phase, coupling agent, resin matrix
-- **Statistical analysis**: Random-effects models; α = 0.05; global comparison + subgroup analyses
+
+PubMed, Web of Science, Scopus, SciELO, LILACS, IBECS and BBO; in vitro studies with direct stress testing. 6113 records, 62 studies included, 58 pooled; random-effects models.
 
 ## 4. Key Results and Benchmarks
-- **Resin matrix modification**: Significantly reduces shrinkage stress vs. control ✓ (largest effect)
-- **Filler phase modification**: Significant reduction ✓
-- **Coupling agent modification**: Significant reduction ✓
-- **Alternative photoinitiators**: NO significant difference (p = 0.29) — only subgroup without benefit
-- SDR (Stress Decreasing Resin) technology: promising application combining optimized matrix + filler
-- Low-shrinkage materials (silorane, ormocer) and bulk-fill materials operate primarily through resin matrix modification mechanisms
-- Mechanism of stress: van der Waals bonds → covalent bonds during polymerization → monomer approximation → volumetric contraction → stress at bonded interfaces
-- Clinical consequences of uncontrolled shrinkage stress: restoration debonding, cuspal deflection, microleakage, post-operative hypersensitivity
+
+| Strategy | Lower stress? |
+|---|---|
+| Resin matrix | Yes, largest contribution |
+| Filler phase | Yes |
+| Coupling agent | Yes |
+| Alternative photoinitiators | Not significant (p = 0.29) |
 
 ## 5. Limitations and Future Work
-- All in vitro — direct clinical correlation not established
-- "Direct testing" requirement excludes many studies using indirect measurement methods
-- Search cutoff December 2016 — newer bulk-fill and low-shrinkage formulations not captured
-- 58/62 studies included in meta-analyses (4 excluded from quantitative synthesis — reasons not specified in abstract)
-- Standardization of testing methodology between laboratories remains a challenge
+
+In vitro only; search to 2016; only the abstract and previews are held.
 
 ## 6. Related Work
 - Parra-Gatica et al. 2023: In vitro SR on flowable BF-RBC properties including shrinkage stress

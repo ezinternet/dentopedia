@@ -36,7 +36,7 @@ consensus classification, and management options in the Korean 임상적 (Clinic
 Bridges the international consensus (2017 World Workshop, recent reviews) with Korean Academy of Periodontology 2024 consensus classification — useful as the local-language summary for Korean clinicians.
 
 ## 3. Methodology and Architecture
-Narrative review. International + Korean guideline synthesis.
+Narrative review. It cites the 2017 World Workshop report and the 2024 Korean consensus.
 
 ## 4. Key Results and Benchmarks
 Reviews classification criteria, non-surgical and surgical options, decontamination strategies, and reinforces SPT importance. Concludes with practical perspectives.
@@ -45,7 +45,7 @@ Reviews classification criteria, non-surgical and surgical options, decontaminat
 Narrative review; no quantitative pooling.
 
 ## 6. Related Work
-- [[periodontics/cha-2024-peri-implantitis-treatment-protocol-flowchart]]
+- [[implants/peri-implantitis/hong-2024-peri-implantitis-treatment-protocol-flowchart]]
 - [[implants/peri-implantitis/kim-2024-peri-implant-diseases-consensus-korean-academy-periodontology]]
 - [[implants/peri-implantitis/grusovin-2022-antibiotics-non-surgical-peri-implantitis-ma]]
 

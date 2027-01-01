@@ -15,41 +15,43 @@ tags: []
 
 ## Three-line Summary
 
-Cochrane systematic review (CD009376.pub2; no meta-analysis due to heterogeneity) of SPT interventions after active periodontal treatment across three comparisons: specialist vs non-specialist delivery, antimicrobial + mechanical vs mechanical alone, and photonic + mechanical vs mechanical alone.
+Cochrane review (2018; 4 randomized trials, 307 participants) of supportive periodontal therapy (SPT). No trial measured tooth loss, the primary outcome, and no meta-analysis was done.
 
-Evidence was very limited and mostly low-quality (high/unclear RoB), with no comparison yielding a definitive conclusion; antimicrobial adjuncts showed marginal additional benefit but evidence quality was low; photonic therapy lacked sufficient evidence for any conclusion.
+At 12 months there was no evidence of a difference with adjunctive antimicrobials (bleeding OR 0.45, 95% CI 0.14–1.52), with photodynamic therapy, or between specialist and non-specialist care. Certainty was low to very low.
 
-This Cochrane synthesis identifies a critical evidence gap: very few RCTs exist for SPT protocol comparisons, meaning long-term maintenance decisions still rest on extrapolation from active-phase periodontal trials rather than dedicated SPT evidence.
+No trial compared SPT with monitoring only, or different recall intervals or debridement methods. The review therefore cannot support or reject any interval.
 
 ## 세줄요약
 
-코크란 체계적 문헌고찰 (CD009376.pub2; 이질성으로 메타분석 없음): 치주 적극 치료 후 유지관리(SPT)의 3가지 비교 — 전문의 vs 비전문의 제공, 항균제+기계적 처치 vs 기계적 처치 단독, 광치료+기계적 처치 vs 기계적 처치 단독.
+유지치주치료(Supportive Periodontal Therapy, SPT)에 관한 코크란 리뷰(2018; 무작위시험 4편, 307명). 일차 결과인 치아 상실을 측정한 시험이 없고 메타분석도 하지 않았다.
 
-근거는 매우 제한적이고 대부분 낮은 질(높음/불분명 비뚤림 위험)이어서 어떤 비교에서도 확정적 결론 도출 불가; 항균제 보조는 미미한 추가 이점 가능성이 있으나 근거 질 낮음.
+12개월에 항균제 추가(출혈 OR 0.45, 95% CI 0.14–1.52), 광역동 치료, 전문의와 비전문의 비교 모두 차이가 있다는 근거가 없었다. 확실성은 낮음에서 매우 낮음이다.
 
-SPT 프로토콜에 특화된 RCT가 극히 적다는 심각한 근거 공백이 확인됐으며, 장기 유지관리 결정은 여전히 적극 치료기 연구의 외삽에 의존하고 있다.
+SPT와 관찰만 하는 경우, 내원 간격, 치석제거 방법을 비교한 시험은 없었다. 따라서 특정 유지 간격을 지지하거나 부정하는 근거로 쓸 수 없다.
 
 ## Summary
-This Cochrane SR (CD009376.pub2) evaluated the evidence for different SPT interventions in adults following active periodontal treatment. Three comparisons were made: (1) specialist vs non-specialist SPT delivery, (2) antimicrobial + mechanical debridement vs mechanical alone, and (3) photonic + mechanical vs mechanical alone. Primary outcomes included BOP, probing depth, CAL, and tooth loss. The review found very limited high-quality RCT evidence for any SPT comparison, with most studies having unclear or high risk of bias.
 
-## Key Contributions
-- Highest-level synthesis (Cochrane) of SPT intervention evidence
-- Identifies critical gap: very few RCTs exist for SPT protocol comparisons
-- Antimicrobial adjuncts may provide marginal additional benefit but evidence quality is low
-- Photonic therapy evidence insufficient for conclusions
-- Specialist vs non-specialist delivery comparison lacks definitive evidence
+Cochrane review (2018; 4 randomized trials, 307 participants) of supportive periodontal therapy (SPT). No trial measured tooth loss, the primary outcome, and no meta-analysis was done. At 12 months there was no evidence of a difference with adjunctive antimicrobials (bleeding OR 0.45, 95% CI 0.14–1.52), with photodynamic therapy, or between specialist and non-specialist care. Certainty was low to very low.
 
 ## Methodology
-- **Design**: Cochrane SR (no meta-analysis due to heterogeneity)
-- **Comparisons**: 3 main comparisons with multiple sub-outcomes
-- **Outcomes**: BOP (%), probing depth (mm), CAL (mm), tooth loss
-- **Analysis**: Analysis 1.1–1.2 (specialist), 2.1–2.3 (antimicrobial), 3.1–3.2 (photonics)
+
+Randomized trials of SPT after active treatment. Primary outcomes: tooth loss, bleeding on probing, attachment level, adverse events. Secondary: probing depth.
 
 ## Results
-- **Specialist vs non-specialist**: Very limited evidence; uncertain outcomes for BOP and PD
-- **Antimicrobial + mechanical vs mechanical alone**: Some additional benefit suggested but low-quality evidence
-- **Photonics + mechanical vs mechanical alone**: Insufficient evidence for conclusions
-- Overall: Evidence base for SPT protocols is thin; no strong RCT data to strongly favor one approach
+
+| Comparison | Finding at 12 months | Certainty |
+|---|---|---|
+| Specialist vs non-specialist (1 trial, 35 participants) | No evidence of a difference | Low to very low |
+| Adjunctive local antimicrobials vs debridement alone | Bleeding OR 0.45 (0.14–1.52); attachment MD 0.10 mm (−0.42 to 0.62); probing depth MD −0.10 mm (−0.59 to 0.39) | Low to very low |
+| Photodynamic therapy vs debridement alone (1 trial, 10 participants) | Insufficient evidence | Very low |
+
+- **Tooth loss**: not measured in any included trial.
+- **Not found**: trials of SPT vs monitoring, recall intervals, or debridement technologies.
+
+## Limitations
+
+- High or unclear risk of bias in three of four trials; small samples; 12 months.
+- The authors say definitive protocols are lacking, although long-term retrospective studies report success.
 
 ## Related Papers
 - [[periodontics/nibali-2016-tooth-loss-furcation-involvement-sr-ma]] — tooth loss risk during SPT related to furcation involvement

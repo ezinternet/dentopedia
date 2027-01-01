@@ -64,7 +64,7 @@ relations:
 > - SLA/SA = 임상 표준 — 8년 생존 94.8%(Kim 2020 retrospective, n=96).
 > - CA(초친수성, Osstem) = 더 안정적 — 5.2년 생존 97.3%, MBL 0.074mm(Kim 2022 retrospective, n=258); 한국에서 가장 검증된 초친수성 옵션.
 > - UV 광기능화(Photofunctionalization, UV-PF) = 위축골·복잡증례 1순위 — 복잡증례 ISQ +21.9, 7년 100% 성공(Hirota 2020 prospective).
-> - 표면처리의 진짜 기전은 친수성(접촉각)이 아니라 탄화수소(Hydrocarbon) 제거를 통한 양전하(Electropositivity) 회복 = 생물학적 노화(Biological Aging) 역전(Hayashi 2014, Minamikawa 2016 in-vitro).
+> - 표면처리의 유력한 기전은 탄화수소(Hydrocarbon) 제거를 통한 생물학적 노화(Biological Aging) 역전(Hayashi 2014 in-vitro). Minamikawa 2016은 6개월까지 노화가 이어짐을 보였으나 탄소는 재지 않았고, 친수성이 클수록 붙는 세포도 많았다.
 > - 탄소/티타늄(C/Ti) 비율↑ → 골아세포 부착·증식·분화 농도 의존적 감소(C/Ti=1.0에서 ALP·칼슘 무기화 >40% 감소).
 > - **근거 갱신(2026-08) — 산화막과 오염막은 다른 층**: 티타늄은 가공 직후 즉시·영구적으로 산화막(TiO₂)이 생기고 이는 사라지지 않는다 — "노화"란 그 산화막 위에 별도로 쌓이는 부착탄소오염 (Adventitious Carbon)층 얘기다. Wagstaffe 2019(XPS/STM)가 그 정체를 처음 특정: 기름·유분이 아니라 폼산·아세트산 같은 소형 유기산이 카르복실기-Ti 결합으로 화학흡착된 것. UV/플라즈마가 벗겨내는 건 산화막이 아니라 이 카르복실기-Ti 결합이며, Houshmand 2023(EDS)은 이게 파장 의존적임을 보임 — UVC는 실제로 벗겨내나 UVB는 접촉각만 개선하고 탄소는 그대로.
 > - 친수성 표면은 ISQ 절대값을 올리는 게 아니라 D3/D4 골에서 stability dip을 제거해 조기 부하 시기를 앞당김(Canullo 2024 prospective: 친수성 T45 74.97 vs 기존 중등도 거친 표면 73.44, p<0.05).
@@ -88,7 +88,7 @@ relations:
 
 Synthesis matrix of 15 `implants/surface/` papers + 5 cross-cited across SLA/SA, hydrophilic CA/SLActive, UV photofunctionalization (UV-PF), and osseodensification (OD): SLA/SA remains the clinical standard (8y survival 94.8%, Kim 2020 retrospective n=96); hydrophilic CA/SLActive surfaces remove the D3/D4 stability dip without raising absolute ISQ (CA 5.2y 97.3% survival, MBL 0.074 mm, Kim 2022 n=258); UV-PF is first-line for atrophic/complex cases (ISQ +21.9 in complex sites, 7y 100% success, Hirota 2020 prospective).
 
-The dominant surface-efficacy mechanism is hydrocarbon removal reversing biological aging (C/Ti ratio rise depresses osteoblast ALP and mineralization >40%), not hydrophilicity per se (Hayashi 2014, Minamikawa 2016 in-vitro); biological aging continues up to 6 months post-packaging, making UV-PF a validated rescue for aged implants.
+The leading candidate mechanism is hydrocarbon removal reversing biological aging (C/Ti ratio rise depresses osteoblast ALP and mineralization >40%; Hayashi 2014 in-vitro). Aging continued to 6 months of storage in titanium discs (Minamikawa 2016 in-vitro, carbon not measured, and more hydrophilic surfaces attracted more cells); packaged implants were not tested there.
 
 OD is an osteotomy technique (not a surface) complementary to surface choice — it provides ISQ advantage over conventional drilling in maxillary sinus floor elevation (TSFE) cases (Starch-Jensen 2025 SR+MA) and general placement in D3/D4 bone; sandblasting vs machined surfaces: roughened implants reduce 1y failure rate by 80% (RR=0.20) and 5y failure rate by 74% (RR=0.26), but have no effect on marginal bone loss (Czumbel 2019 SR+MA, 7 RCTs, 722 implants).
 
@@ -96,7 +96,7 @@ OD is an osteotomy technique (not a surface) complementary to surface choice —
 
 임플란트 표면처리 15편 + 5편 횡단인용 종합 매트릭스: SLA/SA = 임상 표준(8년 생존 94.8%, Kim 2020 n=96); 친수성(CA/SLActive) = D3/D4 골에서 stability dip 제거, 절대 ISQ 상승은 아님(CA 5.2년 97.3%, MBL 0.074 mm, Kim 2022 n=258); UV 광기능화(UV-PF) = 위축골·복잡증례 1순위(ISQ +21.9, 7년 100% 성공, Hirota 2020 전향적).
 
-표면처리의 핵심 기전은 친수성이 아니라 탄화수소(Hydrocarbon) 제거를 통한 생물학적 노화(Biological Aging) 역전 — C/Ti 비율↑ 시 골아세포 ALP·무기화 >40% 감소(Hayashi 2014·Minamikawa 2016 in-vitro); 생물학적 노화는 포장 후 6개월까지 지속되므로 노화 임플란트는 UV-PF로 역전 후 사용.
+표면처리의 유력한 기전은 탄화수소(Hydrocarbon) 제거를 통한 생물학적 노화(Biological Aging) 역전 — C/Ti 비율↑ 시 골아세포 ALP·무기화 >40% 감소(Hayashi 2014 in-vitro). 티타늄 원판의 노화는 보관 6개월까지 이어졌다(Minamikawa 2016 in-vitro, 탄소 미측정, 포장된 제품은 시험하지 않음).
 
 골밀도화(Osseodensification, OD)는 표면처리가 아닌 술기 — 상악동거상 동시식립(TSFE)에서 일반 드릴링 대비 ISQ 우위(Starch-Jensen 2025 SR+MA); 거칠기 비교: 샌드블라스팅은 1년 실패율 80%·5년 실패율 74% 감소하나(RR=0.20·0.26), 변연골소실에는 영향 없음(Czumbel 2019 SR+MA, 7 RCT, 722개).
 
@@ -133,7 +133,7 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 | Confidence | 출처 | 결론 |
 |---|---|---|
 | **in-vitro** | [[implants/surface/hayashi-2014-hydrocarbon-attenuates-osteoblast-titanium]] | **탄소/티타늄 (C/Ti) 비율↑ → 골아세포 부착·증식·분화 농도 의존적 감소**; C/Ti=1.0에서 ALP·칼슘 무기화 >40% 감소 — BIC 정체의 직접 원인 |
-| **in-vitro** | [[implants/surface/minamikawa-2016-long-term-degradation-titanium-biological]] | **티타늄 생물학적 노화는 4주가 아닌 6개월까지 지속**; 친수성보다 탄화수소 오염이 주된 노화 구동자 |
+| **in-vitro** | [[implants/surface/minamikawa-2016-long-term-degradation-titanium-biological]] | **티타늄 생물학적 노화는 4주가 아닌 6개월까지 지속**; 탄소는 측정하지 않았고 탄화수소 오염은 저자들의 해석 |
 | **in-vitro** | [[implants/surface/iwasa-2011-tio2-micro-nano-hybrid-biological-aging]] | TiO2 나노결절 (300 nm) + 마이크로피트 → UV-PF 후 7일까지 생체활성 유지; **기전은 친수성이 아닌 양전하 지속** |
 | **in-vitro** | [[implants/surface/wagstaffe-2019-rgd-tripeptide-adsorption-titania-surfaces]] | **2026-08 신규**: XPS/STM으로 "탄화수소"의 화학적 정체를 처음 특정 — 기름·유분이 아니라 폼산·아세트산 같은 소형 유기산이 카르복실기-양이온 브리징으로 화학흡착된 층; SLActive는 이 층이 SLA보다 얇아 RGD 펩타이드 흡수↑ |
 | **in-vitro** | [[implants/surface/houshmand-2023-uv-photofunctionalization-sla-titanium-disks]] | **2026-08 신규**: UVC(210nm)는 탄소·질소 유의 감소, UVB(310nm)는 접촉각만 개선(129.9°→58.9°)하고 탄소·질소는 무변화 — **습윤성 개선이 곧 탈오염 증명이 아님** |
@@ -141,7 +141,7 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 **산화막 vs 오염막 — 두 개의 다른 층 (2026-08 명확화)** [확인]: "산화됐다"는 사실 자체와 "활성화 상태"를 혼동하기 쉽다. 실제로는 층이 두 개다.
 
 1. **산화막 (TiO₂, native oxide)** — 티타늄이 가공 직후 공기에 닿는 순간 거의 즉시·영구적으로 형성. 이 층은 시간이 지나도 사라지거나 되돌아가지 않는다(Wagstaffe 2019: "inert and biocompatible protective titanium dioxide layer").
-2. **오염막 (adventitious carbon, 부착탄소)** — 그 산화막 **위에** 대기 노출 시간에 따라 쌓이는 별개의 층. 폼산·아세트산 같은 소형 유기산이 산화막 표면의 카르복실기-Ti 결합으로 붙는다(Wagstaffe 2019). 이게 4주~6개월에 걸쳐 진행되는 진짜 "노화"다(Minamikawa 2016).
+2. **오염막 (adventitious carbon, 부착탄소)** — 그 산화막 **위에** 대기 노출 시간에 따라 쌓이는 별개의 층. 폼산·아세트산 같은 소형 유기산이 산화막 표면의 카르복실기-Ti 결합으로 붙는다(Wagstaffe 2019). 4주~6개월에 걸친 "노화"의 유력한 원인으로 꼽힌다(Minamikawa 2016은 탄소를 재지 않음).
 
 즉 "활성화 상태"란 **산화막은 있고 오염막은 아직 없는** 초기 상태(접촉각≈0°)를 말하는 것이지, 산화 여부 자체가 활성/비활성을 가르지 않는다. UV/플라즈마가 벗겨내는 것도 산화막이 아니라 그 위의 오염막(카르복실기-Ti 결합)이다 — UV 광자가 이 결합을 직접 해리시키거나(Roy et al 모델, Houshmand 2023 인용), 플라즈마의 반응성 산소/질소종이 같은 결합을 화학적으로 공격한다.
 
@@ -298,11 +298,11 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 | 표준 표면 선택 | SLA/SA: 8년 94.8% (Kim 2020); CA: 5.2년 97.3% (Kim 2022); **SLA≈SLActive 12개월 동등 (Vílchez 2025 RCT)** | SLActive·CA 임상 RCT 부족 | SLA·SLActive·CA 3자 동시 비교 SR+MA |
 | D3/D4 골 표면 | **친수성·생체활성이 dip 제거** (Canullo 2024 prospective) | UV-PF가 ISQ +21.9 (Hirota 2020 prospective) | D3/D4 표면 비교 RCT |
 | UV-PF 적응증 | 복잡증례 7년 100% (Hirota 2020); **OSI MD=+2.13 (Lang 2022 SR+MA)**; 당뇨 host RCT (Krishna 2025) | 노화 역전 기전 (Iwasa 2011 in-vitro); 표면 비의존 biofilm/연조직 SR (Komatsu 2026) | 표준화 다기관 RCT (절대 안정성·MBL pooled 비유의) |
-| 표면 기전 핵심 | **탄화수소 제거 = 양전하 회복** (Hayashi 2014, Minamikawa 2016) | 친수성은 부차적 | 임상 효능 정량화 |
+| 표면 기전 핵심 | **탄화수소 제거 = 양전하 회복** (Hayashi 2014 in-vitro) | 친수성의 몫은 미확정 | 임상 효능 정량화 |
 | 거칠기 최적 | 메조+마이크로+나노 계층 (Hasegawa 2020, 쥐 2주 push-in, BIC 미측정) | 나노 HA (Yamada 2012 animal); **나노는 8-12주면 수렴 (Șerbănescu 2025 SR)** | 인체 BIC 직접 측정, 장기 나노-대-마이크로 RCT |
 | **TCP/HA 코팅 효능 (2026-08 정정)** | — | **비유의, HA는 14일 유의 열세 (Damerau 2021 SR+MA 15편)** — yamada-2012와 contradicts | 코팅 vs 거칠기 상대 기여도 분리 RCT |
 | **Mg/Ag 코팅 효능 (2026-08 신규)** | — | Mg BIC 유의(Alenezi 2026, Z=4.38); Ag BIC 유의·약함(Alenezi 2025, Z=2.01) — 전부 동물 | 인체 RCT 전무 |
-| 6주 부하 가능성 | 친수성 테이퍼 97.56% (Kim 2016 RCT) | 골질만 ISQ 예측 (RCT 결과) | D3/D4 부하 protocol |
+| 6주 부하 가능성 | 친수성 테이퍼 전체 97.56%(40/41, 6주·12주군 합산, Kim 2016 RCT) | 골질만 ISQ 예측 (RCT 결과) | D3/D4 부하 protocol |
 | 세균 부착 감소 | UV-PF (Dorigatti 2015 in-vitro) | 임상 peri-implantitis 감소 효과 미확정 | 임상 RCT |
 | **거칠기 vs 장기 peri-implantitis (2026-08 신규)** | 후향적 코호트: 거친 표면 peri-implantitis 오즈↑ (Ferrantino OR 4.877; Raes 5yr 12/42 vs 3/41, p<0.01, Dipalma 2026 SR 인용) | 환자·부위 위험요인이 표면 효과보다 우세 (Dipalma 2026) | 표면-vs-숙주요인 상대기여도 다기관 전향적 |
 | **넥(Neck) 미세지형 (2026-08 신규)** | 거친 미세나사산/LMS 넥 → MBL·PD 유의 감소 (Huraib 2023 SR, 15편) | 1편은 매끄러운 넥에서 peri-implantitis 빈도 오히려 낮음(2.92% vs 14.41%) | 넥 디자인-peri-implantitis 장기 RCT |
@@ -339,7 +339,7 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 
 1. **SLA/SA가 기본 표준** — 8년 94% 생존 (Kim 2020)
 2. **D3/D4 골은 친수성 표면** — Stability dip 제거 (Canullo 2024)
-3. **친수성의 진짜 기전은 탄화수소 제거** — 노화 역전 (Hayashi 2014, Minamikawa 2016)
+3. **유력한 기전은 탄화수소 제거** — 노화 역전 (Hayashi 2014; Minamikawa 2016은 노화가 6개월까지 이어짐을 보임)
 4. **UV-PF = 위축골 1순위** — 7년 100% (Hirota 2020); 단 SR+MA 부재
 5. **OD는 표면 아닌 술기** — 친수성 표면과 보완 사용
 6. **노화 임플란트 주의** — 보관 6개월 이상은 골유착 감소 가능, UV-PF로 회복

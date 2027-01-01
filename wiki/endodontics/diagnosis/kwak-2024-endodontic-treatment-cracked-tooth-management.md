@@ -15,34 +15,41 @@ tags: []
 
 ## Three-line Summary
 
-Narrative practitioner review (KDA Journal 2024, Korean) addressing the indications and timing of endodontic treatment in cracked tooth management, based on author clinical experience and literature.
+Narrative review with four cases (JKDA 2024, Korean) on when a cracked tooth needs root canal treatment.
 
-The central algorithm is staged: assess fracture extent, place a temporary restoration, re-evaluate symptoms, then decide on root canal treatment versus final prosthesis versus extraction — avoiding premature or unnecessary RCT.
+The author removes the crack as far as possible without entering root canal treatment, builds the core, and cements the final crown temporarily for usually 2–4 weeks. The crown is cemented definitively if symptoms settle; root canal treatment is done if they do not.
 
-Many cracked teeth require no endodontic intervention if symptoms resolve after stabilization, positioning this review as a decision framework to reduce over-treatment in cracked tooth syndrome.
+Not every cracked tooth needs root canal treatment, but the author adopts the statement that every cracked tooth needs a crown. Deep pockets (6 mm or more) worsen prognosis, and one tooth that settled needed root canal treatment 2 years 3 months later.
 
 ## 세줄요약
 
-균열치 관리에서 근관치료의 적응증과 시점을 다룬 KDA 한국어 임상 총설(2024)로, 저자의 임상 경험 및 문헌에 근거한다.
+균열 치아에 근관치료가 필요한 때를 증례 4개로 다룬 임상 고찰(대한치과의사협회지 2024).
 
-핵심 알고리즘은 단계별 접근: 균열 범위 평가 → 임시 cementation → 증상 재평가 → 근관치료·최종 보철·발거 결정 순으로, 불필요한 RCT를 회피하는 것이 목표다.
+근관치료로 넘어가지 않는 범위에서 균열을 제거하고 코어를 만든 뒤, 최종 크라운을 보통 2–4주 임시로 붙여 증상을 본다. 증상이 가라앉으면 최종 접착하고, 남으면 근관치료를 한다.
 
-임시 고정 후 증상이 소실되는 균열치는 근관치료 없이 관리 가능하며, 이 총설은 균열치 증후군에서 과잉치료를 줄이기 위한 의사결정 프레임워크를 제공한다.
+모든 균열 치아가 근관치료를 필요로 하지는 않지만 크라운은 필요하다는 입장이다. 6 mm 이상의 깊은 치주낭은 예후가 나쁘고, 증상이 가라앉았던 한 치아는 2년 3개월 뒤 근관치료가 필요했다.
 
 ## Summary
-Narrative practitioner-oriented review (Korean Dental Association) on the decision logic for endodontic treatment in cracked tooth management. Emphasizes a staged approach to avoid premature/unnecessary RCT.
 
-## Key Contributions
-Clarifies that "cracked tooth = endo" is an overuse pattern; offers a staged decision algorithm via temporary cementation as a diagnostic step.
+Narrative review with four cases (JKDA 2024, Korean) on when a cracked tooth needs root canal treatment. The author removes the crack as far as possible without entering root canal treatment, builds the core, and cements the final crown temporarily for usually 2–4 weeks. The crown is cemented definitively if symptoms settle; root canal treatment is done if they do not.
 
 ## Methodology
-Narrative clinical commentary based on author experience and literature.
+
+Narrative review built on four clinical cases.
 
 ## Results
-Staged protocol: assess fracture extent → temporary cementation → re-evaluate symptoms → decide endo vs prosthesis vs extraction. Many cases need no endo if symptoms resolve.
+
+1. Remove the crack short of needing root canal treatment, place the core, prepare the crown.
+2. Cement the **final crown** temporarily and watch symptoms, usually 2–4 weeks (up to 352 days in one case).
+3. Symptoms settle: cement definitively. Symptoms persist: root canal treatment.
+
+- **Prognosis**: worse with pockets of 6 mm or more. The approach suits teeth without deep pockets and patients with good rapport.
+- **Late failure**: in case 4 the tooth settled and was cemented after about 2 weeks, but needed root canal treatment at 2 years 3 months; the first cold test had been strongly positive.
+- **Extraction** is not a branch of the protocol; the author advises deciding on it more cautiously.
 
 ## Limitations
-Narrative review without quantitative outcomes. Practice-pattern based.
+
+Four cases and one author's experience; no comparison group.
 
 ## Related Papers
 - (none)

@@ -66,6 +66,6 @@ Authors conclude evidence is moderate-quality for efficacy and that the AE signa
 ## Related Papers
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — concurrent SR+MA reaching consistent "not better than placebo at MD level" finding.
 - [[botulinum-toxin/coelho-2025-botulinum-toxin-bruxism-overview]] — bruxism-specific overview of SRs with similar quality concerns.
-- [[botulinum-toxin/minston-2025-effect-pain-following-botulinum-toxin]] — RCT confirming non-significant BTX-A vs. saline in myalgia.
+- [[botulinum-toxin/minston-2025-effect-pain-following-botulinum-toxin]] — RCT in jaw myalgia; BTX-A vs saline not significant, but underpowered
 - [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] — RCT showing BoNT-A is non-superior to DN/MT/PT.
 - [[botulinum-toxin/deng-2023-osseointegration-titanium-implants-botox-induced]] — animal evidence for botox-induced bone loss mechanism.

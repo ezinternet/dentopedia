@@ -57,7 +57,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 핵심 명제 5개:
 1. **지르코니아 시적 후 타액 오염은 sandblasting + Ivoclean이 최우수 세정** — Silva 2022 SR+MA, Genc 2025 (SBS 9.3 MPa vs IPA 3.04 MPa). [확인]
 2. **큐빅 지르코니아 접착은 노화에 약하다 — 4개 접착법 모두 10,000회 열순환 후 유의 감소(8.08–14.53 MPa), 군간 최고는 Signum Zirconia Bond** — Comba 2021 in vitro. MDP가 cubic에도 결합한다는 서술은 고찰의 인용이다. [확인]
-3. **CAD/CAM 전부도재 단관은 생물학적·기술적 합병증에 유의차가 없으나 심미 합병증은 기존 방식보다 많음 (OR 16.88, 주로 변연 변색)** — Aswal 2023 SR+MA (13편 1,598 수복물), Lolos 2025 5y retrospective. [확인]
+3. **CAD/CAM 전부도재 단관은 생물학적·기술적 합병증에 유의차가 없으나 심미 합병증은 기존 방식보다 많음 (OR 16.88, 주로 변연 변색)** — Aswal 2023 SR+MA (13편 1,598 수복물). [확인]
 4. **아말감 vs 복합레진 후방부 — 아말감 우월은 확정되지 않음: SR+MA 차이 없음(RR 0.96), big data는 레진 실패가 더 적음(11.87% vs 17.38%)** — Al-Sulimman 2025, Tobias 2024 (비무작위). [확인]
 5. **연마 단일체 지르코니아 대합치 enamel wear는 임상 허용 수준. 연마가 유약보다 마모가 적음; 연마 후 유약은 자연치 수준(Steiner)** — Aljomard 2022 SR+MA, Shah 2024 umbrella, Steiner 2024 in vitro. [확인]
 

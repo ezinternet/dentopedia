@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Network MA (82 RCTs, n=9,095): ibuprofen 200–400mg+APAP 500–1,000mg is
+Network meta-analysis behind the 2022 ADA guideline: 85 randomized trials (82 publications) of 10 interventions for pain after surgical tooth extraction. Fifty-six studies with 9095 participants entered the pain-relief network.
 
-the most effective intervention for post-extraction pain; oxycodone 5mg,
+Four regimens were classed as most effective over 6 h: ibuprofen 200–400 mg plus acetaminophen 500–1000 mg (MD 1.68), naproxen 400–440 mg (1.44), ibuprofen 400 mg (1.31) and acetaminophen 650 mg plus oxycodone 10 mg (1.19).
 
-codeine 60mg, and tramadol 37.5mg+APAP were no better than placebo.
+Oxycodone 5 mg or codeine 60 mg alone and tramadol plus acetaminophen were no better than placebo. Opioid regimens were worse than placebo for at least one adverse effect. Only 9 of 85 trials were at low risk of bias.
 
 ## 세줄요약
 
-Network MA (82 무작위 대조 시험 (RCT)s, n=9,095): ibuprofen 200–400mg+APAP 500–1,000mg is
+2022년 미국치과의사협회(ADA) 지침의 근거가 된 네트워크 메타분석. 외과적 발치 후 통증에 대한 약물 10종을 비교한 무작위시험 85건(논문 82편)이며, 통증 완화 분석에는 56편 9095명이 들어갔다.
 
-the most effective intervention for post-extraction pain; oxycodone 5mg,
+6시간 동안 가장 효과적인 군으로 네 가지를 꼽았다: 이부프로펜 200–400 mg+아세트아미노펜 500–1000 mg(평균차 1.68), 나프록센 400–440 mg(1.44), 이부프로펜 400 mg(1.31), 아세트아미노펜 650 mg+옥시코돈 10 mg(1.19).
 
-codeine 60mg, and tramadol 37.5mg+APAP were no better than placebo.
+옥시코돈 5 mg 또는 코데인 60 mg 단독, 트라마돌+아세트아미노펜은 위약과 차이가 없었다. 마약성 진통제가 든 요법은 적어도 한 가지 이상반응에서 위약보다 나빴다. 비뚤림 위험이 낮은 시험은 85건 중 9건뿐이다.
 
 ## 1. Document Information
 - Journal: J Dent Res 2023;102(4):391–401
@@ -33,36 +33,32 @@ codeine 60mg, and tramadol 37.5mg+APAP were no better than placebo.
 - n = 82 RCTs; 9,095 participants (56 RCTs contributed to primary network)
 - Search: Medline, EMBASE, CENTRAL, US ClinicalTrials.gov (through Nov 21, 2020)
 
-## 2. Key Contributions
-- Most comprehensive NMA on dental extraction pain pharmacotherapy to date
-- Directly informs ADA 2022 CPG: first-line = ibuprofen ± APAP (moderate–high certainty)
-- Establishes APAP 650mg + oxycodone 10mg as the only opioid-containing regimen with moderate-high certainty of effectiveness
-- Codeine 60mg, oxycodone 5mg, tramadol 37.5mg+APAP: no better than placebo (moderate certainty)
-- GRADE framework applied; most interventions not more harmful than placebo for adverse effects
-
 ## 3. Methodology and Architecture
-- 10 interventions compared: APAP, ibuprofen 200–400mg, naproxen, APAP+ibuprofen, APAP+codeine, APAP+oxycodone (5mg and 10mg), codeine alone, oxycodone 5mg, tramadol+APAP
-- Outcomes at 6h: pain relief (PR), TOTPAR6, SPID, global efficacy, rescue analgesia, adverse effects
-- Risk of bias: modified Cochrane RoB 2.0; certainty: GRADE
-- Analysis: RStudio v3.5.3, frequentist NMA
-- Interventions ranked from most to least effective
+
+Frequentist network meta-analysis; MEDLINE, Embase, CENTRAL and ClinicalTrials.gov to November 2020; surgical extraction in all included studies; outcomes over 6 h; modified Cochrane tool; GRADE.
 
 ## 4. Key Results
-| Intervention | MDp vs placebo (PR, 0–4 scale) | 95% CI | Certainty |
-|---|---|---|---|
-| Ibuprofen 200–400mg + APAP 500–1,000mg | 1.68 | 1.06–2.31 | Moderate–high |
-| Naproxen 400–440mg | 1.44 | 1.07–1.80 | Moderate–high |
-| Ibuprofen 400mg | 1.31 | 1.17–1.45 | High |
-| APAP 650mg + oxycodone 10mg | 1.19 | 0.85–1.54 | Moderate–high |
-| Oxycodone 5mg | ~0 | — | No better than placebo |
-| Codeine 60mg | ~0 | — | No better than placebo |
-| Tramadol 37.5mg + APAP 325mg | ~0 | — | No better than placebo |
+
+| Intervention | Pain relief vs placebo, MD (95% CI) | Class |
+|---|---|---|
+| Ibuprofen 200–400 mg + acetaminophen 500–1000 mg | 1.68 (1.06–2.31) | Most effective; moderate certainty |
+| Naproxen 400–440 mg | 1.44 (1.07–1.80) | Most effective |
+| Ibuprofen 400 mg | 1.31 (1.17–1.45) | Most effective; moderate certainty |
+| Acetaminophen 650 mg + oxycodone 10 mg | 1.19 (0.85–1.54) | Most effective; moderate certainty |
+| Acetaminophen 600–650 mg + codeine 60 mg | 0.49 (0.27–0.71) | See below |
+| Acetaminophen 500–1000 mg | 0.42 (0.23–0.62) | See below |
+| Oxycodone 5 mg or codeine 60 mg (one node) | 0.10 (−0.06 to 0.25) | No better than placebo |
+| Tramadol 37.5 mg + acetaminophen 325 mg | 0.01 (−0.34 to 0.36) | No better than placebo |
+
+- **Acetaminophen alone or with codeine 60 mg**: the text says no convincing difference from placebo for pain relief, although both exceed the 0.4 threshold in Table 2; on total pain relief and pain-intensity difference they beat placebo but less than the top four.
+- **Order**: ibuprofen plus acetaminophen has the largest pain-relief estimate, but for pain-intensity difference it was only possibly better than placebo (low certainty).
+- **Harms**: most interventions no worse than placebo for most adverse effects (low or very low certainty). Opioid regimens were worse for at least one; ibuprofen 400 mg and acetaminophen were worse for drowsiness.
+- **No evidence found** for the two hydrocodone combinations.
 
 ## 5. Limitations and Future Work
-- Search cutoff Nov 2020 (pre-Feldman 2024 trial)
-- 6h primary endpoint; longer outcomes not systematically addressed
-- High heterogeneity in some networks
-- Most RCTs used impaction surgery model (may not fully generalize)
+
+- Only 9 of 85 trials at low or probably low risk of bias.
+- Ten interventions, English-language studies, 6-hour outcomes, search to 2020.
 
 ## 6. Related Work
 - Feldman 2024 (largest RCT confirming NMA's top finding)

@@ -14,48 +14,39 @@ tags: [AI, multi-specialty, forensic-odontology, pediatric-dentistry, evidence-b
 ---
 
 ## Three-line Summary
-Descriptive review (Bioengineering MDPI 2024;11:1267, 13 multinational authors from Saudi Arabia, India, USA, Japan) surveying AI applications across all dental disciplines including forensic odontology, framing AI as a complement to evidence-based dentistry rather than a replacement.
 
-AI has entered every dental specialty — oral medicine, operative, pediatric, periodontology, orthodontics, OMFS, prosthodontics, and forensic odontology — with radiographic and optical-image-based diagnosis as the dominant application pattern; already deployed capabilities include imaging/diagnosis, treatment planning, robotics/automation, AR/VR, and administrative support.
+Descriptive review (Bioengineering 2024; 12 authors) of artificial intelligence across dental disciplines, including endodontics and forensic odontology.
 
-Data availability, data uniformity, and computational power are the primary bottlenecks limiting AI expansion into non-imaging clinical tasks; the "skill-equaliser" framing (AI assisting less-skilled practitioners) depends on well-calibrated model confidence outputs.
+Most applications are diagnosis from radiographs and optical images. Others include treatment planning, robotics, augmented and virtual reality and administration. AI has been used to help less-skilled practitioners reach a more precise diagnosis.
+
+Limits named are data availability, uniformity and computing power, along with consent, privacy and bias. The authors say AI cannot replace human expertise and dentists must make the final decision.
 
 ## 세줄요약
-서술적 리뷰 (Bioengineering MDPI 2024;11:1267, 사우디·인도·미국·일본 13인 다국적 저자): 법의치과학 포함 모든 치과 분야의 AI 적용 현황 조사; AI를 근거 중심 치의학의 보완 도구로 규정.
 
-AI는 구강내과·보존·소아·치주·교정·OMFS·보철·법의치과학 전 분야에 진입했으며, 방사선·광학 영상 기반 진단이 지배적 패턴; 영상 진단, 치료계획, 로봇/자동화, AR/VR, 행정 지원이 이미 배포됨.
+치의학 분야별 인공지능(Artificial Intelligence, AI) 활용을 정리한 서술적 고찰(Bioengineering 2024; 저자 12명). 근관치료와 법치의학도 포함한다.
 
-데이터 가용성·균일성·연산력이 비-영상 임상 작업으로의 AI 확산을 제한하는 주요 병목; "술기 평준화" 프레임은 모델 신뢰도 출력의 보정이 전제되어야 유효하다.
+대부분 방사선·광학 영상 진단이다. 치료 계획, 로봇, 증강·가상현실, 행정에도 쓰인다. 숙련도가 낮은 술자가 더 정확한 진단에 이르도록 돕는 데 쓰였다고 한다.
+
+한계는 자료 확보와 균일성, 연산 능력, 그리고 동의, 개인정보, 편향이다. 저자들은 AI가 사람의 전문성을 대신할 수 없고 최종 결정은 치과의사가 해야 한다고 했다.
 
 ## Summary
-Descriptive review (Bioengineering MDPI, December 2024) by 13-author multinational team (Saudi Arabia, India, USA, Japan). Surveys AI applications across all dental disciplines including forensic odontology. Frames AI explicitly as complement to evidence-based dentistry, not replacement.
 
-## Key Contributions
-- **Widest specialty coverage** in this AI review series — includes forensic odontology
-- Identifies **radiograph/optical-image diagnosis dominance** as common pattern
-- **Skill-equaliser framing**: AI assists less-skilled practitioners in reaching precise diagnoses
+Descriptive review (Bioengineering 2024; 12 authors) of artificial intelligence across dental disciplines, including endodontics and forensic odontology. Most applications are diagnosis from radiographs and optical images. Others include treatment planning, robotics, augmented and virtual reality and administration. AI has been used to help less-skilled practitioners reach a more precise diagnosis.
 
 ## Methodology
-- Descriptive (non-systematic) literature review
-- No PRISMA, no quality grading
-- Multidisciplinary author input across pediatric, periodontics, orthodontics, prosthodontics, conservative, basic sciences
+
+Descriptive, non-systematic review; no quality grading.
 
 ## Results
-**Specialties covered**: oral medicine, operative, pediatric, periodontology, orthodontics, OMFS, prosthodontics, forensic odontology
 
-**Dominant pattern**: AI applications heavily concentrated in radiographic/optical-image-based diagnosis
+- **Fields**: oral medicine, operative dentistry, endodontics (pulp diagnosis, caries, working length, root fracture), pediatric dentistry, periodontology, orthodontics, surgery, prosthodontics, forensic odontology.
+- **Main pattern**: diagnosis from radiographs and optical images.
+- **Other uses**: treatment planning, robotics, augmented and virtual reality, data analytics, administration.
 
-**Less applicable areas**: constrained by:
-- Data availability
-- Data uniformity
-- Computational power
+## Limitations
 
-**Practice applications already deployed**: imaging/diagnosis, treatment planning, robotics/automation, AR/VR, data analytics, administrative support
-
-## Clinical Implications [미검증]
-- For Korean general practice: imaging-based caries/periapical detection AI is closest to drop-in deployment; integration with PMS still immature
-- "Skill-equaliser" framing is contestable — depends on whether AI confidence outputs are well-calibrated; overconfident AI in novice hands is worse than no AI
-- Evidence-based dentistry vs ML-trained-model dichotomy: ML models inherit literature bias (most are trained on labelled imaging without RCT-grade outcome linkage)
+- Data availability and uniformity, computing power, consent, privacy and algorithmic bias.
+- Descriptive review without evidence grading.
 
 ## Related Papers
 - [[digital-workflow/gao-2025-ai-dentistry-narrative-review]] — 2025 parallel multi-specialty review (different team)

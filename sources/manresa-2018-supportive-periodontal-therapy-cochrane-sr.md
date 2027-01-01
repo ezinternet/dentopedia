@@ -11,60 +11,45 @@ source_collection: external
 
 ## Three-line Summary
 
-Cochrane systematic review on supportive periodontal therapy (SPT) showing
+Cochrane review (2018; 4 randomized trials, 307 participants) of supportive periodontal therapy (SPT). No trial measured tooth loss, the primary outcome, and no meta-analysis was done.
 
-limited RCT evidence comparing different SPT protocols, with comparisons
+At 12 months there was no evidence of a difference with adjunctive antimicrobials (bleeding OR 0.45, 95% CI 0.14–1.52), with photodynamic therapy, or between specialist and non-specialist care. Certainty was low to very low.
 
-including specialist vs non-specialist delivery, antimicrobial adjuncts, and photonic adjuncts.
+No trial compared SPT with monitoring only, or different recall intervals or debridement methods. The review therefore cannot support or reject any interval.
 
 ## 세줄요약
 
-Cochrane systematic review on supportive periodontal therapy (SPT) showing
+유지치주치료(Supportive Periodontal Therapy, SPT)에 관한 코크란 리뷰(2018; 무작위시험 4편, 307명). 일차 결과인 치아 상실을 측정한 시험이 없고 메타분석도 하지 않았다.
 
-limited 무작위 대조 시험 (RCT) evidence comparing different SPT protocols, with comparisons
+12개월에 항균제 추가(출혈 OR 0.45, 95% CI 0.14–1.52), 광역동 치료, 전문의와 비전문의 비교 모두 차이가 있다는 근거가 없었다. 확실성은 낮음에서 매우 낮음이다.
 
-including specialist vs non-specialist delivery, antimicrobial adjuncts, and photonic adjuncts.
+SPT와 관찰만 하는 경우, 내원 간격, 치석제거 방법을 비교한 시험은 없었다. 따라서 특정 유지 간격을 지지하거나 부정하는 근거로 쓸 수 없다.
 
 ## 1. Document Information
 - **Journal**: Cochrane Database of Systematic Reviews, 2018; Issue 1, Art. No.: CD009376
 - **DOI**: 10.1002/14651858.CD009376.pub2
-- **Type**: Cochrane systematic review (pub2 update)
+- **Type**: Cochrane systematic review (new, Issue 1, 2018)
 - **Organization**: The Cochrane Collaboration
 
-## 2. Key Contributions
-- Provides the highest-level evidence synthesis on SPT interventions for periodontitis-treated adults
-- Compares three types of SPT comparisons: specialist vs non-specialist delivery, antimicrobial + mechanical vs mechanical alone, and photonic + mechanical vs mechanical alone
-- Highlights the limited and low-quality RCT evidence base for SPT protocols
-- Establishes reference framework for clinical outcomes: bleeding on probing (BOP), probing depths (PD), and clinical attachment level (CAL)
-
 ## 3. Methodology and Architecture
-- **Design**: Cochrane systematic review (no meta-analysis due to heterogeneity)
-- **Comparisons evaluated**:
-  1. SPT by specialists vs non-specialist clinicians
-  2. Antimicrobial + mechanical debridement vs mechanical debridement alone
-  3. Photonics (laser/photodynamic therapy) + mechanical debridement vs mechanical debridement alone
-- **Outcomes measured**: BOP (%), full-mouth mean probing depths (mm), clinical attachment level (mm), tooth loss
-- **Analysis structure**: Multiple sub-comparisons (Analysis 1.1, 1.2, 2.1, 2.2, 2.3, 3.1, 3.2)
+
+Randomized trials of SPT after active treatment. Primary outcomes: tooth loss, bleeding on probing, attachment level, adverse events. Secondary: probing depth.
 
 ## 4. Key Results and Benchmarks
-- **Comparison 1 (Specialist vs non-specialist)**:
-  - BOP and PD outcomes compared (Analysis 1.1, 1.2)
-  - Evidence was very limited and uncertain
-- **Comparison 2 (Antimicrobial + mechanical vs mechanical alone)**:
-  - BOP (Analysis 2.1), CAL change (Analysis 2.2), PD final scores (Analysis 2.3)
-  - Antimicrobial adjuncts showed some additional benefit but evidence quality was low
-- **Comparison 3 (Photonics + mechanical vs mechanical alone)**:
-  - CAL and PD outcomes (Analysis 3.1, 3.2)
-  - Insufficient evidence to make definitive conclusions
-- Overall: very limited high-quality RCT evidence for SPT; most included studies had unclear or high risk of bias
+
+| Comparison | Finding at 12 months | Certainty |
+|---|---|---|
+| Specialist vs non-specialist (1 trial, 35 participants) | No evidence of a difference | Low to very low |
+| Adjunctive local antimicrobials vs debridement alone | Bleeding OR 0.45 (0.14–1.52); attachment MD 0.10 mm (−0.42 to 0.62); probing depth MD −0.10 mm (−0.59 to 0.39) | Low to very low |
+| Photodynamic therapy vs debridement alone (1 trial, 10 participants) | Insufficient evidence | Very low |
+
+- **Tooth loss**: not measured in any included trial.
+- **Not found**: trials of SPT vs monitoring, recall intervals, or debridement technologies.
 
 ## 5. Limitations and Future Work
-- Very few RCTs available for SPT comparisons
-- High risk of bias in most included studies
-- Heterogeneity in SPT protocols, populations, and follow-up periods
-- Lack of patient-reported outcome measures
-- Long-term tooth loss data inadequate
-- Need for well-designed RCTs comparing SPT intervals, providers, and adjunctive therapies
+
+- High or unclear risk of bias in three of four trials; small samples; 12 months.
+- The authors say definitive protocols are lacking, although long-term retrospective studies report success.
 
 ## 6. Related Work
 - Nibali et al. 2016 — tooth loss in furcation-involved molars during SPT

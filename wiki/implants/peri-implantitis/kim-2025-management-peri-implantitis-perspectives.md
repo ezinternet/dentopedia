@@ -17,9 +17,9 @@ tags: []
 
 Narrative review (Korean Dental Association journal, 2025) bridging the 2017 World Workshop peri-implantitis definition with the 2024 Korean Academy of Periodontology consensus classification (BOP/PPD/peri-implant bone status criteria) for Korean clinical practice.
 
-Both non-surgical and surgical treatment aim for plaque/calculus removal, inflammation control, and attachment recovery; the review concludes that SPT adherence is the critical determinant of long-term outcomes.
+Both non-surgical and surgical treatment aim for plaque/calculus removal, inflammation control, and attachment recovery; the review concludes that continuous re-evaluation and maintenance care are very important.
 
-No quantitative pooling; clinical utility is as a Korean-language synthesis of international + national guidelines rather than primary evidence.
+No quantitative pooling; clinical utility is as a Korean-language literature review rather than primary evidence.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ Narrative review by Korean periodontist summarizing peri-implantitis definition 
 Bridges the international consensus (2017 World Workshop, recent reviews) with Korean Academy of Periodontology 2024 consensus classification — useful as the local-language summary for Korean clinicians.
 
 ## Methodology
-Narrative review. International + Korean guideline synthesis.
+Narrative review. It cites the 2017 World Workshop report and the 2024 Korean consensus.
 
 ## Results
 Reviews classification criteria, non-surgical and surgical options, decontamination strategies, and reinforces SPT importance. Concludes with practical perspectives.

@@ -15,42 +15,38 @@ tags: [evidence-based-dentistry, ebd, rct-appraisal, sr-appraisal, dentistry-met
 
 ## Three-line Summary
 
-Dentistry-specific EBD primer (Progress in Orthodontics 2014) anchored on the three-domain ADA definition (research evidence + clinician expertise + patient values), presenting the 5-step EBD workflow (focused question → identify/synthesize → appraise validity and applicability → apply → audit) and chairside critical-appraisal checklists for both RCTs and systematic reviews.
+Dentist-oriented primer on evidence-based dentistry (Progress in Orthodontics 2014): the ADA definition (evidence, clinical expertise, patient needs) and a five-step process from focused question to audit.
 
-RCT appraisal questions cover randomization, allocation concealment, blinding, ITT analysis, and follow-up completeness; SR appraisal questions cover a priori PICO, search comprehensiveness, inclusion/exclusion criteria, quality assessment, heterogeneity, and publication bias.
+RCT appraisal covers question, randomization, allocation concealment, blinding, intention-to-treat, power, size and significance of the effect, and generalizability. Systematic-review appraisal covers protocol, question, study types, search, validity, data abstraction and synthesis.
 
-This is the only paper in the wiki's evidence-appraisal toolkit written specifically for dentists, making it the recommended first-read for anchoring the toolkit to a dental practice context — though it predates PRISMA 2020, GRADE-mainstream, and network meta-analysis.
+It introduces GRADE as a process from evidence to recommendation strength. It predates PRISMA 2020 and does not cover network meta-analysis.
 
 ## 세줄요약
 
-치과의사용 EBD 입문 (Progress in Orthodontics 2014): ADA의 EBD 3영역 정의(research evidence + clinician expertise + patient values)를 토대로, 집중 질문→근거 검색/합성→타당도·적용성 평가→적용→감사의 5단계 EBD 실행 흐름과 RCT·SR 각각의 비판적 평가 체크리스트 제시.
+치과의사를 위한 근거기반 치의학 입문서(Progress in Orthodontics 2014). 미국치과의사협회 정의(근거, 임상 숙련, 환자 요구)와 질문 설정부터 평가까지 5단계를 설명한다.
 
-RCT 평가 항목: 무작위배정·배정 은닉·맹검·ITT 분석·추적 완전성; SR 평가 항목: 사전 PICO·검색 완전성·포함/제외기준·질 평가·이질성·출판편향.
+무작위시험은 질문, 무작위배정, 배정 은폐, 눈가림, 치료의향 분석(ITT), 검정력, 효과의 크기와 유의성, 일반화 가능성을 본다. 체계적 고찰은 프로토콜, 질문, 연구 유형, 검색, 타당도, 자료 추출, 합성을 본다.
 
-위키 증거평가 툴킷 9편 중 유일한 치과의사 전용 문헌으로 임상 현장 앵커링 첫 번째 권독이지만, PRISMA 2020·GRADE 주류화·네트워크 메타분석 이전 기준이라는 한계 있음.
+GRADE를 근거에서 권고 강도로 가는 절차로 소개한다. PRISMA 2020 이전 논문이고 네트워크 메타분석은 다루지 않는다.
 
 ## Summary
-Of the nine evidence-appraisal papers in this wiki, this is the only one written specifically for dentists. The others (Shin IH 2009, Shin WJ 2015, Flechner 2011, Barraclough 2011, Monaghan 2021, Nam 2012, D'Arrigo 2024, anonymous SR worksheet) cover the same statistical machinery from a general-medicine angle. Kiriakou is what you read first if you are anchoring the toolkit to a dental practice.
 
-## Key Contributions
-- Anchors EBD on the three-domain definition (research evidence + clinician expertise + patient values), which is the framing most consistent with how individual treatment decisions actually get made in a private clinic.
-- Provides the 5-step EBD workflow as an operational sequence rather than an abstract hierarchy: focused question → identify/synthesize evidence → appraise validity & applicability → apply → audit.
-- Lays out the appraisal questions for both RCTs and SRs in the form a clinician can use at chairside or before a journal-club meeting.
+Dentist-oriented primer on evidence-based dentistry (Progress in Orthodontics 2014): the ADA definition (evidence, clinical expertise, patient needs) and a five-step process from focused question to audit. RCT appraisal covers question, randomization, allocation concealment, blinding, intention-to-treat, power, size and significance of the effect, and generalizability. Systematic-review appraisal covers protocol, question, study types, search, validity, data abstraction and synthesis.
 
 ## Methodology
-- Narrative review. Builds on ADA's EBD definition.
-- Walks through the standard validity criteria for RCTs (randomization, allocation concealment, blinding, ITT analysis, follow-up completeness) and SRs (a priori PICO, search comprehensiveness, inclusion/exclusion, quality assessment, heterogeneity, publication bias).
+
+Narrative educational review. It also describes external tools (Cochrane risk of bias, CASP, SIGN, AMSTAR) and prints the CONSORT and PRISMA checklists for abstracts.
 
 ## Results
-No empirical results; this is an educational synthesis.
 
-## Clinical Applicability
-- The "appraise before apply" step is the practical bottleneck — most clinicians skip from "search" to "apply" without reading the methods section. Kiriakou's appraisal questions are the minimum filter.
-- For our wiki: every SR+MA in `implants/`, `bone-regeneration/`, `endodontics/`, etc., should be cross-checked against the SR appraisal checklist here before its claims drive a clinical decision.
+- **RCT questions**: focused question, randomization, allocation concealment, blinding, intention-to-treat, power, magnitude and significance of the effect, generalizability.
+- **Systematic-review questions**: predetermined protocol, well-formulated question, appropriate study types, comprehensive search, validity assessment, data abstraction, appropriate synthesis.
+- **Evidence levels (Table 1)**: meta-analyses, systematic reviews of RCTs and RCTs share level 1; case-control and cohort studies level 2; case reports and series level 3; expert opinion level 4.
+- **Abstracts**: many clinicians base their judgement on the abstract alone because they read or can access only that.
 
 ## Caveats
-- Pre-PRISMA 2020 / pre-GRADE-mainstream version. Modern SR appraisal also requires GRADE certainty assessment (low/moderate/high) which this paper does not yet emphasize.
-- Pre-network-meta-analysis era — does not cover ranking probabilities, SUCRA, or transitivity assumption.
+
+Educational review, before PRISMA 2020; no network meta-analysis.
 
 ## Related Papers
 - [[evidence-appraisal/shin-wj-2015-systematic-review-meta-analysis-introduction]] — same SR methodology, Korean perspective.

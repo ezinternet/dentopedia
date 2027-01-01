@@ -1,5 +1,5 @@
 ---
-title: "Implant stability, volumetric changes, and patient-reported outcomes of hydroxyapatite nano-coated sandblasted/acid-etched (SLA) implants compared to uncoated SLA implants in immediate placement: a randomized clinical trial"
+title: "A randomized controlled trial of immediate implant placement comparing hydroxyapatite nano-coated and uncoated sandblasted/acid-etched implants using a digital surgical guide"
 authors: Young-Chang Ko, Dongseob Lee, Ki-Tae Koo, Yang-Jo Seol, Yong-Moo Lee, Jungwon Lee
 year: 2024
 date: 2024-06-01
@@ -59,10 +59,10 @@ In immediate maxillary posterior placement with a digital guide and DBBM gap gra
 - 4-month interim data; no marginal bone or long-term survival outcome yet.
 - Mixed implant diameters; the authors advise caution in attributing the ISQ difference solely to the coating.
 - Both groups were above ISQ 70, so the clinical meaning of the difference may be limited.
-- Funded by the implant manufacturer (Osstem).
+- Sponsored by the implant manufacturer (Osstem), with additional Korean government (KHIDI) funding.
 
 ## Clinical Relevance
-The coating may shorten or avoid the early stability dip in immediate maxillary posterior sites. It should not be expected to reduce ridge resorption, and this trial does not show a survival or marginal bone benefit.
+The coated group did not show the early stability dip in immediate maxillary posterior sites. Ridge resorption did not differ between groups, and this trial does not show a survival or marginal bone benefit.
 
 ## Related Papers
 - [[implants/peri-implantitis/atieh-2025-tissue-vs-bone-level-peri-implantitis-sr-ma]] — long-term peri-implant outcomes by implant type

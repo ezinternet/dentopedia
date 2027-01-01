@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Yonsei University pilot RCT (n=21, BoNT/A vs. saline, 12 weeks) —
+Double-blind placebo-controlled pilot RCT (Yonsei University; BoNT/A n = 14, saline n = 7) in patients with masticatory muscle pain and concurrent headache; tender-point-guided injections across up to 16 masticatory, neck and shoulder muscle areas.
 
-significant within-group decreases in orofacial VAS, tender points, headache VAS and
+Within the BoNT/A group, facial pain, headache, headache frequency and tender points fell over 12 weeks. Between groups, the changes in pain (OVAS), headache (HVAS), headache frequency and opening did not differ at any time. Only the change in tender points differed, at 4 and 12 weeks (p = 0.009, 0.032), not at 8 weeks (p = 0.076).
 
-frequency in BoNT/A arm but not control; tender-point count differed between groups.
+Tender points were higher at baseline in the BoNT/A group (median 9.5 vs 5.0), so even this difference is uncertain. The abstract's statement that tender points differed at all time points does not match the paper's Table 3.
 
 ## 세줄요약
 
-Yonsei University pilot 무작위 대조 시험 (RCT) (n=21, BoNT/A vs. saline, 12 weeks) —
+저작근통과 두통이 함께 있는 환자의 이중맹검 위약대조 예비 무작위시험(연세대; 보툴리눔 톡신 A 14명, 생리식염수 7명). 저작근과 목·어깨 근육 최대 16곳의 압통점에 주사했다.
 
-significant within-group decreases in orofacial VAS, tender points, headache VAS and
+톡신군 안에서는 12주 동안 안면통, 두통, 두통 빈도, 압통점이 줄었다. 그러나 군간 비교에서 안면통(OVAS), 두통(HVAS), 두통 빈도, 개구량의 변화는 모든 시점에서 차이가 없었다. 압통점 변화만 4주와 12주에 달랐고(p = 0.009, 0.032) 8주는 비유의(p = 0.076).
 
-frequency in BoNT/A arm but not control; tender-point count differed between groups.
+기저 압통점이 톡신군에서 더 많아(중앙값 9.5 대 5.0) 이 차이도 불확실하다. 초록은 압통점이 모든 시점에서 달랐다고 썼지만 본문 표 3과 맞지 않는다.
 
 ## 1. Document Information
 - **Journal**: Toxins 2023;15(10):597
@@ -34,44 +34,30 @@ frequency in BoNT/A arm but not control; tender-point count differed between gro
 - **Design**: Randomized, double-blind, placebo-controlled pilot study
 - **Population**: Adults with myogenous TMD and masticatory muscle pain + concurrent headache
 
-## 2. Key Contributions
-- First RCT to simultaneously evaluate both masticatory muscle pain (MMP) and headache outcomes under BoNT/A treatment.
-- Injects up to 16 tender muscle areas including masseter, temporalis, splenius capitis, sternocleidomastoid, and trapezius — broader than masseter-only studies.
-- Quantifies tender point (TP) count change over 12 weeks — useful objective surrogate.
-- Establishes feasibility for a larger RCT in MMP + headache populations.
-- Reports no AEs over 12 weeks.
-
 ## 3. Methodology and Architecture
-- 21 patients (19F/2M, age 21-53 y) with clinically diagnosed MMP; randomized to BoNT/A (n=14) or saline (n=7).
-- Injections at tender sites after palpation across 16 muscle areas (each masseter, each temporalis, splenius capitis, SCM, trapezius bilaterally).
-- Outcomes: OVAS (orofacial VAS), HVAS (headache VAS), TPs (number of tender points), MMO, HF (headache frequency).
-- Timepoints: pre-injection, 4 wk, 8 wk, 12 wk.
-- Analysis: Friedman (within-group) and Mann-Whitney (between-group, including baseline homogeneity); Wilcoxon signed-rank post-hoc.
+
+Double-blind, single-center pilot; 21 patients (19 women, 2 men, 21–53 years), 2:1 allocation. 10 U BoNT/A per muscle area, total not above 150 U. OVAS, HVAS, tender points, opening and headache frequency at baseline, 4, 8 and 12 weeks. No primary outcome is designated.
 
 ## 4. Key Results and Benchmarks
-**Experimental group (BoNT/A, n=14) — Friedman across time:**
-- OVAS: pre 5.00 → 4 wk 3.00 → 8 wk 2.50 → 12 wk 2.50 (medians); p = 0.003 *
-- TPs: pre 9.50 → 4 wk 7.00 → 8 wk 6.00 → 12 wk 4.50; p < 0.001 *
-- HVAS: pre 4.50 → 4 wk 1.50 → 8 wk 0.00 → 12 wk 0.00; p = 0.005 *
-- HF: pre 2.00 → 8 wk 0.00 → 12 wk 0.00; p = 0.002 *
-- MMO: no significant change.
 
-**Control group (saline, n=7) — Friedman across time:**
-- No significant change in OVAS, TPs, HVAS, HF, or MMO.
+| Outcome | BoNT/A (median, baseline to 12 wk) | Within-group p | Saline (median, baseline to 12 wk) | Within-group p |
+|---|---|---|---|---|
+| OVAS | 5.00 to 2.50 | 0.003 | 6.00 to 4.00 | 0.256 |
+| Tender points | 9.50 to 4.50 | <0.001 | 5.00 to 6.00 | 0.588 |
+| HVAS | 4.50 to 0.00 | 0.005 | not significant | — |
+| Headache frequency | 2.00 to 0.00 | 0.002 | not significant | — |
 
-**Between-group:**
-- Decline in TPs significantly differed between groups at all timepoints, especially after 4 and 12 weeks vs. pre-injection.
-- Authors conclude BoNT/A is "relatively effective" for MMP and headache in TMD patients vs. saline.
-
-**Safety:**
-- No reports of side effects during 12-week study period.
+- **Between groups**: change in tender points p = 0.009 (4 weeks), 0.076 (8), 0.032 (12). OVAS p = 0.474, 0.244, 0.430; HVAS, headache frequency and opening also not different.
+- No side effects were reported.
 
 ## 5. Limitations and Future Work
-- Small sample (n=21), unequal allocation (2:1).
-- Pilot design; not powered for primary efficacy claim.
-- Short follow-up (12 weeks).
-- Mostly female cohort (19/21).
-- Authors call for larger RCTs evaluating MMP and headache together.
+
+- 21 patients, 2:1 allocation, 12 weeks, mostly women; baseline tender-point imbalance.
+- Headaches were not classified into diagnoses such as migraine or tension-type.
+
+## Clinical Relevance
+
+This pilot does not show that BoNT/A reduces pain or headache more than saline. Do not quote the within-group falls as treatment effects.
 
 ## 6. Related Work
 - Minston 2025 — independent pilot RCT in DC/TMD myalgia with null primary outcome.

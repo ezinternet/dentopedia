@@ -11,57 +11,39 @@ source_collection: external
 
 ## Three-line Summary
 
-Literature review on traditional vs minimally invasive access (MIA) cavity designs: MIA not fully supported by evidence
+Literature review (22 included reports: 12 in vitro studies, 4 case reports, 2 observational studies, 1 systematic review, 3 others) of traditional, minimally invasive and guided endodontic access cavities.
 
-traditional straight-line access remains safer for instrument operation and prevention of iatrogenic complications
+The benefits of minimally invasive access are not fully supported by data. Studies conflict on canal location (Saygili found the traditional design unnecessary for detecting MB2) and on instrumentation (Rover and Moore found no impact). The authors consider traditional cavities the safer method.
 
-guided endodontics emerging but lacks cost-benefit data.
+Template-guided access is promising for straight canals or the straight part of curved canals, but evidence is mostly case reports, with concerns about cracks, heat and CBCT radiation. No randomized trial was included.
 
 ## 세줄요약
 
-근관치료 전통적 vs 최소침습 접근 공동 설계 문헌 리뷰 (RDE 2021): MIA는 충분한 근거로 뒷받침되지 않음
+전통, 최소침습, 유도 근관 접근와동을 다룬 문헌고찰(22편: 시험관 12, 증례보고 4, 관찰연구 2, 체계적 고찰 1, 기타 3).
 
-전통적 직선 접근(TEC)이 기구 조작 및 의인성 합병증 예방에 더 안전
+최소침습 와동의 이점은 아직 충분히 뒷받침되지 않는다. 근관 탐색(Saygili는 MB2 탐지에 전통 와동이 꼭 필요하지 않다고 보고)과 기구 조작(Rover·Moore는 영향 없음)의 결과가 엇갈린다. 저자들은 전통 와동이 더 안전한 방법이라고 본다.
 
-유도 근관치료(정적/동적 항법) 새로운 방식이나 비용-효익 데이터 부족.
+템플릿 유도 접근은 직선 근관이나 만곡 근관의 직선부에서 유망하지만 대부분 증례보고이고 균열, 발열, CBCT 피폭이 우려된다. 포함된 무작위시험은 없다.
 
 ## 1. Document Information
 - **Journal**: Restorative Dentistry & Endodontics 2021;46(3):e46
 - **DOI**: 10.5395/rde.2021.46.e46
 - **Institution**: Aristotle University of Thessaloniki, Greece
 
-## 2. Key Contributions
-- Systematic literature review comparing traditional endodontic cavity (TEC) vs minimally invasive access (MIA) designs
-- Evaluates: canal location, cleaning efficacy, fracture resistance, iatrogenic risk
-- MIA benefits not yet supported by evidence; traditional approach remains the safer standard
-- Reviews guided endodontics (static/dynamic) as emerging approach for calcified canals
-
 ## 3. Methodology and Architecture
-- Literature review; databases: PubMed, Science Direct, Scopus, Web of Science, OpenGrey
-- Manual search + hand-search of reference lists + expert contact for unpublished studies
-- Two independent reviewers; English and additional languages
+
+Literature review; no PRISMA flow or quality appraisal is reported. Twenty-two reports, 12 of them in vitro.
 
 ## 4. Key Results and Benchmarks
-**Traditional Endodontic Cavity (TEC):**
-- Straight-line access: facilitates instrument insertion, reduces cyclic fatigue
-- Roof of pulp chamber removed + cervical dentin protrusions cleared
-- Well-established safety and efficacy record
 
-**Minimally Invasive Access (MIA):**
-- Smaller preparation; aims to preserve more tooth structure
-- Evidence insufficient to support replacing TEC
-- Risk: increased difficulty in canal location, higher iatrogenic complication rate
-- Fracture resistance: conflicting evidence; some studies show no benefit
-
-**Guided Endodontics:**
-- New approach for PCO (pulp canal obliteration) and calcified canals
-- No cost-benefit or time-efficiency data available
-- Based on CBCT + 3D-printed templates (static) or real-time navigation (dynamic)
+- **Minimally invasive access**: intended to preserve tooth structure; benefit not fully supported. Conflicting results on canal location and instrumentation. No complication rates are reported.
+- **Traditional access**: judged the safer method by the authors.
+- **Guided endodontics**: a 3D-printed template guides a minimally invasive drill. For straight canals or the straight part of curved canals. Possible root cracks, root-surface heating and CBCT radiation. Dynamic navigation is not covered.
 
 ## 5. Limitations and Future Work
-- Many MIA studies use in vitro/ex vivo models; limited clinical RCTs
-- Fracture resistance data conflicting and context-dependent
-- Need for standardized outcome definitions across studies
+
+- Mostly in vitro studies and case reports; no randomized trial.
+- The authors call for more in vitro studies, then randomized and observational clinical studies.
 
 ## 6. Related Work
 - Ribeiro-2022: guided endodontics SR comparing static vs dynamic navigation

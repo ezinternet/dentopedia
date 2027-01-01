@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-CBCT-based proposal of classification criteria for
+CBCT study of maxillary molars proposing shape categories for the inter-radicular septum (IRS), relevant to immediate implant placement.
 
-inter-radicular septum shape in maxillary molars,
+The arrow shape was most frequent (46.9% of first molars, 43% of second molars) and the drop shape least (11.9%, 11.4%). Septal area was critical at almost all levels for a 4 mm implant, and no shape gave sufficient height in second molars.
 
-with explicit linkage to prosthetic-driven IIP planning.
+No implant was placed and no outcome or virtual plan was tested. The authors say such analysis may help predict immediate placement.
 
 ## 세줄요약
 
-CBCT-based proposal of classification criteria for
+상악 대구치의 치근간 중격(Inter-Radicular Septum, IRS) 모양을 CBCT로 분류한 연구로, 즉시식립과 관련된다.
 
-inter-radicular septum shape in maxillary molars,
+화살 모양이 가장 많고(제1대구치 46.9%, 제2대구치 43%) 물방울 모양이 가장 적었다(11.9%, 11.4%). 지름 4 mm 임플란트를 기준으로 거의 모든 높이에서 중격 면적이 빠듯했고, 제2대구치는 어떤 모양도 높이가 충분하지 않았다.
 
-with explicit linkage to prosthetic-driven IIP planning.
+임플란트를 심거나 가상 식립을 시험하지 않았다. 저자들은 이런 분석이 즉시식립 결과 예측에 도움이 될 수 있다고 했다.
 
 ## 1. Document Information
 - **Title:** Criteria for the Classification of the Interradicular Septum Shape in Maxillary Molars with Clinical Importance for Prosthetic-Driven Immediate Implant Placement
@@ -32,17 +32,19 @@ with explicit linkage to prosthetic-driven IIP planning.
 - **DOI:** 10.3390/diagnostics12061432
 - **Study type:** cross-sectional
 
-## 2. Key Contributions
-Translates anatomical IRS variations into a clinical taxonomy that supports prosthetic-driven placement decisions — bridge between Smith-Tarnow and modern digital workflow.
-
 ## 3. Methodology and Architecture
-Retrospective CBCT review. IRS shape categorization and association with optimal implant trajectory derived from prosthetic plan.
+
+Retrospective CBCT measurement of septal width, height, angle and surface area, compared with a 4 mm implant.
 
 ## 4. Key Results and Benchmarks
-Defines shape categories and quantifies their prevalence; identifies categories most amenable to predictable IIP.
+
+- **Shape frequency**: arrow 46.9% (first molar) and 43% (second molar); drop 11.9% and 11.4%.
+- **First molar**: critical surface area at all levels for all shapes, except palatal convergence at levels C and D.
+- **Second molar**: smaller horizontal diameter than standard implants need, and insufficient height for all shapes.
 
 ## 5. Limitations and Future Work
-Anatomy-only; classification not validated against outcome data within this paper.
+
+Anatomy only; not tested against implant placement or outcomes.
 
 ## 6. Related Work
 - [[immediate-implant/molar-septum/pavlovic-2022-interradicular-septum-morphology-molar-iip]]

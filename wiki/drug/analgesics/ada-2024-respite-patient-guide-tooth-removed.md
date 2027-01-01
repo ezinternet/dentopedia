@@ -72,5 +72,5 @@ Surgical extractions additionally offer a one-time long-acting local anesthetic 
 
 - [[drug/analgesics/carrasco-labra-2024-pharmacologic-management-acute-dental-pain-guideline]] — parent CPG; every clinical claim on this sheet originates there
 - [[drug/analgesics/ada-2024-chairside-guide-adult-extraction]] · [[drug/analgesics/ada-2024-chairside-guide-adult-pulpitis]] — clinician-facing siblings from the same project; this page is their patient counterpart
-- [[drug/analgesics/miroshnychenko-2023-dental-extraction-pain-network-meta]] — the NMA behind "ibuprofen + acetaminophen first, opioids no better than placebo"
+- [[drug/analgesics/miroshnychenko-2023-dental-extraction-pain-network-meta]] — the NMA behind "ibuprofen + acetaminophen first"; single opioids and tramadol + acetaminophen were no better than placebo
 - [[drug/analgesics/miroshnychenko-2023-corticosteroids-third-molar-acute-pain-sr-ma]] — why corticosteroids do not appear on this ladder

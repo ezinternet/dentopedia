@@ -11,55 +11,46 @@ source_collection: external
 
 ## Three-line Summary
 
-초기 탐침 깊이(Initial Probing Depth, IPD)와 치석제거·치근활택술(Scaling and Root Planing, SRP) 반응 전향적 연구 (JIUFD 2016): 1,672포켓, 15명
+Prospective study (J Istanbul Univ Fac Dent 2017; 15 patients with chronic periodontitis, 1672 pockets of 3–9 mm) of how initial probing depth and root number affect the 8-week response to scaling and root planing.
 
-IPD=3mm 제외 모든 군 PD 감소 유의
+Probing depth fell significantly at every initial depth except 3 mm, where attachment was lost rather than gained. Single-rooted teeth gained attachment at 4 mm and deeper; in multi-rooted teeth the gain was significant only at 7–9 mm.
 
-다근치 AG는 IPD≥7mm에서만 유의.
+This is a pattern of significance in 15 patients with pocket-level tests, not a proven threshold. Non-significance below 7 mm does not show that multi-rooted teeth cannot gain attachment.
 
 ## 세줄요약
 
-초기 탐침 깊이(Initial Probing Depth, IPD)와 치석제거·치근활택술(Scaling and Root Planing, SRP) 반응 전향적 연구 (JIUFD 2016): 1,672포켓, 15명
+초기 탐침 깊이와 치근 수가 스케일링·치근활택술 8주 반응에 미치는 영향을 본 전향 연구(J Istanbul Univ Fac Dent 2017; 만성 치주염 15명, 3–9 mm 치주낭 1672곳).
 
-IPD=3mm 제외 모든 군 PD 감소 유의
+탐침 깊이는 3 mm를 뺀 모든 군에서 유의하게 줄었고, 3 mm 부위는 부착을 얻기보다 잃었다. 단근치는 4 mm 이상에서 부착이 늘었고, 다근치는 7–9 mm에서만 유의하게 늘었다.
 
-다근치 AG는 IPD≥7mm에서만 유의.
+15명의 치주낭 단위 검정에서 나온 유의성 양상이며 입증된 기준값이 아니다. 다근치 7 mm 미만의 비유의가 부착 획득이 불가능하다는 뜻은 아니다.
 
 ## 1. Document Information
-- **Journal**: Journal of Istanbul University Faculty of Dentistry (JIUFD) 2016
+- **Journal**: Journal of Istanbul University Faculty of Dentistry (JIUFD) 2017;51(3):11-17 (accepted 2016)
 - **DOI**: 10.17096/jiufd.40993
 - **Received**: 12 August 2016; **Accepted**: 22 September 2016
 - **Study type**: Prospective clinical study
 
-## 2. Key Contributions
-- Quantified the relationship between initial probing depth (IPD) and clinical response to non-surgical periodontal treatment (SRP)
-- Large within-study sample: 1,672 periodontal pockets (3mm ≤ IPD ≤ 9mm) in 15 patients
-- Key finding: deeper pockets respond better to SRP in terms of probing depth (PD) reduction
-- Single-rooted teeth: significant attachment gain (AG) at all IPD levels except IPD=3mm
-- Multi-rooted teeth: AG only significant at IPD ≥ 7mm — important clinical threshold
-
 ## 3. Methodology
-- **Design**: Prospective; 15 chronic periodontitis patients; 1,672 periodontal pockets
-- **IPD range**: 3–9 mm
-- **Treatment**: SRP in 2 sessions; OHI included
-- **Measurements**: PD, clinical attachment level (CAL), gingival recession (GR) at baseline and 8 weeks post-treatment
-- **Groups**: By IPD (3, 4, 5, 6, 7, 8, 9 mm) and root number (single- vs multi-rooted)
+
+Oral hygiene instruction and scaling and root planing in two sessions; reassessment at 8 weeks; paired t-test and Pearson correlation, p < 0.05.
 
 ## 4. Key Results
-| Group | PD Reduction | AG | GR Increase |
-|---|---|---|---|
-| All single-rooted (IPD 4–9mm) | Significant (p<0.001) | Significant | Significant |
-| Single-rooted IPD=3mm | Significant | Not significant | Significant |
-| Multi-rooted IPD ≥7mm | Significant (p<0.05) | Significant | Significant |
-| Multi-rooted IPD <7mm | Significant | Not significant | Significant |
 
-- Positive correlation between IPD and PD reduction in single-rooted teeth (p<0.001)
-- No correlation between IPD and AG in multi-rooted teeth (p>0.05)
+| Initial depth | Probing-depth reduction | Attachment |
+|---|---|---|
+| 3 mm, any root type | Not significant | Loss rather than gain |
+| 4–9 mm, single-rooted | Significant (p < 0.001) | Significant gain |
+| 4–6 mm, multi-rooted | Significant (p < 0.001) | Gain not significant |
+| 7–9 mm, multi-rooted | Significant (p < 0.001) | Significant gain (p < 0.05) |
+
+- Gingival recession also increased in all groups except 3 mm.
+- In single-rooted teeth initial depth correlated with attachment gain (r = 0.55, p < 0.001).
 
 ## 5. Limitations
-- Small patient sample (n=15); large pocket sample offsets but patient-level clustering not addressed
-- 8-week outcome only; no long-term follow-up
-- Single center; chronic periodontitis only (not aggressive)
+
+- 15 patients; clustering of pockets not addressed; 8 weeks only.
+- The discussion says all parameters improved significantly, which does not match the results.
 
 ## 6. Related Work
 - Jung et al. 2019 (SPT compliance and disease progression SR, JPIS)

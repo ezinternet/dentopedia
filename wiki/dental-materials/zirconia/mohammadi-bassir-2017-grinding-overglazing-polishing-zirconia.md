@@ -10,32 +10,45 @@ evidence_level: in-vitro
 pdf_path: /Users/oracleneo/llm-wiki/papers/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia.pdf
 pdf_filename: mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia.pdf
 source_collection: external
+full_text: false
 tags: [Y-TZP, grinding, overglazing, polishing, flexural-strength, surface-roughness, phase-transformation]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-In vitro study (J Prosthet Dent 2017, Iranian group, 5 groups: standard polish, grind only, grind+overglaze, grind+2-step polish, grind+polishing kit) on Y-TZP evaluating surface roughness (Ra, Rz), flexural strength, and phase transformation by XRD and SEM.
 
-Significant differences were found across groups for surface roughness (Ra, Rz) and flexural strength (p<0.001); polishing after grinding partially restored surface properties and mechanical values; overglazing alone was insufficient to compensate for coarse grinding damage.
+In vitro study (J Prosthet Dent 2017) of Y-TZP zirconia: standard polishing, grinding, grinding plus overglazing, and grinding plus either of two polishing systems.
 
-Clinically, if a zirconia restoration is adjusted with coarse grinding, polishing is the recommended remediation — overglazing alone should not be relied upon to recover grinding-induced surface and mechanical damage.
+Grinding made the surface rougher, and polishing and glazing reduced roughness similarly. Flexural strength was highest after grinding (283.35 MPa) and stayed similar after polishing, but overglazing after grinding lowered it significantly.
+
+Monoclinic phase was found after grinding (26%) and polishing (23–24%), not after glazing. An erratum (2018) exists whose content is not held. Only the abstract is held.
 
 ## 세줄요약
-in-vitro(J Prosthet Dent 2017, 이란, 5군): Y-TZP × 기준연마·연삭 단독·연삭+오버유약·연삭+2단계연마·연삭+연마키트 — 표면조도(Ra, Rz)·굴곡강도·XRD+SEM 분석.
 
-군간 Ra·Rz·굴곡강도 유의차(p<0.001); 연삭 후 연마: 표면 특성·기계적 물성 부분 회복; 오버유약 단독: 연삭 손상 보상에 불충분.
+Y-TZP 지르코니아를 표준 연마, 연삭, 연삭 후 유약, 연삭 후 두 가지 연마로 나눈 시험관 연구(J Prosthet Dent 2017).
 
-임상적으로 조립 연삭 후 오버유약만으로는 불충분 — 연마가 권장 교정 처치; 연삭+연마 조합이 임상 프로토콜의 기준.
+연삭하면 거칠어지고, 연마와 유약은 거칠기를 비슷하게 줄였다. 굴곡강도는 연삭군이 가장 높았고(283.35 MPa) 연마해도 비슷했지만, 연삭 후 유약을 바르면 유의하게 낮아졌다.
+
+단사정상은 연삭(26%)과 연마(23–24%) 뒤에 보였고 유약군에는 없었다. 2018년 정오표가 있으나 내용은 보유하지 않았다. 초록만 보유.
 
 ## Summary
-Iranian study evaluating whether overglazing or polishing can compensate for the surface damage from coarse grinding of Y-TZP. Significant differences found among groups in roughness and flexural strength; polishing partially restores surface while overglazing alone is insufficient.
 
-## Key Contributions
-- 5 groups: standard polish (SP), grind (Gr), grind+overglaze (Gl), grind+2-step polish (BP), grind+polishing kit (MP)
-- Significant differences: Ra, Rz (p<0.001) and flexural strength (p<0.001)
-- Polishing after grinding: partially restores surface and mechanical properties
-- Overglazing alone: insufficient to compensate for grinding damage
-- XRD and SEM used for phase and topography analysis
+In vitro study (J Prosthet Dent 2017) of Y-TZP zirconia: standard polishing, grinding, grinding plus overglazing, and grinding plus either of two polishing systems. Grinding made the surface rougher, and polishing and glazing reduced roughness similarly. Flexural strength was highest after grinding (283.35 MPa) and stayed similar after polishing, but overglazing after grinding lowered it significantly.
+
+## Results
+
+| Group | Finding |
+|---|---|
+| Ground | Highest roughness; highest flexural strength (283.35 ± 49.85 MPa); 26% monoclinic phase |
+| Ground + polished (two systems) | Roughness reduced; strength not different from ground; 24% and 23% monoclinic phase |
+| Ground + overglazed | Lowest roughness; lowest strength, not different from control; no monoclinic phase |
+| Standard polish (control) | No monoclinic phase |
+
+## Limitations
+
+Only the abstract is held; the content of the 2018 erratum is unknown.
 
 ## Related Papers
 - [[dental-materials/zirconia/ramos-2016-grinding-heat-treatment-zirconia-flexural]] — grinding + heat treatment

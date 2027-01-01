@@ -7,7 +7,11 @@ category: [resin-bonding]
 pdf_path: /Users/oracleneo/llm-wiki/papers/magne-2005-immediate-dentin-sealing-fundamental-procedure.pdf
 pdf_filename: magne-2005-immediate-dentin-sealing-fundamental-procedure.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Why Ingested
 
@@ -15,19 +19,19 @@ IDS 개념의 originating/foundational paper — 모든 후속 IDS SR+MA ([[resi
 
 ## Three-line Summary
 
-JERD 17(3):144-154, 2005 — Pascal Magne 단독 narrative review (30+ articles) — IDS 개념 명명·정립
+Review by Pascal Magne (J Esthet Restor Dent 2005; more than 30 articles plus clinical experience) of immediate dentin sealing (IDS): the bonding agent is applied to freshly cut dentin, before the impression.
 
-"DBA를 인상 채득 전 즉시 도포·중합"하는 protocol 권장
+According to the abstract IDS appears to achieve better bond strength, fewer gaps, less bacterial leakage and less dentin sensitivity. Filled adhesive resins (a low elastic modulus liner) make the technique easier.
 
-filled adhesive resin (low elastic modulus liner) 병용 권장.
+Only the abstract is held; it gives no numbers and does not say what the sensitivity claim rests on.
 
 ## 세줄요약
 
-JERD 17(3):144-154, 2005 — Pascal Magne 단독 narrative review (30+ articles) — IDS 개념 명명·정립
+Pascal Magne의 즉시상아질밀봉(Immediate Dentin Sealing, IDS) 고찰(J Esthet Restor Dent 2005; 논문 30편 이상과 임상 경험). 갓 삭제한 상아질에 인상 채득 전 접착제를 바르는 방법이다.
 
-"DBA를 인상 채득 전 즉시 도포·중합"하는 protocol 권장
+초록은 IDS가 결합강도 향상, 간극 감소, 세균 누출 감소, 상아질 민감성 감소를 얻는 것으로 보인다고 했다. 필러가 든 접착레진(저탄성 라이너)이 술식을 쉽게 한다.
 
-filled adhesive resin (low elastic modulus liner) 병용 권장.
+초록만 보유. 수치가 없고 민감성 주장의 근거가 무엇인지는 나와 있지 않다.
 
 ## 1. Document Information
 
@@ -36,28 +40,19 @@ filled adhesive resin (low elastic modulus liner) 병용 권장.
 DOI: 10.1111/j.1708-8240.2005.tb00103.x.
 유형: Narrative review.
 
-## 2. Key Contributions
-
-1. **IDS 용어와 protocol 정의** — 이 paper 이후 "Immediate Dentin Sealing"이 표준 용어로 정착.
-2. **DBA 적용 timing 재정의** — 전통적 DDS (cementation 시 적용) → IDS (preparation 직후·인상 전 적용).
-3. **Filled adhesive resin 권장** — low elastic modulus liner를 DBA 위에 적용해 stress absorption + clinical handling 개선.
-4. **임상 효과 4축 제시**: bond strength ↑, gap formation ↓, bacterial leakage ↓, dentin sensitivity ↓.
-
 ## 3. Methodology and Architecture
 
-- Narrative review of 30+ articles (dentin bonding for indirect restorations 중심).
-- Source: Magne & Belser "Bonded porcelain restorations in the anterior dentition—a biomimetic approach" (Quintessence 2002) 의 임상 경험 통합.
+Narrative review of more than 30 articles combined with clinical experience.
 
 ## 4. Key Results and Benchmarks
 
-- 정량 결과는 본 review의 cited evidence (Pashley 1992, Paul 1997, Frankenberger 1999 등) 참조.
-- 핵심 명제: "freshly cut dentin에 DBA 즉시 적용 + 중합 + filled resin liner overlay"가 indirect restoration bond의 최적 substrate 조건.
+- **Definition**: dentin bonding agent applied to freshly cut dentin, before the impression.
+- **Claimed benefits**: bond strength, fewer gaps, less bacterial leakage, less dentin sensitivity ("appears to achieve").
+- **Material**: filled adhesive resins (low elastic modulus liner) facilitate the clinical and technical steps.
 
 ## 5. Limitations and Future Work
 
-- Narrative review → 정량 통합 없음 (이는 후속 hardan-2022 SR+MA가 보강).
-- Author Magne의 own technique 권장 비중 큼 → confirmation bias 가능.
-- 2005년 시점이라 universal adhesive (post-2011) 미반영.
+Only the abstract is held; no quantitative data.
 
 ## 6. Related Work
 

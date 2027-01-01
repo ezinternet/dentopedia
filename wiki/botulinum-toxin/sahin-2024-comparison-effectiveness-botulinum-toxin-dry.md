@@ -64,5 +64,5 @@ Prospective single-center RCT, 80 adults (44F/36M) with bruxism (Pintado AB + AA
 ## Related Papers
 - [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] — umbrella review showing same "no superiority over standard care" conclusion.
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — SR+MA also failing to show BTX > placebo for pain.
-- [[botulinum-toxin/minston-2025-effect-pain-following-botulinum-toxin]] — independent RCT, BoNT-A single-session non-superior in jaw myalgia.
+- [[botulinum-toxin/minston-2025-effect-pain-following-botulinum-toxin]] — small RCT; single-session BoNT-A vs saline not significant in jaw myalgia, underpowered
 - [[botulinum-toxin/gonzalez-perez-2023-botulinum-toxin-percutaneous-needle-electrolysis]] — RCT of BoNT-A vs. PNE, also equivalence finding.

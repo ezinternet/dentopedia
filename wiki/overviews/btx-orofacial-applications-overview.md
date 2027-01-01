@@ -93,7 +93,7 @@ Clinical takeaway: short-term symptom relief and sleep quality gains are real, b
 | [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] | umbrella (18 high-quality SRs) | BoNT-A > placebo, ≈ standard treatments; 근육 부작용 주의 |
 | [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] | rct (4-arm, n=80) | BTX/dry needling/약물/manual — 12주 VAS·MMO·OHIP NS |
 | [[botulinum-toxin/gonzalez-perez-2023-botulinum-toxin-percutaneous-needle-electrolysis]] | rct (n=52) | BTX 100U vs PNE — 양군 VAS 6.5→2.6 유의 감소, 28일·9개월 유지 |
-| [[botulinum-toxin/kim-sr-2023-effect-botulinum-toxin-masticatory-muscle]] | rct (n=21, pilot) | BTX/A — orofacial VAS·tender point·headache 감소 (within-group) |
+| [[botulinum-toxin/kim-sr-2023-effect-botulinum-toxin-masticatory-muscle]] | rct (n=21, pilot) | BTX/A — orofacial VAS·tender point·headache 감소 (within-group); 군간 차이는 압통점 변화(4·12주)만 |
 | [[botulinum-toxin/minston-2025-effect-pain-following-botulinum-toxin]] | rct pilot (n=45) | Single 100U masseter+temporalis — 2개월 NS (p=0.585) |
 | [[botulinum-toxin/aldosari-2026-occlusal-splints-vs-botulinum-sleep-bruxism-sr-ma]] | sr+ma (36 studies) | OS vs BTX-A 통증 NS (중간추적); BTX-A 단기 빠름; OS 기계적 보호 우선 |
 | [[botulinum-toxin/angelo-2026-incobotulinumtoxina-standardized-protocol-myogenous-tmd]] | retrospective (n=98, 12mo) | Xeomin ~200U 표준화 프로토콜 — VAS 2.44→0.37, 79.6% favorable |
@@ -168,7 +168,7 @@ Clinical takeaway: short-term symptom relief and sleep quality gains are real, b
 
 Papers that cite this overview but were not yet covered above.
 
-- [[botulinum-toxin/jkda-2025-63-6-002]] [narrative-review] — Korean clinical review with reference doses (masseter hypertrophy 20–30 U per side, gummy smile 2–5 U per side) and the domestic regulatory context for dentists. Doses are reference values from a narrative review.
+- [[botulinum-toxin/jkda-2025-63-6-002]] [narrative-review] — Korean clinical review with reference doses (masseter hypertrophy 20–30 U per side, gummy smile 1–2 U per side about 1 cm lateral to the ala) and the domestic regulatory context for dentists. Doses are reference values from a narrative review.
 
 ## Related Papers
 

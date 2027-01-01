@@ -55,7 +55,6 @@ not dental-specific.
 - Future studies should refine cross-disciplinary applications, ensure smooth incorporation into current systems
 
 ## 6. Related Work
-- Aligns with Faiyazuddin 2025 (Health Sci Rep) AI-in-healthcare comprehensive review
 
 ## 7. Glossary
 - 로봇 보조 수술 (Robot-assisted surgery)

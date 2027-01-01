@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-인도 Amrita Vishwa Vidyapeetham 비교연구: 단일/이중 항혈소판제 (SAPT/DAPT) 지속하 단순 발치
+Single-center observational study (Amrita, India; 904 patients) of time to hemostasis after extraction without stopping antiplatelet therapy: single agents (aspirin, clopidogrel or ticagrelor) vs dual therapy (aspirin with clopidogrel or ticagrelor).
 
-시 출혈 시간 — DAPT가 SAPT 대비 다소 길지만 모두 임상적
+Dual therapy bled longer. Bleeding beyond 1 hour occurred in 74 patients: 72 on aspirin plus ticagrelor and 2 on ticagrelor alone. All prolonged bleeding was managed with local hemostatic measures.
 
-의미 있는 출혈 합병증 없이 국소 지혈로 통제; DAPT 발치 위해 중단 불필요.
+The conclusions conflict. The abstract says dual therapy is better managed if altered, while the discussion also says extraction can proceed without modification. It does not support continuing dual therapy with ticagrelor without extra precautions. Do not stop antiplatelets on this paper alone.
 
 ## 세줄요약
 
-인도 Amrita Vishwa Vidyapeetham 비교연구: 단일/이중 항혈소판제 (SAPT/DAPT) 지속하 단순 발치
+항혈소판제를 끊지 않고 발치한 904명의 지혈 시간을 본 단일기관 관찰연구(인도 Amrita). 단독요법(아스피린, 클로피도그렐, 티카그렐러 중 하나)과 이중요법(아스피린 + 클로피도그렐 또는 티카그렐러)을 비교했다.
 
-시 출혈 시간 — DAPT가 SAPT 대비 다소 길지만 모두 임상적
+이중요법에서 출혈이 더 길었다. 1시간을 넘긴 출혈은 74명이며 72명이 아스피린+티카그렐러, 2명이 티카그렐러 단독이었다. 길어진 출혈은 모두 국소 지혈로 조절되었다.
 
-의미 있는 출혈 합병증 없이 국소 지혈로 통제; DAPT 발치 위해 중단 불필요.
+결론이 논문 안에서 엇갈린다. 초록은 이중요법이면 약을 조정하는 편이 낫다고 하고, 고찰에는 조정 없이 발치할 수 있다는 문장도 있다. 티카그렐러 병용을 별도 대비 없이 유지해도 된다는 근거는 아니며, 이 논문만으로 약을 중단시키지도 않는다.
 
 ## 1. Document Information
 - Authors: Krishnan Nitin Anand et al.
@@ -32,21 +32,27 @@ source_collection: external
 - Type: Comparative study (Original article)
 - Journal: Ann Maxillofac Surg 2024; 14(2): 137
 
-## 2. Key Contributions
-1. Indian-population data on uninterrupted SAPT vs DAPT through dental extractions.
-2. Quantifies bleeding time differences and clinical bleeding outcome.
-3. Supports umbrella-review recommendation (cited in paper) that DAPT need not be discontinued.
-
 ## 3. Methodology
-Comparative study comparing bleeding time after extraction in SAPT vs DAPT patients, with uninterrupted antiplatelet therapy.
+
+Comparative observational study. Gauze pressure for all; periosteal silk suture, or Gel Foam/Surgicel with a figure-of-8 suture, for prolonged bleeding. Outcome: time to hemostasis (30 min, 1 h, 24 h).
 
 ## 4. Key Results
-[확인] Both SAPT and DAPT groups bleeding controllable with local hemostasis; DAPT longer bleeding time but no clinically significant bleeding complications.
+
+| Regimen | Hemostasis within 30 min |
+|---|---|
+| Aspirin | 247 (100%) |
+| Clopidogrel | 206 (100%) |
+| Ticagrelor | 1 (5.6%) |
+| Aspirin + clopidogrel | 178 (74.2%) |
+| Aspirin + ticagrelor | 0 |
+
+- **More than 1 hour**: 74 patients (72 aspirin + ticagrelor, 2 ticagrelor alone).
+- **Reporting problems**: the aspirin + ticagrelor row of Table 3 repeats the column totals, and one sentence in the results says this group stopped bleeding sooner, against the table and the discussion.
 
 ## 5. Limitations
-- Single center, comparative observational
-- Small sample (typical of single-institution OMFS studies)
-- No DOAC arm
+
+- No platelet count or coagulation profile; several surgeons; dual therapy confounded with multiple extractions; tooth type not recorded.
+- Contradictory recommendation on altering dual therapy; inconsistent totals (904 vs 903).
 
 ## 6. Related Work
 - [[drug/lu-2018-warfarin-antiplatelet-dental-extraction-management]] — Taiwan large cohort.

@@ -15,49 +15,47 @@ tags: [warfarin, antiplatelet, aspirin, clopidogrel, DAPT, dental-extraction, IN
 ---
 
 ## Three-line Summary
-Single-center retrospective cohort (Kaohsiung Chang Gung Memorial Hospital, Taiwan, n=1,331 patients / 1,816 extractions) comparing five antithrombotic regimens: warfarin continued (INR<4.0), warfarin stopped + heparin bridging, aspirin, clopidogrel, and DAPT vs controls.
 
-Post-extraction bleeding rate was 9.1% in the warfarin-continued group (INR<4.0); all antithrombotic regimens including DAPT were manageable with local hemostasis; heparin bridging was not necessary.
+Single-center retrospective cohort (Kaohsiung, Taiwan, 2010–2014; 1331 patients, 3242 extractions on 1816 occasions) of bleeding after dental extraction by antithrombotic regimen.
 
-This large Asian cohort provides real-world clinical evidence that warfarin (INR<4.0) and antiplatelet therapy should not be interrupted for dental extractions; high-INR (>4.0) cases were excluded and should not be extrapolated.
+Bleeding was 9.1% with warfarin continued and 8.1% with warfarin stopped plus heparin bridging (p = 1.000). It was 1.1% with aspirin, 3.1% with clopidogrel, 4.2% with dual therapy and 0.7% in controls (p = 0.0599 across continued regimens).
+
+The authors advise continuing warfarin (INR below 4.0) and antiplatelets. INR in the continued-warfarin group averaged only 1.95 (1.16–3.08), so there are no data near 4.0.
 
 ## 세줄요약
-가오슝 장경기념병원 단일기관 후향 코호트(대만, 환자 1,331명/발치 1,816건): warfarin 지속(INR<4.0)·중단+헤파린 브리징·아스피린·클로피도그렐·DAPT 등 5가지 항혈전 요법 비교.
 
-Warfarin 지속군(INR<4.0) 발치 후 출혈률 9.1%; DAPT 포함 모든 항혈전 요법이 국소 지혈로 통제 가능; 헤파린 브리징 불필요.
+대만 가오슝 단일기관 후향 코호트(2010–2014; 1331명, 발치 3242개, 시술 1816회). 항혈전제 요법별 발치 후 출혈을 비교했다.
 
-대규모 아시아 코호트로 INR<4.0 warfarin 및 항혈소판제를 발치 전 중단할 필요 없음을 뒷받침; INR>4.0 케이스는 포함되지 않아 외삽 불가.
+출혈은 와파린 유지 9.1%, 와파린 중단 후 헤파린 가교 8.1%(p = 1.000). 아스피린 1.1%, 클로피도그렐 3.1%, 이중 항혈소판 4.2%, 대조군 0.7%였다(유지 요법 간 p = 0.0599).
+
+저자들은 와파린(INR 4.0 미만)과 항혈소판제를 유지하라고 권했다. 다만 와파린 유지군의 INR은 평균 1.95(1.16–3.08)여서 4.0 근처의 자료는 없다.
 
 ## Summary
-Single-center retrospective cohort at Kaohsiung Chang Gung Memorial Hospital examining dental extraction outcomes in 1,331 Taiwanese patients across 1,816 extraction occasions stratified by antithrombotic regimen: 60 on warfarin (28 continued at INR<4.0 vs 32 switched to in-hospital heparin bridging), 183 on antiplatelet therapy (aspirin 125, clopidogrel 42, DAPT 16), and 1,088 controls without antithrombotic therapy.
 
-The headline finding: post-extraction bleeding incidence in the warfarin-continued group was **9.1%**, all controllable with local hemostasis. The dataset supports the contemporary position — do not interrupt warfarin or antiplatelet therapy for routine dental extractions; manage bleeding locally.
-
-## Key Contributions
-- Real-world Asian-population data complementing Western SR-level evidence (Inchingolo 2024, Moldovan 2023).
-- All five common antithrombotic regimens compared head-to-head in one institution: warfarin continued, warfarin stopped + heparin bridging, aspirin, clopidogrel, DAPT.
-- Confirms that bridging anticoagulation (the higher-risk option for thromboembolism) is not necessary for dental extractions.
+Single-center retrospective cohort (Kaohsiung, Taiwan, 2010–2014; 1331 patients, 3242 extractions on 1816 occasions) of bleeding after dental extraction by antithrombotic regimen. Bleeding was 9.1% with warfarin continued and 8.1% with warfarin stopped plus heparin bridging (p = 1.000). It was 1.1% with aspirin, 3.1% with clopidogrel, 4.2% with dual therapy and 0.7% in controls (p = 0.0599 across continued regimens).
 
 ## Methodology
-Retrospective chart review; outcomes: bleeding rate, INR levels, regimen continuation/discontinuation, number/type of extractions, demographic factors.
+
+Retrospective chart review, January 2010 to June 2014. Excluded: combined warfarin and antiplatelet therapy, INR above 4.0, low platelets, liver disease and other bleeding disorders.
 
 ## Results
-| Group (n patients / occasions) | Postoperative bleeding |
-|---|---|
-| Warfarin continued, INR<4.0 (28/33) | 9.1% |
-| Warfarin stopped + heparin bridging (32/37) | data in paper |
-| Aspirin (125/185) | low, locally controllable |
-| Clopidogrel (42/65) | low, locally controllable |
-| DAPT (16/24) | higher than monotherapy but controllable |
-| Control no antithrombotic (1,088/1,472) | baseline |
 
-[확인] Authors recommend continuation of warfarin (INR<4.0) and antiplatelet therapy through dental extractions.
+| Regimen (patients / occasions) | Bleeding |
+|---|---|
+| Warfarin continued (28 / 33) | 9.1% |
+| Warfarin stopped + heparin bridging, inpatients (32 / 37) | 8.1% |
+| Aspirin (125 / 185) | 1.1% |
+| Clopidogrel (42 / 65) | 3.1% |
+| Dual antiplatelet (16 / 24) | 4.2% |
+| Control (1088 / 1472) | 0.7% |
+
+- Warfarin continued vs bridging: p = 1.000. Bridged patients were consecutive heart-valve inpatients with more teeth removed (3.5 vs 2.3 per occasion).
+- The authors recommend not interrupting warfarin (INR below 4.0) or antiplatelets.
 
 ## Limitations
-- Single center, retrospective, no randomization
-- 2018 Taiwan: predominantly warfarin era; no DOAC subgroup
-- INR>4.0 not addressed — high-INR cases should not be extrapolated from this cohort
-- Heparin bridging arm small; statistical comparison constrained
+
+- Retrospective, single-center; small warfarin and dual-therapy groups, so a non-significant p value does not show equal risk.
+- INR in the continued-warfarin group was 1.16–3.08; no DOAC data.
 
 ## Related Papers
 - [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — modern SR overall.

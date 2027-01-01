@@ -18,39 +18,38 @@ relations:
 
 ## Three-line Summary
 
-SR+MA (9 studies, 475 platform-switching vs 462 conventional-platform implants, PRISMA, multiple databases, random-effects meta-analysis): peri-implant outcomes of platform switching vs conventional platform implants.
+Systematic review and meta-analysis (9 studies, 475 platform-switching vs 462 conventional implants) of peri-implant bone loss and probing depth.
 
-Platform switching produced significantly less peri-implant bone loss (MD 0.255 mm, p<0.05); probing depth increase was slightly greater with platform switching (MD 0.082 mm) but did not reach significance (p>0.05); one-study-removed sensitivity shifted probing depth to significant (MD 0.190 mm).
+Platform switching (PS) lost less bone after 1 year of loading (mean difference 0.255 mm, p < 0.05, I² 88%). Probing depth (six studies) rose slightly more with PS (0.082 mm, not significant, I² 89%).
 
-Confirms marginal bone level benefit of platform switching; probing depth finding warrants further investigation; 2022 update providing more recent SR+MA evidence than prior reviews.
+Only bone loss favours PS. The probing-depth direction is uncertain because the text, table and sensitivity analysis disagree. The authors ask for longer trials.
 
 ## 세줄요약
 
-SR+MA (9편, 플랫폼 스위칭(PS) 475 vs 일반 462 임플란트, PRISMA, 다중 데이터베이스, 랜덤효과 메타분석): PS vs 일반 플랫폼의 임플란트 주위 결과 비교.
+임플란트 주위 골소실과 탐침 깊이를 본 체계적 문헌고찰·메타분석(9편, 플랫폼 스위칭(Platform Switching, PS) 475개 대 일반 462개).
 
-PS에서 임플란트 주위 변연골 소실 유의하게 적음 (MD 0.255 mm, p<0.05); 탐침 깊이는 PS에서 0.082 mm 더 증가했으나 비유의 (p>0.05); 1개 연구 제거 민감도 분석에서 탐침 깊이 차이는 유의(MD 0.190 mm).
+PS는 부하 1년 뒤 골소실이 적었다(평균차 0.255 mm, p < 0.05, I² 88%). 탐침 깊이(6편)는 PS에서 0.082 mm 더 늘었으나 비유의(I² 89%).
 
-PS의 변연골 보존 이점 확인; 탐침 깊이 결과는 추가 연구 필요; 기존 SR+MA보다 최신(2022) 근거 업데이트.
+PS에 유리한 것은 골소실뿐이다. 탐침 깊이는 본문, 표, 민감도 분석이 서로 맞지 않아 방향이 불확실하다. 저자들은 더 긴 추적이 필요하다고 했다.
 
 ## Summary
-SR+MA (9 studies, 475 PS vs 462 conventional platform implants) comparing peri-implant outcomes of platform switching vs conventional platforms. PS implants had significantly less peri-implant bone loss (MD 0.255 mm, statistically significant). PS implants showed slightly greater probing depth increase (MD 0.082 mm, NS). Confirms MBL benefit of PS with nuanced interpretation on probing depth.
 
-## Key Contributions
-- 9 studies included: 475 PS vs 462 conventional platform implants
-- PS: significantly less MBL (MD 0.255 mm, p<0.05)
-- PS: probing depth increase MD 0.082 mm — not significant
-- One Study Remove analysis: PD difference became significant (MD 0.190 mm)
-- 2022 update providing more recent SR+MA evidence on PS
+Systematic review and meta-analysis (9 studies, 475 platform-switching vs 462 conventional implants) of peri-implant bone loss and probing depth. Platform switching (PS) lost less bone after 1 year of loading (mean difference 0.255 mm, p < 0.05, I² 88%). Probing depth (six studies) rose slightly more with PS (0.082 mm, not significant, I² 89%).
 
 ## Methodology
-SR+MA following PRISMA. Multiple databases. Inclusion: studies comparing PS vs conventional (CM) platforms with peri-implant outcome data. Primary outcomes: peri-implant bone loss and probing depth. Meta-analysis: random-effects; mean difference (MD). Sensitivity: one-study-removed analysis.
+
+PRISMA; multiple databases; random-effects mean differences; one-study-removed sensitivity analysis.
 
 ## Results
-- PS: bone loss MD 0.255 mm less than CM (statistically significant)
-- PS: probing depth MD 0.082 mm greater — not significant (p>0.05)
-- One-study-removed sensitivity: PD difference became significant (MD 0.190 mm)
-- Both measures favour PS for bone preservation
-- Probing depth finding warrants further investigation
+
+- **Bone loss**: 0.255 mm less with PS (significant; I² 88.3%).
+- **Probing depth** (6 studies): increase 0.082 mm greater with PS, not significant (I² 88.8%).
+- **Sensitivity**: without Guerra 2014 the probing-depth difference became 0.190 mm greater with PS and significant, but the printed confidence interval (0.216 to 0.464) does not contain the printed estimate (−0.190).
+
+## Limitations
+
+- High heterogeneity for both outcomes; about 1 year of loading.
+- Inconsistent probing-depth reporting inside the paper.
 
 ## Related Papers
 - [[implants/mbl/strietzel-2015-platform-switching-mbl-sr-ma]] — earlier SR+MA: PS 0.49 mm vs PM 1.01 mm (p<0.0001)

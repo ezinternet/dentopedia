@@ -15,46 +15,44 @@ tags: [srp, scaling-root-planing, probing-depth, initial-probing-depth, clinical
 
 ## Three-line Summary
 
-Prospective clinical study (JIUFD 2016; 15 chronic periodontitis patients, 1,672 pockets with 3–9 mm initial probing depth, OHI + SRP in two sessions, reassessment at 8 weeks) examining how initial probing depth (IPD) and root anatomy determine SRP treatment response.
+Prospective study (J Istanbul Univ Fac Dent 2017; 15 patients with chronic periodontitis, 1672 pockets of 3–9 mm) of how initial probing depth and root number affect the 8-week response to scaling and root planing.
 
-PD reduction was significant in all IPD groups except 3 mm and correlated positively with IPD; single-rooted teeth showed significant attachment gain (AG) at all IPD ≥4 mm, while multi-rooted teeth showed significant AG only at IPD ≥7 mm.
+Probing depth fell significantly at every initial depth except 3 mm, where attachment was lost rather than gained. Single-rooted teeth gained attachment at 4 mm and deeper; in multi-rooted teeth the gain was significant only at 7–9 mm.
 
-The key clinical implication is anatomy-dependent thresholds: the IPD=3 mm group yields no meaningful AG in any root type, and multi-rooted teeth require IPD ≥7 mm before attachment gain can be expected from NSPT alone.
+This is a pattern of significance in 15 patients with pocket-level tests, not a proven threshold. Non-significance below 7 mm does not show that multi-rooted teeth cannot gain attachment.
 
 ## 세줄요약
 
-전향적 임상 연구 (JIUFD 2016; 만성 치주염 15명, 1,672포켓, IPD 3–9 mm, OHI + SRP 2회, 8주 후 재평가): 초기 탐침깊이와 치근 형태에 따른 SRP 치료반응 분석.
+초기 탐침 깊이와 치근 수가 스케일링·치근활택술 8주 반응에 미치는 영향을 본 전향 연구(J Istanbul Univ Fac Dent 2017; 만성 치주염 15명, 3–9 mm 치주낭 1672곳).
 
-IPD=3 mm 군을 제외한 모든 군에서 탐침깊이 감소 유의하고 IPD와 양의 상관관계; 단근치는 IPD ≥4 mm에서 모두 부착획득(AG) 유의, 다근치는 IPD ≥7 mm에서만 유의.
+탐침 깊이는 3 mm를 뺀 모든 군에서 유의하게 줄었고, 3 mm 부위는 부착을 얻기보다 잃었다. 단근치는 4 mm 이상에서 부착이 늘었고, 다근치는 7–9 mm에서만 유의하게 늘었다.
 
-핵심 임상 의의는 해부학적 역치: IPD=3 mm 포켓은 어떤 치근 형태에서도 의미 있는 AG 없고, 다근치는 IPD ≥7 mm 이상이어야 NSPT 단독으로 부착획득이 기대된다.
+15명의 치주낭 단위 검정에서 나온 유의성 양상이며 입증된 기준값이 아니다. 다근치 7 mm 미만의 비유의가 부착 획득이 불가능하다는 뜻은 아니다.
 
 ## Summary
-Prospective clinical study quantifying the relationship between initial probing depth (IPD) and clinical response to non-surgical periodontal treatment (SRP) in 15 chronic periodontitis patients. Total: 1,672 periodontal pockets (3–9 mm IPD). Treatment: OHI + SRP in two sessions. Measurements at baseline and 8 weeks post-treatment: probing depth (PD), clinical attachment level (CAL), gingival recession (GR). Pockets grouped by IPD value and root number (single- vs multi-rooted).
 
-Key result: positive correlation between IPD and PD reduction (deeper = greater reduction). Single-rooted teeth: significant AG at all IPD ≥4 mm; multi-rooted: AG significant only at IPD ≥7 mm. IPD=3 mm: no significant AG in any group, and no significant PD reduction in some subgroups.
-
-## Key Contributions
-- Confirms depth-dependent response: SRP most effective at moderate-to-deep pockets
-- Multi-rooted teeth are harder to treat: AG only at IPD ≥7 mm vs all levels ≥4 mm in single-rooted — clinically important threshold
-- IPD=3 mm pockets: no meaningful AG; if attachment loss is concern, deeper probing is prerequisite for clinical benefit
-- Positive IPD-PD correlation independent of root anatomy (single and multi-rooted)
+Prospective study (J Istanbul Univ Fac Dent 2017; 15 patients with chronic periodontitis, 1672 pockets of 3–9 mm) of how initial probing depth and root number affect the 8-week response to scaling and root planing. Probing depth fell significantly at every initial depth except 3 mm, where attachment was lost rather than gained. Single-rooted teeth gained attachment at 4 mm and deeper; in multi-rooted teeth the gain was significant only at 7–9 mm.
 
 ## Methodology
-- **Design**: Prospective; 15 chronic periodontitis patients; 1,672 pockets (3–9 mm IPD)
-- **Treatment**: OHI + SRP in 2 sessions
-- **Measurements**: PD, CAL, GR at baseline and 8 weeks
-- **Groups**: By IPD (3–9 mm) × root number (single- vs multi-rooted)
-- **Statistics**: Paired tests; p<0.001 threshold; correlations within subgroups
+
+Oral hygiene instruction and scaling and root planing in two sessions; reassessment at 8 weeks; paired t-test and Pearson correlation, p < 0.05.
 
 ## Results
 
-| Group | PD Reduction | AG | Notes |
-|---|---|---|---|
-| Single-rooted, IPD 4–9mm | Significant (p<0.001) | Significant | Positive IPD correlation |
-| Single-rooted, IPD=3mm | Significant | Not significant | No meaningful AG |
-| Multi-rooted, IPD ≥7mm | Significant (p<0.05) | Significant | Only high-IPD group gains |
-| Multi-rooted, IPD <7mm | Significant | Not significant | No AG despite PD reduction |
+| Initial depth | Probing-depth reduction | Attachment |
+|---|---|---|
+| 3 mm, any root type | Not significant | Loss rather than gain |
+| 4–9 mm, single-rooted | Significant (p < 0.001) | Significant gain |
+| 4–6 mm, multi-rooted | Significant (p < 0.001) | Gain not significant |
+| 7–9 mm, multi-rooted | Significant (p < 0.001) | Significant gain (p < 0.05) |
+
+- Gingival recession also increased in all groups except 3 mm.
+- In single-rooted teeth initial depth correlated with attachment gain (r = 0.55, p < 0.001).
+
+## Limitations
+
+- 15 patients; clustering of pockets not addressed; 8 weeks only.
+- The discussion says all parameters improved significantly, which does not match the results.
 
 ## Related Papers
 - [[periodontics/jung-2019-periodontitis-spt-disease-progression-sr]] — long-term stability post-SRP under SPT

@@ -15,49 +15,43 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro comparison showing Cention N (alkasite) releases fluoride continuously over 3 months and is antibacterial
+In vitro study (JKDA 2023) of Cention N (alkasite), Fuji IX GP (conventional glass ionomer) and Fuji II LC (resin-modified glass ionomer): inhibition of S. mutans and L. casei, fluoride release over 84 days, and pH.
 
-like glass ionomers, with the highest pH of the materials tested — but lower antibacterial activity
+Cention N had the highest pH and released fluoride for 3 months, but the least of the three materials. Against S. mutans Fuji IX GP was strongest, and Fuji II LC and Cention N did not differ in the results. Against L. casei Cention N exceeded Fuji IX GP.
 
-than Fuji IX GP/Fuji II LC against S. mutans and lower fluoride release than Fuji IX GP.
+The abstract ranks Fuji II LC above Cention N for S. mutans, which the results text does not support. Acidic oral conditions were not reproduced and there are no clinical outcomes.
 
 ## 세줄요약
 
-In vitro comparison showing Cention N (alkasite) releases fluoride continuously over 3 months and is antibacterial
+알카사이트 Cention N, 글래스아이오노머 Fuji IX GP, 레진강화형 Fuji II LC의 항균성(S. mutans, L. casei), 84일 불소 방출, pH를 비교한 시험관 연구(JKDA 2023).
 
-like glass ionomers, with the highest pH of the materials tested — but lower antibacterial activity
+Cention N은 pH가 가장 높고 3개월 동안 불소를 방출했지만 양은 셋 중 가장 적었다. S. mutans 억제는 Fuji IX GP가 가장 컸고 Fuji II LC와 Cention N은 차이가 없었다. L. casei에는 Cention N이 Fuji IX GP보다 컸다.
 
-than Fuji IX GP/Fuji II LC against S. mutans and lower fluoride release than Fuji IX GP.
+초록은 S. mutans에서 Fuji II LC가 Cention N보다 높다고 썼지만 결과 본문과 맞지 않는다. 산성 구강 환경을 재현하지 않았고 임상 결과도 없다.
 
 ## 1. Document Information
-- Journal: 대한치과의사협회지 (J Korean Dent Assoc) 61(8):504–, 2023 (11 pages)
+- Journal: 대한치과의사협회지 (J Korean Dent Assoc) 61(8):504–515, 2023
 - Authors: Seung-Eun Lee, Ji-Myung Bae, Ji-Young Ra — Wonkwang University (Pediatric Dentistry / Dental Biomaterials)
 - Type: in vitro experimental (original article)
 - DOI: 10.22974/jkda.2023.61.8.001; accepted 2023-06-26
 
-## 2. Key Contributions
-- Head-to-head bench comparison of alkasite (Cention N) vs conventional GIC (Fuji IX GP) and resin-modified GIC (Fuji II LC)
-- Three properties on one material set: antibacterial (agar diffusion), pH, fluoride release to 84 days
-- CHX positive control for antibacterial benchmarking
-
 ## 3. Methodology and Architecture
-- Materials: Cention N (alkasite), Fuji IX GP (conventional GIC), Fuji II LC (RMGIC); CHX control.
-- Antibacterial: agar diffusion vs *Streptococcus mutans* and *Lactobacillus casei*; inhibition zone at 24 h.
-- Fluoride release measured days 1, 3, 7, 14, 21, 28, 42, 56, 84.
-- pH measured at 1, 3, 6, 12, 24 h.
+
+Agar diffusion (24 h) against S. mutans and L. casei with chlorhexidine as positive control; fluoride release days 1–84; pH at 1–24 h.
 
 ## 4. Key Results and Benchmarks
-- **All materials showed antibacterial activity.**
-- *S. mutans* inhibition: CHX > Fuji IX GP > Fuji II LC > Cention N (p<0.05).
-- *L. casei* inhibition: CHX > Fuji II LC > Cention N > Fuji IX GP (p<0.05).
-- **Fluoride release**: continuous in all; Fuji IX GP significantly higher than Fuji II LC and Cention N.
-- **pH**: Cention N > Fuji IX GP > Fuji II LC (Cention N highest).
-- **Conclusion**: Cention N shows 3-month continuous fluoride release and antibacterial activity comparable in kind to GICs, with the highest pH; clinical-condition validation still needed.
+
+| Property | Ranking |
+|---|---|
+| *S. mutans* inhibition | CHX > Fuji IX GP > Fuji II LC and Cention N (these two not different) |
+| *L. casei* inhibition | CHX > Fuji II LC > Cention N > Fuji IX GP |
+| Cumulative fluoride, 84 days | Fuji IX GP > Fuji II LC > Cention N |
+| pH | Cention N > Fuji IX GP > Fuji II LC |
 
 ## 5. Limitations and Future Work
-- In vitro only; no clinical caries/restoration outcomes.
-- Agar diffusion measures diffusible antibacterial effect, not contact killing.
-- Authors call for clinical-condition studies of Cention N.
+
+- In vitro; the acidic oral environment was not reproduced.
+- The abstract and results disagree on *S. mutans* for Fuji II LC vs Cention N.
 
 ## 6. Related Work
 - [[dental-materials/ge-2023-glass-ionomer-secondary-caries-sr-ma]] — GIC secondary caries SR/MA

@@ -7,29 +7,35 @@ category: [dental-materials/zirconia]
 pdf_path: /Users/oracleneo/llm-wiki/papers/lawson-2014-wear-enamel-zirconia-lithium-disilicate.pdf
 pdf_filename: lawson-2014-wear-enamel-zirconia-lithium-disilicate.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-J Dent 2014;42(12):1586-91: Zr vs LD × adjusted/polished/glazed — AP zirconia: least enamel wear (0.33mm³)
+In vitro wear study (J Dent 2014; 400,000 cycles) of zirconia, lithium disilicate, veneering porcelain and enamel; ceramics were tested adjusted, adjusted and polished, or adjusted and glazed.
 
-veneering porcelain: most (2.15mm³)
+Polished lithium disilicate and polished zirconia caused the least enamel wear (0.36 and 0.33 mm³). Adjusted and glazed zirconia caused more than polished zirconia. Only veneering porcelain (2.15 mm³) differed from enamel against enamel.
 
-polishing after adjustment reduces enamel wear for both materials; Zr < LD in material wear.
+Zirconia itself wore less than lithium disilicate. The authors prefer polishing both ceramics after adjustment. Only the abstract is held.
 
 ## 세줄요약
 
-J Dent 2014;42(12):1586-91: Zr vs LD × adjusted/polished/glazed — AP zirconia: least enamel wear (0.33mm³)
+지르코니아, 리튬디실리케이트, 비니어링 도재, 법랑질의 마모를 비교한 시험관 연구(J Dent 2014; 40만 회). 조정만, 조정 후 연마, 조정 후 유약으로 나눴다.
 
-veneering porcelain: most (2.15mm³)
+연마한 리튬디실리케이트와 연마한 지르코니아가 대합 법랑질을 가장 적게 닳게 했다(0.36, 0.33 mm³). 조정만 하거나 유약을 바른 지르코니아는 연마한 것보다 대합치를 더 닳게 했다. 법랑질끼리와 유의차가 난 것은 비니어링 도재(2.15 mm³)뿐이다.
 
-polishing after adjustment reduces enamel wear for both materials; Zr < LD in material wear.
+재료 자체의 마모는 지르코니아가 리튬디실리케이트보다 적었다. 저자들은 두 재료 모두 조정 후 연마를 권했다. 초록만 보유.
 
 ## 1. Key Results
-- Materials: lithium disilicate (LD) and zirconia (Zr), each × A, AP, AG; + veneering porcelain, enamel control
-- 400,000 cycles; UAB chewing simulator
-- AP and A Zr: no detectable material wear; veneering porcelain: most material wear
-- Enamel wear: veneering porcelain 2.15±0.58mm³ (most); AP LD 0.36mm³ = AP Zr 0.33mm³ (least)
-- AG LD ≈ AP LD; A LD > AP LD; A Zr and AG Zr > AP Zr
-- Polishing after adjustment significantly reduces enamel wear for both Zr and LD
-- Zr: less material wear than LD; enamel wear comparable after polishing
+
+| Surface | Enamel wear (mm³) |
+|---|---|
+| Polished zirconia | 0.33 ± 0.11 |
+| Polished lithium disilicate | 0.36 ± 0.09 |
+| Veneering porcelain | 2.15 ± 0.58 |
+
+- Adjusted and glazed zirconia caused more enamel wear than polished zirconia. No group except veneering porcelain differed significantly from enamel against enamel.
+- **Material wear**: none detectable for adjusted and polished zirconia; zirconia wore less than lithium disilicate.

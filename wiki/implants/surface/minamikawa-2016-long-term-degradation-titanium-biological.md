@@ -14,34 +14,41 @@ tags: [biological-aging, titanium, hydrocarbon, hydrophilicity, carbon-contamina
 ---
 
 ## Three-line Summary
-In vitro study of acid-etched cpTi surfaces at 0, 1, 3, and 6 months of storage, extending the known titanium biological aging timeline from 4 weeks to 6 months by measuring osteoblast attachment, spreading, density, and ALP activity.
 
-All biological parameters declined progressively with storage time and remained significantly reduced at 6 months; cell number correlated negatively with hydrophilicity, but other parameters did not — implicating hydrocarbon (carbon) contamination rather than hydrophilicity as the primary aging driver.
+In vitro study of acid-etched titanium disks stored for 0, 1, 3 or 6 months and tested with rat bone-marrow osteoblastic cells.
 
-Most commercially distributed implants are stored for >1 month and therefore reach the patient with compromised biological capability; hydrocarbon removal strategies (e.g., UV photofunctionalization) are the rational countermeasure rather than hydrophilicity modification alone.
+New surfaces were superhydrophilic (contact angle about 0°) and stored ones were not. Cell attachment, spreading and ALP activity were lower on all aged surfaces. Attachment did not fall further from 3 to 6 months, and osteocalcin expression did not change.
+
+More cells attached to more hydrophilic surfaces. The other measures did not track hydrophilicity, so the authors suspect other factors such as surface carbon, which they did not measure. No implant product or patient was tested.
 
 ## 세줄요약
-인비트로(Materials 2016), 산에칭 티타늄 표면을 0·1·3·6개월 보관 후 골모세포 부착·증식·분화(ALP 활성) 측정 — 티타늄 생물학적 노화 (Biological aging) 기간을 4주에서 6개월로 확장.
 
-모든 생물학적 지표가 보관 시간에 따라 점진적으로 감소하여 6개월에도 유의하게 낮게 유지; 세포 수는 친수성과 음의 상관이나 나머지 지표는 무관 → 탄화수소 (Hydrocarbon) 오염이 주된 노화 구동자.
+산부식 티타늄 디스크를 0, 1, 3, 6개월 보관한 뒤 쥐 골수 유래 조골세포로 시험한 연구.
 
-시판 임플란트 대부분은 1개월 이상 보관되어 식립 시 이미 생물학적 능력이 저하된 상태; 친수성 수정보다 탄화수소 제거(UV 광기능화 등)가 합리적 대응책.
+새 표면은 초친수성(접촉각 약 0°)이었고 보관한 표면은 아니었다. 세포 부착, 퍼짐, ALP 활성은 보관한 모든 표면에서 낮았다. 부착은 3개월과 6개월 사이에 차이가 없었고 오스테오칼신 발현은 변하지 않았다.
+
+친수성이 클수록 세포가 더 붙었다. 다른 지표는 친수성을 따라가지 않아 저자들은 표면 탄소 같은 다른 요인을 의심했지만 탄소는 측정하지 않았다. 임플란트 제품이나 환자를 시험한 연구가 아니다.
 
 ## Summary
-In vitro study extending the known titanium biological aging timeline from 4 weeks to 6 months. Acid-etched cpTi surfaces at 0 (new), 1, 3, and 6 months showed progressive time-dependent decline in osteoblast attachment, spreading, density, and ALP activity — remaining statistically significant at 6 months. Critical finding: while cell number correlated negatively with hydrophilicity, other biological parameters did NOT correlate with hydrophilicity, implicating carbon contamination (not hydrophilicity) as the primary driver.
 
-## Key Contributions
-- Establishes 6-month aging timeline — regulatory implication for implant shelf life
-- Decouples carbon contamination from hydrophilicity as aging mechanisms
-- Commercial implants rarely distributed within 1 month → all have compromised biological capability at time of use
+In vitro study of acid-etched titanium disks stored for 0, 1, 3 or 6 months and tested with rat bone-marrow osteoblastic cells. New surfaces were superhydrophilic (contact angle about 0°) and stored ones were not. Cell attachment, spreading and ALP activity were lower on all aged surfaces. Attachment did not fall further from 3 to 6 months, and osteocalcin expression did not change.
 
 ## Results
-| Parameter | New Ti | 1-month | 3-month | 6-month |
-|-----------|--------|---------|---------|---------|
-| Contact angle | ≈0° | ~90° | ~90° | ~90° |
-| Cell attachment | Highest | ↓ | ↓↓ | ↓↓ (sig.) |
-| Cell spread | Highest | ↓ | ↓↓ | ↓↓ (sig.) |
-| ALP activity | Highest | ↓ | ↓↓ | ↓↓ (sig.) |
+
+| Parameter | New | 1, 3 and 6 months |
+|---|---|---|
+| Contact angle | About 0° | About 90° |
+| Attached cells | Highest | Lower at all times; 3 vs 6 months not different |
+| Cell spreading | Highest | Lower |
+| ALP activity | Highest | Lower, still falling from 3 to 6 months |
+| Gene expression | | Collagen I and osteopontin tended to fall; osteocalcin unchanged |
+
+- Attached cell number followed hydrophilicity (more cells on more hydrophilic surfaces); the other measures did not.
+- Surface carbon was not measured. Liquid storage and photofunctionalization are discussed but were not tested.
+
+## Limitations
+
+Rat cells on disks, n = 3, one surface type, up to 6 months. Clinical effect of storage was not studied.
 
 ## Related Papers
 - [[implants/surface/hayashi-2014-hydrocarbon-attenuates-osteoblast-titanium]] — hydrocarbon dose-response on osteoblast

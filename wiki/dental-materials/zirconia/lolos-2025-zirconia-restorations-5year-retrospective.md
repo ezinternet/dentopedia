@@ -14,42 +14,42 @@ tags: [zirconia, zro2, single-crown, fpd, fixed-dental-prosthesis, 5-year, retro
 ---
 
 ## Three-line Summary
-5-year retrospective cohort study (Medicina 2025, two Romanian university dental centers) comparing clinical performance and survival of zirconia (ZrO₂) single crowns versus zirconia fixed dental prostheses (FDPs) with outcomes assessed for survival rate, technical complications, biological complications, and marginal adaptation.
 
-Both single crowns and FDPs showed high 5-year survival rates (>90%); veneering ceramic chipping was more frequent in FDPs than single crowns, consistent with greater biomechanical stress distribution in multi-unit designs.
+Retrospective study from one private clinic and one clinician (Medicina 2025; 1143 zirconia restorations: 999 layered, 144 monolithic).
 
-Marginal adaptation remained clinically acceptable at 5 years for both restoration types, and biological complications were low in both groups, supporting zirconia as a viable metal-free option for both single and multi-unit prosthodontics.
+Overall survival was 96.3%. All 42 failures were in layered restorations (95.8% vs 100% monolithic, p = 0.027), and all were single-tooth restorations (95.9% vs 100% multi-tooth, p = 0.012). Chipping accounted for 71.43% of failures.
+
+Patients with bruxism or parafunction were excluded, which the authors say probably raised survival. Marginal adaptation, wear, esthetics and biological complications were not reported.
 
 ## 세줄요약
-5년 후향적 코호트 연구(Medicina 2025, 루마니아 2개 대학 치과): 지르코니아 단관 vs FPD — 생존율·기술적 합병증·생물학적 합병증·변연 적합성 비교.
 
-단관·FPD 모두 5년 생존율 높음(>90%); FPD에서 베니어 도재 칩핑(Chipping) 빈도 단관보다 높음 — 다단위 설계의 응력 분포 차이와 일치.
+한 개인 의원에서 한 술자가 치료한 지르코니아 수복 1143개(비니어 999, 단일구조 144)의 후향 연구(Medicina 2025).
 
-5년 변연 적합성 양 군 임상적으로 허용 범위; 생물학적 합병증 낮음 — 단관·다단위 모두 금속 대안으로서 지르코니아 타당성 지지.
+전체 생존율 96.3%. 실패 42건은 모두 비니어 수복이었고(95.8% 대 단일구조 100%, p = 0.027), 모두 단일 치아 수복이었다(95.9% 대 다수 치아 100%, p = 0.012). 실패의 71.43%가 치핑이었다.
+
+이갈이와 이상기능 환자를 뺐고, 저자들은 이 점이 생존율을 높였을 것이라고 했다. 변연 적합, 마모, 심미, 생물학적 합병증은 보고하지 않았다.
 
 ## Summary
-Five-year retrospective cohort study comparing clinical performance and survival of zirconia (ZrO₂) single crowns vs zirconia FDPs. Conducted at Romanian university dental centers (Timișoara and Arad). Real-world clinical data assessing: survival rate, technical complications (chipping, fracture), biological complications, and marginal adaptation.
 
-Both ZrO₂ single crowns and FDPs showed high 5-year survival rates. FDPs had a higher rate of veneering ceramic chipping compared to single crowns. Marginal adaptation remained acceptable for both restoration types over 5 years. Biological complications (secondary caries, peri-implant/periodontal) were low.
-
-## Key Contributions
-- Confirms high 5-year survival for ZrO₂ restorations in real-world clinical settings
-- FDPs: higher chipping incidence than single crowns — consistent with bench data on stress distribution
-- Marginal adaptation: clinically acceptable at 5 years for both types
-- Supports zirconia as a viable metal-free alternative for both single and multi-unit prosthodontics
+Retrospective study from one private clinic and one clinician (Medicina 2025; 1143 zirconia restorations: 999 layered, 144 monolithic). Overall survival was 96.3%. All 42 failures were in layered restorations (95.8% vs 100% monolithic, p = 0.027), and all were single-tooth restorations (95.9% vs 100% multi-tooth, p = 0.012). Chipping accounted for 71.43% of failures.
 
 ## Methodology
-- **Design**: Retrospective cohort
-- **Follow-up**: 5 years
-- **Groups**: ZrO₂ single crowns vs ZrO₂ FDPs
-- **Outcomes**: Survival, technical complications (chipping/fracture), biological complications, marginal adaptation
-- **Setting**: University of Medicine and Pharmacy Timișoara + Vasile Goldiș University of Arad, Romania
+
+Tooth-supported zirconia restorations placed 2013–2024 by one clinician in a private clinic with standardized protocols; monolithic (BruxZir) or layered (Lava with Vita VM 9). Kaplan-Meier and log-rank tests.
 
 ## Results
-- ZrO₂ single crowns: high 5-year survival (>90%)
-- ZrO₂ FDPs: high survival; chipping more frequent than single crowns
-- Marginal adaptation: acceptable at 5 years in both groups
-- Biological complications: low in both groups
+
+| Comparison | Survival | p |
+|---|---|---|
+| Layered (999) vs monolithic (144) | 95.8% vs 100% | 0.027 |
+| Single-tooth (1035) vs multi-tooth (108) | 95.9% vs 100% | 0.012 |
+
+- **Failures (42)**: chipping 71.43%, coronal fracture 14.29%, coronal plus root fracture 14.29%.
+
+## Limitations
+
+- One clinic and one clinician; retrospective; bruxism and parafunction excluded.
+- The paper describes a five-year follow-up but reports a mean survival period of 152 months, and its time-specific chipping percentages do not fit the event count.
 
 ## Related Papers
 - [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — esthetic complications OR 16.88 in CAD/CAM SR+MA

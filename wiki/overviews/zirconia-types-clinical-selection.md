@@ -23,7 +23,7 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 > - Grade별 정량: 단일 실측 이축 굴곡강도(Flexural Strength) 3Y 1133 ± 109 vs 5Y 562 ± 68 MPa (Hergeröder 2022). 신공정 초고투명 지르코니아(Ultra-High Translucent Zirconia, UHTZ; 6Y 조성)는 5Y와 비슷한 강도로 보고 (Ban 2023, Shofu 제공 시편) — 인레이·온레이·라미네이트 비니어 후보.
 > - 축② 적응증: 후방부 단관·장경간 FPD → 3Y-TZP(강도), 전치부 단관 → 5Y-PSZ 또는 multilayer M5Y(투명도), 전치부 short-span FPD → 4Y-PSZ. "투명한 UHTZ를 전 부위에"는 오판(후방부 stress에서 파절).
 > - 축③ 두께: grade별 제조사 권장 최소 두께 확보. 공통 최소치(1.5mm)나 <1mm 파절 급증을 입증한 보유 논문은 없음(2026-12-23 원문 대조로 정정). "Zr는 강하니 minimal prep OK"는 오판.
-> - FPD 베니어 칩핑이 5년 실데이터 최다 합병증(Lolos 2025) → monolithic으로 회피 가능. Connector 단면: 후방부 4mm², 전치부 9mm²(3Y 기준).
+> - 5년 후향 자료(Lolos 2025, 개인 의원)의 실패 42건은 모두 단일 치아 수복물·비니어였다. Connector 단면: 후방부 4mm², 전치부 9mm²(3Y 기준).
 > - 축④ 대합치 마모: 단일체 Zr 마모는 임상 허용, 연마(polishing) < 유약(glazing)의 역설 — 유약 아래 표면 상태가 마모를 좌우하며 연마 단독이 최저(Steiner 2024). Zr < 금속도재·장석도재, 단 **LDS보다 적지 않음**(León Velastegui 2022: Zr 0.2574 vs LDS 0.0189 μm; Lawson 2014 연마 시 대등). Grade 간 차이는 표면처리에 비해 작음. 상세·교정 근거는 [[overviews/zirconia-antagonist-enamel-wear-overview]].
 > - 임상: 모든 grade 시적 후 occlusal 조정 → 연마 마감(유약 회피), 인계받은 유약 보철 조정부는 재폴리싱.
 > - 축⑤ 접착: 모든 grade 공통 APC(Air-abrasion 50µm Al₂O₃ 1-2 bar + MDP primer + resin cement). MDP는 표면 hydroxyl group에 결합하므로 cubic에도 결합한다고 보고된다(Comba 2021 고찰). 단 같은 연구에서 큐빅 지르코니아의 4개 접착법 모두 10,000회 열순환 후 유의하게 감소했다. 상세 SOP는 ladder 축 1 위임.
@@ -119,7 +119,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] | sr+ma | CAD/CAM 수복물 추정 생존율 5년 85.55–100%, 10년 71–100% (Lampl 2023, 초록). 실패 유형·두께별 자료 없음 |
-| [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] | retrospective (5y, 루마니아) | Zr 단관·FPD 모두 5y >90% 생존. **FPD 의 베니어 칩핑 > 단관** (stress distribution 차이) |
+| [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] | retrospective (5y, 루마니아) | Zr 수복물 5y >90% 생존. **실패 42건은 모두 단일 치아·비니어**, 변연·생물학적 합병증은 미보고 |
 | [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] | sr+ma (13편 1,598 수복물) | 심미 합병증이 CAD/CAM에서 더 많음 (OR 16.88, 주로 변연 변색). 생물학적·기술적 합병증 유의차 없음. 생존율 통합 비교 없음 |
 | [[dental-materials/ceramic/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] | sr+ma | Zr FDP 프레임 파절 드묾. **베니어 칩핑이 주 합병증** — monolithic 으로 회피 가능 |
 | [[dental-materials/ceramic/almashaan-2023-lithium-disilicate-survival-sr]] | sr | LDS 단관 PFM 대등. 장경간 FPD 는 LDS 한계 — Zr 가 필요 |
@@ -131,7 +131,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 4. **FPD connector**: 후방부 4 mm², 전치부 9 mm² (3Y-TZP 기준). connector 단면 부족 시 파절.
 5. **Endocrown**: 두께 prerequisite + axial wall ferrule. 두께 1 mm 미만 시 LDS 또는 Zr 모두 실패율 ↑.
 
-**Lolos 2025 의 함의**: 5y 실데이터에서 FPD 베니어 칩핑이 최다 합병증. Monolithic 으로 가면 회피 가능. [확인]
+**Lolos 2025 의 함의**: 5y 후향 자료에서 실패 42건은 모두 단일 치아 수복물·비니어였고 FPD 실패는 없었다. FPD에서 칩핑이 더 많다는 근거로 쓸 수 없다. [확인]
 
 **오판 패턴**: "Zr 는 강하니 minimal preparation 도 OK" — 재료·grade 별 제조사 최소 두께를 확인해야 한다. (종전 인용 문헌에는 두께 자료가 없음)
 

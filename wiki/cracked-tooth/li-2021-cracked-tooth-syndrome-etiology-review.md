@@ -16,46 +16,42 @@ tags: [cracked-tooth-syndrome, CTS, etiology, diagnosis, management, prevention,
 
 ## Three-line Summary
 
-Narrative review (Shandong University + Korea University, Pain Research and Management 2021) synthesising the 4-axis CTS framework: etiology (iatrogenic and non-iatrogenic), diagnosis, management, and prevention.
+Narrative review (Pain Research and Management 2021; Shandong First Medical University and Korea University) of the etiology, diagnosis, management and prevention of cracked tooth syndrome.
 
-Iatrogenic causes include excessive endodontic instrumentation, deep cavity preparation, and post placement; non-iatrogenic include occlusal overload, bruxism/clenching, trauma from hard objects, and structural tooth weakness (caries, wear); management ladder runs from conservative restoration through cuspal coverage to endo + crown to extraction.
+Causes are non-iatrogenic (aging, mainly over 40 years; oral habits; tooth anatomy such as deep grooves and cusp inclination) or iatrogenic (head and neck radiotherapy, root canal treatment, cavity preparation and restoration, restorative materials, stress). Cited data link restorative procedures to an almost 29-fold higher risk.
 
-No primary data — consensus-level classification; the explicit categorisation of iatrogenic causes prompts clinician self-reflection on procedure-related CTS risk, but the relative contribution of each etiology is not quantified.
+The text says CBCT resolution (about 80 µm) is not suitable for diagnosing cracked teeth, although its table credits CBCT with more. Full crowns can be the first choice, and conventional inlays are called ineffective.
 
 ## 세줄요약
 
-산동대·고려대 공동 Pain Research and Management 2021 서술적 리뷰 — 균열치 증후군의 etiology(의원성·비의원성)·진단·관리·예방 4축 종합 framework 제시.
+균열치 증후군(Cracked Tooth Syndrome, CTS)의 원인, 진단, 치료, 예방을 다룬 서술적 고찰(Pain Research and Management 2021; 산둥제일의과대·고려대).
 
-의원성 원인: 과도한 근관 기구 조작·깊은 와동 형성·포스트 시술; 비의원성: 교합 과부하·이갈이·이악물기·외상·치아 구조 약화(우식·마모); 관리 단계: 보존적 수복→교두 피개→근관치료+크라운→발치.
+원인은 비의원성(노화, 주로 40세 초과; 구강 습관; 깊은 열구와 교두 경사 같은 해부 구조)과 의원성(두경부 방사선, 근관치료, 와동 형성과 수복, 수복 재료, 응력)으로 나눈다. 수복 술식이 위험을 약 29배 높인다는 자료를 인용했다.
 
-1차 데이터 없는 합의수준 분류 리뷰 — 의원성 원인 명시는 시술자의 CTS 유발 위험 자기 성찰 기회를 제공하나, 원인별 상대 기여도 정량화는 부족.
+본문은 CBCT 해상도(약 80 µm)로는 균열치 진단에 적합하지 않다고 하지만 표에서는 CBCT의 능력을 더 높게 적어 서로 맞지 않는다. 전부 크라운이 1차 선택이 될 수 있고, 일반 인레이는 효과가 없다고 했다.
 
 ## Summary
-CTS의 종합 review로 etiology 중심. 부적절 endo·deep restoration 등 의료 행위 관련 원인과, 교합력·이갈이·외상 등 비의료 원인 구분. Prevention framework 제공.
 
-## Etiology Framework
+Narrative review (Pain Research and Management 2021; Shandong First Medical University and Korea University) of the etiology, diagnosis, management and prevention of cracked tooth syndrome. Causes are non-iatrogenic (aging, mainly over 40 years; oral habits; tooth anatomy such as deep grooves and cusp inclination) or iatrogenic (head and neck radiotherapy, root canal treatment, cavity preparation and restoration, restorative materials, stress). Cited data link restorative procedures to an almost 29-fold higher risk.
 
-| 범주 | 원인 |
+## Results
+
+| Axis | Content |
 |---|---|
-| **Iatrogenic** | 부적절 endo (excessive instrumentation·과도 enlargement), deep cavity preparation, pre-existing crown 부적절, post 시술 |
-| **Non-iatrogenic** | 교합력 (대구치 후방·교두), 이갈이·이악물기, 외상 (저작 시 hard object), 치아 구조 약화 (caries, 마모) |
+| Non-iatrogenic causes | Aging (mainly over 40 years), oral habits, tooth anatomy (deep grooves, cusp inclination, large pulp spaces) |
+| Iatrogenic causes | Head and neck radiotherapy, root canal treatment, restorative procedures, material performance (metallic materials, thermal expansion), stress |
+| Diagnosis | Clinical tests, dyes, transillumination, microscope, radiography, newer techniques |
+| Immediate management | Occlusal adjustment, bands, direct composite splint, temporary crown |
+| Restoration | Direct; indirect with onlay or full crown. Conventional inlays are called ineffective |
+| Severe cases | Root canal treatment or extraction |
+| Prevention | Hygiene, habits and diet, regular examination, avoiding iatrogenic damage, splints |
 
-## 4 Axes
-1. **Etiology**: 위 표
-2. **Diagnosis**: history + visual + bite test + transillumination + (CBCT)
-3. **Management**: conservative → cuspal coverage → endo + crown → extraction
-4. **Prevention**: 보존적 술식·정기 check·night guard
+- **CBCT**: the text says it is not suitable for clinical diagnosis of cracked teeth or early vertical root fracture (about 80 µm resolution); Table 2 says it can show crack type and depth.
 
-## Clinical Relevance
-- CTS 환자 상담 시 etiology 설명 framework
-- Prevention 교육 (이갈이 보호, 식이 주의)
-- 의료 행위 관련 etiology = 시술자 책임 인식
+## Limitations
 
-## Strengths and Caveats
-[narrative-review] Primary data 없음
-[미검증] 4축 framework는 본 리뷰가 채택한 종합 구성 — 분야 전반의 통용 여부는 확인되지 않음
-[미검증] Iatrogenic 강조는 시술자에게 self-reflection 기회 — overtreatment·invasive 술식 경계
-[미검증] Etiology별 relative contribution 정량화 부족
+- Narrative review without pooled data.
+- The text and Table 2 disagree on CBCT.
 
 ## Related Papers
 - [[cracked-tooth/kaur-2026-cracked-tooth-syndrome-umbrella-review]] — 치료 umbrella

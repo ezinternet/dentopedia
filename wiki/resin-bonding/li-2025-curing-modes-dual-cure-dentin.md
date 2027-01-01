@@ -15,36 +15,44 @@ tags: [dual-cure-cement, light-curing, self-curing, dentin, µTBS, durability, T
 
 ## Three-line Summary
 
-In-vitro study (Front Bioeng Biotechnol 2025) comparing six dual-cure resin cements under light-curing versus self-curing at three aging time points (24 h, 3 months, 6 months) for µTBS to dentin; curing mode (F=1237.5), cement type (F=59.5), and storage time (F=97.9) were all significant factors.
+In vitro study (Front Bioeng Biotechnol 2025) of microtensile bond strength to dentin for six dual-cure resin cements, light-cured or self-cured, at 24 h, 3 and 6 months. Each cement was used with its own maker's universal adhesive.
 
-Light-curing was the dominant variable — it significantly increased both immediate µTBS and long-term durability compared with self-curing across all six cements; Nexus 3 (N3) achieved the highest light-cured µTBS and the best durability overall; all cements degraded significantly over 6 months.
+Light-curing gave higher bond strength in most comparisons, but DuoLink at 3 and 6 months, TheraCem at 3 months and Nexus 3 at 6 months showed no significant difference. Light-cured groups lost more strength over 6 months, so the data show higher values, not slower degradation.
 
-All dual-cure resin cements should be light-activated when access permits; self-curing alone is an inferior option that accelerates bond degradation, regardless of cement brand.
+The authors recommend dual curing. In the self-cured subgroups the adhesive was still light-cured, so this is not a test of a fully light-free procedure.
 
 ## 세줄요약
 
-인 비트로 연구(Front Bioeng Biotechnol 2025) — 이중경화 레진 시멘트 6종 × 광중합 vs 자가중합 × 3시점(24시간, 3개월, 6개월) µTBS 비교; 경화 방식(F=1237.5)·시멘트 종류(F=59.5)·보관 기간(F=97.9) 모두 유의.
+이중중합 레진시멘트 6종의 상아질 미세인장결합강도를 광중합과 자가중합으로 나눠 24시간, 3개월, 6개월에 비교한 시험관 연구(Front Bioeng Biotechnol 2025). 시멘트마다 제조사 접착제를 썼다.
 
-광중합이 가장 지배적인 변수 — 6종 모두에서 즉시 µTBS와 장기 내구성을 자가중합보다 유의하게 향상; Nexus 3(N3)가 광중합 µTBS 최고 및 전반 내구성 최우수; 전 시멘트가 6개월 후 유의하게 접착강도 감소.
+광중합이 대부분 더 높았지만 DuoLink 3·6개월, TheraCem 3개월, Nexus 3 6개월은 유의차가 없었다. 6개월 동안 감소 폭은 광중합군이 더 커서, 열화가 느린 것이 아니라 값이 더 높은 것이다.
 
-이중경화 레진 시멘트는 접근 가능 시 반드시 광조사를 시행해야 하며, 자가중합만으로는 결합 열화가 가속되므로 어떤 제품이든 광조사 없이 사용해서는 안 된다.
+저자들은 이중중합(광조사)을 권했다. 자가중합군도 접착제는 광중합했으므로 빛을 전혀 쓰지 않은 조건의 시험은 아니다.
 
 ## Summary
-In vitro study comparing six dual-cure resin cements under two curing modes (light-curing vs self-curing alone) at three time points (24h, 3 months, 6 months) for µTBS to dentin. Key finding: curing mode is the most significant variable — all dual-cure cements should be light-activated for optimal bond strength and durability.
 
-## Key Contributions
-- Curing mode: dominant factor (explains most variance in µTBS, F=1237.5)
-- Light-curing: significantly higher µTBS AND slower degradation at 6 months
-- N3 (Nexus 3 Universal): best overall — highest µTBS light-cured and best durability
-- TheraCem (calcium silicate): benefits from light-curing like other cements
-- Clinical mandate: always light-cure dual-cure cements when access allows
+In vitro study (Front Bioeng Biotechnol 2025) of microtensile bond strength to dentin for six dual-cure resin cements, light-cured or self-cured, at 24 h, 3 and 6 months. Each cement was used with its own maker's universal adhesive. Light-curing gave higher bond strength in most comparisons, but DuoLink at 3 and 6 months, TheraCem at 3 months and Nexus 3 at 6 months showed no significant difference. Light-cured groups lost more strength over 6 months, so the data show higher values, not slower degradation.
 
 ## Results Summary
-| Factor | Significance | Impact |
-|--------|-------------|--------|
-| Curing mode | p=0.000, F=1237.5 | Most critical |
-| Cement type | p=0.000, F=59.5 | Important |
-| Storage time | p=0.000, F=97.9 | Aging degrades all |
+
+| Cement, MPa (light / self) | 24 h | 6 months |
+|---|---|---|
+| RelyX Ultimate | 34.74 / 19.62 | 25.20 / 14.70 |
+| RelyX U200 | 34.35 / 16.98 | 27.48 / 18.44 |
+| Nexus 3 | 33.47 / 26.84 | 27.69 / 25.49 (NS) |
+| Multilink Speed | 31.59 / 19.44 | 26.53 / 16.57 |
+| DuoLink | 29.94 / 17.24 | 22.03 / 21.00 (NS) |
+| TheraCem | 24.86 / 17.70 | 21.72 / 19.05 |
+
+- **Factors**: curing mode (F = 1237.5), cement type (F = 59.5) and storage time (F = 97.9) were all significant.
+- At 3 months DuoLink and TheraCem also showed no significant light vs self difference.
+- **Adhesive not light-cured** (RelyX Ultimate on Scotchbond Universal): self-cured values were the lowest (13.16, 9.57 and 7.54 MPa); with the cement light-cured they did not differ from the standard protocol.
+
+## Limitations
+
+- Cement and adhesive are confounded.
+- In vitro; sample size is given as 6 in the abstract and 7 in the methods.
+- The paper's wording that light-curing improves durability is not matched by the change over time in its Table 5.
 
 ## Related Papers
 - [[dental-materials/zirconia/kwon-2026-self-adhesive-resin-cement-zirconia]] — TheraCem on zirconia

@@ -15,48 +15,49 @@ tags: [ids, postoperative-sensitivity, sr-ma, grade-low, breschi, prisma]
 
 ## Three-line Summary
 
-SR+MA (JERD 2022; 4 clinical trials qualitative synthesis, 2 pooled) comparing immediate dentin sealing (IDS) versus delayed dentin sealing (DDS) for postoperative sensitivity (POS) in teeth receiving indirect restorations.
+Systematic review and meta-analysis (search June 2020; four reports from three patient cohorts, two pooled) of immediate dentin sealing (IDS) versus delayed dentin sealing (DDS) for postoperative sensitivity under indirect restorations.
 
-IDS showed no significant difference from DDS in POS at baseline or at 2-year follow-up (P>.05), with GRADE evidence rated very-low to low; the authors concluded there is no clinical evidence to favor IDS over DDS for POS reduction.
+No significant difference at 1 week, 1 year or final follow-up (2–3 years). At 1 week, 45/55 IDS vs 34/55 DDS restorations were free of sensitivity (81.8% vs 61.8%, p = 0.32). Certainty was very low at 1 week and low later.
 
-This finding directly conflicts with the Alghauli 2025 SR+MA (which pooled 11 studies and found IDS significantly reduced POS); clinicians should not cite POS reduction as a settled IDS benefit until the evidence is reconciled.
+The authors find no clinical evidence to favor IDS over DDS for sensitivity. This is low-certainty evidence of no difference, and Alghauli 2025 (11 studies) reports the opposite.
 
 ## 세줄요약
 
-SR+MA (JERD 34(1), 2022; 임상시험 4편 정성 합성, 2편 정량 메타분석) — 간접수복 치아에서 즉시상아질밀봉(IDS) vs 지연상아질밀봉(DDS)의 술후 과민증(POS) 비교.
+간접수복 치아의 술후 민감성에서 즉시상아질밀봉(Immediate Dentin Sealing, IDS)과 지연상아질밀봉(Delayed Dentin Sealing, DDS)을 비교한 체계적 문헌고찰·메타분석(2020년 6월 검색, 환자군 3개에서 나온 논문 4편, 통합 2편).
 
-IDS와 DDS 간 술후 과민증 차이 없음(P>.05, baseline 및 2년 추적), GRADE 근거수준 매우 낮음–낮음; 저자들은 "IDS가 DDS보다 POS를 줄인다는 임상 근거 없음"으로 결론.
+1주, 1년, 최종 추적(2–3년) 모두 유의차 없음. 1주에 민감성이 없던 수복은 IDS 45/55, DDS 34/55(81.8% 대 61.8%, p = 0.32). 확실성은 1주 매우 낮음, 이후 낮음.
 
-Alghauli 2025 SR+MA(11편, IDS 유의 우위)와 직접 충돌 — IDS POS 감소 효과를 확정된 사실로 환자에게 설명하는 것은 부적절하다.
+저자들은 민감성 면에서 IDS를 DDS보다 선호할 임상 근거가 없다고 결론. 확실성이 낮은 '차이 없음'이며, Alghauli 2025(11편)는 반대 결과를 보고했다.
 
 ## Summary
 
-Breschi lab's rigorously conducted SR+MA challenges the Magne-era narrative that IDS reduces postoperative sensitivity. After PRISMA + PICOS screening, only 4 clinical trials met inclusion; only 2 were poolable. RoB-2 rated 2 of these as "some concerns" for POS outcome. GRADE certainty was very-low at baseline and low at 2 years.
-
-The authors are careful to separate (a) in-vitro literature showing higher bond strengths with IDS (which they accept) from (b) clinical POS reduction (which they reject as unsupported). Their clinical-significance statement is direct: "no clinical evidence to favor IDS over DDS" — at least for POS.
-
-The conflict with [[resin-bonding/alghauli-2025-clinical-benefits-immediate-dentin-sealing]] (P<.05 in favor of IDS) is real and unresolved. Alghauli pooled 11 studies through Dec 2023 — Josic pooled 2 through ~2021. The expanded evidence base may explain the divergence; alternatively, outcome metrics and study quality weighting may differ. Both reviews are valid; clinicians should not cite POS reduction as a settled IDS benefit.
-
-## Key Contributions
-
-1. First rigorous GRADE-evaluated SR+MA of IDS POS outcome.
-2. Surfaced the gap between in-vitro IDS claims and clinical evidence quality.
-3. Anchored the conservative reading of IDS clinical literature pre-2023.
+Systematic review and meta-analysis (search June 2020; four reports from three patient cohorts, two pooled) of immediate dentin sealing (IDS) versus delayed dentin sealing (DDS) for postoperative sensitivity under indirect restorations. No significant difference at 1 week, 1 year or final follow-up (2–3 years). At 1 week, 45/55 IDS vs 34/55 DDS restorations were free of sensitivity (81.8% vs 61.8%, p = 0.32). Certainty was very low at 1 week and low later.
 
 ## Methodology
 
-- PRISMA + PICOS framework.
-- Inclusion: adult patients, ≥1 indirect restoration each with IDS vs DDS.
-- Primary outcome: POS. Secondary: survival, retention, marginal adaptation/discoloration, surface roughness.
-- 4 studies qualitative synthesis; 2 studies quantitative meta-analysis.
-- Tools: RoB-2, GRADE.
+- PRISMA and PICOS; electronic search in the first week of June 2020.
+- Clinical trials in adults with at least one indirect restoration under IDS versus DDS. Primary outcome: postoperative sensitivity.
+- Four reports in the qualitative synthesis; two of them come from the same cohort. Two studies pooled. RoB-2 and GRADE.
 
 ## Results
 
-- POS at baseline: IDS vs DDS, P>.05, GRADE very-low.
-- POS at 2-year follow-up: IDS vs DDS, P>.05, GRADE low.
-- RoB-2: 2 studies "some concerns" for POS.
-- Quantitative pooling under-powered (2 studies).
+| Time point | Success IDS vs DDS | Certainty |
+|---|---|---|
+| 1 week | 45/55 (81.8%) vs 34/55 (61.8%); SMD 0.20 (−0.20 to 0.61), p = 0.32 | Very low (imprecision, inconsistency) |
+| 1 year | 53/55 vs 52/55 | Low (imprecision) |
+| Final (2–3 years) | 53/55 vs 52/55 | Low (imprecision) |
+
+Risk of bias: some concerns in the RoB-2 assessments (two studies in the abstract, all three reports in the results).
+
+## Limitations
+
+- Three cohorts, two pooled; imprecise estimates.
+- Sensitivity scales differed (modified USPHS, customized discomfort scale, VAS, FDI).
+
+## Clinical Relevance
+
+- Do not promise less sensitivity from IDS as a settled benefit.
+- In-vitro bond-strength gains with IDS are a separate question.
 
 ## Related Papers
 
@@ -64,9 +65,3 @@ The conflict with [[resin-bonding/alghauli-2025-clinical-benefits-immediate-dent
 - [[resin-bonding/magne-2005-immediate-dentin-sealing-fundamental-procedure]] — origin of the IDS-reduces-POS narrative claim.
 - [[resin-bonding/hardan-2022-immediate-dentin-sealing-sr-ma]] — in-vitro bond strength (no POS outcome).
 - [[resin-bonding/samartzi-2021-immediate-dentin-sealing-review]] — narrative review predating.
-
-## 임상 적용 [미검증]
-
-- [확인] IDS의 POS reduction 임상 증거는 GRADE low — 환자 설명 시 "IDS가 술후 시린 느낌을 줄여준다"는 단정 회피.
-- [확인, conflict] alghauli-2025와 직접 충돌 → "결론 미정" 입장 유지.
-- [미검증] Bond strength·gap formation 이점은 in-vitro 일관 → IDS 시행 자체는 정당화되지만 POS 마케팅은 부적절. living-document 원칙 ([[feedback_wiki-living-document]]) — Magne 시대 narrative claim을 무비판적으로 옮기지 않음.

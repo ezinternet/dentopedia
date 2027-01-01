@@ -7,23 +7,27 @@ category: [resin]
 pdf_path: /Users/oracleneo/llm-wiki/papers/magno-2016-silorane-composite-not-better-conventional-ma.pdf
 pdf_filename: magno-2016-silorane-composite-not-better-conventional-ma.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-Meta-analysis of 11 RCTs showing that silorane-based composites (SBC) have statistically similar
+Systematic review and meta-analysis of 11 randomized trials comparing silorane-based (SBC) with methacrylate-based composites (MBC) in posterior restorations.
 
-clinical performance to methacrylate-based composites (MBC) in posterior restorations, with no heterogeneity
+There was no significant difference for the main parameters, in all studies or in those with more than 24 months of follow-up. The authors call both satisfactory and statistically similar.
 
-across all parameters; low polymerization shrinkage alone does not confer clinical superiority.
+They conclude that low polymerization shrinkage is not the principal factor that makes a resin superior. Only the abstract is held, so the parameters and effect sizes are not known.
 
 ## 세줄요약
 
-Meta-analysis of 11 무작위 대조 시험 (RCT)s showing that silorane-based composites (SBC) have statistically similar
+구치부 수복에서 실로레인계 레진(SBC)과 메타크릴레이트계 레진(MBC)을 비교한 무작위시험 11편의 체계적 문헌고찰·메타분석.
 
-임상적 (Clinical) performance to methacrylate-based composites (MBC) in posterior restorations, with no heterogeneity
+주요 지표에서 유의차가 없었고, 추적 24개월을 넘긴 연구만 보아도 같았다. 저자들은 둘 다 만족스럽고 통계적으로 비슷하다고 했다.
 
-across all parameters; low polymerization shrinkage alone does not confer 임상적 (Clinical) superiority.
+낮은 중합수축이 레진의 우수성을 정하는 주된 요인은 아니라고 결론지었다. 초록만 보유해 지표 이름과 효과 크기는 알 수 없다.
 
 ## 1. Document Information
 - **Type**: Systematic Review and Meta-analysis
@@ -33,37 +37,19 @@ across all parameters; low polymerization shrinkage alone does not confer 임상
 - **Search**: PubMed, Scopus, Bireme, Science Direct, Web of Science, ClinicalTrials.gov, OpenGrey
 - **Language/date restrictions**: None
 
-## 2. Key Contributions
-- Silorane-specific SR+MA — narrower focus than Kruly 2018 (which pooled silorane/ormocer/bulk-fill)
-- Two meta-analyses performed: (1) all 11 studies; (2) studies with >24 months follow-up only — same conclusion both times
-- Confirmed that I² (heterogeneity) not significant across all parameters — high internal consistency
-- Key message: reduced polymerization shrinkage in silorane chemistry does NOT translate into measurable clinical superiority
-- Included 544 initially identified studies → 17 full-text reviews → 11 included after exclusion
-
 ## 3. Methodology and Architecture
-- **Search databases**: PubMed, Scopus, Bireme, Science Direct, Web of Science, ClinicalTrials.gov, OpenGrey
-- **Search strategy**: MeSH terms, synonyms, and keywords; no language or date restrictions
-- **Study type**: RCTs only (PICOS framework)
-- **Risk of bias**: Cochrane Collaboration scheme
-- **Software**: RevMan
-- **Studies**: 544 identified → 17 full-text → 11 included
-- **Meta-analyses**: Two — all studies, and ≥24 months subset
+
+PubMed, Scopus, Bireme, Science Direct, Web of Science, ClinicalTrials.gov and OpenGrey; no language or date limits; RCTs only. 544 records, 17 full texts, 11 included. Two meta-analyses (all studies; follow-up over 24 months).
 
 ## 4. Key Results and Benchmarks
-- **Studies included**: 11 RCTs
-- **Risk of bias**: 6/11 "low risk"; 5/11 "unclear risk"
-- **Heterogeneity (I²)**: Not significant across all parameters
-- **Primary outcome**: Silorane-based composites (SBC) = Methacrylate-based composites (MBC): statistically similar clinical performance
-- Sensitivity analysis (>24 months follow-up only): Same result — SBC = MBC
-- Main parameters analyzed: marginal integrity, marginal discoloration, retention, secondary caries, postoperative sensitivity
-- **Key conclusion**: "Low polymerization shrinkage is not the principal factor that determines the superiority of a resin"
+
+- **SBC vs MBC**: no significant difference for the main parameters in either analysis; heterogeneity not significant.
+- **Risk of bias**: 6 studies low, 5 unclear.
+- **Conclusion**: "Low polymerization shrinkage is not the principal factor that determines the superiority of a resin."
 
 ## 5. Limitations and Future Work
-- Silorane composites limited to a small number of commercial products (primarily Filtek Silorane, 3M)
-- Market shift: silorane-based composites have largely been discontinued; clinical relevance for new product selection is limited
-- 5 of 11 studies "unclear risk" limits certainty
-- No very long-term data (>5 years) available at time of publication
-- The ring-opening mechanism of silorane (oxirane) may have biomechanical implications beyond pure shrinkage that were not measured clinically
+
+Only the abstract is held; it does not name the parameters or give effect sizes.
 
 ## 6. Related Work
 - Kruly et al. 2018: SR+MA pooling silorane, ormocer, and bulk-fill vs. methacrylates — same conclusion
