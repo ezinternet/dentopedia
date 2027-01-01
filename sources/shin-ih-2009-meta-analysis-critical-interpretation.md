@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Korean-language invited lecture/handout (2009 KASL Autumn Conference, Catholic University of Daegu) providing a step-by-step introduction to meta-analysis rationale, statistical tools, and interpretation for clinicians — educational document with no original empirical results.
+Korean lecture handout (2009, 7 pages) introducing meta-analysis: systematic review first, then effect sizes for continuous outcomes (standardized mean difference) and categorical outcomes (OR, RR, rate difference).
 
-Covers PICO framing, forest/funnel plot reading, pooled effect sizes for continuous (mean difference/Cohen's d) and categorical (OR/RR/rate difference) outcomes, publication bias sources, and heterogeneity testing with worked examples from 17 mixed-significance trials.
+It lists publication bias and a homogeneity test (Q statistic) as checks, with forest and funnel plots.
 
-Pre-dates PRISMA 2020, GRADE, and network meta-analysis — useful as a foundational Korean-language primer on classical meta-analysis but should be supplemented with current methodological standards.
+The 17-trial example is posed as a question and the tables are filled for one study only, so it is an outline. It does not cover I², GRADE or network meta-analysis.
 
 ## 세줄요약
 
-한국어 초청 강의 자료(2009 대한간학회 추계학술대회, 대구가톨릭대 의학통계학과) — 메타분석의 개념, 통계 도구, 해석 실무를 임상의 대상으로 단계별 설명; 원저 실증 데이터 없음.
+메타분석을 소개하는 국내 강의 자료(2009, 7쪽). 체계적 문헌고찰을 먼저 하고, 연속형은 표준화 평균차, 범주형은 OR·RR·비율차로 효과 크기를 구한다고 정리한다.
 
-PICO 설정부터 forest plot/funnel plot 해석, 연속·범주형 결과의 효과크기(d / OR/RR/rate difference), 발표 편향, 동질성 검정까지 17개 혼합 유의성 연구 예시로 정리.
+출판 비뚤림과 동질성 검정(Q 통계량)을 확인 항목으로 들고 숲 그림과 깔때기 그림을 보여 준다.
 
-PRISMA 2020·GRADE·네트워크 메타분석 이전 자료 — 고전적 메타분석 한국어 입문서로 유용하나 최신 방법론 기준으로 보완 필요.
+17개 시험 예시는 질문으로만 제시했고 표도 연구 한 편만 채워져 있어 개요에 가깝다. I², GRADE, 네트워크 메타분석은 다루지 않는다.
 
 ## 1. Document Information
 - Format: Invited lecture handout (proceedings S22–S32, Korean), Catholic University of Daegu, Department of Medical Statistics
@@ -31,23 +31,17 @@ PRISMA 2020·GRADE·네트워크 메타분석 이전 자료 — 고전적 메타
 - Language: Korean
 - No DOI (conference proceeding)
 
-## 2. Key Contributions
-- Frames meta-analysis as the synthesis layer above systematic review (SR), not a substitute for it.
-- Lays out PICO as the entry point to evidence-based decision making.
-- Catalogues statistical tools clinicians need to interpret a forest plot: pooled p-value, effect size for continuous (mean difference) and categorical (OR/RR/rate difference) outcomes, publication bias, and homogeneity test.
-
 ## 3. Methodology and Architecture
-- Walks through worked examples: combining 17 trials with mixed significance directions; combining mean ± SD of continuous outcomes via Cohen's d-style effect sizes; combining categorical outcomes via odds/relative risk/rate difference.
-- Discusses how many studies are needed, what bias sources (publication, language, database) threaten validity, and how heterogeneity (test for homogeneity / heterogeneity) is detected.
+
+Teaching handout; not empirical. A 17-trial scenario is posed as a question; effect-size tables are templates with one filled row.
 
 ## 4. Key Results and Benchmarks
-- Educational document — no original empirical results.
-- Reproduces the canonical forest plot and funnel plot interpretation framework.
+
+No original results.
 
 ## 5. Limitations and Future Work
-- Korean-language conference handout; not peer reviewed.
-- Pre-2010 (does not cover PRISMA 2020, GRADE, network meta-analysis).
-- Examples are hepatology-flavored but methodology is generic.
+
+Not peer reviewed; outline only; no I², GRADE or network meta-analysis.
 
 ## 6. Related Work
 - Conceptually adjacent to Shin WJ 2015 (SR/MA introduction, also Korean) and Monaghan 2021 (OR/RR/NNT tutorial).

@@ -70,5 +70,5 @@ Caveat: the Discussion quotes SRP+M vs SRP PD/CAL changes (1.75 vs 1.92; 2.00 vs
 
 - [[periodontics/non-surgical-instrumentation/ramanauskaite-2020-antiseptics-adjuncts-scaling-root-planing]] — pooled SR+MA favouring sustained-release adjuncts; this pilot found no detectable adjunct benefit (underpowered)
 - [[periodontics/non-surgical-instrumentation/annisa-2023-chx-gel-chip-srp-sr-ma]] — SR+MA of local CHX vs tetracycline/minocycline/metronidazole after SRP; this trial adds a tetracycline fiber vs minocycline gel vs SRP-alone comparison
-- [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]] — ADA guideline context for local minocycline at PD 5 mm or more
+- [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]] — ADA guideline: net benefit of minocycline microspheres uncertain; no analysis by pocket depth
 - [[periodontics/host-modulation/milinkovic-2025-local-systemic-antibiotics-periodontal-rct]] — local vs systemic antibiotic adjuncts in NSPT

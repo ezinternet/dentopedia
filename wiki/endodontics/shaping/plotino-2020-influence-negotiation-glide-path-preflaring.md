@@ -67,7 +67,7 @@ Plotino and colleagues first untangle the vocabulary: negotiation (scouting) is 
 - [[endodontics/shaping/aflaki-2020-glide-path-pathfile-scoutrace-cbct]] — reinforced (independent, after this SR's search window): K-file glide path transports more than PathFile/Scout RaCe in curved mandibular molar canals
 - [[endodontics/shaping/aminsobhani-2022-glide-path-pathfinder-s-canal]] — later pathfinder comparison; consistent with "rotary systems comparable"
 - [[endodontics/shaping/kim-2017-efficiency-niti-glide-path-preparation]] — pathfinder efficiency in MB2 artificial teeth
-- [[endodontics/shaping/pui-yii-2021-glide-path-apical-bacteria-extrusion]] — every glide-path kinematic still extrudes bacteria; nuances "glide path reduces extrusion"
+- [[endodontics/shaping/pui-yii-2021-glide-path-apical-bacteria-extrusion]] — manual K-files extruded significantly more bacteria than rotary or reciprocating glide-path files; none eliminated extrusion
 - [[endodontics/shaping/ishizaki-2026-clinical-significance-anatomical-considerations-apical-patency]] — apical patency, the adjacent concept in negotiation to the terminus
 - [[endodontics/shaping/de-deus-2026-decades-shaping-innovation-canal-scouting]] — 2026 IEJ editorial that cites this review and argues canal scouting is an unsolved manual step
 - [[overviews/canal-shaping-glidepath-niti-fatigue-overview]] — glide-path geometry and NiTi fatigue synthesis

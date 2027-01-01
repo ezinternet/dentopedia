@@ -1,12 +1,12 @@
 ---
 title: "Osseodensification Immediate Implant Placement Protocol"
 authors: Versah LLC
-year: 2024
+year: 2023
 date: 2026-05-28
 doi: (manufacturer document)
 source: versah-immediate-implant-placement-protocol.md
 category: [implants/osseodensification]
-evidence_level: narrative-review
+evidence_level: manual
 pdf_path: /Users/oracleneo/llm-wiki/papers/versah-immediate-implant-placement-protocol.pdf
 pdf_filename: versah-immediate-implant-placement-protocol.pdf
 source_collection: external
@@ -15,34 +15,40 @@ tags: []
 
 ## Three-line Summary
 
-Versah manufacturer protocol (2-page, narrative-review) for immediate implant placement using osseodensification (OD): implant diameter > tooth apex diameter + final Densah bur ≥ socket apex, ensuring primary stability comes from apical bone rather than the coronal socket walls.
+Versah manufacturer protocol (REV07, ©2023) for immediate implant placement with osseodensification. Stability must come mainly from the apical part of the socket.
 
-Steps are: extraction → pilot drill (CW) → staged Densah OD expansion (CCW, 800–1500 rpm) → socket fill with 70/30 cancellous/cortical hydrated composite allograft compacted by the penultimate bur.
+Implant diameter should exceed the tooth apex and the final Densah bur should be at least as wide as the socket apex. Burs expand at 800–1500 rpm counterclockwise with irrigation.
 
-Manufacturer document — not peer-reviewed; the 70/30 allograft ratio and the apical-anchorage principle are not independently validated in this document.
+The socket is then filled with hydrated 70/30 cancellous/cortical allograft, densified with the second-to-last bur counterclockwise at 150–200 rpm without irrigation. No outcome data are given.
 
 ## 세줄요약
 
-Versah OD 즉시식립 프로토콜(2페이지) — **임플란트 직경 > 발치치 apex 직경**, **마지막 Densah 버 ≥ 소켓 apex 직경**: 1차 안정성을 치조정 소켓 벽이 아닌 apical 골에서 확보하는 핵심 원칙을 규정한 제조사 프로토콜.
+골밀도화를 이용한 즉시 식립 Versah 제조사 프로토콜(REV07, ©2023). 고정은 주로 발치와 근단부에서 얻어야 한다.
 
-발치 → pilot drill(CW) → Densah OD 모드(CCW 800–1500 rpm) 단계적 확장 → 70/30 cancellous/cortical hydrated composite allograft로 소켓 충전 → 직전 버로 allograft densify → 임플란트 식립.
+임플란트 직경은 치근단보다 크게, 마지막 Densah 버는 발치와 근단 폭 이상으로 고른다. 확장은 반시계 방향 800–1500 rpm, 주수하에 한다.
 
-제조사 마케팅 문서로 동료 심사 미통과; 70/30 allograft 비율과 apical engagement 원칙은 이 문서 내 독립 검증 없음.
+그다음 적신 70/30 해면골·피질골 동종골을 채우고 끝에서 두 번째 버를 반시계 방향 150–200 rpm, 주수 없이 돌려 다진다. 성적 자료는 없다.
 
 ## Summary
-Versah manufacturer protocol (2-page) for immediate implant placement into extraction sockets using osseodensification, emphasizing apical anchorage and compaction allografting.
 
-## Key Contributions
-Vendor reference codifying the apical-engagement principle: implant diameter > tooth apex + final Densah bur ≥ socket apex. Pairs with composite 70/30 cancellous/cortical allograft compacted by the second-to-last bur.
+Versah manufacturer protocol (REV07, ©2023) for immediate implant placement with osseodensification. Stability must come mainly from the apical part of the socket. Implant diameter should exceed the tooth apex and the final Densah bur should be at least as wide as the socket apex. Burs expand at 800–1500 rpm counterclockwise with irrigation.
 
 ## Methodology
-Three-step protocol with explicit selection rules for implant diameter and final bur diameter based on socket apex dimensions.
+
+Six numbered steps: extraction, choice of implant and bur by socket apex, pilot drilling, Densah expansion, socket fill, densifying the allograft, implant placement (finish by hand with a torque wrench if the motor stops).
 
 ## Results
-Protocol outcome: primary stability provided by apical socket (not coronal walls); standardized allograft selection (70/30 mix) and compaction technique.
+
+| Step | Speed | Irrigation |
+|---|---|---|
+| Expansion | 800–1500 rpm, counterclockwise | Copious |
+| Densifying allograft | 150–200 rpm, counterclockwise | None |
+
+No outcome data.
 
 ## Limitations
-Manufacturer marketing document — not peer-reviewed. Apical-anchorage principle requires sufficient apical bone (not all socket morphologies). Allograft selection ratio (70/30) not validated against alternatives in this document.
+
+Manufacturer document, not peer-reviewed; the 70/30 ratio is not compared with alternatives.
 
 ## Related Papers
 - [[immediate-implant/molar-septum/bleyan-2021-molar-septum-expansion-osseodensification-immediate-implant]]

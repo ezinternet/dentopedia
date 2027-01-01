@@ -16,7 +16,7 @@ text_filename: wallace-2003-effect-maxillary-sinus-augmentation-survival.txt
 
 ## Why Ingested
 
-측방접근(lateral window) 상악동 거상술 "술식" 자체 — window 골절제·membrane elevation·이식재 배치라는 수술 변수들이 임플란트 생존율에 미치는 영향 — 를 비교한 논문을 찾던 중 선정. 위키의 기존 lateral 카테고리(85편)는 막천공 위험요인·이식재 성분·해부학 위주였고, "술식 변수(block vs particulate 이식, membrane 피개 유무, 동시/지연 식립) 비교"를 정면으로 다루는 고전 SR이 없었다. [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]]의 "membrane 피개 무의미" 결론과 본 논문의 "membrane 피개 시 생존율 ↑" 결론이 정면으로 배치되어 relations: contradicts 엣지 대상이 됨(§ Related Work).
+측방접근(lateral window) 상악동 거상술 "술식" 자체 — window 골절제·membrane elevation·이식재 배치라는 수술 변수들이 임플란트 생존율에 미치는 영향 — 를 비교한 논문을 찾던 중 선정. 위키의 기존 lateral 카테고리(85편)는 막천공 위험요인·이식재 성분·해부학 위주였고, "술식 변수(block vs particulate 이식, membrane 피개 유무, 동시/지연 식립) 비교"를 정면으로 다루는 고전 SR이 없었다. [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]]의 "신생골 유의차 없음" 결과와 본 논문의 "membrane 피개 시 생존율 ↑" 결론이 정면으로 배치되어 relations: contradicts 엣지 대상이 됨(§ Related Work).
 
 ## Three-line Summary
 
@@ -71,7 +71,7 @@ Lateral window 임플란트 생존율 평균 91.8%(범위 61.7–100%); 거친 �
 - Authors note this as a consensus-conference systematic review (Ann Periodontol 2003 sinus/ridge consensus issue), not an independent PRISMA-era SR.
 
 ## 6. Related Work
-- [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]]: **contradicts** this paper's membrane finding — a later, RCT-only (6 RCTs) SR+MA specifically isolating lateral-window membrane coverage found **no significant difference** in implant survival with vs without membrane, against Wallace's meta-regressed "membrane → higher survival."
+- [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]]: **contradicts** this paper's membrane finding — a later, RCT-only (6 RCTs) SR+MA specifically isolating lateral-window membrane coverage could not pool implant survival and found **no significant new-bone difference**, against Wallace's meta-regressed "membrane → higher survival."
 - [[sinus-lift/lateral/derbishi-2026-maxillary-sinus-augmentation-implant-survival-sr-ma]]: much larger, more recent (2026) SR+MA (22 studies, 6,860 implants, GRADE-assessed) reporting a 97% pooled long-term survival — updates Wallace's 91.8% average with a tighter, higher estimate under modern technique/material conditions.
 - [[sinus-lift/lateral/starch-jensen-2017-sinus-floor-augmentation-treatment-modalities]]: broader treatment-modality review touching similar technique-comparison ground.
 

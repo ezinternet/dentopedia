@@ -15,32 +15,23 @@ tags: [resonance-frequency-analysis, RFA, ISQ, implant-stability-quotient, prima
 
 ## Three-line Summary
 
-Prospective Korean cohort (54 patients, 104 implants, 3 systems: 3i Osseotite/Replace Select TiUnite/ITI SLA) tracking ISQ with Osstell Mentor at baseline, 2 months, and 4 months at Chonbuk National University.
+Korean clinical cohort (54 patients, 104 implants) measuring ISQ with Osstell Mentor at surgery, 2 and 4 months for three systems: 3i Osseotite, Replace Select Tapered and ITI SLA.
 
-Significant baseline ISQ differences across systems (76.2 vs 72.7 vs 67.6, p<0.05) fully converged to non-significance by 2 months (~76–78), as TiUnite-tapered (B) and SLA (C) rose significantly while acid-etched parallel-wall (A) remained flat — a surface/design-driven catch-up effect.
+Baseline ISQ differed (76.2, 72.7, 67.6; p < 0.05) but not at 2 or 4 months. Replace and ITI implants rose significantly by 2 months; 3i stayed flat.
 
-The ITI supracrestal shoulder (2.8 mm above crest) artificially lowers baseline ISQ as a geometry artefact; this argues for system-specific ISQ reference ranges rather than a single universal loading threshold.
+The authors think design and surface might influence the pattern. The low ITI baseline may reflect its 2.8 mm supracrestal shoulder and slight rotation in 4 of 20 implants. ITI implants were placed only in non-grafted sites, so the systems are not directly comparable.
 
 ## 세줄요약
 
-전향적 한국 코호트(54명, 104개 임플란트, 3시스템: 3i Osseotite/Replace Select TiUnite/ITI SLA): 전북대학교에서 Osstell Mentor로 기저, 2개월, 4개월 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 추적.
+3i Osseotite, Replace Select Tapered, ITI SLA 세 시스템의 ISQ를 식립 시, 2, 4개월에 잰 국내 임상 코호트(54명, 104개, Osstell Mentor).
 
-식립 시 3군 간 유의한 ISQ 차이(76.2 vs 72.7 vs 67.6, p<0.05)가 2개월에 비유의 수준으로 수렴(~76–78): TiUnite-테이퍼(B)·SLA(C)는 유의하게 상승, 산부식-평행벽(A)은 정체 — 표면처리·형태 주도의 catch-up 효과.
+식립 시 ISQ는 달랐으나(76.2, 72.7, 67.6; p < 0.05) 2개월과 4개월에는 유의차가 없었다. Replace와 ITI는 2개월까지 유의하게 올랐고 3i는 거의 그대로였다.
 
-ITI의 치조정 상방 2.8 mm 숄더는 기저 ISQ를 인위적으로 낮추는 기하학적 요인; 이는 단일 보편적 부하 임계값이 아닌 시스템별 ISQ 참조 범위가 필요함을 시사.
+저자들은 설계와 표면이 변화 양상에 영향을 줬을 수 있다고 봤다. ITI의 낮은 초기값은 골 위 2.8 mm 숄더와 20개 중 4개의 미세 회전 때문일 수 있다. ITI는 골이식이 없는 부위에만 심어 시스템 간 직접 비교는 어렵다.
 
 ## Summary
 
-This 2008 single-centre prospective study compared 공명주파수분석 (Resonance Frequency Analysis, RFA) — measured as 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) — across three implant systems with distinct surfaces and macro-designs, tracked over 4 months at Chonbuk National University.
-
-**Key finding**: At surgery, ISQ differed significantly across systems (p<0.05). By 2 months, all three converged to near-equivalent values (~76–78), and the difference was no longer significant. The authors ascribe this to a **catch-up effect**: low-ISQ implants rise (lamellar bone replacing woven bone), while high-ISQ implants plateau or slightly decline.
-
-## Key Contributions
-
-1. **Catch-up convergence**: Baseline ISQ differences across three systems (3i Osseotite acid-etched, Replace Select TiUnite tapered, ITI SLA) disappear by 2 months — timing mirrors histological lamellar bone deposition (Barewal; Roberts).
-2. **Surface and design affect trajectory, not just magnitude**: Type B (tapered + TiUnite) and Type C (SLA) increase; Type A (acid-etched) remains flat. Consistent with O'Sullivan et al. — tapered design and rough surface → higher bone-implant contact and ISQ gain.
-3. **ITI supracrestal shoulder explains low baseline ISQ**: The 2.8 mm shoulder above the crest effectively extends the transducer height, reducing ISQ reading — not an inferior implant but an artefact of geometry (corroborates Meredith; Ersanli).
-4. **System-specific normative ISQ ranges needed**: The paper argues against a single universal ISQ loading threshold; loading decisions should use system-specific reference values.
+Korean clinical cohort (54 patients, 104 implants) measuring ISQ with Osstell Mentor at surgery, 2 and 4 months for three systems: 3i Osseotite, Replace Select Tapered and ITI SLA. Baseline ISQ differed (76.2, 72.7, 67.6; p < 0.05) but not at 2 or 4 months. Replace and ITI implants rose significantly by 2 months; 3i stayed flat.
 
 ## Methodology
 
@@ -57,19 +48,20 @@ This 2008 single-centre prospective study compared 공명주파수분석 (Resona
 
 ## Results
 
-| Timepoint | Type A (3i) | Type B (Replace) | Type C (ITI) | p (between) |
+| Timepoint | 3i Osseotite | Replace Select Tapered | ITI SLA | Between systems |
 |---|---|---|---|---|
-| **Baseline** | 76.2 (48.5–87.0) | 72.7 (45.0–84.0) | 67.6 (41.0–84.0) | **<0.05** |
-| **2 months** | 76.8 (55.5–86.0) | 77.8 (67.0–85.5) | 76.4 (64.0–82.5) | NS |
+| Baseline | 76.2 (48.5–87.0) | 72.7 (45.0–84.0) | 67.6 (41.0–84.0) | p < 0.05 |
+| 2 months | 76.8 (55.5–86.0) | 77.8 (67.0–85.5) | 76.4 (64.0–82.5) | Not significant |
+| 4 months | | | | Not significant |
 
-**Within-implant ISQ change (matched subset, baseline → 2 months)**:
-- Type B: significant increase (p<0.05) — TiUnite surface + tapered design promotes lamellar bone gain
-- Type C: significant increase (p<0.05) — SLA surface promotes bone apposition
-- Type A: slight decrease (NS) — acid-etched surface / parallel wall; high initial mechanical stability but less active bone gain
+- **Baseline to 2 months (matched implants)**: Replace and ITI rose significantly; 3i fell slightly (not significant).
+- No implant failed, so ISQ could not be tested as a predictor. Bone was not measured.
 
-**4-month trend** (36 implants matched): Type B and C continue increasing; Type A remains stable.
+## Limitations
 
-**No failures** during the observation period → RFA as failure predictor could not be evaluated.
+- Systems were not randomized; ITI implants only in non-grafted, one-stage sites.
+- Small 4-month subgroup; matched counts are inconsistent in the paper.
+- No failures.
 
 ## Related Papers
 - [[implants/isq/kim-2009-implant-stability-various-implant-systems-clinical]] — subsequent Korean multi-system ISQ study

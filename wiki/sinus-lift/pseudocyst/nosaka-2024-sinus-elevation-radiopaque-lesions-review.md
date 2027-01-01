@@ -16,55 +16,45 @@ tags: [maxillary-sinus, radiopaque-lesion, sinus-floor-elevation, differential-d
 
 ## Three-line Summary
 
-Comprehensive clinical review (Nosaka, Showa University, JCM 2024) providing a differential-diagnosis and decision framework for sinus floor elevation in patients with well-defined faintly radiopaque antral lesions, mapping AP, MRC, odontogenic cyst, antrolith, mucocele, and tumor against imaging features and management pathways.
+Clinical review from Japanese practice (J Clin Med 2024) with four cases, on sinus floor elevation when CT shows a well-defined, faintly radiopaque antral lesion.
 
-The review cautions against defaulting to "antral pseudocyst" for any dome-shaped sinus opacity and defines ENT consultation triggers — lesion >20 mm near the ostium, full-sinus involvement, invasive margins, or associated unilateral chronic sinusitis.
+The authors first rule out and treat odontogenic disease. Lesions over 8 mm or multiple lesions are enucleated and examined histologically; elevation follows 4 months after an antral pseudocyst is confirmed. A single lesion under 8 mm is left in place, with consent for CT follow-up.
 
-This serves as the "step zero" diagnostic gate before treatment decisions, with no primary data but drawing on Japanese clinical standards comparable to Korean practice.
+Bone destruction calls for referral to oral and maxillofacial surgery, though early malignancy may not show it: one case was gingival carcinoma. These thresholds rest on the authors' experience.
 
 ## 세줄요약
 
-종합 임상 고찰(Nosaka·쇼와대학교, JCM 2024): 상악동 내 well-defined 경도 방사선불투과성 병변에 대한 상악동저거상술 결정 framework — 가성낭종(AP)·MRC·치성낭종·상악동석(Antrolith)·점액류(Mucocele)·종양을 영상 특징·처치 경로에 따라 매핑.
+CT에서 경계가 뚜렷하고 옅게 불투과성인 상악동 병소가 보일 때의 상악동 거상을 다룬 임상 고찰(J Clin Med 2024, 일본, 증례 4건).
 
-모든 dome형 상악동 음영을 AP로 가정하는 것을 경계하고, 이비인후과 협진 기준(>20 mm + 자연공 근접, 전체 부비동 침범, 침습성 경계, 일측성 만성 부비동염)을 정의.
+먼저 치성 질환을 배제하고 치료한다. 8 mm를 넘거나 여러 개면 적출해 조직검사하고, 상악동 가성낭으로 확인되면 4개월 뒤 거상한다. 8 mm 미만 단일 병소는 CT 추적에 동의를 받고 적출 없이 거상한다.
 
-원발 데이터 없는 서술 고찰이나 수술 계획의 '0단계' 정확한 감별진단 단계를 체계화한 점에서 임상 의사결정 트리의 시작점으로 활용.
+골 파괴가 보이면 구강악안면외과로 의뢰한다. 다만 초기 악성은 골 파괴가 없을 수 있고 증례 하나는 치은암이었다. 기준은 저자들의 임상 경험에 바탕을 둔다.
 
 ## Summary
-영상에서 "흐릿하게 방사선 불투과성"으로 보이는 lesion은 AP·MRC·odontogenic cyst·이물질·종양 등 다양한 가능성. 본 review는 단순 AP 가정을 경계하고 영상 추가검사·ENT 협진 시점·sinus elevation 결정의 통합 framework 제시.
 
-## Differential Diagnosis Framework
-
-| 가능성 | 영상 특징 | 추가 검사 | Sinus elevation |
-|---|---|---|---|
-| Antral Pseudocyst (AP) | Dome-shaped, base on floor | CBCT only 보통 | 가능 |
-| Mucous Retention Cyst (MRC) | 비슷한 dome-shape | CBCT, 크기 측정 | 처치 후 가능 |
-| Odontogenic cyst | 치아 관련, 잘 정의된 경계 | CBCT, 발치 후 enucleation | 처치 후 |
-| Antrolith | 매우 hyperdense | CBCT | 제거 후 |
-| Mucocele | 부비동 전체 침범 가능 | CBCT + MRI | ENT 협진 |
-| Tumor (희귀) | 침습성 경계 | MRI + 조직검사 | 금기 |
+Clinical review from Japanese practice (J Clin Med 2024) with four cases, on sinus floor elevation when CT shows a well-defined, faintly radiopaque antral lesion. The authors first rule out and treat odontogenic disease. Lesions over 8 mm or multiple lesions are enucleated and examined histologically; elevation follows 4 months after an antral pseudocyst is confirmed. A single lesion under 8 mm is left in place, with consent for CT follow-up.
 
 ## Methodology
-- Comprehensive clinical review
-- 영상·병리·술식 결정 통합
 
-## Key Findings
-- Faint radiopacity는 광범위한 pathology 시사 — 안전한 default 가정 위험
-- ENT consultation 필요 시점:
-  - Lesion >20mm + ostium 근처
-  - 부비동 전체 침범 의심
-  - 침습성·일측성 만성 sinusitis 동반
-- Sinus elevation 시 lesion type별 차등 접근 가이드
+Narrative review with four clinical cases and clinic data (86 antral pseudocysts in 52 sinuses).
 
-## Clinical Relevance
-- **본 review의 가치**: 의사결정 트리의 0단계 (정확한 진단부터)
-- 임상의가 AP라고 가정하기 전에 감별진단 거쳐야 함을 강조
-- 한국 임상 적용: 영상 판독 표준·ENT 협진 표준은 한국과 유사
+## Results
 
-## Strengths and Caveats
-[미검증] 일본 임상 표준에 근거한 review — 한국 임상과의 유사성은 저자가 명시한 바 없는 추정
-[미검증] "Faintly radiopaque"의 정량적 기준은 모호 — 임상가 경험에 의존
-[미검증] Review로 primary data 부재 — RCT·cohort보다 evidence level 낮음
+| Finding | Authors' management |
+|---|---|
+| Periodontal or periapical disease | Treat first, then elevate |
+| Lesion > 8 mm, or multiple | Enucleate, histology; elevate 4 months later if antral pseudocyst |
+| Single lesion < 8 mm | Elevate without enucleation; consent and long-term CT follow-up |
+| Bone destruction | Refer to oral and maxillofacial surgery |
+
+- 25 of 86 pseudocysts (29.1%) had viscous contents.
+- Cases included antral lymphangioma and gingival squamous cell carcinoma (died of metastasis after 6 years).
+- When a lesion is retained, β-TCP granules seem preferable to non-absorbable particles.
+- Mucous retention cyst and mucocele are separated histologically by their lining.
+
+## Limitations
+
+Authors' experience and few cases; thresholds not tested in a comparative study.
 
 ## Related Papers
 - [[sinus-lift/pseudocyst/yeung-2022-cbct-maxillary-sinus-pathology-review]] — CBCT pathology 광범위 review

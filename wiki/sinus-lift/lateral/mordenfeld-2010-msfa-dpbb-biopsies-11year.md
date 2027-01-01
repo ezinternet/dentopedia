@@ -10,49 +10,49 @@ evidence_level: prospective
 pdf_path: /Users/oracleneo/llm-wiki/papers/mordenfeld-2010-msfa-dpbb-biopsies-11year.pdf
 pdf_filename: mordenfeld-2010-msfa-dpbb-biopsies-11year.pdf
 source_collection: external
+full_text: false
 tags: []
 relations:
   - type: contradicts
     target: sartori-2003-msfa-bio-oss-10year-case-report
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-Prospective human histomorphometric biopsy study (n=11 re-entry biopsies at mean 11.5 years) of maxillary sinus floor augmentation (MSFA) with 80% deproteinized bovine bone (DPBB) + 20% autogenous bone in 20 patients with severe posterior maxillary atrophy.
+Human biopsy study (11 volunteers from 20 patients, mean 11.5 years) after sinus floor augmentation with 80% deproteinized bovine bone (DPBB) and 20% autogenous bone.
 
-Tissue composition at 11 years: lamellar bone 44.7%, marrow 38%, DPBB 17.3%; DPBB–bone contact 61.5%; particle length and area did not differ from 6-month biopsies or pristine unused particles (all NS).
+Biopsies contained 44.7% lamellar bone, 38% marrow and 17.3% DPBB; 61.5% of the particle surface contacted bone. Particle length and area did not differ significantly from 6-month biopsies or pristine particles.
 
-DPBB does not undergo clinically meaningful resorption over 11 years but integrates as a permanent osteoconductive scaffold — providing the strongest histomorphometric evidence against DPBB resorption.
+The particles were well integrated in lamellar bone with no significant size change at 11 years. The sample is 11 volunteers, so slow resorption is not excluded. Only the abstract is held.
 
 ## 세줄요약
 
-전향적 인체 조직형태계측 생검 연구 (n=11 재진입 생검, 평균 11.5년): 심한 후방 상악 위축 20명 대상 상악동거상술 (Maxillary Sinus Floor Augmentation, MSFA) — 80% 탈단백 우골 (Deproteinized Bovine Bone, DPBB) + 20% 자가골 혼합.
+탈단백우골(Deproteinized Bovine Bone, DPBB) 80%와 자가골 20%로 상악동저를 거상한 20명 중 자원자 11명의 생검 연구(평균 11.5년).
 
-11년 후 조직 구성: 라멜라골 (Lamellar Bone) 44.7%, 골수강 38%, DPBB 17.3%; DPBB-골 접촉률 61.5%; 입자 길이·면적은 6개월 및 미사용 입자와 통계적 차이 없음.
+층판골 44.7%, 골수강 38%, DPBB 17.3%였고 입자 표면의 61.5%가 골과 닿았다. 입자 길이와 면적은 6개월 생검이나 미사용 입자와 유의차가 없었다.
 
-DPBB는 11년에 걸쳐 임상적으로 의미 있는 흡수가 일어나지 않으며 영구적 골전도 스캐폴드 (Osteoconductive Scaffold) 로 통합 — DPBB 비흡수 명제를 지지하는 가장 강력한 조직학적 근거.
+입자는 층판골 안에 잘 통합됐고 11년 뒤에도 유의한 크기 변화가 없었다. 자원자 11명의 자료라 느린 흡수까지 배제하지는 못한다. 초록만 보유.
 
 ## Summary
-Mordenfeld 등(2010)은 심한 후방 상악 위축 환자 20명 중 11명에서 MSFA(80% DPBB + 20% 자가골) 후 평균 11.5년에 re-entry biopsy를 시행, 비탈회 plastic-embedded histomorphometry로 정량했다. 11년 시점 조직 구성은 라멜라골 44.7%, 골수강 38%, DPBB 17.3%이고 DPBB 표면의 약 61.5%가 골에 직접 접촉했다. 결정적 발견은 입자의 길이·면적이 6개월 시점 동일 환자 샘플 및 제조사 pristine 입자와 통계적으로 차이가 없다는 점 — DPBB는 11년에 걸쳐 임상적으로 의미 있는 흡수가 일어나지 않으며 영구 골유도 scaffold로 통합된다. 이 논문은 "DPBB가 흡수되는가" 논쟁을 정량적으로 종결한 핵심 근거다.
 
-## Key Contributions
-- DPBB(=Bio-Oss) 입자의 11년 안정성을 인체 조직학으로 정량 — 가장 긴 추적 histomorphometric 데이터.
-- "DPBB가 흡수되지 않고 평생 잔존한다"는 명제 — 흡수성 이식재 marketing에 대한 반박 근거.
-- 11년 시점 조직 구성 (lamellar 44.7% / marrow 38% / DPBB 17.3%) anchor 제공.
+Human biopsy study (11 volunteers from 20 patients, mean 11.5 years) after sinus floor augmentation with 80% deproteinized bovine bone (DPBB) and 20% autogenous bone. Biopsies contained 44.7% lamellar bone, 38% marrow and 17.3% DPBB; 61.5% of the particle surface contacted bone. Particle length and area did not differ significantly from 6-month biopsies or pristine particles.
 
 ## Methodology
-- 20명, mean 62세, 후방 상악 subantral bone <5 mm; 30 sinus 증대 (80% DPBB + 20% intraoral 자가골).
-- 11/20명 11.5년 시점 재진입 biopsy 자원자.
-- 비탈회 plastic embedding; 측정: 총 골 면적%, DPBB 면적%, 골수강%, DPBB-bone contact (% of particle surface), particle length·area.
-- Comparator: 같은 환자 6개월 시점 biopsy (n=9) + 제조사 pristine particles.
+
+Twenty patients (mean age 62 years), 30 sinuses augmented with 80% DPBB and 20% autogenous bone. Eleven volunteers were biopsied at a mean of 11.5 years; compared with 6-month biopsies and pristine particles.
 
 ## Results
-- 라멜라골 44.7 ± 16.9%
-- 골수강 38 ± 16.9%
-- DPBB 17.3 ± 13.2%
-- DPBB-bone contact 61.5 ± 34%
-- 11년 시점 입자 length·area: 6개월 vs 11년 (paired) NS; 11년 vs pristine NS.
-- 결론: DPBB는 라멜라골에 잘 통합돼 있으며 11년에 걸쳐 입자 크기 변화 없음.
+
+- Lamellar bone 44.7 ± 16.9%; marrow 38 ± 16.9%; DPBB 17.3 ± 13.2%.
+- DPBB–bone contact 61.5 ± 34%.
+- Particle length and area: no significant difference vs 6 months or pristine particles.
+
+## Limitations
+
+Abstract only. Eleven volunteers; wide variation. No significant difference is not proof that no resorption occurs.
 
 ## Related Papers
 - [[sinus-lift/lateral/mordenfeld-2014-msfa-dpbb-autogenous-implants-10year]] — 같은/평행 cohort의 10년 임플란트 임상 outcome (CSR 86%, MBL 1.6 mm).

@@ -1,7 +1,7 @@
 ---
 title: "Osseodensification-Facilitated Crestal Sinus Lift Protocol II (Densah® LIFT II, REV08)"
 authors: Versah LLC
-year: 2024
+year: 2025
 doi: (manufacturer document)
 category: [implants/versah-protocols]
 pdf_path: /Users/oracleneo/llm-wiki/papers/versah-densah-sinus-lift-ii-protocol-rbh-4-5mm.pdf
@@ -17,19 +17,19 @@ Versah 공식 프로토콜 II — RBH 4~5mm 조건의 경치조골 상악동거�
 
 ## Three-line Summary
 
-Versah Densah® manufacturer-issued clinical protocol card (2-page, REV08) for
+Versah manufacturer card (REV08, ©2025) for crestal sinus lift with Densah burs when residual bone height is 4–5 mm and crestal width at least 5 mm.
 
-crestal sinus floor elevation in residual bone height 4–5
+No pilot drill is used. Burs must never go more than 3 mm past the sinus floor, whatever their diameter. If more than 3 mm of lift is needed, hydrated allograft is propelled with the final bur at 150–200 rpm without irrigation, keeping the bur within 2–3 mm past the floor.
 
-mm — eliminates pilot drill step and adds allograft propulsion.
+The card reports no outcomes, including perforation rates.
 
 ## 세줄요약
 
-Versah Densah® manufacturer-issued 임상적 (Clinical) protocol card (2-page, REV08) for
+잔존골 높이 4–5 mm, 치조정 폭 5 mm 이상에서 Densah 버로 하는 경치조정 상악동 거상 Versah 제조사 카드(REV08, ©2025).
 
-crestal sinus floor elevation in residual bone height 4–5
+파일럿 드릴을 쓰지 않는다. 버 직경과 상관없이 상악동저를 3 mm 넘게 지나면 안 된다. 3 mm를 넘겨 올려야 하면 적신 동종골을 마지막 버로 주수 없이 150–200 rpm에서 밀어 넣되, 버는 상악동저 너머 2–3 mm 안에 둔다.
 
-mm — eliminates pilot drill step and adds allograft propulsion.
+천공률을 포함한 성적 자료는 없다.
 
 ## 1. Document Information
 - **Title:** Osseodensification-Facilitated Crestal Sinus Lift Protocol II (Densah® LIFT II, REV08)
@@ -38,17 +38,19 @@ mm — eliminates pilot drill step and adds allograft propulsion.
 - **DOI:** (manufacturer document)
 - **Study type:** narrative-review
 
-## 2. Key Contributions
-Vendor reference protocol distinguishing the Lift II indication (RBH 4–5 mm) from Lift I (RBH ≥6 mm) by: (1) omitting pilot drill, (2) adding final-bur slow-speed allograft propulsion (150 rpm, no irrigation) when additional lift >3 mm is needed.
-
 ## 3. Methodology and Architecture
-Step-by-step clinical protocol (4 steps, no pilot drill). Manufacturer-published technique guide.
+
+Six steps: measure, enter with Densah 2.0 to the sinus floor without a pilot drill, widen, propel allograft if needed, place the implant.
 
 ## 4. Key Results and Benchmarks
-Protocol outcome: avoids pilot-drill-induced perforation in thin residual bone; propels well-hydrated allograft to extend membrane lift beyond 3 mm when needed.
+
+- **Bur limit**: not more than 3 mm past the sinus floor at any time.
+- **Allograft propulsion**: 150–200 rpm, no irrigation, bur not beyond 2–3 mm past the floor.
+- No outcome data.
 
 ## 5. Limitations and Future Work
-Manufacturer marketing document — not peer-reviewed. Higher-risk indication (thinner RBH) than Lift I; perforation risk per Mazor 2024 ([[mazor-2024-maxillary-sinus-membrane-perforation-osseodensification]]) elevates at RBH ≤3 mm. Densah®-specific.
+
+Manufacturer document, not peer-reviewed; specific to Densah burs. For perforation data see [[mazor-2024-maxillary-sinus-membrane-perforation-osseodensification]].
 
 ## 6. Related Work
 - [[sinus-lift/transcrestal/mazor-2024-maxillary-sinus-membrane-perforation-osseodensification]]

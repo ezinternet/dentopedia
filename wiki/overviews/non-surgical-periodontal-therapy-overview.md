@@ -57,8 +57,8 @@ source: synthesis
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - **핵심 원칙**: SRP(Scaling and Root Planing)는 만성 치주염의 1차 비수술 치료로 강력 권고 (Smiley 2015 ADA 가이드라인). [확인]
-> - **SRP 효과크기**: PPD 1-2mm 감소, CAL 0.5-1mm 획득 (Smiley 2015). [확인]
+> - **핵심 원칙**: SRP(Scaling and Root Planing)는 만성 치주염의 1차 비수술 치료 (Smiley 2015 ADA 가이드라인, 권고 등급 "in favor"). [확인]
+> - **SRP 효과크기**: CAL 0.49 mm 획득 (95% CI 0.36–0.62, Smiley 2015; PPD는 분석하지 않음). [확인]
 > - **항생제 보조 불필요**: Cochrane 2020 (45 RCT) — 전신 항생제 보조는 매우 낮은 확실성, 임상 이득 미미; 항생제 스튜어드십 관점에서 routine 보조 금지. [확인]
 > - **심혈관 효과**: NSPT 후 CRP·IL-6·수축기혈압 유의 감소 (Meng 2024 SR+MA, 21 RCT); 지질 프로필은 변화 없음. CRP는 확실성이 낮고 동반질환이 없는 사람에서는 유의하지 않음. [확인]
 > - **GBT vs 전통 SRD**: GBT는 환자 편의성 우수(통증 감소·치료시간 단축)이나 임상 결과(PPD·CAL·BOP)는 동등 (Yein 2026 SR); 근거 수준 매우 낮음. [확인]
@@ -72,7 +72,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of 42 papers on non-surgical periodontal therapy: SRP is strongly recommended as first-line treatment for chronic periodontitis (Smiley 2015 ADA guideline), reducing PPD 1-2 mm and gaining 0.5-1 mm CAL; adjunctive systemic antibiotics are not recommended routinely due to very low certainty evidence and marginal clinical gains (Khattri 2020 Cochrane, 45 RCTs).
+Synthesis of 42 papers on non-surgical periodontal therapy: SRP is recommended ("in favor") as initial treatment for chronic periodontitis (Smiley 2015 ADA guideline), gaining 0.49 mm CAL (95% CI 0.36–0.62); adjunctive systemic antibiotics are not recommended routinely due to very low certainty evidence and marginal clinical gains (Khattri 2020 Cochrane, 45 RCTs).
 
 NSPT has selective systemic anti-inflammatory benefits — reducing CRP, IL-6, and systolic blood pressure but not lipid profiles (Meng 2024 SR+MA, 21 RCTs) — supporting the perio-systemic link; Guided Biofilm Therapy (GBT) offers patient-centered advantages (comfort, efficiency) but does not consistently outperform conventional SRD on clinical outcomes (Yein 2026 SR, 5 RCTs, GRADE very low).
 
@@ -80,7 +80,7 @@ For gingivitis, OHI is first-line with PMPR as adjunct (Farina 2026 EFP SR+MA); 
 
 ## 세줄요약
 
-치주 비수술 치료 42편 종합: SRP는 만성 치주염 1차 치료로 강력 권고(Smiley 2015 ADA), PPD 1-2mm 감소·CAL 0.5-1mm 획득; 전신 항생제 보조는 매우 낮은 확실성·임상 이득 미미로 routine 금지(Cochrane 2020, 45 RCT).
+치주 비수술 치료 42편 종합: SRP는 만성 치주염 1차 치료로 권고(Smiley 2015 ADA, "in favor"), CAL 0.49 mm 획득(95% CI 0.36–0.62); 전신 항생제 보조는 매우 낮은 확실성·임상 이득 미미로 routine 금지(Cochrane 2020, 45 RCT).
 
 NSPT는 구강 밖 선택적 항염증 효과가 있음 — CRP·IL-6·수축기혈압 감소하나 지질 프로필은 변화 없음(Meng 2024 SR+MA, 21 RCT); GBT는 환자 편의성 우수하나 임상 결과는 전통 SRD와 동등(Yein 2026 SR, 근거 매우 낮음).
 
@@ -90,12 +90,11 @@ NSPT는 구강 밖 선택적 항염증 효과가 있음 — CRP·IL-6·수축기
 
 ## 1. 기본 원칙 — SRP가 1차 치료
 
-[확인] Smiley 2015 ADA 가이드라인(SR+MA+전문가 합의): SRP는 만성 치주염의 1차 비수술 치료로 강력 권고.
+[확인] Smiley 2015 ADA 가이드라인(SR+MA+전문가 합의): SRP는 만성 치주염의 1차 비수술 치료로 권고(등급 "in favor").
 
 **SRP 효과크기**:
-- PPD 감소: 1-2 mm
-- CAL 획득: 0.5-1 mm
-- BOP 개선: 유의하나 정량화 어려움
+- CAL 획득: 0.49 mm (95% CI 0.36–0.62)
+- PPD·BOP: 이 가이드라인에서는 분석하지 않음
 
 **보조 치료**:
 - 전신 독시사이클린: PPD ≥5mm 부위에서 추가 PPD −0.2-0.4mm, CAL +0.3mm (단, 2020 EFP S3에 의해 부분 대체)
@@ -212,7 +211,7 @@ NSPT는 구강 밖 선택적 항염증 효과가 있음 — CRP·IL-6·수축기
 | 주장 | 수준 | 출처 |
 |---|---|---|
 | SRP는 만성 치주염 1차 치료 | 강함 (CPG) | Smiley 2015 |
-| SRP PPD 1-2mm, CAL 0.5-1mm | 강함 (SR+MA) | Smiley 2015 |
+| SRP CAL +0.49mm (0.36–0.62) | 강함 (SR+MA) | Smiley 2015 |
 | 전신 항생제 routine 보조 금지 | 중간 (Cochrane) | Khattri 2020 |
 | NSPT CRP·IL-6·SBP 감소 | 중간 (SR+MA) | Meng 2024 |
 | GBT 환자 편의성 우수 | 낮음 (SR) | Yein 2026 |

@@ -70,7 +70,7 @@ Over age 40, weigh the lower DPC odds when an exposure could be managed by eithe
 ## Related Papers
 - [[endodontics/vpt/mtalsi-2026-pulpotomy-symptomatic-irreversible-pulpitis-mature-umbrella]] — extends: that umbrella review notes no demonstrated age effect on pulpotomy; this adds a pooled estimate.
 - [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — differs: a single DPC RCT (published after this search window) found age non-significant; it is far smaller than a pooled analysis and was not designed to test age.
-- [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — primary pulpotomy data in mature molars, patients aged 11-51.
+- [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — single-arm study of 52 mature permanent molars (44 with signs of irreversible pulpitis): 97.5% radiographic success in the first year, 92.7% at 3 years.
 - [[endodontics/vpt/murray-2000-human-odontoblast-numbers-after-dental-injury]] — biological background on age and reactionary dentin; not outcome data.
 - [[overviews/vital-pulp-therapy-decision-ladder]] — VPT decision synthesis.
 - [[overviews/dentin-pulp-complex-dentinogenesis-aging-overview]] — pulp ageing biology.

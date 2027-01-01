@@ -11,31 +11,29 @@ source_collection: external
 
 ## Three-line Summary
 
-JPIS 2025;55(6):425-435: Narrative review of maxillary sinus hypoplasia (MSH) — reduced
+Narrative review (J Periodontal Implant Sci 2025) of maxillary sinus hypoplasia (MSH) and its meaning for implant treatment.
 
-sinus volume variants including sinus atelectasis, inferior meatus pneumatization, and ethmomaxillary
+Most cases do not interfere with implants, and MSH usually leaves enough bone. Some variants matter: chronic atelectasis (blocked ostium), inferior meatus pneumatization (nasal floor elevation if bone height is limited) and ethmomaxillary sinus (acts like a septum if it reaches the sinus floor). Endo-sinus bone formation can also cause MSH.
 
-sinus; all require CBCT diagnosis and alter sinus lift surgical planning.
+The abstract advises two bone windows for ethmomaxillary sinus, but the text says this is unstudied and rests on the authors' experience. CBCT is recommended.
 
 ## 세줄요약
 
-JPIS 2025;55(6):425-435: Narrative review of maxillary sinus hypoplasia (MSH) — reduced
+상악동 저형성(Maxillary Sinus Hypoplasia, MSH)과 임플란트 치료를 다룬 서술적 고찰(J Periodontal Implant Sci 2025).
 
-sinus volume variants including sinus atelectasis, inferior meatus pneumatization, and ethmomaxillary
+대부분은 임플란트에 지장이 없고 골도 충분하다. 주의할 변형은 만성 상악동 무기폐(자연공 폐쇄), 하비도 함기화(골이 부족하면 비강저 거상), 사골상악동(상악동저까지 내려오면 격벽처럼 작용)이다. 상악동 내 골형성도 저형성을 일으킬 수 있다.
 
-sinus; all require CBCT diagnosis and alter sinus lift 외과적 (Surgical) planning.
+초록은 사골상악동에 골창 두 개를 권하지만, 본문은 연구된 바 없고 저자 경험에 따른 것이라고 했다. CBCT를 권한다.
 
 ## 1. Key Results
-- MSH = reduction in sinus volume (opposite of pneumatization)
-- Sinus floor positioned more cranially than nasal floor
-- 3 clinically relevant variants for implant therapy:
-  1. Chronic maxillary sinus atelectasis (ostium blockage → implant infection risk)
-  2. Inferior meatus pneumatization → lateral nasal expansion → nasal floor elevation needed
-  3. Ethmomaxillary sinus → septum-like structure → two bone windows required for LSA
-- Diagnosis requires 3D CBCT imaging
-- MSH can significantly impact sinus floor elevation surgery
 
-## 2. Clinical Implications
-- Pre-surgical CBCT essential to identify MSH variants before sinus lift
-- Each MSH subtype requires modified surgical approach
-- Clinicians must recognize MSH early to avoid complications
+| Variant | When it matters |
+|---|---|
+| Chronic maxillary atelectasis | Ostium blockage matters for implant length and procedure, and if an implant-related infection occurs |
+| Inferior meatus pneumatization | With limited bone height, nasal floor rather than sinus floor elevation; unrecognised, the implant may enter the nasal cavity |
+| Ethmomaxillary sinus | Usually none; if it reaches the sinus floor, manage like a septum with care for the membrane |
+| Endo-sinus bone formation | Can follow trauma, infection, Caldwell-Luc or transcrestal elevation |
+
+## Limitations
+
+Narrative review. Two access windows for ethmomaxillary sinus are based on authors' experience, not studies.

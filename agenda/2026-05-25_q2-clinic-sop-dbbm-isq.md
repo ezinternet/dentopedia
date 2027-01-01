@@ -41,7 +41,7 @@ tags: [dbbm, isq, sop, hygienist-training, peer-review, 2026-q2]
 | wiki/bone-regeneration/jensen-2009-... | ITI 4차 컨센서스 — augmented bone 임플란트 생존 = pristine (level A–B) |
 | wiki/bone-regeneration/bassir-2018-... | ARP 메타분석 — socket morphology가 최강 modifier |
 | wiki/sinus-lift/lateral/mordenfeld-2014-... | MSFA 80:20 DPBB+자가골 10년 CSR 86%, 첫 2년 critical |
-| wiki/sinus-lift/lateral/mordenfeld-2010-... | DPBB 입자 11년 변화 없음 — 영구 scaffold |
+| wiki/sinus-lift/lateral/mordenfeld-2010-... | DPBB 입자 크기 11년 뒤에도 유의차 없음(n=11) |
 | wiki/sinus-lift/lateral/sartori-2003-... | Bio-Oss 단독 10년 progressive 흡수 case — Mordenfeld 2010과 상충 |
 | wiki/sinus-lift/lateral/allurkar-2025-... | RBH(Residual Bone Height) + macro-design 별 ISQ baseline |
 | wiki/implants/isq/bavetta-2024-... | Osstell vs Osseo 기기 간 ISQ 차이 |

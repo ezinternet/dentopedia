@@ -22,7 +22,7 @@ tags: [endodontics, vital-pulp-therapy, regenerative-endodontics, dpc, pulpotomy
 > - VPT 1차 재료는 Biodentine 또는 MTA, Ca(OH)₂는 대안적으로만 — Hatipoglu 2025 Bayesian NMR(DPC만, 21 RCT 1733명): Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂. 확실성은 낮음~매우 낮음. [확인]
 > - "Ca(OH)₂가 표준 1차 약"은 오판 — ESE 2019·AAPD 2025·Hatipoglu 2025 모두 규산칼슘 시멘트(MTA·Biodentine 등) 우선(영구치; AAPD는 제품 순위 없음). 유치는 AAPD 2024가 치수절단술에서 MTA·Biodentine을 강하게 권고하나, DPC에서는 재료 간 차이가 없다고 봄.
 > - AAPD 2025(영구치 VPT 최초 가이드라인): 비가역 치수염도 case 신중 선택 시 VPT(pulpotomy) 고려 가능 — 지혈되고 치근단 병변이 없을 때.
-> - 유치: MTA pulpotomy 1차 권고(성공 약 93%, Smail-Faugeron 2018 Cochrane), Formocresol(85–92%) 대안 허용.
+> - 유치: 규산칼슘 시멘트(MTA·Biodentine) pulpotomy를 formocresol보다 강하게 권고(24개월 MTA 94% vs formocresol 86%, AAPD 2024); Cochrane(Smail-Faugeron 2018)에서도 MTA의 실패가 formocresol보다 유의하게 적음.
 > - VPT 사다리: 노출 없는 가역 치수염→IPC, 기계적 노출<1mm+출혈통제→DPC, 우식노출+출혈통제 곤란→partial pulpotomy(Cvek), 성숙치 깊은 노출→full pulpotomy, 실패→통상 근관치료 전환.
 > - REP: 미성숙 비활력 영구치+치근단 치주염에서 apexification보다 1차 — 생존·성공 동등하면서 치근 발육 이득 기대(Stefanidou SR+MA; 단 Panda 2022는 치근 길이 유의차 없음). [확인]
 > - REP 프로토콜: NaOCl 1.5% 세정(고농도는 stem cell 손상)+TAP/DAP 최소농도 1mg/mL(착색 방지)+혈전 유도+MTA 차폐, 성공률 85–90%.
@@ -53,7 +53,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 핵심 명제 5개:
 1. **DPC·pulpotomy 1차 재료는 Biodentine 또는 MTA. Ca(OH)₂는 대안적으로만** — Hatipoglu 2025 Bayesian NMR (직접치수복조 RCT 21편 1733명, Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂; 확실성 낮음~매우 낮음, pulpotomy는 다루지 않음). [확인]
 2. **AAPD 2025 — 영구치 비가역 치수염도 VPT 고려 가능. 단 case 신중 선택** — AAPD 2025 guideline (영구치 VPT 최초 가이드라인). [확인]
-3. **유치 — MTA pulpotomy 1차 권고 (24개월 MTA 94% vs formocresol 86%). Formocresol은 조건부** — AAPD 2024 유치 VPT, Smail-Faugeron 2018 Cochrane. [확인]
+3. **유치 — MTA pulpotomy 1차 권고 (24개월 MTA 94% vs formocresol 86%). Formocresol보다 규산칼슘 시멘트를 강하게 권고** — AAPD 2024 유치 VPT. Smail-Faugeron 2018 Cochrane도 MTA 실패가 유의하게 적음. [확인]
 4. **미성숙 비활력 영구치 — Revitalization (REP) > Apexification — 치근 발육 기대** — Stefanidou 2024 SR+MA. Panda 2022 SR+MA는 치근 길이 유의차 없음. Meschi 2023 SR+MA는 치근단 치주염 치아에서 생존·성공 차이가 없고 견고한 근거도 없다고 함. [확인]
 5. **REP 임상 프로토콜 — NaOCl 1.5% 세정 + TAP/DAP 약물 + 혈전 유도 + MTA 차폐. 성공률 85-90%** — Wei 2022 중국 expert consensus, AAE 2021. [확인]
 
@@ -68,12 +68,12 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 | [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] | consensus (ESE) | 치수 보존 우선. Biodentine·MTA 1차 권고. Ca(OH)₂ 대체 |
 | [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] | rct (3y, 70명) | 성인 구치 우식 DPC — MTA 생존율 우위 |
 | [[endodontics/vpt/chailertvanitkul-2014-ch-mta-partial-pulpotomy-rct]] | rct (소아 84편) | Partial pulpotomy — MTA 방향성 우위 |
-| [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] | prospective (성인 52편) | 성인 영구치 MTA full pulpotomy — 단기 성공 ~80% |
+| [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] | prospective (성인 52편) | 성숙 영구 대구치 MTA full pulpotomy (11–51세) — 1년 방사선 97.5%, 3년 92.7% (3년 추적률 80.3%) |
 | [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] | consensus (AAPD 2025) | 영구치 VPT 최초 가이드라인. 비가역 치수염도 VPT 고려 |
 | [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] | consensus (AAPD 2024) | 유치 VPT — IPT 또는 규산칼슘(MTA·Biodentine) 치수절단술이 DPC보다 우선. Formocresol은 조건부 |
 | [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] | in-vivo (4 재료 CBCT) | 상아질 교 부피: Ca(OH)₂·MTA·Biodentine > Single Bond Universal(유의); 부피 최고 Biodentine, 밀도 최고 MTA |
 | [[endodontics/vpt/jang-2026-vital-pulp-therapy-busan]] | narrative-review (한국 임상 강의) | VPT 임상 — Endoseem ≥3mm barrier, working length 근관 입구에서 2–3 mm 깊이 |
-| [[endodontics/vpt/smail-faugeron-2018-pulp-treatment-primary-teeth-cochrane]] | sr+ma (Cochrane, 유치) | 유치 치수 치료 — MTA 93%, FC 85-92%, IPC 유효 |
+| [[endodontics/vpt/smail-faugeron-2018-pulp-treatment-primary-teeth-cochrane]] | sr+ma (Cochrane, 유치) | 유치 치수 치료 — MTA가 FC보다 실패 유의하게 적음; 간접치수복조는 평가하지 않음 |
 
 **임상 ladder (VPT 결정)**:
 1. **가역 치수염 + 우식 인접 (no exposure)** → IPC (Indirect Pulp Capping) + Biodentine 또는 MTA + 적정 보철 봉쇄.
@@ -94,7 +94,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 | [[endodontics/regenerative/meschi-2023-revitalization-apical-periodontitis-sr-ma]] | sr+ma | 치수괴사 + 치근단 치주염 — 12개월 생존·성공 차이 없음 (RR 1.00·1.06), 견고한 근거 없음 |
 | [[endodontics/regenerative/torabinejad-2017-ret-mta-apical-plug-sr-ma]] | sr+ma | RET vs MTA apical plug — 생존 97.8 vs 97.1%, 성공 91.3 vs 94.6% NS |
 | [[endodontics/regenerative/sellami-2023-regenerative-endodontic-microbiology-outcome]] | prospective (n=14 qPCR) | NaOCl 1.5% 1회로 세균 부하 유의 감소. F. nucleatum·T. denticola 감소 |
-| [[endodontics/regenerative/zhou-2022-regenerative-endodontic-immature-teeth-trauma]] | narrative-review | 외상 IPT REP — 치수보존·Ca(OH)₂·MTA 근단폐쇄·혈관재생 비교 |
+| [[endodontics/regenerative/zhou-2022-regenerative-endodontic-immature-teeth-trauma]] | narrative-review | 외상 IPT — 부분치수절단·혈관재생·줄기세포 REP 비교 (Ca(OH)₂ 근단폐쇄는 한계로 언급) |
 | [[endodontics/regenerative/wei-2022-regenerative-endodontic-expert-consensus]] | consensus (중국) | REP — NaOCl 1.5% + TAP/DAP + 혈전 유도 + MTA. 성공 85-90% |
 | [[endodontics/regenerative/aae-2021-regenerative-endodontic-clinical-considerations]] | consensus (AAE) | Ca(OH)₂ TAP 대안 강조. 항생제 최소 농도 (1 mg/mL). 적응 확장 |
 
@@ -105,7 +105,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 4. **혈전 유도** — 2-3주 후 EDTA 세정 + apex 자극으로 혈전 유도.
 5. **차폐** — MTA 또는 Biodentine 차폐 + 영구 수복.
 6. **성숙치 + 비활력** → 통상 근관치료가 1차. REP는 제한적 적응 (Meschi 2023).
-7. **외상 미성숙 영구치** → REP 또는 MTA 근단 폐쇄 (case-by-case, Zhou 2022).
+7. **외상 미성숙 영구치** → REP 또는 MTA 근단 폐쇄 (case-by-case; Zhou 2022는 부분치수절단·REP를 다루고 MTA 근단폐쇄는 평가하지 않음).
 
 **오판 패턴**: "REP 성공률 낮다" — Panda 2022 + Meschi 2023 SR+MA에서 생존·성공이 apexification과 유사. 치근 형태 우위는 Panda 2022에서 비유의. [확인]
 
@@ -127,7 +127,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[endodontics/irrigation/singh-2026-precision-endodontics-nanorobots-targeted-antimicrobial]] | narrative-review | 나노로봇 — 자기유도 바이오필름 파괴, 광열 항균, 조직재생 (preliminary) |
+| [[endodontics/irrigation/singh-2026-precision-endodontics-nanorobots-targeted-antimicrobial]] | editorial | 나노로봇 — 자기유도 바이오필름 파괴, 광열 항균, 조직재생 (preliminary) |
 | [[endodontics/sarilaksmi-2026-intact-mta-sealer-gutta-percha-surface-modification]] | in-vitro | 첨가제 없는 순수 MTA를 근관 실러로 사용 — 거타퍼차 표면을 플라즈마+CPC로 친수화(접촉각 113°→22°)해 계면 적합. 첨가제 유래 세포독성(축 1의 시판 MTA 실러 우려)을 원천 회피하는 재료공학적 대안 (preliminary) |
 
 **임상 함의** — 미래 가능성. 현 단계 임상 적용 없음. [미검증]

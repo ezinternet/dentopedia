@@ -87,7 +87,7 @@ This 2025 systematic review and meta-analysis from Nart et al. (Periodontology 2
 ## Related Papers
 
 - [[implants/soft-tissue/sanz-martin-2022-buccal-soft-tissue-dehiscence-implants-sr-ma]] — earlier SR+MA on PSTD clinical outcomes (coverage, MBL); this paper extends with esthetic and PRO outcomes
-- [[implants/soft-tissue/tavelli-2025-soft-tissue-dehiscences-implant-sites-ao-aap]] — AO/AAP SR+meta-regression (221 studies): PSTD prevalence 46.2%, risk factors (thin biotype, KT <2mm, buccal placement, immediate implant, smoking); provides epidemiologic context
+- [[implants/soft-tissue/tavelli-2025-soft-tissue-dehiscences-implant-sites-ao-aap]] — AO/AAP SR+meta-regression (221 studies): PSTD prevalence 46.2%, risk factors (thin mucosa, immediate implant therapy, no soft tissue augmentation); provides epidemiologic context
 - [[implants/soft-tissue/raghoebar-2021-profilometric-mucosa-soft-tissue-augmentation-esthetic-sr-ma]] — SR+MA on profilometric and esthetic outcomes of STA at implant sites (closely related methods)
 - [[implants/soft-tissue/stefanini-2023-soft-tissue-augmentation-peri-implant-sr]] — SR on STA coverage outcomes at peri-implant sites
 - [[implants/soft-tissue/cairo-2019-soft-tissue-augmentation-implant-sites-rct-sr-ma]] — earlier SR+MA on STA at implant sites (coverage-focused)

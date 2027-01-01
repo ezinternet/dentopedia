@@ -14,28 +14,34 @@ tags: [Y-TZP, zirconia, polishing, occlusal-adjustment, enamel-wear, contact-con
 ---
 
 ## Three-line Summary
-In vitro study (Dent Mater J 2021; Kyushu University) compared polished vs ground Y-TZP under three contact conditions (contact-slide, back-and-forth slide, repetitive contact) to determine the relative impact of surface finish versus contact type on antagonist enamel wear.
 
-Polished Y-TZP consistently produced the lowest antagonist enamel wear across all three contact conditions; polishing was the dominant factor over contact condition type, and ground Y-TZP generated higher enamel wear regardless of contact configuration.
+In vitro study (Dent Mater J 2021;40:650–656) of antagonist enamel wear against polished or ground high-translucent zirconia, lithium disilicate, gold and enamel under three contact conditions.
 
-Polishing after any chairside grinding or occlusal adjustment of zirconia is clinically mandatory; intraoral polishing kits are essential tools for every zirconia restoration delivery appointment.
+When polished, gold wore the antagonist less than zirconia. In repetitive contact without sliding, zirconia and lithium disilicate wore the antagonist more than gold and enamel, and polished versus ground made no difference for either ceramic.
+
+Wear depended on both roughness and contact type. The authors stress polishing and occlusal adjustment, but how well these materials can be polished in the mouth is unknown.
 
 ## 세줄요약
-in-vitro(Dent Mater J 2021; 규슈대): Y-TZP 연마 vs 연삭 상태를 3가지 접촉조건(접촉활동·왕복활동·반복접촉)에서 비교하여 표면 마감과 접촉 유형의 상대적 기여도 평가.
 
-연마 Y-TZP는 3가지 접촉조건 모두에서 최소 대합치 에나멜 마모; 연마 효과가 접촉 유형보다 지배적 — 연삭 Y-TZP는 접촉 유형 무관하게 높은 마모 유발.
+연마하거나 거칠게 간 고투명 지르코니아, 리튬 디실리케이트, 금, 법랑질이 대합 법랑질을 얼마나 마모시키는지 세 가지 접촉 조건에서 본 실험(Dent Mater J 2021;40:650–656).
 
-지르코니아의 구내 연삭·교합 조정 후 반드시 연마 시행; 구내 연마 키트는 모든 지르코니아 보철물 장착 예약의 필수 도구다.
+연마한 상태에서는 금이 지르코니아보다 대합치를 덜 마모시켰다. 미끄러짐 없이 반복 접촉할 때 지르코니아와 리튬 디실리케이트는 금과 법랑질보다 마모가 많았고, 두 세라믹 모두 연마 여부에 따른 차이가 없었다.
+
+마모는 거칠기와 접촉 조건 모두에 달라졌다. 저자들은 연마와 교합 조정이 중요하다고 했지만 구강 안에서 얼마나 잘 연마되는지는 알 수 없다고 했다.
 
 ## Summary
-Kyushu University study evaluating antagonist enamel wear of polished vs ground Y-TZP under three contact conditions (contact-slide, back-and-forth slide, repetitive contact). Confirms polishing after grinding is mandatory; intraoral polishing kits are essential clinical tools.
 
-## Key Contributions
-- 3 contact conditions tested to simulate varying intraoral situations
-- Polished Y-TZP: consistently lowest antagonist enamel wear across ALL contact conditions
-- Ground Y-TZP: higher roughness → higher antagonist wear regardless of contact type
-- Polishing is the dominant factor over contact condition
-- Clinical mandate: always polish zirconia after any grinding/occlusal adjustment
+In vitro study (Dent Mater J 2021;40:650–656) of antagonist enamel wear against polished or ground high-translucent zirconia, lithium disilicate, gold and enamel under three contact conditions. When polished, gold wore the antagonist less than zirconia. In repetitive contact without sliding, zirconia and lithium disilicate wore the antagonist more than gold and enamel, and polished versus ground made no difference for either ceramic.
+
+## Results
+
+- **Polished, contact-slide**: gold caused significantly less wear than zirconia, lithium disilicate and enamel.
+- **Polished, back-and-forth slide**: only lithium disilicate differed, with more wear.
+- **Repetitive contact without sliding**: zirconia and lithium disilicate caused more wear than gold and enamel; polishing made no difference for either ceramic.
+
+## Limitations
+
+Laboratory test; no glazed group; roughness and contact type were not compared statistically; no intraoral polishing was tested.
 
 ## Related Papers
 - [[dental-materials/zirconia/lawson-2014-wear-enamel-zirconia-lithium-disilicate]] — polishing after adjustment reduces enamel wear

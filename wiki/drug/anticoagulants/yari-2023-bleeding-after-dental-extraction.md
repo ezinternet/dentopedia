@@ -72,5 +72,5 @@ Patients were split into a single antiplatelet therapy (SAPT) arm (aspirin 100 m
 
 ## Related Papers
 
-- [[drug/anticoagulants/shah-2022-perioperative-antiplatelet-therapy-sr-ma]] — reinforces this SR+MA's continue-therapy conclusion with a high-risk recent-PCI prospective dataset.
+- [[drug/anticoagulants/shah-2022-perioperative-antiplatelet-therapy-sr-ma]] — non-cardiac surgery trade-off (more major bleeding, less thromboembolism with aspirin continued); this study adds dental extraction data in recent-PCI patients.
 - [[drug/anticoagulants/krishnan-2024-bleeding-uninterrupted-single-dual-antiplatelet]] — companion clinical evidence on uninterrupted single vs dual antiplatelet therapy and post-extraction bleeding.

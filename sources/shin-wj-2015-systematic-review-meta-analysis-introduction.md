@@ -11,42 +11,42 @@ source_collection: external
 
 ## Three-line Summary
 
-Korean-language methodological introduction to systematic review and meta-analysis (Hanyang Med Rev
+Korean primer on systematic review and meta-analysis (Hanyang Med Rev 2015): search and selection, quality assessment, effect sizes (mean difference, RR, OR), heterogeneity, model choice and publication bias.
 
-2015;35:9-17) covering search/selection/quality assessment, effect size pooling, heterogeneity (I², Cochran Q),
+The paper links model choice to Cochran's Q: fixed effect when P ≥ 0.10, random effects considered below that, and it adds that using random effects always, or both models, is the best approach. I² of 25/50/75% only grades heterogeneity.
 
-fixed vs random effects, and publication bias (funnel plot, Egger's test).
+Subgroup analysis is for finding sources of heterogeneity and new hypotheses, not for conclusions. Funnel plots are judged by eye, and asymmetry does not always mean publication bias.
 
 ## 세줄요약
 
-Korean-language methodological introduction to systematic review and 메타분석 (Meta-analysis, MA) (Hanyang Med Rev
+체계적 문헌고찰과 메타분석을 소개한 국내 입문 논문(Hanyang Med Rev 2015). 검색과 선정, 질 평가, 효과 크기(평균차, RR, OR), 이질성, 모형 선택, 출판 비뚤림을 다룬다.
 
-2015;35:9-17) covering search/selection/quality assessment, effect size pooling, heterogeneity (I², Cochran Q),
+모형 선택은 Cochran Q로 설명한다. P ≥ 0.10이면 고정효과, 그 미만이면 변량효과를 고려하되, 항상 변량효과를 쓰거나 두 모형을 모두 쓰는 것이 가장 좋다고 했다. I² 25/50/75%는 이질성의 크기를 나눌 뿐이다.
 
-fixed vs random effects, and publication bias (funnel plot, Egger's test).
+하위군 분석은 결론이 아니라 이질성의 원인과 새 가설을 찾는 용도다. 깔때기 그림은 눈으로 판단하며, 비대칭이라고 모두 출판 비뚤림은 아니다.
 
 ## 1. Document Information
 - Journal: Hanyang Med Rev 2015;35(1):9-17
 - DOI: 10.7599/hmr.2015.35.1.9
 - Affiliation: Hanyang University Guri Hospital, Department of Anesthesiology and Pain Medicine
 
-## 2. Key Contributions
-- Comprehensive Korean-language SR/MA methodology in one paper — covers everything a clinician needs to read a Cochrane-style review.
-- Distinguishes systematic review (qualitative synthesis) from meta-analysis (statistical synthesis of effect sizes).
-- Operationalizes effect size pooling: MD/SMD for continuous outcomes, OR/RR for binary outcomes, log-transformed pooling weights inversely proportional to within-study variance.
-
 ## 3. Methodology and Architecture
-- Narrative methodological review.
-- Walks through the canonical pipeline: question (PICOS) → search → selection → data extraction → quality assessment (Cochrane RoB) → effect size calculation → pooling (fixed vs random effects via I²) → heterogeneity assessment → publication bias detection (funnel plot, Egger's test) → interpretation.
-- Discusses model choice rules: I² < 25% low heterogeneity → fixed effects; I² > 50% substantial → random effects; I² > 75% high → caution about pooling.
+
+Narrative methods review. AMSTAR is named for appraising systematic reviews; checklists and scales are compared.
 
 ## 4. Key Results and Benchmarks
-- Educational; no original empirical results.
-- Provides I² heuristic cutoffs (25/50/75 low/moderate/high) consistent with Cochrane Handbook conventions.
+
+No original results.
 
 ## 5. Limitations and Future Work
-- Pre-PRISMA 2020 (uses PRISMA 2009 reporting items).
-- Does not cover network meta-analysis, GRADE certainty assessment, or living systematic reviews.
+
+Uses 2009-era reporting items; does not cover network meta-analysis or GRADE.
+
+## Clinical Relevance
+
+- Read I² together with the direction and size of effects and the strength of evidence, not as a cut-off.
+- Do not draw conclusions from subgroup results: power is low and false positives and negatives are common.
+- Funnel asymmetry can also come from selection bias, poor study quality or heterogeneity, and needs many studies of varied size.
 
 ## 6. Related Work
 - Korean-language follow-up to Shin IH 2009 in this wiki (different author, same surname).

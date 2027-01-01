@@ -141,7 +141,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 | [[implants/isq/turkyilmaz-2008-bone-density-implant-stability-success]] | retrospective | CT 골밀도(HU) ↔ 삽입토크 r=0.77·ISQ r=0.88; 실패군 저HU/토크/ISQ — 골밀도가 ISQ 상류 결정인자 |
 | [[implants/isq/kim-2009-implant-stability-various-implant-systems-clinical]] | prospective | ISQ 변화는 임플란트 시스템 아닌 골질이 결정; 0–6주 급상승(연질골 최대) 후 plateau |
 | [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] | in-vitro | 골밀도·직경·길이가 삽입토크를 높임(각 p<0.001); 테이퍼형 이점은 작음. ISQ는 기술통계만 |
-| [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]] | clinical | Tapered > Cylindrical (특히 저밀도골) |
+| [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]] | rct (분할구강, 하악 구치부 30명) | Tapered > Cylindrical 식립 시·3·6개월; 1개월은 Cylindrical 우위 |
 | [[implants/isq/shiffler-2016-implant-length-diameter-location-isq]] | clinical | 길이·직경·위치 영향 평가 — cortical/위치가 더 영향 |
 | [[implants/isq/kim-2013-implant-stability-retrospective-rfa-isq]] | retrospective | 직경 ø5mm > ø4mm 약 +5 ISQ; 하악 > 상악 약 +5 ISQ (p<0.05); 길이(10–13mm) 유의 영향 없음 — 직경·악궁 위치가 길이보다 ISQ에 크게 작용 |
 | [[implants/isq/rosas-diaz-2023-rfa-mapping-nanostructured-hydroxyapatite]] | prospective | Nano-HA surface: dip at weeks 2–3, recovery to baseline by week 8–10; wider diameter (4.3 mm) and higher IT (≥40 N-cm) confer higher nadir ISQ (57.2 vs 35.3) and earlier recovery — surface-specific dip timing adds nuance to the universal primary→secondary transition model. |

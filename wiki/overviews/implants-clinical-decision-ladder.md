@@ -29,7 +29,7 @@ source_wiki:
 > - 플랫폼 스위칭 (platform switching) 은 변연골소실 (MBL) 을 0.255–0.49mm 유의하게 줄이고 5년 RCT에서도 유지 (Messias 2019). [확인]
 > - 신규 축 — 드릴 열응력: 표준 sequence + 관주 (irrigation) 미준수 시 임계값 47°C/1분 초과 가능, 누적 드릴 사용·guided sleeve가 열 분산 방해. OD는 저속 드릴링+관주 보존으로 결과적으로 thermal-friendly. [확인 기전 / 미검증 임상]
 > - 조직수준 (Tissue-Level) vs 골수준 (Bone-Level): 임플란트주위염 발생에 유의차 없음 (RR 0.59, 95% CI 0.14–2.48), MBL도 12·24개월 유의차 없음 — 단일 변수로 결정 어려움 (Atieh 2025). [확인]
-> - 연조직: 각화점막 (Keratinized Tissue, KT) ≥ 2mm 유지가 임플란트주위 건강의 임계값, <2mm 시 유리치은이식 (FGG)/결합조직이식 (CTG) 추가 (Thoma 2018). [확인]
+> - 연조직: 각화점막 (Keratinized Tissue, KT) 2mm는 운영 기준. KT를 늘리는 이식은 치은지수와 골소실을 개선했으나 출혈은 차이가 없었음 (Thoma 2018). [확인]
 > - 임플란트주위염 치료 ladder: 점막염 (BoP+, 골소실 없음) → 비외과 (기계적 debridement + CHX) → 재평가, 임플란트주위염 (BoP+, 골소실 ≥2mm) → 비외과 1차 (adjunct 항생제로 PPD 0.6–1.15mm 추가) → 미해소 시 외과 (절제형 또는 재생형).
 > - 연결부 선택: 내부 연결 (Internal Connection, IC) 특히 모스 테이퍼 (Morse taper) 가 외부 육각형 (External Hexagon, EH) 대비 마이크로갭 (microgap) 이 치조정 골에서 멀어져 세균 오염 감소 + 나사 안정성 우수 — 플랫폼 스위칭과 조합 시 변연골소실 (MBL) 최소화 (Seong 2016 대한치과의사협회지 서술리뷰). [확인]
 > - 임상 메모: 단일 임플란트 10년 추적에서 인접접촉상실 (Proximal Contact Loss, PCL) 이 흔하므로 "5–10년 사이 보철 조정이 필요할 수 있다"를 환자 설명에 포함한다.
@@ -60,7 +60,7 @@ Peri-implantitis management follows a stepwise ladder: mucositis (BoP+, no bone 
 3. **흡연은 임플란트 조기 실패 OR 2.59. dose-dependent** — Fan 2024 SR-MA (32편, 59,246 implants), Naseri 2020 SR-MA. [확인]
 4. **Short implants (≤6mm) — augmentation+long과 1–3y 생존 유의차 없음. 5y는 임플란트 단위에서 long이 높음(RR 0.970). 생물학적 합병증은 골증대 비교군에서 적으나(RR 0.321) 5y엔 비유의.** — Yu 2021 SR-MA (21 RCT), Saenz-Ravello 2023 umbrella, Sivolella 2025 (후향 코호트 34명 56개, 긴 임플란트와 비교하지 않음), **Barausse 2024 8y RCT**. [확인]
 5. **Platform switching이 변연골소실 0.255–0.49mm 유의하게 감소. 5y RCT에서도 유지.** — Strietzel 2015 SR-MA (22편), **Messias 2019 5y RCT**. [확인]
-6. **각화 점막 ≥ 2mm 유지가 peri-implant 건강의 임계값.** — Thoma 2018 SR-MA. [확인]
+6. **각화 점막 2mm는 운영 기준. 이식으로 치은지수·골소실 개선, 출혈은 유의차 없음.** — Thoma 2018 SR-MA (2mm 기준 자체는 비교하지 않음). [확인]
 7. **(신규) Drill thermal stress가 osseointegration 실패의 underappreciated 변수 — 표준 drill sequence + irrigation 미준수 시 47°C 초과 노출 가능. Osseodensification은 thermal 부담을 일부 낮춤.** — **Sorgato 2025 (무주수 합성골 실험), Saxena 2024, Bento 2023 SR-MA, Marzorati 2026 SR-MA**. [확인]
 8. **(신규) Tissue-level vs Bone-level 비교 — peri-implantitis 발생률 유의차 없음 (RR 0.59, 95% CI 0.14–2.48; 확실성 낮음), MBL은 12·24개월 유의차 없음. 단일 변수 결정 어려움.** — **Atieh 2025 SR-MA (5편 n=501), Solderer 2025 cohort, Mortazavi 2021 narrative**. [확인]
 
@@ -264,7 +264,7 @@ Risk Tier 결정
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[implants/soft-tissue/thoma-2018-soft-tissue-augmentation-periimplant-health]] | sr-ma | FGG/CTG로 KT 3–4mm 증가. KT <2mm → plaque·BoP·MBL↑ |
+| [[implants/soft-tissue/thoma-2018-soft-tissue-augmentation-periimplant-health]] | sr-ma | KT 이식: 치은지수 개선, 골소실 0.175mm 적음, 출혈 NS; CTG 두께 증대: 골소실 0.11mm 적음 |
 | [[implants/soft-tissue/tavelli-2025-soft-tissue-dehiscences-implant-sites-ao-aap]] | sr-ma (221편) | STD prevalence + apical shift + MREC quant |
 | [[implants/soft-tissue/kim-2009-blood-vessels-peri-implant-mucosa]] | histology | peri-implant mucosa vasculature 기초 |
 

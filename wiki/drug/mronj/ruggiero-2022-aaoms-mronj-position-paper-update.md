@@ -15,29 +15,23 @@ tags: [mronj, bisphosphonate, denosumab, romosozumab, drug-holiday, staging, pre
 
 ## Three-line Summary
 
-AAOMS 2022 MRONJ position paper (4th edition) maintaining the 2014 case definition and staging system while adding romosozumab to the at-risk medication list, removing CTX from clinical recommendations, and providing specific denosumab drug holiday timing guidance.
+AAOMS 2022 position paper on medication-related osteonecrosis of the jaw (MRONJ). It keeps the 2014 definition and staging unchanged and discusses romosozumab, whose role as a risk factor still needs monitoring.
 
-No AAOMS consensus was reached on drug holidays (working group evenly split); denosumab holiday, if elected, should place surgery 3–4 months after last dose, restarting 6–8 weeks postoperatively — with caution about rebound vertebral fracture risk.
+Risk is below 5% in malignancy and below 0.05% in osteoporosis. The working group split evenly on drug holidays. For osteoporosis patients on denosumab, planned surgery can be done 3–4 months after the last dose and the drug restarted 6–8 weeks later, given the risk of rebound vertebral fracture; for asymptomatic cancer patients a holiday remains unsubstantiated.
 
-Clinical implication: pre-treatment dental optimization (extract non-restorable teeth before starting antiresorptive therapy) remains the strongest evidence-based prevention; implants are contraindicated in patients on malignant-indication ARD.
+Early dental screening is well supported, most of all before treatment for malignancy. Implants are contraindicated in patients treated for malignancy; in osteoporosis they need informed consent and long-term recall. Operative and nonoperative care are both acceptable at every stage.
 
 ## 세줄요약
 
-AAOMS 2022 MRONJ 포지션 페이퍼(4판) — 2014년 진단 기준·스테이징 유지, romosozumab 위험 약제 추가, CTX 임상 권고 삭제, 데노수맙 drug holiday timing 구체화.
+약물 관련 악골괴사(Medication-Related Osteonecrosis of the Jaw, MRONJ)에 관한 AAOMS 2022 입장문. 2014년 정의와 병기를 그대로 두고 로모소주맙을 다뤘는데, 위험 인자인지는 계속 지켜봐야 한다고 했다.
 
-Drug holiday 관련 AAOMS 내부 합의 불발(동등 의견 분열); 데노수맙 holiday 선택 시 마지막 투여 3–4개월 후 수술, 술 후 6–8주에 재투여 — 반동성 척추 골절 위험 주의.
+위험은 악성 질환군 5% 미만, 골다공증군 0.05% 미만이다. 휴약은 위원 의견이 반으로 갈렸다. 데노수맙을 쓰는 골다공증 환자는 마지막 투여 3–4개월 뒤 수술하고 6–8주 뒤 재투여할 수 있다(반동성 척추 골절 위험 때문). 무증상 암 환자의 휴약 이득은 입증되지 않았다.
 
-임상적 의미: 항흡수제 투여 전 치과 처치 완료가 가장 근거 있는 예방법; 악성종양 적응증 ARD 환자는 임플란트 금기.
+조기 치과 검진은 근거가 탄탄하며 악성 질환 치료 전에 특히 중요하다. 악성 질환으로 투약 중이면 임플란트는 금기이고, 골다공증 환자에게는 동의와 장기 정기 검진이 필요하다. 수술과 비수술 모두 모든 병기에서 받아들일 수 있다.
 
 ## Summary
-The 2022 AAOMS position paper (fourth edition; prior: 2007, 2009, 2014) updates MRONJ management guidance. The case definition and staging system are unchanged from 2014. New additions include romosozumab as an at-risk medication, removal of bone turnover markers (CTX) from clinical recommendations, specific denosumab holiday timing guidance, and an explicit statement that no AAOMS consensus was reached on drug holidays. The paper reinforces pre-treatment dental optimization as the most evidence-supported prevention strategy.
 
-## Key Contributions
-- **Romosozumab (Evenity®)** added to MRONJ-associated medication list
-- **Drug holiday**: no consensus; AAOMS working group evenly split; CTX no longer useful
-- **Denosumab-specific holiday protocol** (if pursued): surgery 3–4 months after last dose → restart 6–8 weeks post-surgery
-- **Rebound fracture risk** emphasized for denosumab discontinuation: multiple-level vertebral fractures reported
-- Reinforces pre-ARD dental screening as the strongest evidence-based preventive measure
+AAOMS 2022 position paper on medication-related osteonecrosis of the jaw (MRONJ). It keeps the 2014 definition and staging unchanged and discusses romosozumab, whose role as a risk factor still needs monitoring. Risk is below 5% in malignancy and below 0.05% in osteoporosis. The working group split evenly on drug holidays. For osteoporosis patients on denosumab, planned surgery can be done 3–4 months after the last dose and the drug restarted 6–8 weeks later, given the risk of rebound vertebral fracture; for asymptomatic cancer patients a holiday remains unsubstantiated.
 
 ## MRONJ Case Definition
 Requires ALL three:
@@ -60,7 +54,8 @@ Stage 0 → Stage 1 progression in up to 50% of cases.
 ## Drug Holiday (Controversy)
 - No RCT data sufficient to support or refute
 - AAOMS 2022 working group: **evenly split** (case-by-case holiday vs. never recommend)
-- If denosumab holiday elected: surgery at **3–4 months** after last dose; reinstitute **6–8 weeks** postoperatively
+- Osteoporosis patients on denosumab: planned surgery at **3–4 months** after last dose; reinstitute **6–8 weeks** postoperatively
+- Asymptomatic cancer patients: the benefit of a holiday remains unsubstantiated
 - Concern: discontinuing denosumab risks rebound increase in bone resorption → multiple vertebral fractures
 
 ## Bone Turnover Markers
@@ -68,13 +63,18 @@ Stage 0 → Stage 1 progression in up to 50% of cases.
 - No biomarker currently recommended for decision-making
 
 ## Prevention by Patient Group
-**Pre-therapy, non-malignant disease (osteoporosis)**: Risk is low; educate about MRONJ; dental optimization can occur concurrently with ARD initiation; no urgency for pre-treatment clearance.
+**Pre-therapy, non-malignant disease (osteoporosis)**: Risk is low; educate about MRONJ; dental optimization can occur concurrently with ARD initiation; timing is less crucial than in malignant disease. If implants are placed, consent should cover the low risk of MRONJ and early or late implant failure, with long-term recall.
 
-**Pre-therapy, malignant disease**: Extract non-restorable/poor-prognosis teeth before ARD start if systemic status allows; delay ARD until mucosal healing (2.5× relative risk reduction with regimented surveillance).
+**Pre-therapy, malignant disease**: Extract non-restorable/poor-prognosis teeth before ARD start if systemic status allows; delay ARD until mucosal healing. Separately, regimented dental surveillance lowered relative risk 2.5-fold in a prospective study of prostate cancer patients with bone metastasis.
 
 **During ARD, non-malignant**: No routine operative plan change; weigh drug schedule, comorbidities, surgery extent.
 
 **During ARD, malignant**: Avoid dentoalveolar surgery; consider root retention; **dental implants contraindicated**.
+
+## Risk and Management
+
+- **Risk**: below 5% in malignancy; below 0.05% in osteoporosis.
+- **Treatment**: operative and nonoperative management are both acceptable at all stages. In progressive or advanced disease, resection should not wait for prolonged nonoperative care.
 
 ## Medications Overview
 | Drug class | Examples | Indication |

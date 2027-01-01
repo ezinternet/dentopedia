@@ -7,23 +7,27 @@ category: sinus-lift/lateral
 pdf_path: /Users/oracleneo/llm-wiki/papers/zenobio-2019-blood-clot-stability-sinus-immediate.pdf
 pdf_filename: zenobio-2019-blood-clot-stability-sinus-immediate.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-Controlled clinical pilot (10 patients, 10 implants): lateral-window maxillary sinus lift with immediate implant placement and
+Prospective pilot (10 implants in 10 patients, residual bone 4–7 mm) of lateral sinus floor elevation without graft and with immediate implant placement, measured on CBCT at 15 days and 6 months.
 
-no grafting; 15-day vs 180-day CBCT showed predictable but contracted bone neoformation (mesial 38%, apical 43%,
+New bone formed around all assessed implants, but the clot shrank: volume by 16.52% and height by 35–43% depending on the site (p < 0.05).
 
-distal 35% height reduction) and 16.52% ± 8.60% blood-clot volume contraction. Bone formed reliably around all implants.
+Two further implants with membrane perforation were excluded from the analysis. Prosthetic and long-term results are not reported. Only the abstract page is held.
 
 ## 세줄요약
 
-Controlled 임상적 (Clinical) pilot (10 patients, 10 implants): lateral-window maxillary sinus lift with immediate implant placement and
+잔존골 4–7 mm인 환자 10명에게 이식재 없이 측방 상악동 거상과 즉시 식립을 하고 15일과 6개월에 CBCT로 잰 전향 예비 연구(임플란트 10개).
 
-no grafting; 15-day vs 180-day CBCT showed predictable but contracted bone neoformation (mesial 38%, apical 43%,
+평가한 모든 임플란트 주위에 골이 생겼지만 혈병이 줄었다. 부피는 16.52%, 높이는 부위에 따라 35–43% 감소했다(p < 0.05).
 
-distal 35% height reduction) and 16.52% ± 8.60% blood-clot volume contraction. Bone formed reliably around all implants.
+상악동막이 천공된 임플란트 2개는 분석에서 뺐다. 보철과 장기 결과는 없다. 초록 페이지만 보유.
 
 ## 1. Document Information
 - **Journal**: Journal of Cranio-Maxillofacial Surgery 2019;47(11):1803–1808
@@ -31,34 +35,24 @@ distal 35% height reduction) and 16.52% ± 8.60% blood-clot volume contraction. 
 - **Imaging**: CBCT at 15 days (T1) and 180 days (T2)
 - **Software**: OsirixMD for measurements; Shapiro-Wilk, paired Student's t-test
 
-## 2. Key Contributions
-- Quantitative human CBCT evidence that blood-clot space maintained by an immediate implant under an elevated sinus membrane can yield reliable bone neoformation without graft material.
-- Reports the magnitude of clot/bone height contraction at three reference points (mesial, apical, distal) over a 6-month window.
-- Validates lateral-window sinus lift + immediate implant + collagen-membrane window closure as a feasible graftless protocol for residual bone heights 4–7 mm.
-
 ## 3. Methodology and Architecture
-- Ten patients, residual crestal bone height ≥4 and ≤7 mm in maxillary premolar or 1st/2nd molar sites.
-- Lateral-window approach; sinus membrane elevated; implant placed simultaneously to act as a "tent pole" maintaining the elevated space.
-- Window closed with resorbable bovine collagen membrane (Bio-Gide, Geistlich).
-- No graft material placed.
-- T1 (15 days) and T2 (180 days) CBCT compared for clot height, new-bone height, and volume.
+
+Lateral window; implant placed in the same session; no bone substitute; window closed with a resorbable membrane (Bio-Gide). CBCT at 15 and 180 days.
 
 ## 4. Key Results and Benchmarks
-- **Mesial bone-clot height**: 4.77 mm at T1 → 2.95 mm new bone at T2 (38% contraction).
-- **Apical bone-clot height**: 0.77 mm at T1 → 0.44 mm new bone at T2 (43% contraction).
-- **Distal bone-clot height**: 5.30 mm at T1 → 3.45 mm new bone at T2 (35% contraction).
-- **Height changes T1 vs T2**: statistically significant, p < 0.05.
-- **Volume T1**: mean 0.90 cm³, SD ± 0.60 cm³.
-- **Volume T2**: mean 0.75 cm³, SD ± 0.62 cm³ — significant contraction (p < 0.005).
-- **Mean blood-clot volume contraction**: 16.52% ± 8.60%.
-- All implants showed consistent bone formation.
+
+| Region | Clot height | New bone height | Contraction |
+|---|---|---|---|
+| Mesial | 4.77 mm | 2.95 mm | 38% |
+| Apical | 0.77 mm | 0.44 mm | 43% |
+| Distal | 5.30 mm | 3.45 mm | 35% |
+
+- Volume 0.90 to 0.75 cm³; mean contraction 16.52 ± 8.60%.
+- Two membrane perforations, managed with collagen membrane and excluded.
 
 ## 5. Limitations and Future Work
-- Small sample (n = 10), pilot design.
-- 6-month follow-up only; long-term prognosis of implants in graftless sinus lift unknown.
-- CBCT is radiographic — histology not available.
-- No control arm with grafting; cannot directly compare to grafted lateral sinus floor elevation (LSFE).
-- Authors call for longitudinal studies stratifying by prosthetic loading.
+
+Ten implants, 6 months, no control group, no histology. Osseointegration, primary stability and prosthetic outcome are not reported in the held text.
 
 ## 6. Related Work
 - Lundgren 2004 — original graftless lateral sinus lift concept.

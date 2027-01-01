@@ -72,10 +72,10 @@ Single-center 3-arm parallel RCT with 1:1:1 allocation (n=14 each) by randomizer
 - Both BTX and conventional occlusal splints meaningfully improve PSQI and patient satisfaction; BTX has a slight 9-12 month edge for sleep quality.
 - Reduced mechanical complications with active intervention is clinically meaningful (cost of repairs, patient downtime).
 - Choice between BTX and splint should consider patient compliance (splint requires wearing), AE profile (BTX muscle/bone considerations from De la Torre Canales 2024), and prosthesis-specific factors.
-- Findings apply specifically to implant-OD bruxers; extrapolation to fully dentate bruxers requires caution given Sahin 2024 / Saini 2024 equivalence findings in other populations.
+- Findings apply specifically to implant-OD bruxers; extrapolation to fully dentate bruxers requires caution given the no-difference findings of Sahin 2024 / Saini 2024 in other populations.
 
 ## Related Papers
-- [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] — 4-arm RCT in bruxism-myalgia showing all therapies equivalent.
+- [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] — 4-arm RCT in bruxism-myalgia with no significant difference between therapies (not an equivalence trial).
 - [[botulinum-toxin/coelho-2025-botulinum-toxin-bruxism-overview]] — overview of SRs for bruxism BoNT-A.
 - [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] — umbrella review with AE warnings on BTX.
 - [[botulinum-toxin/deng-2023-osseointegration-titanium-implants-botox-induced]] — animal study showing botox impairs implant osseointegration — directly relevant to implant-OD context.

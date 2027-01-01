@@ -228,7 +228,7 @@ svg{max-width:100%;height:auto}
     <tr><td>악궁 (하악 vs 상악)</td><td>약 <b>+5 ISQ</b> (p&lt;0.05)</td><td class="cite">Kim 2013, 후향</td></tr>
     <tr><td>골이식 동반</td><td>1차 안정성 β <b>−4 ~ −5</b></td><td class="cite">Huang 2017</td></tr>
     <tr><td>임플란트 길이 (10–13 mm)</td><td><b>유의한 영향 없음</b></td><td class="cite">Kim 2013 (인공골 연구 Stoilov 2023에서는 길이가 삽입토크를 높임)</td></tr>
-    <tr><td>Macro-design</td><td>Tapered &gt; Cylindrical, <b>특히 저밀도골</b></td><td class="cite">Nandini 2022</td></tr>
+    <tr><td>Macro-design</td><td>Tapered &gt; Cylindrical (하악 구치부, 식립 시·3·6개월; 1개월은 반대)</td><td class="cite">Nandini 2022</td></tr>
     <tr><td>표면 화학 (SLActive vs SLA)</td><td>macro-design이 같으면 <b>ISQ 궤적에 독립적 영향 없음</b> (식립 73.0 vs 72.3, 8주 75.5 vs 75.9, 모두 NS)</td><td class="cite">Vilchez 2025, split-mouth RCT n=68</td></tr>
     <tr><td>삭제속도 (Osteotomy speed)</td><td>300 rpm(중등속)에서 <b>3개월 ISQ 최고</b>; 골밀도화(OD)는 일시적 ISQ 이득만, 골 응축(bone condensation)은 점진적으로 저하; 과속 삭제는 일시적 ISQ 이득만</td><td class="cite">Konuklu 2026, 5군 병렬 RCT n=100</td></tr>
     <tr><td>임플란트 디자인 (BLX tapered vs BL cylindrical)</td><td>BLX 삽입토크 (Insertion Torque, IT) 42.35 Ncm &gt; BL 30.63 Ncm (p&lt;0.001), 그러나 6주 임플란트 안정성 지수 (Implant Stability Quotient, ISQ): BL <b>75.21 &gt; BLX 72.23</b> (p=0.02) — 초기 IT 우위가 6주 ISQ로 역전</td><td class="cite">Monje 2025, RCT n=85 Straumann BLX vs BL SLActive</td></tr>
@@ -392,8 +392,8 @@ svg{max-width:100%;height:auto}
     var a3=[];
     a3.push(S.arch==="mn" ? "하악 — 상악 대비 약 <b>+5 ISQ</b> 기대 (Kim 2013)"
                           : "상악 — 하악 대비 약 <b>−5 ISQ</b> 기대 (Kim 2013)");
-    if(S.bone==="4") a3.push("Type IV — 저밀도골. <b>tapered 디자인 우선</b>, 골밀도화 보조 검토 (Nandini 2022)");
-    else if(S.bone==="3") a3.push("Type III — tapered 디자인의 이점이 나타나는 구간 (Nandini 2022)");
+    if(S.bone==="4") a3.push("Type IV — 저밀도골. tapered 디자인과 골밀도화 보조 검토 (Nandini 2022는 하악 구치부 자료로, 골질별 비교는 없음)");
+    else if(S.bone==="3") a3.push("Type III — tapered 디자인이 식립 시 ISQ가 조금 높음 (66.9 vs 62.7, 하악 구치부, Nandini 2022)");
     else a3.push("Type "+(S.bone==="1"?"I":"II")+" — 피질골 고정이 유리한 조건");
     if(S.aug==="aug") a3.push("증대 동반 — 1차 안정성 β <b>−4 ~ −5</b> (Huang 2017). 임계값 +3 보정이 이걸 반영한다");
     a3.push("직경을 1 mm 키우면 2차 안정성 <b>+3.4~+4.2 ISQ</b>. 길이를 늘리는 것은 <b>유의한 효과가 없다</b> (Kim 2013)");

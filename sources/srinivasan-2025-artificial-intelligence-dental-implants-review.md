@@ -11,29 +11,25 @@ source_collection: external
 
 ## Three-line Summary
 
-IJDM 2025;7(4):120-124 (Chettinad): AI in implant dentistry narrative review — diagnostic efficiency, treatment planning, patient outcomes
+Narrative review (IJDM 2025) of artificial intelligence in implant dentistry: implant identification, planning, outcome prediction and handling of complications.
 
-accuracy, rapidity, precision highlighted
+The authors expect gains in accuracy, speed and precision.
 
-drawbacks limit current clinical use; further clinical trials needed.
+Limits they name are high cost, the time needed to train surgeons and models, and the security and privacy of patient data. They call for more clinical trials.
 
 ## 세줄요약
 
-IJDM 2025;7(4):120-124 (Chettinad): AI in implant dentistry narrative review — diagnostic efficiency, treatment planning, patient outcomes
+임플란트 분야의 인공지능을 다룬 서술적 고찰(IJDM 2025). 임플란트 식별, 계획, 결과 예측, 합병증 관리를 다룬다.
 
-accuracy, rapidity, precision highlighted
+저자들은 정확도, 속도, 정밀도가 좋아질 것으로 본다.
 
-drawbacks limit current 임상적 (Clinical) use; further 임상적 (Clinical) trials needed.
+한계로는 높은 비용, 술자와 모델 학습에 드는 시간, 환자 정보 보안과 개인정보를 들었다. 임상시험이 더 필요하다고 했다.
 
 ## 1. Key Results
-- Narrative review; databases: PubMed, Scopus, Web of Science, Google Scholar
-- AI roles: implant identification, planning, prediction, complication management
-- Impacts: diagnostic efficiency↑, treatment planning accuracy↑, patient outcome↑
-- Key advantage: accuracy + rapidity + precision of clinical decision-making
-- Current drawbacks: data dependency, limited interpretability, cost, regulation
-- Conclusion: AI as excellent supportive tool pending further clinical trial evidence
 
-## 2. Clinical Implications
-- AI can support (not replace) clinical decision-making in implant dentistry
-- Integration into digital workflows shows promise across all phases
-- Regulatory approval and standardization remain barriers to widespread adoption
+- Roles: identification, treatment planning, prediction, complication management.
+- Limits: cost, training time for surgeons and models, data security and privacy.
+
+## Limitations
+
+Narrative review; more clinical trials and organised data sets needed.

@@ -77,7 +77,7 @@ Nowzari, Teoh, Rodriguez (2022, J Indian Soc Periodontol)는 단일 개인 치�
 
 ## Related Papers
 
-- [[sinus-lift/lateral/mordenfeld-2010-msfa-dpbb-biopsies-11year]] — 11년 인체 생검 조직형태계측 연구로 DPBB(우골) 비흡수를 독립적으로 뒷받침(reinforces); 본 논문의 "임상적 이동/노출" 관찰과 상호 보강되는 짝.
+- [[sinus-lift/lateral/mordenfeld-2010-msfa-dpbb-biopsies-11year]] — 11년 인체 생검 조직형태계측 연구(n=11)로 DPBB(우골) 입자 크기에 유의차가 없었음(reinforces); 본 논문의 "임상적 이동/노출" 관찰과 상호 보강되는 짝.
 - [[sinus-lift/lateral/rodriguez-2019-long-term-risks-complications-bovine]] — 동일 저자군(Rodriguez, Nowzari)의 우골유래 이종골 장기 위험·합병증 전반을 다룬 선행 논문; 본 2022년 논문은 그중 "이동(migration)" 현상에 초점을 좁힌 후속 보고(extends).
 - [[sinus-lift/lateral/sartori-2003-msfa-bio-oss-10year-case-report]] — 단일 증례 10년 생검에서 진행성 Bio-Oss 흡수(29.8%→86.7% 골조직)를 보고해 본 논문 및 Mordenfeld 2010과 상충하는 결과(대조군 성격의 반례).
 - [[implants/peri-implantitis/smeets-2014-peri-implantitis-definition-etiology-review]] — 본 논문이 인용한 임플란트주위염/점막염 유병률·정의의 배경 문헌.

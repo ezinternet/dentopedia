@@ -10,37 +10,50 @@ evidence_level: prospective
 pdf_path: /Users/oracleneo/llm-wiki/papers/taha-2017-mta-pulpotomy-mature-permanent-carious.pdf
 pdf_filename: taha-2017-mta-pulpotomy-mature-permanent-carious.pdf
 source_collection: external
+full_text: false
 tags: [MTA, pulpotomy, permanent-teeth, carious-exposure, adult]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-Prospective clinical study (IEJ 2017, 52 mature permanent molars, 43 patients aged 11–51) evaluating full pulpotomy with MTA for carious pulp exposures confirmed as reversible pulpitis, with 5% NaOCl irrigation and vitality/radiographic follow-up.
 
-Short-term success rate was approximately 80%, demonstrating that vital pulp therapy (VPT) is clinically feasible in mature adult permanent teeth, not just immature/pediatric cases.
+Prospective single-arm study (Int Endod J 2017; 52 mature permanent molars with carious exposure, 43 patients aged 11–51) of full pulpotomy with MTA.
 
-Accurate preoperative diagnosis of reversible pulpitis was identified as the critical determinant of success, underscoring that case selection quality outweighs technique.
+Forty-four of 52 teeth had signs and symptoms suggestive of irreversible pulpitis. Success was 100% clinically and 97.5% radiographically in the first year and 92.7% at 3 years; recall was 80.3% at 3 years.
+
+All 14 teeth with periapical rarefaction improved. The authors call it a successful option for cariously exposed mature molars. There was no comparison group. Only the abstract is held.
 
 ## 세줄요약
-전향적 임상 연구(IEJ 2017, 성숙 영구 구치 52개, 43명, 11–51세): 가역성 치수염으로 확인된 우식 치수 노출에 5% NaOCl 세정 후 MTA full pulpotomy 시행, 생활력 검사 및 방사선 추적 평가.
 
-단기 성공률 약 80%로, 성숙 영구치(성인 포함)에서도 바이탈 치수 요법(Vital Pulp Therapy, VPT)이 임상적으로 실현 가능함을 시사.
+우식으로 치수가 노출된 성숙 영구 대구치에 MTA로 전부 치수절단술을 한 전향 단일군 연구(Int Endod J 2017; 52치, 11–51세 43명).
 
-술전 가역성 치수염의 정확한 진단이 성공의 핵심 결정인자로, 술식보다 증례 선택의 정확성이 예후를 좌우한다.
+52치 중 44치가 비가역성 치수염을 시사하는 증상과 징후를 보였다. 첫 1년 성공률은 임상 100%, 방사선 97.5%였고 3년에는 92.7%였다. 3년 추적률은 80.3%였다.
+
+치근단 투과상이 있던 14치 모두 호전됐다. 저자들은 우식 노출된 성숙 대구치에 성공적인 치료라고 결론지었다. 비교군은 없고 초록만 보유.
 
 ## Summary
-IEJ 2017 전향적 연구. 52개 영구 구치(43명, 11–51세); 완전 치근 형성; 가역성 치수염; 5% NaOCl 소독 후 full pulpotomy + MTA; 임상·방사선 추적.
 
-## Key Contributions
-- 성인 성숙 영구치에서 MTA full pulpotomy 적용 타당성 제시
-- 적절한 적응증(가역성 치수염) 선택 시 수용 가능한 성공률
-- 소아·미성숙치 편중 연구 흐름에 성인 데이터 추가
+Prospective single-arm study (Int Endod J 2017; 52 mature permanent molars with carious exposure, 43 patients aged 11–51) of full pulpotomy with MTA. Forty-four of 52 teeth had signs and symptoms suggestive of irreversible pulpitis. Success was 100% clinically and 97.5% radiographically in the first year and 92.7% at 3 years; recall was 80.3% at 3 years.
 
 ## Methodology
-Prospective; 52 teeth, 43 pts (11–51yrs); complete root formation; reversible pulpitis; 5% NaOCl + full pulpotomy + MTA; vitality test + PA X-ray f/u
+
+Fifty-two molars in 43 patients; 5% NaOCl irrigation, full pulpotomy and grey MTA. Clinical and radiographic review at 3 months, 6 months, 1 year and 3 years.
 
 ## Results
-- 단기 성공률: ~80% (abstract 기반, 상세 수치 full text 필요)
-- 적응증 선택(진단 정확도)이 성공의 핵심
+
+| Time | Result |
+|---|---|
+| First year | 100% clinical, 97.5% radiographic success |
+| 3 years | 92.7% success; recall 80.3% |
+
+- One immediate failure; two new periapical lesions where the restoration was lost.
+- All 14 teeth with periapical rarefaction showed improvement in periapical index.
+
+## Limitations
+
+Abstract only. Single arm; success criteria are not given in the abstract.
 
 ## Related Papers
 - [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — pulpotomy SR+MA

@@ -11,33 +11,25 @@ source_collection: external
 
 ## Three-line Summary
 
-하악 제3대구치 발치 후 하치조신경 손상 문헌 고찰 (JOMR 2014): 14편 분석
+Review (PubMed 2009–2014; 14 of 84 sources; at least 6 months of follow-up) of inferior alveolar nerve injury after mandibular third molar removal.
 
-유병률 0.35–8.4%
+Paresthesia occurred in 0.35–8.4%; permanent injury was very rare. The conclusions name age over 24, horizontal impaction and trainee surgeons as risk factors, but in the body impaction type and surgeon seniority were not significant. Significant radiographic signs were darkening, deflection or narrowing of the root, dark bifid apexes and canal narrowing.
 
-24세 초과, 수평매복, 레지던트 시술이 위험인자; 영구적 손상은 드묾.
+Panoramic signs do not always predict injury. Coronectomy and orthodontic extraction are offered as alternatives. Only 5 of 14 studies met the validity criteria.
 
 ## 세줄요약
 
-하악 제3대구치 발치 후 하치조신경 손상 문헌 고찰 (JOMR 2014): 14편 분석
+하악 제3대구치 발치 후 하치조신경 손상 고찰(PubMed 2009–2014; 84편 중 14편, 6개월 이상 추적).
 
-유병률 0.35–8.4%
+감각 이상은 0.35–8.4%, 영구 손상은 매우 드물었다. 결론에서는 24세 초과, 수평 매복, 수련의 시술을 위험 인자로 들었으나, 본문에서 매복 유형과 술자 경력의 차이는 유의하지 않았다. 유의한 방사선 소견은 치근의 어두워짐·휘어짐·좁아짐, 어둡고 갈라진 치근단, 하악관 협착이었다.
 
-24세 초과, 수평매복, 레지던트 시술이 위험인자; 영구적 손상은 드묾.
+파노라마 소견이 손상을 늘 예측하지는 않는다. 대안으로 치관절제술과 교정적 발치를 제시했다. 타당도 기준을 채운 연구는 14편 중 5편이다.
 
 ## 1. Document Information
 - **Journal**: Journal of Oral & Maxillofacial Research 2014, 5(4): e1
 - **DOI**: 10.5037/jomr.2014.5401
 - **Published**: October–December 2014 (accepted 22 November 2014)
 - **Study type**: Literature review (systematic)
-
-## 2. Key Contributions
-- Comprehensive overview of IAN injury after mandibular third molar extraction: incidence, risk factors, recovery, and treatment options
-- Search: PubMed; January 2009–June 2014; English language; ≥6 months follow-up; injury assessed by patient report, radiographic, and neurosensory testing
-- 84 sources reviewed; 14 most relevant selected
-- IAN paresthesia incidence: **0.35–8.4%** (wide range depending on technique and patient population)
-- Permanent injury: very rare; most cases recover
-- Risk assessment: radiographic signs of intimate IAN-root relationship predictive of injury
 
 ## 3. Methodology
 - **Database**: PubMed
@@ -46,20 +38,20 @@ source_collection: external
 - **Outcomes**: Incidence of IAN paresthesia/injury, risk factors, recovery rates, treatment methods
 
 ## 4. Key Results
-| Risk Factor | Evidence |
-|---|---|
-| Age >24 years | Increased IAN injury risk (root completion, closer nerve proximity) |
-| Horizontal impaction | Highest impaction-type risk |
-| Trainee surgeon | Increased risk vs experienced surgeon |
-| Radiographic IAC contact signs | Predictive of injury |
 
-- **Recovery**: Most paresthesias resolve; permanent dysesthesia rare
-- **Treatment options reviewed**: Pharmacotherapy (steroids, B vitamins, low-level laser therapy); nerve repair surgery for severe cases
+| Factor | What the paper reports |
+|---|---|
+| Age over 24 | Higher risk; slower healing and more bone removal with complete roots |
+| Horizontal impaction | 4.7% vs 0.9% for vertical; not significant, though listed in the conclusions |
+| Surgeon seniority | 1–4 years 4.2%, 5–9 years 8%, over 10 years 5.7%; not significant, though the conclusions name trainees |
+| Panoramic signs (multivariate) | Darkening, deflection or narrowing of the root; dark bifid apexes; canal narrowing |
+
+- Paresthesia 0.35–8.4%; permanent injury very rare.
+- Alternatives reviewed: two-stage removal, orthodontic extraction, coronectomy.
 
 ## 5. Limitations
-- Literature search limited to 2009–2014; older landmark studies may be excluded
-- No meta-analysis; qualitative synthesis
-- Study heterogeneity in injury definition and assessment method
+
+Only 5 of 14 studies met the validity criteria; many relied on patient reports; no meta-analysis. Panoramic radiographs do not have high diagnostic accuracy. Treatment of nerve injury was not reviewed.
 
 ## 6. Related Work
 - Li et al. 2022 (IAC position and IAN injury SR+MA, Healthcare)

@@ -95,7 +95,7 @@ XRD 피크는 연삭·연마 후에도 미처리 기준 패턴과 일치 — 다
 ## 6. Related Work
 
 - [[dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia]] — same adjustment→polishing sequence, but measures flexural strength and phase transformation; polishing after grinding partially restores surface and strength, overglazing alone does not.
-- [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] — the clinical stake of this paper's Ra outcome: polished zirconia minimized antagonist wear across three contact conditions.
+- [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] — the clinical stake of this paper's Ra outcome: polishing had no effect on antagonist wear in repetitive contact without sliding, and gold wore enamel least.
 - [[dental-materials/zirconia/alfrisany-2019-occlusal-adjustments-zirconia-enamel-wear]] — counterpoint: after chewing simulation polished zirconia caused more steatite loss than glazed, i.e. Ra alone does not fully predict antagonist wear.
 - [[dental-materials/zirconia/kosmac-1999-grinding-sandblasting-flexural-strength-zirconia]] — foundational grinding paper: grinding enlarges critical defects and lowers Weibull modulus while sandblasting raises strength via monoclinic transformation.
 - [[dental-materials/zirconia/sarabi-2024-grinding-ltd-flexural-strength-zirconia]] — grinding/polishing raised strength and monoclinic content before aging, so "no phase change" is protocol-dependent (this study: ≤60 s, no aging).

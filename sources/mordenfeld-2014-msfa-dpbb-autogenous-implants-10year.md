@@ -7,61 +7,51 @@ category: sinus-lift/lateral
 pdf_path: /Users/oracleneo/llm-wiki/papers/mordenfeld-2014-msfa-dpbb-autogenous-implants-10year.pdf
 pdf_filename: mordenfeld-2014-msfa-dpbb-autogenous-implants-10year.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Why Ingested
 
-측방 상악동거상술(Maxillary Sinus Floor Augmentation, MSFA) 80:20 탈단백우골(Deproteinized Bovine Bone, DPBB)+자가골 이식 후 임플란트의 가장 긴 임상 추적(10년) 근거. 술후 첫 2년이 결정적 실패 구간임과 장기 변연골 안정성을 입증해, 측방 상악동거상술 종합의 임상 결과 축을 채운다. See [[overviews/sinus-lift-lateral-2026-synthesis]].
+측방 상악동거상술(Maxillary Sinus Floor Augmentation, MSFA) 80:20 탈단백우골(Deproteinized Bovine Bone, DPBB)+자가골 이식 후 임플란트의 10년 임상 추적 근거. 첫 2년이 생존에 중요해 보인다는 관찰과 10년 결과를 담아, 측방 상악동거상술 종합의 임상 결과 축을 채운다. See [[overviews/sinus-lift-lateral-2026-synthesis]].
 
 ## Three-line Summary
 
-10-year prospective clinical/radiographic follow-up of 108 turned-surface implants in MSFA sites grafted with 80% DPBB + 20% autogenous bone: cumulative survival 86%, mean MBL 1.6±1.0 mm
+Prospective 10-year follow-up of 108 turned-surface implants in 20 patients after sinus floor augmentation with 80% deproteinized bovine bone (DPBB) and 20% autogenous bone; 14 patients completed 10 years.
 
-first 2 years are critical
+Fifteen implants were lost (cumulative survival 86%); mean marginal bone loss was 1.6 mm. In the followed patients, bone level, pocket depth and ISQ did not differ significantly between grafted and non-grafted sites or between smokers and non-smokers.
 
-thereafter excellent stability irrespective of smoking or grafted-vs-residual placement site.
+The first 2 years seem to be critical for implant survival. The comparisons cover remaining implants only; survival by smoking or site is not reported in the abstract, which is all that is held.
 
 ## 세줄요약
 
-10-year 전향적 (Prospective) 임상적 (Clinical)/radiographic follow-up of 108 turned-surface implants in MSFA sites grafted with 80% DPBB + 20% autogenous bone: cumulative survival 86%, mean MBL 1.6±1.0 mm
+탈단백우골(DPBB) 80%와 자가골 20%로 상악동저를 거상한 20명의 기계절삭 표면 임플란트 108개를 10년 추적한 전향 연구(10년 완료 14명).
 
-first 2 years are critical
+15개를 잃어 누적 생존율은 86%, 평균 변연골 소실은 1.6 mm였다. 끝까지 추적한 환자에서 골 높이, 치주낭 깊이, ISQ는 이식 부위와 비이식 부위, 흡연자와 비흡연자 사이에 유의차가 없었다.
 
-thereafter excellent stability irrespective of smoking or grafted-vs-residual placement site.
+첫 2년이 생존에 중요한 시기로 보인다고 했다. 비교는 남아 있는 임플란트만의 결과이고 흡연이나 부위별 생존율은 초록에 없다. 초록만 보유.
 
 ## 1. Document Information
 - **Journal**: Clinical Implant Dentistry and Related Research 2014;16(3):435–446 (online 15 Oct 2012; print issue 2014).
 - **Study type**: Prospective long-term cohort (10-year follow-up of an earlier 3-year report — Hallman 2005).
 - **Setting**: Swedish multi-center; Public Dental Health (Gävle, Uppsala).
 
-## 2. Key Contributions
-- Provides the longest published clinical follow-up (10 years) of MSFA with the 80:20 DPBB:autogenous mixture.
-- Identifies the **first 2 years post-loading as the critical window** for turned-surface implants in MSFA sites — most failures occur early.
-- Confirms **long-term stability** of marginal bone level, ISQ, and pocket depth — equal between grafted and residual sites and between smokers and non-smokers at 10 years.
-- Demonstrates that graft height reduction occurs between 3 months and 2 years and then stabilizes (no further significant change to 10 years).
-
 ## 3. Methodology and Architecture
-- 20 patients with severe posterior maxillary atrophy underwent two-stage MSFA with 80% DPBB (Bio-Oss) + 20% autogenous bone (intraoral).
-- 22 sinuses augmented (6 unilateral + 8 bilateral); 53 implants placed in grafted bone + 15 in non-grafted (residual) sites; turned-surface implants.
-- 14 of 20 patients followed throughout 10 years.
-- Outcomes: cumulative survival rate (CSR), marginal bone level (MBL), pocket depth, ISQ (RFA), graft height change.
-- Subgroups: grafted vs residual bone, smokers vs non-smokers.
+
+Twenty patients, 108 turned-surface implants. Fourteen patients were followed for 10 years: 22 augmented sinuses with 53 implants, plus 15 implants in non-grafted sites.
 
 ## 4. Key Results and Benchmarks
-- **Cumulative survival**: 86% at 10 years (15 of 108 implants lost).
-- **Mean MBL at 10 yr**: 1.6 ± 1.0 mm.
-- **No significant difference** in MBL, pocket depth, or ISQ between:
-  - Grafted vs residual bone placement
-  - Smokers vs non-smokers
-- **Graft height**: significant reduction between 3 months and 2 years; no further significant change between 2 and 10 years.
-- **Critical window**: first 2 years post-placement (most losses); after that, excellent outcomes.
+
+- **Cumulative survival**: 86% (15 of 108 lost).
+- **Marginal bone loss**: 1.6 ± 1.0 mm.
+- **Bone level, pocket depth, ISQ at 10 years**: no significant difference by graft or smoking.
+- **Graft height**: significant reduction from 3 months to 2 years, not afterwards.
 
 ## 5. Limitations and Future Work
-- Single graft mixture (80:20 DPBB:autogenous); no comparator arm.
-- Turned-surface implants — modern moderately rough surfaces likely perform better; results may underestimate current outcomes.
-- 6 of 20 patients lost to follow-up (30% attrition over 10 years).
-- Subgroup analyses (smoking) underpowered.
-- Same surgeon/center; transferability to other settings unclear.
+
+Abstract only. Six of 20 patients were not followed to 10 years; one graft mixture, no comparator; survival by smoking or site not given.
 
 ## 6. Related Work
 - Mordenfeld 2010 — Histomorphometric 11-yr biopsies from same/parallel cohort showing DPBB particle stability.

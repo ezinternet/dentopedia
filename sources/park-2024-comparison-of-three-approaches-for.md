@@ -86,7 +86,7 @@ Leaving the window untreated healed as well as covering it, which argues against
 ## 6. Related Work
 
 - **Schiavon 2022** (bone lid SR+MA): pooled animal data favouring the repositioned bone lid over resorbable membrane for new bone formation, with only two small clinical studies (all < 15 months) — the present study is the long-term clinical test of exactly that comparison.
-- **Starch-Jensen 2019** (SR+MA, 6 RCTs): no survival or new-bone difference with vs without lateral-window barrier coverage; the present cohort extends that conclusion to a longer horizon and adds a third arm (repositioned fragment).
+- **Starch-Jensen 2019** (SR+MA, 6 RCTs): no significant new-bone difference with vs without lateral-window barrier coverage, survival not pooled; the present cohort extends that conclusion to a longer horizon and adds a third arm (repositioned fragment).
 - **Barone 2013 / Imai 2020** (cited within): two-group clinical comparisons (membrane vs no membrane) showing no difference in new bone formation (30.7% vs 28.1%) or height/area change (0.6 vs 0.8 mm) — superseded in scale by this 131-sinus cohort.
 - **Ohayon et al.** (cited within): reported graft displacement of 0.5 ± 0.4 mm with a barrier vs 3.8 ± 3.1 mm without at 6 months, a discrepancy the authors attribute to their much longer follow-up allowing displaced material to resorb.
 - **Molnár 2022** (cited within): re-entry histology at 6 months showing integrated bone fragments and particles embedded in new bone — the direct-observation counterpart the present radiographic study could not provide.

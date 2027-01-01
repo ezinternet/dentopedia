@@ -91,4 +91,4 @@ This Indian case report demonstrates the large/symptomatic end of the antrolith 
 ## Related Papers
 
 - [[sinus-lift/pseudocyst/tan-2020-maxillary-antrolith-case-report-management]] — small asymptomatic antrolith (3mm); surveillance approach; comprehensive management review
-- [[sinus-lift/pseudocyst/nosaka-2024-sinus-elevation-radiopaque-lesions-review]] — DDx of faintly radiopaque sinus lesions
+- [[sinus-lift/pseudocyst/nosaka-2024-sinus-elevation-radiopaque-lesions-review]] — management of faintly radiopaque sinus lesions before sinus elevation; antrolith not covered.

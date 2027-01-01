@@ -11,50 +11,41 @@ source_collection: external
 
 ## Three-line Summary
 
-SR of 7 studies comparing continuous vs discontinuous
+Systematic review (PRISMA 2020; 7 trials, 2000–2021) of vitamin K antagonist management around oral surgery, mostly extraction: five trials of continued vs stopped anticoagulation and two of continued vs heparin-bridged.
 
-anticoagulant therapy for oral surgery: no significant difference
+Bleeding did not differ significantly in either comparison; in both bridging trials there were numerically more bleeds with continuation (for example 8 vs 5). The only high-quality trial (Evans 2002) had 26% bleeding with continuation vs 14% with stopping. Thromboembolic events were not compared.
 
-in bleeding events; risk-scoring tools recommended for surgical decision-making.
+No trial studied a direct oral anticoagulant, and patients on antiplatelet drugs were excluded. Six of seven trials scored low on Jadad. The authors suggest HAS-BLED and CHA₂DS₂-VASc scores to anticipate risk.
 
 ## 세줄요약
 
-SR of 7 studies comparing continuous vs discontinuous
+구강 수술(주로 발치) 전후 비타민 K 길항제 관리를 다룬 체계적 문헌고찰(PRISMA 2020; 7편, 2000–2021). 유지 대 중단 5편, 유지 대 헤파린 가교 2편이다.
 
-anticoagulant therapy for oral surgery: no significant difference
+두 비교 모두 출혈에 유의차가 없었다. 가교 시험 두 편에서는 유지군의 출혈 건수가 오히려 조금 많았다(예: 8건 대 5건). 유일한 고품질 시험(Evans 2002)은 유지 26%, 중단 14%였다. 혈전색전 사건은 비교하지 않았다.
 
-in bleeding events; risk-scoring tools recommended for 외과적 (Surgical) decision-making.
+직접 경구용 항응고제(Direct Oral Anticoagulant, DOAC)를 다룬 시험은 없고 항혈소판제 복용자는 제외됐다. 7편 중 6편이 Jadad 저품질이다. 저자들은 HAS-BLED와 CHA₂DS₂-VASc 점수로 위험을 가늠하라고 했다.
 
 ## 1. Document Information
 - **Journal**: Medicine and Pharmacy Reports, Vol. 96 No. 4, 2023: 346–357
 - **DOI**: 10.15386/mpr-2519
 - **Institution**: Iuliu Hatieganu University of Medicine and Pharmacy, Cluj-Napoca, Romania
 
-## 2. Key Contributions
-- SR comparing two anticoagulant management strategies for oral surgery
-- Regimen 1: continuous vs discontinuous anticoagulant
-- Regimen 2: continuous vs interruption + bridging therapy
-- No significant difference in hemorrhagic or thromboembolic events between regimens
-- Recommends use of validated risk scores (HAS-BLED, CHA₂DS₂-VASc)
-
 ## 3. Methodology and Architecture
-- PRISMA 2020 checklist; databases: PubMed, ScienceDirect, Cochrane Library, Ovid; 4 specialized journals
-- Publication range: January 2000 – March 2021
-- Total 7 eligible articles; 5 on regimen 1, 2 on regimen 2
-- Most common procedure: tooth extraction; some soft tissue procedures
-- Anticoagulants covered: VKAs (warfarin, acenocoumarol), DOACs (rivaroxaban, apixaban, edoxaban, dabigatran), LMWH
+
+PRISMA 2020; PubMed, ScienceDirect, Cochrane Library, Ovid and specialist journals, 2000–2021. Seven trials: five continued vs stopped, two continued vs bridged. All used warfarin, acenocoumarol or phenprocoumon. Patients on antiplatelet or dual therapy were excluded. Jadad and robvis.
 
 ## 4. Key Results and Benchmarks
-- Regimen 1 (continuous vs discontinuous): no statistically significant difference in bleeding
-- Regimen 2 (continuous vs bridging): no significant difference in bleeding or thromboembolism
-- Continuous anticoagulation during tooth extraction: manageable bleeding with local hemostatic measures
-- Bridging therapy associated with increased bleeding without reducing thromboembolic risk
+
+| Comparison | Bleeding | Thromboembolism |
+|---|---|---|
+| Continued vs stopped (5 trials) | No significant difference overall; Evans 2002: 26% vs 14% | Not compared |
+| Continued vs heparin bridging (2 trials) | 8 (7.34%) vs 5 (4.76%); 6 vs 3 (LMWH) and 3 (UFH); not significant | Not compared |
 
 ## 5. Limitations and Future Work
-- Small number of eligible studies (n=7)
-- Heterogeneity in anticoagulant types, procedures, and follow-up periods
-- Risk of bias in included studies not fully quantified
-- No meta-analysis performed
+
+- Six of seven trials had a low Jadad score; no meta-analysis.
+- Warfarin-type drugs only; no DOAC trial.
+- Flaps, multiple extractions, implants and maxillofacial surgery are described as high bleeding risk.
 
 ## 6. Related Work
 - Closely related to dinkova-2025 on local hemostatic agents

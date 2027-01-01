@@ -39,7 +39,7 @@ through hypothetical examples.
 ## 3. Methodology and Architecture
 - Narrative review structured around hypothetical clinical research scenarios.
 - Walks through:
-  - Continuous outcomes: paired/unpaired t-test, ANOVA (one-way, repeated measures), non-parametric analogues (Mann-Whitney U, Wilcoxon signed-rank, Kruskal-Wallis).
+  - Continuous outcomes: paired/unpaired t-test, one-way ANOVA (repeated measurements are handled with a linear mixed model), non-parametric analogues (Mann-Whitney U, Wilcoxon signed-rank, Kruskal-Wallis).
   - Categorical outcomes: chi-square, Fisher's exact, McNemar.
   - Survival: log-rank test, Cox proportional hazards regression.
   - Multivariable: multiple linear, logistic, mixed model, Cox regression.

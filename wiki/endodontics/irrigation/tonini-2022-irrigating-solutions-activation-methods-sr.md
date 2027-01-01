@@ -52,6 +52,6 @@ RCT-only systematic review (7 RCTs, search to Jan 2021) on irrigating solutions 
 - Limitation: only 7 RCTs — small evidence base; heterogeneous protocols
 
 ## Related Papers
-- [[endodontics/irrigation/orozco-gallego-2025-irrigation-protocols-endodontic-umbrella]] — umbrella review confirming PUI superiority (higher synthesis level)
+- [[endodontics/irrigation/orozco-gallego-2025-irrigation-protocols-endodontic-umbrella]] — umbrella review: PUI better than conventional irrigation; mostly no difference vs other activation
 - [[endodontics/irrigation/kumar-2023-irrigant-activation-working-length-sr-meta-analysis]] — SR+MA on WL delivery: ANP > PUI > SI > MDA
 - [[endodontics/irrigation/cheung-2021-irrigant-activation-methods-clinical-review]] — clinical narrative review covering same methods

@@ -20,37 +20,41 @@ relations:
 
 ## Three-line Summary
 
-SR+MA (6 RCTs) comparing lateral-window maxillary sinus floor augmentation with vs without barrier membrane coverage of the lateral window on implant survival, new bone formation, and complications.
+Systematic review and meta-analysis (6 RCTs and 1 controlled trial) of lateral-window sinus floor augmentation with and without a barrier membrane over the window.
 
-No significant difference in implant survival, new bone formation, or complication rates was found between membrane and no-membrane groups across all 6 included RCTs.
+New bone was 6.4% higher with a membrane (95% CI 0 to 12.9) and non-mineralised tissue 1.1% lower (−2.7 to 0.5), neither significant in the pooled results (three trials). Survival and complications were not pooled. Without a membrane, graft was partly lost in 4 patients in one trial, and failures were more frequent with immediate placement.
 
-Routine barrier membrane coverage of the lateral window is not supported by current evidence; membrane use may still be warranted after Schneiderian membrane perforation to stabilize graft material.
+The authors still judge that a membrane seems beneficial and prevents graft displacement, but say the evidence is inadequate for clinical guidelines.
 
 ## 세줄요약
 
-체계적 문헌고찰·메타분석 (SR+MA, 6 RCTs): 측방창 상악동거상술 시 측창 차폐막 (Barrier Membrane) 피개 유무에 따른 임플란트 생존율·신생골 형성·합병증 비교.
+측방창 상악동저 거상에서 창을 차폐막으로 덮은 경우와 덮지 않은 경우의 체계적 문헌고찰·메타분석(RCT 6편, 비무작위 대조시험 1편).
 
-막 사용군과 미사용군 간 임플란트 생존율·신생골 형성·합병증 모두 유의한 차이 없음.
+신생골은 차폐막군이 6.4% 많았고(95% CI 0 ~ 12.9) 비광화 조직은 1.1% 적었으나(−2.7 ~ 0.5), 통합 결과(3편)에서 모두 유의하지 않았다. 생존율과 합병증은 통합하지 않았다. 막을 쓰지 않은 한 시험에서 4명이 이식재 일부를 잃었고, 즉시 식립을 함께 한 경우 실패가 더 많았다.
 
-측창 차폐막의 일상적 사용을 지지하는 근거 불충분; 다만 슈나이더 막 천공 (Schneiderian Membrane Perforation) 발생 시 이식재 안정화를 위해 막 피개 권장.
+저자들은 그래도 차폐막이 이롭고 이식재 이탈을 막는 것 같다고 봤으나, 임상 지침을 내기에는 근거가 부족하다고 했다.
 
 ## Summary
-SR+MA (6 RCT): 측창 상악동 거상술 시 차폐막 피개 vs 비피개 — 임플란트 생존율·골형성·합병증 **유의차 없음**. 차폐막 일상적 사용의 근거 불충분.
 
-## Key Finding
+Systematic review and meta-analysis (6 RCTs and 1 controlled trial) of lateral-window sinus floor augmentation with and without a barrier membrane over the window. New bone was 6.4% higher with a membrane (95% CI 0 to 12.9) and non-mineralised tissue 1.1% lower (−2.7 to 0.5), neither significant in the pooled results (three trials). Survival and complications were not pooled. Without a membrane, graft was partly lost in 4 patients in one trial, and failures were more frequent with immediate placement.
 
-| 결과 지표 | 차폐막 유 vs 무 |
+## Results
+
+| Outcome | With vs without membrane |
 |---|---|
-| 임플란트 생존율 | 유의차 없음 |
-| 신생골 형성 | 유의차 없음 |
-| 합병증 | 유의차 없음 |
+| Newly formed bone (3 trials) | +6.4% (95% CI 0 to 12.9); not significant; I² 0% |
+| Non-mineralised tissue (3 trials) | −1.1% (−2.7 to 0.5); not significant; I² 49% |
+| Implant survival | Not pooled; several trials had no statistical test |
+| Complications | Not tested; not reported in every study |
 
-→ 차폐막은 **선택사항** — routine 피개 불필요
+- Graft displaced into subcutaneous tissue in 4 patients without a membrane (one trial).
+- More implant failures without a membrane when implants were placed immediately.
+- Membrane perforation occurred in both groups, was treated with collagen membrane in one trial, and did not seem to affect outcome.
 
-## Clinical Relevance
-- 막 천공 발생 시: 차폐막 추가 피개 권장 (이식재 안정화)
-- 일반 증례: 이식재 선택이 차폐막 유무보다 더 중요
-- 근거 한계: 6개 RCT, 이질성 높음 → 추가 연구 필요
+## Limitations
+
+- Abstract and conclusions say a membrane increases new bone, whereas the pooled result is not significant.
+- Small trials with varied designs, window sizes and grafts.
 
 ## Related Papers
 - [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] — 이식재 종류에 따른 결과

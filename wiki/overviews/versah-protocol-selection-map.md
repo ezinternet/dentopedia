@@ -105,11 +105,11 @@ graph TD
 
 | # | 프로토콜 | 적응증 핵심 | 결정적 분기 스텝 | source |
 |---|----------|-------------|------------------|--------|
-| ① | Crestal Sinus Lift I | RBH ≥6 mm, ridge ≥4 mm | **pilot drill로 sinus 1 mm 아래까지** 진입 후 Densah 2.0(CCW 1000 rpm, 관수) → sinus floor 3 mm 통과까지 | [[versah-densah-sinus-lift-i-protocol-rbh-6mm-minimum]] |
-| ② | Crestal Sinus Lift II | RBH 4–5 mm, ridge ≥5 mm | **pilot drill 생략** — 처음부터 Densah 2.0 OD로 진입. 추가 거상 >3 mm 필요 시 마지막 버 **저속 150 rpm·무관수로 hydrated allograft 가압** | [[versah-densah-sinus-lift-ii-protocol-rbh-4-5mm]] |
-| ③ | 구치 septum 확장 + 상악동 거상 | 구치 발치, septum 폭 ≥4 mm | **flapless 무외상 발치(septum 보존)** → CCW로 septum 측방 확장 + 슈나이더막 거상 **동시** → 즉시식립 → wide healing abutment로 socket sealing | [[versah-combined-molar-septum-expansion-sinus-lift-protocol]] |
-| ④ | IDR II | buccal wall 전소실 + thin biotype/recession | **상악 결절(tuberosity)에서 bone+연조직 triple graft 채취** → palatal wall에만 1차 안정성 의존 → **screw-retained 임시(cement 금기)** → 4개월 후 최종 | [[versah-idr-ii-immediate-dentoalveolar-restoration-protocol]] |
-| ⑤ | 즉시식립 | 발치와, buccal plate 보존 | **임플란트 직경 > 발치치 apex**, **마지막 Densah 버 ≥ socket apex 직경** — 1차 안정성을 socket apical에서 확보. 70/30 cancellous/cortical allograft를 한 단계 작은 버로 densify | [[versah-immediate-implant-placement-protocol]] |
+| ① | Crestal Sinus Lift I | RBH ≥6 mm, ridge ≥4 mm | **pilot drill로 sinus 1 mm 아래까지** 진입 후 Densah 2.0(CCW, 관수) → sinus floor를 1 mm씩 통과, 어느 단계든 최대 3 mm | [[versah-densah-sinus-lift-i-protocol-rbh-6mm-minimum]] |
+| ② | Crestal Sinus Lift II | RBH 4–5 mm, ridge ≥5 mm | **pilot drill 생략** — 처음부터 Densah 2.0 OD로 진입. 추가 거상 >3 mm 필요 시 마지막 버 **저속 150–200 rpm·무관수로 hydrated allograft 가압**(버는 상악동저를 2–3 mm 넘지 않게) | [[versah-densah-sinus-lift-ii-protocol-rbh-4-5mm]] |
+| ③ | 구치 septum 확장 + 상악동 거상 | 구치 발치, septum 폭 ≥4 mm | **flapless 무외상 발치(septum 보존)** → CCW로 septum 측방 확장 + 슈나이더막 거상 **동시**(최대 3 mm, 초과 시 150 rpm·무관수로 동종골 가압) → 즉시식립 → wide healing abutment로 socket sealing | [[versah-combined-molar-septum-expansion-sinus-lift-protocol]] |
+| ④ | IDR II | buccal wall 전소실 + thin biotype/recession | **상악 결절(tuberosity)에서 bone+연조직 triple graft 채취** → 남은 구개측 골에 임플란트 고정, 틈은 같은 부위의 입자형 자가골로 충전 → **screw-retained 임시(cement 금기)** → 4개월 후 최종 | [[versah-idr-ii-immediate-dentoalveolar-restoration-protocol]] |
+| ⑤ | 즉시식립 | 발치와, buccal plate 보존 | **임플란트 직경 > 발치치 apex**, **마지막 Densah 버 ≥ socket apex 직경** — 1차 안정성을 socket apical에서 확보. 70/30 cancellous/cortical allograft를 한 단계 작은 버로 CCW 150–200 rpm·무관수로 densify | [[versah-immediate-implant-placement-protocol]] |
 
 세 쌍의 핵심 대비:
 

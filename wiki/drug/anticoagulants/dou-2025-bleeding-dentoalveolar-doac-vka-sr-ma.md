@@ -73,6 +73,6 @@ Meta-analysis of 29 observational studies (29,212 patients) comparing post-opera
 
 ## Related Papers
 - [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — extends: that 25-study narrative SR concluded "don't routinely stop anticoagulants; local hemostasis first-line"; this MA adds the quantitative DOAC-vs-VKA effect size it lacked.
-- [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]] — reinforces: 7-study SR found no significant bleeding difference for continuing vs discontinuing; consistent with the "uninterrupted is safe" conclusion here.
+- [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]] — 7-study SR on vitamin K antagonists only: no significant bleeding difference for continuing vs discontinuing; no DOAC trials.
 - [[drug/anticoagulants/lu-2018-warfarin-antiplatelet-dental-extraction-management]] — VKA(warfarin) + antiplatelet extraction management; complements the antiplatelet subgroup finding.
 - [[drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct]] — local hemostatic agents (chitosan/cellulose) for antithrombotic patients, one of the adjuncts cited here.

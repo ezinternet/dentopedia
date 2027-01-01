@@ -111,8 +111,8 @@ OLP 악성전환율은 2.28%(95% CI 1.49–3.20, 고품질 10편 통합; Gonzale
 |---|---|---|
 | [[oral-medicine/opmd/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr]] | sr | 고품질 10편 통합 — 악성전환 2.28% (1.49–3.20) |
 | [[oral-medicine/opmd/kaur-2022-oral-lichen-planus-malignant-disorder-appraisal]] | narrative-review | OLP를 OPMD로 분류 비판 — 진단 오류 가능성 |
-| [[oral-medicine/lichen-planus/patel-2023-lichen-planus-review-idoj]] | narrative-review | LP 전신 임상양상·T세포 면역병리 |
-| [[oral-medicine/lichen-planus/srivastava-2022-oral-lichen-planus-diagnosis-management-review]] | narrative-review | OLP 진단 (WHO/Van der Meij)·6 임상유형·1차 국소 스테로이드 |
+| [[oral-medicine/lichen-planus/patel-2023-lichen-planus-review-idoj]] | narrative-review | OLP 병인·임상·치료 (Manchanda 2023): 국소 스테로이드·칼시뉴린 억제제 1차, 악성전환 <1% |
+| [[oral-medicine/lichen-planus/srivastava-2022-oral-lichen-planus-diagnosis-management-review]] | narrative-review | OLP 진단 기준·임상유형·스테로이드 치료 (Gururaj 2022) |
 | [[oral-medicine/opmd/chiang-2021-lichen-planus-malignant-transformation-review]] | retrospective | Zotti 2021: 확진 OLP 100명 악성전환 8%, 절반이 4년 이후, 혀 변연 OR 3.55 — 장기 추적 근거 |
 | [[oral-medicine/lichen-planus/lodi-2020-oral-lichen-planus-corticosteroids-cochrane]] | sr+ma | 국소 스테로이드 vs 위약 통증해소 RR 1.91 (낮은 근거); 타크롤리무스>클로베타솔 가능 (매우 낮은 근거) |
 | [[oral-medicine/lichen-planus/sandhu-2022-oral-lichen-planus-treatment-sr]] | sr | 효능+비용 비교 — 스테로이드가 효능-비용 기준, 타크롤리무스 효과적이나 고가 |

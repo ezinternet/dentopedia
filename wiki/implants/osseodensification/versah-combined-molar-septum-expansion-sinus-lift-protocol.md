@@ -1,12 +1,12 @@
 ---
 title: "Osseodensification Combined Upper Molar Septum Expansion with Crestal Sinus Lift Protocol"
 authors: Versah LLC
-year: 2024
+year: 2023
 date: 2026-05-28
 doi: (manufacturer document)
 source: versah-combined-molar-septum-expansion-sinus-lift-protocol.md
 category: [implants/osseodensification]
-evidence_level: narrative-review
+evidence_level: manual
 pdf_path: /Users/oracleneo/llm-wiki/papers/versah-combined-molar-septum-expansion-sinus-lift-protocol.pdf
 pdf_filename: versah-combined-molar-septum-expansion-sinus-lift-protocol.pdf
 source_collection: external
@@ -15,34 +15,38 @@ tags: []
 
 ## Three-line Summary
 
-Versah manufacturer clinical protocol (2-page, narrative-review) for upper molar immediate implant placement with simultaneous crestal sinus lift in sockets with an intact interradicular septum ≥4 mm.
+Versah manufacturer protocol (2 pages, ©2023) for immediate implants in upper molar sockets with a septum at least 4 mm wide, combining septum expansion with crestal sinus lift.
 
-Six-step workflow: CBCT planning → flapless septum-preserving extraction → Densah OD burs (CCW, 800–1500 rpm, irrigation) for combined septum expansion and Schneiderian membrane elevation → implant placement → graft fill → wide healing abutment for socket sealing.
+Densah burs run counterclockwise at 800–1500 rpm with irrigation. The membrane may be lifted up to 3 mm with autogenous bone. For more than 3 mm, allograft is propelled with the final bur at 150 rpm without irrigation (Sinus Lift Protocol II).
 
-Eliminates staged sinus augmentation for qualifying molar sites (septum ≥4 mm, adequate residual bone height); not peer-reviewed — clinical outcome data come from the Bleyan 2021 case series.
+The socket gap is grafted if needed, and a wide healing abutment closes the socket. The sheet gives no outcome data beyond one case image and "data on file".
 
 ## 세줄요약
 
-Versah 상악 구치부 즉시식립 + 동시 경치조골 상악동 거상(Crestal Sinus Lift) 프로토콜 (2페이지 제조사 문서): 적응 조건은 상악 구치 치간 격벽(interradicular septum) 폭 ≥4 mm.
+폭 4 mm 이상의 중격이 남은 상악 대구치 발치와에서 중격 확장과 경치조정 상악동 거상을 함께 하는 즉시 식립 Versah 제조사 프로토콜(2쪽, ©2023).
 
-6단계 워크플로: CBCT 계획 → flapless 무외상 발치(격벽 보존) → Densah OD 버(CCW, 800–1500 rpm, 관주)로 격벽 확장 + 슈나이더막 동시 거상 → 임플란트 식립 → 골이식 충전 → 광폭 힐링 어버트먼트로 소켓 밀봉.
+Densah 버를 반시계 방향 800–1500 rpm, 주수하에 쓴다. 상악동막은 자가골로 3 mm까지 올린다. 3 mm를 넘기려면 마지막 버를 주수 없이 150 rpm으로 돌려 동종골을 밀어 넣는다(Sinus Lift Protocol II).
 
-격벽 ≥4 mm·충분한 잔존 골높이(Residual Bone Height, RBH)를 갖춘 상악 구치부에서 단계적 상악동 증대를 단일 술식으로 대체; 동료심사 미완료 — 임상 결과 데이터는 Bleyan 2021 증례 시리즈 참조.
+발치와 간격은 필요하면 이식하고 넓은 치유 지대주로 막는다. 증례 사진 한 건과 '자료 보유' 문구 외에 성적 자료는 없다.
 
 ## Summary
-Versah manufacturer protocol (2-page) for the combined molar septum expansion + crestal sinus lift workflow in upper molar sites with intact ≥4 mm interradicular septum.
 
-## Key Contributions
-Vendor reference for the combined-indication scenario where molar extraction socket with thick septum allows simultaneous bone expansion and sinus lift — eliminating staged sinus augmentation. Backed by the Bleyan 2021 septum-OD case series.
+Versah manufacturer protocol (2 pages, ©2023) for immediate implants in upper molar sockets with a septum at least 4 mm wide, combining septum expansion with crestal sinus lift. Densah burs run counterclockwise at 800–1500 rpm with irrigation. The membrane may be lifted up to 3 mm with autogenous bone. For more than 3 mm, allograft is propelled with the final bur at 150 rpm without irrigation (Sinus Lift Protocol II).
 
 ## Methodology
-Six-step clinical protocol: CBCT diagnosis → flapless septum-preserving extraction → Densah CCW expansion + simultaneous sinus lift → implant placement → graft fill → wide healing abutment.
+
+CBCT planning, flapless septum-preserving extraction, Densah expansion with sinus lift, implant placement, socket graft if needed (allograft putty or 70/30 cancellous/cortical particulate preferred), wide healing abutment.
 
 ## Results
-Protocol outcome: single-procedure rehabilitation of upper molar with simultaneous septum expansion (lateral) and sinus floor elevation (apical); requires ≥4 mm septum width.
+
+- **Indication**: upper molar site with a septum at least 4 mm wide. No residual bone height criterion is given.
+- **Membrane lift**: up to 3 mm with autogenous bone.
+- **More than 3 mm**: propel allograft with the final bur, counterclockwise, 150 rpm, no irrigation.
+- No outcome data in the document.
 
 ## Limitations
-Manufacturer marketing document — not peer-reviewed. Requires precise CBCT planning and septum integrity. See [[bleyan-2021-molar-septum-expansion-osseodensification-immediate-implant]] for clinical outcome data including the molar socket classification this protocol implicitly uses.
+
+Manufacturer document, not peer-reviewed. For published outcomes see [[bleyan-2021-molar-septum-expansion-osseodensification-immediate-implant]], which this sheet does not cite.
 
 ## Related Papers
 - [[immediate-implant/molar-septum/bleyan-2021-molar-septum-expansion-osseodensification-immediate-implant]]

@@ -62,6 +62,6 @@ In vitro study (polyurethane foam blocks of 10, 15, 25 and 35 PCF; two parallel-
 
 ## Related Papers
 - [[implants/osteotomy-thermal/stoilov-2025-influence-drilling-protocol-primary-implant]] — **후속 연구(supersedes, partial)**: 같은 저자·같은 PU 폼 모델, 본 논문이 남겨둔 드릴링 프로토콜 과제를 실제 시험 — 위 Takeaway #2·#3 반전 근거
-- [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]] — in vivo confirmation: tapered > cylindrical ISQ
+- [[implants/isq/nandini-2022-cylindrical-vs-tapered-implant-isq]] — split-mouth RCT: tapered > cylindrical ISQ at placement, 3 and 6 months, reversed at 1 month
 - [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]] — bovine rib, RBH 6 and 9 mm: highest mean ISQ with the Tapered Effect implant; no pairwise tests
 - [[implants/isq/huang-2020-isq-clinical-significance-literature-review]] — literature framework: diameter and macro-design as top-ranked ISQ factors

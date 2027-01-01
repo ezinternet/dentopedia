@@ -74,6 +74,6 @@ Retrospective cohort (STROBE-reported) of all lateral SFE with simultaneous impl
 ## Related Papers
 
 - [[sinus-lift/lateral/schiavon-2022-bone-lid-technique-lateral-sinus]] — SR+MA of the bone lid technique whose clinical arm rested on two small studies under 15 months; this 131-sinus cohort supplies the long-term human outcomes it lacked and finds no advantage for bone lid over membrane or no coverage.
-- [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]] — RCT-only SR+MA finding no survival or new-bone benefit for lateral-window membrane coverage; this retrospective study reinforces it with a longer horizon and adds an untreated third arm.
+- [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]] — SR+MA with a non-significant new-bone difference (+6.4%) for lateral-window membrane coverage, survival not pooled; this retrospective study is consistent with a longer horizon and adds an untreated third arm.
 - [[sinus-lift/lateral/wang-2023-smoking-schneiderian-membrane-perforation-sinus]] — SR+MA establishing smoking as a perforation risk factor, independently confirmed here by an OR of 6.84 in a 41.2%-perforation cohort.
 - [[sinus-lift/lateral/park-2023-bone-height-change-sinus-elevation]] — retrospective 3-year study of augmented bone height change after crestal vs lateral SFE, a useful benchmark against the 1.3–1.4 mm height loss reported here at 4.3 years.

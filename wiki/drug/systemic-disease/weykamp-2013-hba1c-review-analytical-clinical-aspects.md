@@ -81,5 +81,5 @@ Single-author narrative review by Cas Weykamp (MCA Laboratory, Netherlands) cove
 ## Related Papers
 - [[nathan-2008-translating-a1c-assay-estimated-average]] — eAG equation; complementary downstream of analytical standardization.
 - [[chen-2022-interpretation-hba1c-analytical-methodology-hematology]] — updated 2022 review extending interference framework to RBC lifespan and drug effects.
-- [[wagner-2022-diabetes-mellitus-dental-implants-sr]] — clinical application of HbA1c thresholds in implant decision-making.
+- [[wagner-2022-diabetes-mellitus-dental-implants-sr]] — diabetes and implant outcomes; reports that studies used differing HbA1c cut-offs.
 - [[al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] — diabetes-implant meta-analysis.

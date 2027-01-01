@@ -14,41 +14,41 @@ tags: [cadcam, all-ceramic, fdp, fixed-dental-prosthesis, zirconia, lithium-disi
 ---
 
 ## Three-line Summary
-SR+MA of RCTs and cohort studies (Materials 2021) evaluating clinical performance of CAD/CAM all-ceramic tooth-supported fixed dental prostheses (FDPs) across PubMed, Cochrane, Embase, and Wiley Online Library.
 
-5-year survival for all-ceramic FDPs is generally >90%; zirconia framework fracture is rare, while veneering-ceramic chipping is the predominant technical complication; lithium disilicate carries higher fracture risk in long-span FPDs (>3 units).
+Systematic review and meta-analysis (Materials 2021; 18 prospective studies) of tooth-supported all-ceramic CAD/CAM fixed dental prostheses. Seventeen studies used zirconia and one lithium disilicate; single crowns were excluded.
 
-Biological complications are comparable to metal-ceramic (PFM) controls, and CAD/CAM all-ceramic achieves equivalent survival to PFM for short-span FDPs.
+Five-year survival was 89.67–91.1% and ten-year survival 79.33–82.20%. Secondary caries was the leading cause of failure (13 of 52), then chipping (10) and framework fracture (8).
+
+No included study had a metal-ceramic control, so the review cannot say whether these prostheses match metal-ceramic ones. It makes no comparison by span length or with crowns.
 
 ## 세줄요약
-RCT 및 코호트 연구 SR+MA(Materials 2021)로 CAD/CAM 전부도재 치아지지 고정성치아보철물(Fixed Dental Prosthesis, FDP)의 임상 성적을 PubMed·Cochrane·Embase·Wiley에서 평가.
 
-전부도재 FDP 5년 생존율 일반적으로 >90%; 지르코니아 프레임 파절 드물고 베니어 세라믹 칩핑(Chipping)이 주요 기술적 합병증; 리튬 디실리케이트(Lithium Disilicate)는 장경간(3유닛 초과)에서 파절 위험 증가.
+치아 지지 CAD/CAM 전부 도재 고정성 보철물의 체계적 문헌고찰·메타분석(Materials 2021; 전향 연구 18편). 17편이 지르코니아, 1편이 리튬 디실리케이트이고 단일관은 제외했다.
 
-생물학적 합병증은 도재-금속관(Porcelain-Fused-to-Metal, PFM) 대조군과 동등하며, 단경간 FDP에서 CAD/CAM 전부도재는 PFM과 유사한 생존율 달성.
+5년 생존율은 89.67–91.1%, 10년은 79.33–82.20%였다. 실패 원인은 이차 우식이 가장 많았고(52건 중 13건) 치핑(10건), 프레임워크 파절(8건) 순이었다.
+
+금속 도재 대조군이 있는 연구가 없어 금속 도재와 같은 수준인지는 말할 수 없다. 스팬 길이나 단일관과의 비교도 없다.
 
 ## Summary
-Systematic review and meta-analysis of clinical performance of CAD/CAM all-ceramic tooth-supported fixed dental prostheses (FDPs). Databases: PubMed, Cochrane, Embase, Wiley Online Library. Included RCTs and cohort studies. Assessed survival rate, biological complications, and technical complications for CAD/CAM ceramics (zirconia, lithium disilicate, feldspathic) vs metal-ceramic (PFM) FDPs.
 
-Five-year survival rates for all-ceramic FDPs generally >90% for single crowns. Zirconia framework fracture is rare; chipping of veneering ceramic remains the predominant technical complication. Lithium disilicate shows higher fracture risk for long-span FPDs. Biological complications comparable to metal-ceramic. Technical complications higher in all-ceramic FDPs (mainly chipping) than metal-ceramic.
-
-## Key Contributions
-- Zirconia FDP framework: very high strength — fracture risk low; veneering porcelain chipping remains unresolved
-- Lithium disilicate: preferred material for single crowns; not recommended for extended FPDs (>3 units)
-- CAD/CAM all-ceramic achieves survival rates comparable to PFM for short-span FDPs
-- Provides evidence basis for material selection in fixed prosthodontics
+Systematic review and meta-analysis (Materials 2021; 18 prospective studies) of tooth-supported all-ceramic CAD/CAM fixed dental prostheses. Seventeen studies used zirconia and one lithium disilicate; single crowns were excluded. Five-year survival was 89.67–91.1% and ten-year survival 79.33–82.20%. Secondary caries was the leading cause of failure (13 of 52), then chipping (10) and framework fracture (8).
 
 ## Methodology
-- **Databases**: PubMed, Cochrane, Embase, Wiley Online Library
-- **Study types**: RCTs + cohort studies
-- **Quality**: Cochrane RoB (RCTs); Newcastle-Ottawa Scale (cohorts)
-- **Meta-analysis**: Random-effects; outcomes: survival, biological complications, technical complications
+
+MEDLINE (Ovid) and Web of Science. Prospective single-arm studies; crowns and metal-ceramic restorations excluded. Quality tool adapted from Moga et al.; standard Poisson regression.
 
 ## Results
-- 5-year crown survival: generally >90%
-- Zirconia FPD veneering chipping: most frequent technical complication
-- Lithium disilicate long-span FPDs: fracture risk significantly higher vs single crowns
-- Biological complications: comparable to PFM controls
+
+| | 5 years | 10 years |
+|---|---|---|
+| Survival | 89.67–91.1% | 79.33–82.20% |
+| Success | — | 81.78–89.25% |
+
+- **Causes of failure (n = 52)**: secondary caries 13 (25%), chipping 10 (19.2%), framework fracture 8 (15.4%).
+
+## Limitations
+
+No metal-ceramic control; two databases; few long-term studies; only one lithium disilicate study.
 
 ## Related Papers
 - [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — esthetic OR 16.88 for CAD/CAM vs PFM

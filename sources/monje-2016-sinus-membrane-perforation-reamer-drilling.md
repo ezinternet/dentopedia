@@ -7,55 +7,46 @@ category: sinus-lift/lateral
 pdf_path: /Users/oracleneo/llm-wiki/papers/monje-2016-sinus-membrane-perforation-reamer-drilling.pdf
 pdf_filename: monje-2016-sinus-membrane-perforation-reamer-drilling.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-Two-center retrospective case series evaluating the reamer-drilling lateral window approach for sinus augmentation: overall Schneiderian membrane perforation rate **12.5%**
+Double-center case series (Implant Dent 2016) of reamer drilling for lateral-window sinus augmentation.
 
-thinner lateral walls (<1.25 mm) trended toward higher perforation
+The sinus membrane perforated in 12.5% of cases, slightly more often with thinner lateral walls.
 
-reamer drilling is concluded to be safe and effective when lateral wall thickness is ≥1.25 mm.
+The authors consider the technique safe and effective when the lateral wall is at least 1.25 mm thick. Only the abstract is held; it gives no comparison with burs or piezosurgery.
 
 ## 세줄요약
 
-Two-center 후향적 (Retrospective) 증례 모음 (Case Series) evaluating the reamer-drilling lateral window approach for sinus augmentation: overall Schneiderian membrane perforation rate **12.5%**
+측방창 상악동 거상에서 리머 드릴링을 쓴 두 기관 증례군 연구(Implant Dent 2016).
 
-thinner lateral walls (<1.25 mm) trended toward higher perforation
+상악동막 천공률은 12.5%였고 측벽이 얇을 때 조금 더 높았다.
 
-reamer drilling is concluded to be safe and effective when lateral wall thickness is ≥1.25 mm.
+저자들은 측벽 두께가 1.25 mm 이상이면 안전하고 효과적이라고 봤다. 초록만 보유. 버나 압전 기구와의 비교는 초록에 없다.
 
 ## 1. Document Information
 - **Journal**: International Journal of Periodontics & Restorative Dentistry 2016;36(4):548–556 (PubMed 27333013)
 - **Institutions**: University of Michigan (USA), University of Granada (Spain), Hospital Universitario Infanta Cristina Badajoz (Spain)
 - **Study type**: Retrospective double-center case series (in-vivo clinical)
 
-## 2. Key Contributions
-- First focused evaluation of the **reamer drilling lateral window technique** vs traditional piezo / rotary bur osteotomy.
-- Quantifies perforation rate (12.5%) for this technique under routine clinical conditions across two centers.
-- Identifies **lateral wall thickness <1.25 mm** as a clinically relevant cutoff increasing perforation risk.
-- Provides anatomical and procedural risk factor analysis (Schneiderian membrane thickness, septa, sinus floor angulation).
-
 ## 3. Methodology and Architecture
-- Two-center retrospective case series of consecutive patients undergoing lateral window sinus augmentation with reamer drill.
-- Inclusion: patients with adequate CBCT and lateral window planned for sinus augmentation in posterior maxilla.
-- Procedure: lateral window prepared with a dedicated reamer drill rather than diamond bur or piezotome.
-- Outcome: presence/absence and size of Schneiderian membrane perforation, intraoperatively recorded.
-- Co-variables analyzed: lateral wall thickness, sinus membrane thickness, presence of septa, residual bone height, surgeon experience.
+
+Double-center case series. Sample size and selection are not in the abstract.
 
 ## 4. Key Results and Benchmarks
-- **Overall Schneiderian membrane perforation rate**: 12.5% (lower than historical bur/piezo rates of 20–30%).
-- **Lateral wall thickness <1.25 mm**: higher perforation rate (slightly elevated; cutoff identified).
-- **Lateral wall thickness ≥1.25 mm**: reamer drilling safe and effective.
-- No statistically significant association between membrane thickness alone and perforation in this series.
-- Septa noted as an independent risk factor (consistent with prior literature).
-- Authors conclude reamer drilling is a reliable alternative for lateral window opening.
+
+- **Perforation**: 12.5%.
+- Slightly higher rate with thinner lateral walls.
+- Judged safe and effective when the lateral wall is ≥1.25 mm.
 
 ## 5. Limitations and Future Work
-- Retrospective design — no randomization vs alternative techniques.
-- Sample size moderate; perforation event count limits multivariate analysis power.
-- No long-term implant survival data linked to perforation event.
-- Authors recommend prospective comparative trials (reamer vs piezo vs bur).
+
+Abstract only: sample size, comparator, significance tests and other risk factors are not given.
 
 ## 6. Related Work
 - Wallace 2005 — piezosurgery reduces perforation rate.

@@ -128,7 +128,7 @@ Prospective 4-year cohort (41 implants, 36 patients) of tapered tissue-level Las
 
 ## 6. Related Work
 
-- Solderer 2025 ([[implants/solderer-2025-tissue-level-implant-bone-loss-factors]]): SR on risk factors for bone loss around tissue-level implants — provides meta-level context for the diameter/timing effects observed here
+- Solderer 2025 ([[implants/solderer-2025-tissue-level-implant-bone-loss-factors]]): retrospective study of bone loss around tissue-level implants — context for the diameter/timing effects observed here
 - Cosola 2020 ([[implants/mbl/cosola-2020-bone-tissue-level-radiological-sr]]): SR comparing bone-level vs tissue-level implant radiological outcomes — Spinelli 2023 offers confirmatory prospective data
 - Mortazavi 2021 ([[implants/mortazavi-2021-bone-loss-tissue-bone-level-implants]]): Bone loss comparison between tissue-level and bone-level implants — MBL values from Spinelli align with tissue-level advantage noted therein
 - Lombardi 2025 ([[implants/lombardi-2025-bone-level-tissue-level-short-implants-maxilla]]): bone-level vs tissue-level short implants in maxilla — complementary design comparison

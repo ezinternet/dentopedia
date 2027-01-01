@@ -15,7 +15,7 @@ text_filename: arnett-2023-effect-of-scaling-and-root.txt
 
 ## Why Ingested
 
-기존 [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]]는 국소 투여 항균제(미노사이클린·클로르헥시딘 칩)가 PPD >=5 mm 부위에서 효과적이라고만 요약하는데, 본 RCT는 미노사이클린 마이크로스피어(MM)를 해당 깊은 부위에만 도포·3개월 재도포하는 프로토콜의 실제 이득 크기(전악 PD/CAL 무차이, >=5 mm 부위만 소폭 개선)와 타액 병원균 11종 변화를 직접 제시해 그 조건을 한정(refines)한다. [[periodontics/john-2017-network-meta-analysis-studies-included]]의 "보조요법 CAL 이득 ~0.3 mm, 보조요법 간 우열 없음" 크기와도 일치해 이를 보강한다. 단일 논문 기록은 [[periodontics/non-surgical-instrumentation/arnett-2023-effect-of-scaling-and-root]]에 있다.
+기존 [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]]는 미노사이클린 마이크로스피어의 순이득을 불확실(CAL +0.24 mm, −0.06~0.55), 클로르헥시딘 칩을 약한 권고로 보는데, 본 RCT는 미노사이클린 마이크로스피어(MM)를 해당 깊은 부위에만 도포·3개월 재도포하는 프로토콜의 실제 이득 크기(전악 PD/CAL 무차이, >=5 mm 부위만 소폭 개선)와 타액 병원균 11종 변화를 직접 제시해 그 조건을 한정(refines)한다. [[periodontics/john-2017-network-meta-analysis-studies-included]]의 "보조요법 CAL 이득 ~0.3 mm, 보조요법 간 우열 없음" 크기와도 일치해 이를 보강한다. 단일 논문 기록은 [[periodontics/non-surgical-instrumentation/arnett-2023-effect-of-scaling-and-root]]에 있다.
 
 ## Three-line Summary
 

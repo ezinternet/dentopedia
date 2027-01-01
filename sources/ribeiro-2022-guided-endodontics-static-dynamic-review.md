@@ -10,29 +10,25 @@ source_collection: external
 ---
 
 ## Three-line Summary
-Narrative literature review of 63 studies (PubMed/Scopus/Cochrane, 2011–2021) comparing static navigation (SN, CBCT-derived 3D-printed guide) and dynamic navigation (DN, real-time GPS-like tracking) for guided endodontic access.
 
-Both SN and DN provide high accuracy for pulp canal obliteration (PCO) and complex anatomy, with greater tooth structure preservation and fewer iatrogenic errors than conventional access; no RCTs compare them head-to-head.
+Literature review (63 studies, 2011–2021) of static (SN) and dynamic (DN) navigation in endodontics, mainly for pulp canal obliteration. The original studies are laboratory work and case reports.
 
-SN is better suited for experienced clinicians with fixed pre-planned anatomy, while DN offers more intraoperative flexibility — no cost-benefit or time-efficiency data exist to guide system selection.
+Guided access was more accurate and safer than freehand in these studies and often faster (for example DN 227 s vs freehand 405 s). SN needs a straight path and enough mouth opening and cannot be changed during treatment. DN allows readjustment and suits limited opening, posterior teeth and urgent cases, but has a long learning curve and high equipment cost.
+
+The authors consider these techniques especially useful for less experienced operators and call for randomized trials.
 
 ## 세줄요약
-문헌고찰(63편, PubMed/Scopus/Cochrane, 2011–2021): 정적 유도근관치료(SN, CBCT 기반 3D 프린팅 가이드)와 동적 유도근관치료(DN, 실시간 GPS형 추적)를 비교.
 
-SN·DN 모두 석회화 치수·복잡한 근관해부에서 높은 정확도와 치질 보존 효과를 보이며 기존 방식 대비 의인성 손상이 적었으나, 두 기법을 직접 비교한 RCT는 없다.
+근관치료의 정적 유도(Static Navigation, SN)와 동적 유도(Dynamic Navigation, DN)를 다룬 문헌고찰(63편, 2011–2021). 주로 석회화 근관이 대상이고 원저는 실험실 연구와 증례보고다.
 
-SN은 경험 많은 임상가에게 적합하고 DN은 술 중 유연성이 높다 — 시스템 선택 기준이 될 비용-효과·시간효율 데이터는 아직 없다.
+이들 연구에서 유도 접근은 맨손보다 정확하고 안전했으며 대개 더 빨랐다(예: DN 227초 대 맨손 405초). SN은 직선 경로와 충분한 개구가 필요하고 도중에 바꿀 수 없다. DN은 도중 조정이 되고 개구 제한, 구치부, 응급에 맞지만 학습 기간이 길고 장비가 비싸다.
+
+저자들은 경험이 적은 술자에게 특히 유용하다고 봤고 무작위 시험이 필요하다고 했다.
 
 ## 1. Document Information
 - **Journal**: Journal of Personalized Medicine 2022, 12, 1516
 - **DOI**: 10.3390/jpm12091516
 - **Institution**: University of Coimbra, Portugal
-
-## 2. Key Contributions
-- First comprehensive comparison of static vs dynamic navigation techniques in guided endodontics
-- 63 studies included covering SN and DN for root canal access
-- Identifies specific clinical indications for each technique
-- Guided endodontics particularly valuable for pulp canal obliteration (PCO) cases
 
 ## 3. Methodology and Architecture
 - Literature review; PubMed, Scopus, Cochrane Library; 2011–2021; English, Spanish, Portuguese
@@ -40,26 +36,19 @@ SN은 경험 많은 임상가에게 적합하고 DN은 술 중 유연성이 높�
 - Outcomes: access accuracy, tooth structure preservation, iatrogenic complication rate
 
 ## 4. Key Results and Benchmarks
-**Static Navigation (SN):**
-- Uses CBCT-derived 3D-printed guide template
-- High precision for pre-planned access; suitable for experienced clinicians
-- Less flexible intraoperatively
 
-**Dynamic Navigation (DN):**
-- Real-time CBCT-based navigation (like GPS for drills)
-- More flexible; better for unexpected anatomy changes
-- Higher cost and steeper learning curve
+| | Static navigation | Dynamic navigation |
+|---|---|---|
+| Guide | CBCT-planned printed template | Real-time tracking |
+| Change during treatment | Not possible | Possible |
+| Limits | Straight path; mouth opening and posterior space | Long learning curve; equipment cost |
+| Canal location (cited meta-analysis) | 98.5% | 94.5% (not significantly different) |
 
-**Key findings:**
-- Both SN and DN: highly accurate for PCO and complex canal anatomy
-- Guided endodontics > conventional in: less iatrogenic damage, greater tooth structure preservation
-- Less experienced operators benefit more from guided techniques
-- No cost-benefit or time studies published
+- Procedure time was shorter than freehand in several laboratory studies (DN 227 ± 97 s vs 405 ± 246 s; SN 11.3 vs 21.8 min in another).
 
 ## 5. Limitations and Future Work
-- No RCTs comparing SN vs DN head-to-head
-- No cost-benefit or time-efficiency studies
-- Rapidly evolving field; older studies may not reflect current systems
+
+Laboratory studies and case reports; no randomized clinical trials of guided endodontics; larger samples and standard protocols needed.
 
 ## 6. Related Work
 - Kapetanaki-2021: access cavity designs review (MIA vs traditional)

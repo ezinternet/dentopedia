@@ -89,7 +89,7 @@ Authors' discussion figures for >=5 mm sites: mean PD reduction 2.07 mm (SRP+MM)
 
 ## Related Papers
 
-- [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]] — ADA guideline that endorses local minocycline at PPD >=5 mm; this RCT narrows the benefit to those sites and small magnitude
+- [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]] — ADA guideline: minocycline microspheres CAL +0.24 mm (−0.06 to 0.55), net benefit uncertain, expert opinion only; this RCT adds a small gain at sites ≥5 mm
 - [[periodontics/john-2017-network-meta-analysis-studies-included]] — NMA finding ~0.3 mm CAL adjunct gain and no adjunct superiority; effect size here is of the same order
 - [[periodontics/non-surgical-instrumentation/annisa-2023-chx-gel-chip-srp-sr-ma]] — local CHX chips vs minocycline/other local antimicrobials after SRP
 - [[periodontics/non-surgical-instrumentation/ramanauskaite-2020-antiseptics-adjuncts-scaling-root-planing]] — sustained-release local adjuncts help, single irrigation does not

@@ -112,7 +112,7 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 | [[tmj/minakuchi-2022-sleep-bruxism-management-sr]] | sr | 수면이갈이 — 스플린트는 SB 횟수 감소 경향(타 스플린트와 차이 없음, 근거 낮음), biofeedback(근거 중등도)·일부 약물·BTX-A는 특정 지표 유의 감소 |
 | [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] | sr+ma | 운동요법 ≈ 스플린트 (pain·MMO 유의차 없음, RCT 6편) |
 | [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] | umbrella (18 high-quality SR) | BoNT-A > placebo, ≈ standard treatment; 근육 부작용 주의 |
-| [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] | rct (4-arm, n=80) | BTX·dry needling·약물·manual 12주 NS — 모두 동등 |
+| [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] | rct (4-arm, n=80) | BTX·dry needling·약물·manual 네 군 모두 12주 호전, 군간 유의차 없음 (위약군·동등성 검정 없음) |
 
 요약: 관절·근육 통증 트랙에서 1차는 보존(운동·스플린트). BTX·dry needling은 보존 비반응 시 2차로 서로 대등. 깊이는 [[overviews/tmd-management-evidence-ladder]].
 

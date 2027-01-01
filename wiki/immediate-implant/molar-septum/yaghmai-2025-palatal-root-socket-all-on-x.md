@@ -15,34 +15,38 @@ tags: []
 
 ## Three-line Summary
 
-Case report (Yaghmai & Kurtzman, 2025) describing immediate implant placement into the palatal root sockets of maxillary molars specifically to provide distal support in All-on-X full-arch rehabilitations.
+Case report of two patients (Yaghmai & Kurtzman, 2025) with immediate implants in palatal root sockets of maxillary molars as distal support for All-on-X.
 
-Successful osseointegration and prosthetic loading without distal cantilever were reported in the documented cases using the palatal-root-socket placement approach.
+All implants reached 50 Ncm and a provisional hybrid prosthesis was delivered the same day. The two cases report no follow-up or osseointegration outcome.
 
-Case-level evidence only; technique-sensitive; no comparative outcome data or controlled follow-up to validate the approach against conventional All-on-X implant positioning.
+The authors mention 17 such implants in 11 patients since 2021 without failure, but give no follow-up time. The technique is unsuitable where the furcation bone is thin or the sinus would be perforated.
 
 ## 세줄요약
 
-증례 보고(Yaghmai & Kurtzman, 2025): All-on-X 전악 수복에서 후방 캔틸레버(cantilever)를 줄이기 위해 상악 대구치 구개근 소켓(palatal root socket)에 즉시 임플란트를 배치하는 기법 기술.
+상악 대구치 구개근 발치와에 즉시 식립해 All-on-X의 후방 지지로 쓴 환자 2명의 증례보고(Yaghmai & Kurtzman, 2025).
 
-보고된 증례에서 골유착 및 보철 수복이 성공적으로 이루어졌으며 원심 캔틸레버 없이 완성됨.
+모든 임플란트가 50 Ncm로 고정됐고 당일 임시 하이브리드 보철을 연결했다. 두 증례에는 추적이나 골유착 결과가 없다.
 
-증례 수준 근거이며 비교 데이터가 없어 기존 All-on-X 식립 위치 대비 효과를 검증하려면 대조 연구가 필요함.
+저자들은 2021년 이후 11명에게 17개를 심어 실패가 없었다고 했지만 추적 기간은 밝히지 않았다. 이개부 골이 얇거나 상악동 천공 위험이 있으면 적합하지 않다.
 
 ## Summary
-Case report describing immediate implant placement into maxillary molar palatal root sockets specifically to provide distal support in All-on-X full-arch rehabilitations, avoiding long cantilevers.
 
-## Key Contributions
-Connects molar-palatal-root IIP technique with full-arch (All-on-X) prosthetic planning — an emerging cross-over indication.
+Case report of two patients (Yaghmai & Kurtzman, 2025) with immediate implants in palatal root sockets of maxillary molars as distal support for All-on-X. All implants reached 50 Ncm and a provisional hybrid prosthesis was delivered the same day. The two cases report no follow-up or osseointegration outcome.
 
 ## Methodology
-Case descriptions with prosthetic planning rationale and surgical approach.
+
+Two cases with CBCT planning.
 
 ## Results
-Reported successful integration and prosthetic loading without distal cantilever in the documented cases.
+
+- Insertion torque 50 Ncm for all implants; same-day provisional hybrid prosthesis.
+- No follow-up or osseointegration result for the two cases.
+- Authors' experience: 11 patients, 17 palatal-root implants, no failures; follow-up not stated.
+- In case 2 the right molars were unsuitable because of the sinus, and a pterygoid implant was used.
 
 ## Limitations
-Case-level evidence; technique-sensitive; lacks comparative outcome data.
+
+Two cases, no comparison and no follow-up; needs CBCT cross-sections to exclude thin furcation bone; risks similar to crestal sinus lift.
 
 ## Related Papers
 - [[immediate-implant/molar-septum/liu-2024-maxillary-immediate-molar-palatal-root-socket]]

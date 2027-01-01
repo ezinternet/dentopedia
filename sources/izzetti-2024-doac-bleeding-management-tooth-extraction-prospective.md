@@ -15,7 +15,7 @@ text_filename: izzetti-2024-doac-bleeding-management-tooth-extraction-prospectiv
 
 ## Why Ingested
 
-기존 [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]] (SR) 와 [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] (SR) 가 제시한 "발치 시 직접경구항응고제(Direct Oral Anticoagulant, DOAC)는 중단 불필요, 국소지혈로 충분"이라는 결론을, 49명 전향코호트의 시간순(intra/peri/post-op) 출혈 동역학으로 보강한다. 특히 DOAC 중단 여부가 출혈률에 영향을 주지 않았다는 1차 데이터가 위 SR들의 권고를 뒷받침한다.
+기존 [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] (SR) 가 제시한 "발치 시 직접경구항응고제(Direct Oral Anticoagulant, DOAC)는 중단 불필요, 국소지혈로 충분"이라는 결론을, 49명 전향코호트의 시간순(intra/peri/post-op) 출혈 동역학으로 보강한다. 특히 DOAC 중단 여부가 출혈률에 영향을 주지 않았다는 1차 데이터가 위 SR의 권고를 뒷받침한다.
 
 ## Three-line Summary
 
@@ -76,7 +76,7 @@ The data do not show a bleeding benefit from stopping DOACs before extraction, b
 
 ## 6. Related Work
 
-- Moldovan 2023 SR and Inchingolo 2024 SR — synthesized evidence supporting non-interruption of DOACs for routine extractions with local hemostasis; this cohort gives time-resolved primary data consistent with them.
+- Inchingolo 2024 SR — synthesized evidence supporting non-interruption of DOACs for routine extractions with local hemostasis; this cohort gives time-resolved primary data consistent with them.
 - Brennan et al. (cited): comparable bleeding across DOACs (apixaban 39%, rivaroxaban 37%, dabigatran 27%); rivaroxaban bleeders had ~2x pre-extraction levels.
 - van Diermen / EHRA protocols (cited): extract ≥1–3 h after dose or at trough (~12 h).
 

@@ -101,7 +101,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 | 임상 시나리오 | 추천 grade | 대안 | 이유 |
 |---|---|---|---|
 | 후방부 단관 (monolithic, 강도 우선) | **3Y-TZP** | 4Y-PSZ | 굴곡강도 최고 (3Y 실측 1133 MPa), 대합치 마모 허용. Hergeröder 2022, Aljomard 2022 |
-| 후방부 long-span FPD (4 unit+) | **3Y-TZP 코어** + 베니어 또는 monolithic 3Y | layered Zr | 파괴인성 최대 필요. Saravi 2021 SR+MA |
+| 후방부 long-span FPD (4 unit+) | **3Y-TZP 코어** + 베니어 또는 monolithic 3Y | layered Zr | 파괴인성 최대 필요 (Saravi 2021은 경간별 비교를 하지 않음) |
 | 전치부 단관 (심미 우선) | **5Y-PSZ** 또는 multilayer M5Y | LDS (리튬디실리케이트) | 투명도 우위, 단관 강도 충분 |
 | 전치부 short-span FPD (3 unit) | **4Y-PSZ** 또는 **multilayer** | layered 3Y core | 균형 |
 | 단일체 후방부 + 심미 요구 | **multilayer M3Y/M5Y** | monolithic 4Y | 치경부 opacity + 교합부 translucency |
@@ -121,7 +121,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 | [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] | sr+ma | CAD/CAM 수복물 추정 생존율 5년 85.55–100%, 10년 71–100% (Lampl 2023, 초록). 실패 유형·두께별 자료 없음 |
 | [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] | retrospective (5y, 루마니아) | Zr 수복물 5y >90% 생존. **실패 42건은 모두 단일 치아·비니어**, 변연·생물학적 합병증은 미보고 |
 | [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] | sr+ma (13편 1,598 수복물) | 심미 합병증이 CAD/CAM에서 더 많음 (OR 16.88, 주로 변연 변색). 생물학적·기술적 합병증 유의차 없음. 생존율 통합 비교 없음 |
-| [[dental-materials/ceramic/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] | sr+ma | Zr FDP 프레임 파절 드묾. **베니어 칩핑이 주 합병증** — monolithic 으로 회피 가능 |
+| [[dental-materials/ceramic/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] | sr+ma | 5년 생존 89.67–91.1%. 실패 원인 1위 **이차 우식**(13/52), 이어 치핑(10)·프레임 파절(8). 금속도재 대조 없음 |
 | [[dental-materials/ceramic/almashaan-2023-lithium-disilicate-survival-sr]] | sr | LDS 단관 PFM 대등. 장경간 FPD 는 LDS 한계 — Zr 가 필요 |
 
 **임상 ladder — preparation 단계** (아래 두께·단면적 수치는 보유 논문으로 확인되지 않음 [미검증] — 제조사 지침 우선):

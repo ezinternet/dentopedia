@@ -14,28 +14,33 @@ tags: [AI, artificial-intelligence, digital-dentistry, implant-identification, t
 ---
 
 ## Three-line Summary
-Narrative review (IJDM 2025;7(4):120–124, Chettinad Dental College) covering AI-driven advancements in dental implants across four roles: implant identification, treatment planning, outcome prediction, and complication management.
 
-AI provides key advantages in accuracy, rapidity, and precision of clinical decision-making, with ongoing advances promising personalized and efficient oral healthcare delivery.
+Narrative review (IJDM 2025) of artificial intelligence in implant dentistry: implant identification, planning, outcome prediction and handling of complications.
 
-Current clinical translation is limited by high costs, data dependency, limited model interpretability, and regulatory constraints; AI is recommended as a supportive decision-assistance tool pending further prospective clinical trial evidence.
+The authors expect gains in accuracy, speed and precision.
+
+Limits they name are high cost, the time needed to train surgeons and models, and the security and privacy of patient data. They call for more clinical trials.
 
 ## 세줄요약
-내러티브 리뷰(IJDM 2025;7(4):120–124, Chettinad 치과대): AI 임플란트 적용의 4가지 역할 — 임플란트 식별·치료계획·결과예측·합병증 관리를 총망라.
 
-AI의 핵심 강점은 임상 의사결정의 정확성·신속성·정밀성이며, 개인 맞춤형 효율적 구강 의료 제공 가능성을 제시.
+임플란트 분야의 인공지능을 다룬 서술적 고찰(IJDM 2025). 임플란트 식별, 계획, 결과 예측, 합병증 관리를 다룬다.
 
-높은 비용·데이터 의존성·해석 불가·규제 장벽이 임상 전환을 제한하며, 추가 전향적 임상시험 근거가 확보될 때까지 AI는 보조 의사결정 도구로 활용 권장.
+저자들은 정확도, 속도, 정밀도가 좋아질 것으로 본다.
+
+한계로는 높은 비용, 술자와 모델 학습에 드는 시간, 환자 정보 보안과 개인정보를 들었다. 임상시험이 더 필요하다고 했다.
 
 ## Summary
-Narrative review (Chettinad Dental College, IJDM 2025) on AI-driven advancements in dental implants. Covers AI roles in implant identification, planning, prediction, and complication management, highlighting both promise and current limitations.
 
-## Key Contributions
-- **AI roles**: identification, planning, prediction, complication management
-- Key advantages: **accuracy, rapidity, precision** of clinical decision-making
-- **Current limitations**: data dependency, limited interpretability, high cost, regulatory constraints
-- **Recommendation**: AI as supportive tool pending further clinical trial evidence
-- Future trajectory: AI continues to expand; promises personalized, efficient oral healthcare
+Narrative review (IJDM 2025) of artificial intelligence in implant dentistry: implant identification, planning, outcome prediction and handling of complications. The authors expect gains in accuracy, speed and precision.
+
+## Results
+
+- Roles: identification, treatment planning, prediction, complication management.
+- Limits: cost, training time for surgeons and models, data security and privacy.
+
+## Limitations
+
+Narrative review; more clinical trials and organised data sets needed.
 
 ## Related Papers
 - [[digital-workflow/revilla-leon-2021-artificial-intelligence-implant-dentistry-sr]] — foundational SR on AI in implant dentistry

@@ -40,7 +40,7 @@ The clinical decision framework centers on three validated cut-offs that determi
 ## Key Contributions
 
 - First paper in this wiki to co-locate quantitative adverse-event rates for five comorbidity categories in the context of tooth extraction specifically
-- Validates HbA1c <9% as a safe surgery threshold (aligns with implant-placement evidence: [[implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]])
+- Validates HbA1c <9% as a safe surgery threshold (for implants, [[implants/survival/james-2024-success-rates-of-dental-implants]] uses < 8%)
 - Confirms INR ≤3.5 as a safe-to-proceed threshold, adding a tooth-extraction-specific data point alongside broader anticoagulant reviews
 - Introduces a "safety ladder" framework concept for structured pre/intra/postoperative management — not seen in prior wiki pages
 - Five structured tables covering medical classifications, thresholds, emergency management, referral criteria, and stepwise protocols — a potentially teachable clinical reference
@@ -79,4 +79,4 @@ The clinical decision framework centers on three validated cut-offs that determi
 - [[drug/anticoagulants/gupta-2022-dental-management-cardiovascular-disease]] — CVD dental management; anticoagulants and vasoconstrictor protocols
 - [[drug/anticoagulants/valenzuela-mencia-2024-clinical-practice-guideline-coagulation-disorders]] — CPG for coagulation disorders in dentistry; INR thresholds consistent with this review
 - [[drug/mronj/ghimire-2022-medically-compromised-prosthodontic-patients]] — medically compromised patients in a prosthodontic context; overlapping population
-- [[implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] — HbA1c ≥9% implant risk; converges with this review's <9% extraction threshold
+- [[implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] — controlled diabetes is not a contraindication to implants; no HbA1c cut-off given

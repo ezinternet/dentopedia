@@ -16,53 +16,44 @@ tags: [diabetes, HbA1c, implant-failure, peri-implantitis, glycemic-control, pre
 
 ## Three-line Summary
 
-Systematic review (56 publications, IJID 2022, Kiel group) examining the impact of diabetes mellitus on dental implant complication rates, stratified by glycemic control (HbA1c threshold).
+Systematic review (Int J Implant Dent 2022; 56 publications, no meta-analysis) of diabetes and dental implant complications.
 
-Poorly controlled diabetes (HbA1c ≥9%) significantly increases peri-implantitis and long-term implant loss; controlled diabetes (HbA1c <8%) shows implant success similar to healthy controls; prediabetes may increase peri-implant disease but has no clear effect on implant survival.
+Under controlled conditions diabetes is not a contraindication and success is similar to healthy patients. Results conflict: 7 of 8 aggregated publications found no significant effect on survival, while 12 studies showed no added peri-implantitis risk and 6 did. Risk seems to rise with time and with poor control.
 
-DM is not a contraindication when HbA1c <8%; perioperative amoxicillin 2 g + CHX 0.12% mouthwash for 2 weeks is the standard protective protocol; delayed loading is preferred in diabetic patients.
+The review sets no HbA1c cut-off and gives no antibiotic or chlorhexidine regimen; no study tested such therapy in diabetic patients. It advises caution with immediate and early loading, above all when control is poor.
 
 ## 세줄요약
 
-SR(56편, IJID 2022, 킬 대학 그룹) — 당뇨 환자에서 임플란트 합병증 발생률을 혈당 조절 정도(HbA1c 역치)로 층화하여 검토.
+당뇨와 치과 임플란트 합병증의 체계적 문헌고찰(Int J Implant Dent 2022; 56편, 메타분석 없음).
 
-조절 불량 당뇨(HbA1c ≥9%)는 치주염과 장기 임플란트 실패를 유의하게 증가; 조절 양호 당뇨(HbA1c <8%)는 건강 대조군과 유사한 성공률; 당뇨전단계(prediabetes)는 치주질환 증가 가능성이 있으나 생존율에 대한 명확한 영향 없음.
+혈당이 조절되면 당뇨는 금기가 아니고 성공률도 건강한 환자와 비슷하다. 결과는 엇갈린다. 종합 문헌 8편 중 7편은 생존율에 유의한 영향이 없었고, 임플란트 주위염 위험은 12편이 늘지 않았다고, 6편이 늘었다고 했다. 위험은 시간이 지나거나 조절이 나쁠수록 커지는 것으로 보인다.
 
-HbA1c <8%이면 당뇨는 임플란트 금기 아님; 술전 아목시실린 2g + 2주 CHX 0.12% 가글이 표준 예방 프로토콜; 당뇨 환자에서 지연부하 선호.
+당화혈색소(HbA1c) 기준값이나 항생제·클로르헥시딘 용법은 제시하지 않았고, 당뇨 환자에서 그 효과를 시험한 연구도 없다. 즉시·조기 부하는 특히 조절이 나쁠 때 신중하라고 했다.
 
 ## Summary
-Systematic review (56 publications) examining whether diabetes increases implant complication rates. **Controlled DM = similar implant success to healthy controls.** Poorly controlled DM (HbA1c ≥9%) significantly increases peri-implantitis and long-term implant loss. Perioperative antibiotics + CHX are standard and improve outcomes.
+
+Systematic review (Int J Implant Dent 2022; 56 publications, no meta-analysis) of diabetes and dental implant complications. Under controlled conditions diabetes is not a contraindication and success is similar to healthy patients. Results conflict: 7 of 8 aggregated publications found no significant effect on survival, while 12 studies showed no added peri-implantitis risk and 6 did. Risk seems to rise with time and with poor control.
 
 ## Key Results
 
-| DM Status | Peri-implantitis | Long-term Implant Loss |
+| Status | Peri-implantitis | Implant survival |
 |---|---|---|
-| Poorly controlled (HbA1c ≥9%) | ↑ especially early | ↑ |
-| Controlled (HbA1c <8%) | Similar to control | Similar to control |
-| Prediabetes | Possible ↑ peri-implant disease | No clear effect on survival |
+| Diabetes overall | 12 studies no increase, 6 increase | 7 of 8 aggregated publications: no significant effect |
+| Poor control | Risk seems higher, heterogeneous evidence | Heterogeneous |
+| Prediabetes | Possible increase in peri-implant disease | No clear effect |
 
-## Clinical Protocol for DM Patients
-
-```
-Pre-treatment:
-  └─ Check HbA1c
-     ├─ <8%:  proceed with standard implant protocol
-     ├─ 8–9%: proceed with enhanced precautions
-     └─ ≥9%:  defer until glycemic control improved
-
-Perioperative:
-  └─ Antibiotics (amoxicillin 2g PO preoperative + 5 days)
-  └─ CHX 0.12% mouthwash × 2 weeks post-op
-
-Loading:
-  └─ Delayed loading protocol preferred
-  └─ Extended osseointegration time expected
-```
+- Two cited meta-analyses on failure: RR 1.43 (0.54–3.82) and 1.39 (0.58–3.30).
+- Included studies used different cut-offs for poor control, for example HbA1c above 8%.
+- Immediate and delayed loading both reached 100% survival in one cohort of 108 patients.
 
 ## Clinical Takeaway
-- DM is **NOT a contraindication** for implants if HbA1c <8%
-- HbA1c is the mandatory pre-implant screening test
-- Perioperative anti-infective protocol is essential in all DM patients
+
+- HbA1c bands used elsewhere in this wiki do not come from this review. For cut-offs see [[implants/survival/james-2024-success-rates-of-dental-implants]] (below 8%) and [[drug/mronj/ghimire-2022-medically-compromised-prosthodontic-patients]] (delay at 9% or above).
+- For preoperative antibiotic dosing see [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] and [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]]; those are not diabetes-specific.
+
+## Limitations
+
+Mostly low or very low GRADE certainty; no statistical pooling; varying HbA1c thresholds and follow-up. The abstract says antibiotics and chlorhexidine seem to help, but the results note that no study tested this in diabetic patients.
 
 ## Related Papers
 - [[implants/survival/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] — SR+MA: OR 1.777 failure risk in DM; +0.776mm MBL; T1DM > T2DM risk

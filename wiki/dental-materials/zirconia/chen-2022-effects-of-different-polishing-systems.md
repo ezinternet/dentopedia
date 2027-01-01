@@ -67,7 +67,7 @@ Grinding alone produced the roughest surfaces, and none of the polishing protoco
 ## Related Papers
 
 - [[dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia]] — same grind-then-polish design with flexural strength and phase-transformation outcomes; polishing partially restores surface and strength, overglazing alone does not.
-- [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] — converts this paper's Ra outcome into the clinical endpoint: polished zirconia minimized antagonist wear across three contact conditions.
+- [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] — converts this paper's Ra outcome into the clinical endpoint: polishing had no effect on antagonist wear in repetitive contact without sliding, and gold wore enamel least.
 - [[dental-materials/zirconia/alfrisany-2019-occlusal-adjustments-zirconia-enamel-wear]] — counterpoint that roughness alone does not predict wear: after chewing simulation polished zirconia lost more steatite than glazed.
 - [[dental-materials/zirconia/kosmac-1999-grinding-sandblasting-flexural-strength-zirconia]] — foundational grinding evidence: grinding enlarges critical defects and lowers Weibull modulus, the mechanical harm that polishing is meant to mitigate.
 - [[dental-materials/zirconia/sarabi-2024-grinding-ltd-flexural-strength-zirconia]] — grinding/polishing raised monoclinic content before aging, showing that "no phase change" is protocol- and time-dependent relative to this study.

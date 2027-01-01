@@ -14,34 +14,38 @@ tags: [deep-learning, AI, implant-identification, periapical-radiograph, VGG16, 
 ---
 
 ## Three-line Summary
-Retrospective AI study (Sci Rep 2023;13:16856) comparing VGG16 deep learning and k-means++ clustering for classifying implant diameter and length from periapical radiographs across 9 size groups.
 
-VGG16 achieved accuracy >0.994 and AUC >0.975; k-means++ clustering reached accuracy >0.983, with DL outperforming clustering in 6/9 groups after tuning.
+Study (Sci Rep 2023) of VGG16 deep learning and k-means++ clustering for classifying the diameter (3.3, 4.1, 4.8 mm) and length (8, 10, 12 mm) of implants on periapical radiographs. All were Straumann Bone Level implants.
 
-Both methods show high clinical utility for identifying implant size when patient records are unavailable, though multicenter validation is required before deployment.
+Per-class accuracy exceeded 0.994 for deep learning and 0.983 for clustering. Tuning improved AUC significantly in 6 of 9 classes for deep learning and 4 of 9 for clustering; this is before versus after tuning, not one method against the other.
+
+The same 180 test images were used to pick and report the final model. Other systems were not tested, and the authors say comparison with dental professionals is still needed.
 
 ## 세줄요약
-retrospective AI 연구(Sci Rep 2023;13:16856): 치근단 방사선에서 임플란트 직경·길이를 9개 그룹으로 분류하는 VGG16 딥러닝과 k-means++ 클러스터링을 비교.
 
-VGG16 정확도 >0.994·AUC >0.975, 클러스터링 정확도 >0.983으로 DL이 6/9 그룹에서 클러스터링 대비 우위.
+치근단 방사선 사진에서 임플란트 직경(3.3, 4.1, 4.8 mm)과 길이(8, 10, 12 mm)를 VGG16 딥러닝과 k-means++ 군집으로 분류한 연구(Sci Rep 2023). 모두 Straumann Bone Level 임플란트다.
 
-환자 기록이 없을 때 임플란트 시스템·규격 식별에 높은 임상 잠재성이 있으나 다기관 검증이 선행되어야 한다.
+군별 정확도는 딥러닝 0.994 초과, 군집 0.983 초과였다. 튜닝 뒤 AUC가 딥러닝은 9군 중 6군, 군집은 4군에서 유의하게 올랐는데, 이는 튜닝 전후 비교이지 두 방법을 견준 결과가 아니다.
+
+같은 시험 사진 180장으로 최종 모델을 고르고 성능도 보고했다. 다른 시스템은 시험하지 않았고, 저자들도 치과 의료인과의 비교가 더 필요하다고 했다.
 
 ## Summary
-Sci Rep study comparing deep learning (VGG16 fine-tuned) and clustering (k-means++ on 3 landmark coordinates) for classifying implant diameter and length from periapical radiographs across 9 size groups. Both AI approaches demonstrated reliable performance exceeding clinical utility threshold.
 
-## Key Contributions
-- **9 implant size groups** (diameter × length combinations)
-- **Deep learning (VGG16)**: accuracy >0.994; AUC-ROC >0.975; sensitivity >0.950
-- **Clustering (k-means++)**: accuracy >0.983; AUC >0.947
-- Statistically significant improvement after tuning in 6/9 DL groups, 4/9 clustering groups
-- DL outperforms clustering; both clinically useful
-- **Multicenter validation required** before clinical deployment
+Study (Sci Rep 2023) of VGG16 deep learning and k-means++ clustering for classifying the diameter (3.3, 4.1, 4.8 mm) and length (8, 10, 12 mm) of implants on periapical radiographs. All were Straumann Bone Level implants. Per-class accuracy exceeded 0.994 for deep learning and 0.983 for clustering. Tuning improved AUC significantly in 6 of 9 classes for deep learning and 4 of 9 for clustering; this is before versus after tuning, not one method against the other.
 
-## Clinical Application
-- Critical when patient records unavailable — identify implant system/size from radiograph
-- Enables appropriate component selection for maintenance, screw replacement, complication management
-- Prerequisite tool for AI-assisted implant complication management systems
+## Results
+
+| Method | Per-class accuracy | AUC | Classes improved by tuning |
+|---|---|---|---|
+| VGG16 | > 0.994 | > 0.975 | 6 of 9 |
+| k-means++ | > 0.983 | > 0.947 | 4 of 9 |
+
+- Final VGG16 model classified 178 of 180 test images correctly.
+- No statistical comparison between the two methods.
+
+## Limitations
+
+One implant line and nine sizes; no independent external validation; no comparison with clinicians.
 
 ## Related Papers
 - [[digital-workflow/revilla-leon-2021-artificial-intelligence-implant-dentistry-sr]] — AI implant type recognition SR: 93.8–98% accuracy

@@ -19,11 +19,11 @@ superseded_scope: partial
 relations:
   - type: contradicts
     target: starch-jensen-2019-sinus-augmentation-barrier-membrane-window
-    note: "Wallace's meta-regression found higher implant survival with lateral-window membrane coverage; Starch-Jensen 2019's 6-RCT SR+MA found no significant survival difference with vs without membrane. Same clinical question, opposite conclusion."
+    note: "Wallace's meta-regression found higher implant survival with lateral-window membrane coverage; Starch-Jensen 2019's SR+MA (6 RCTs, 1 CCT) could not pool survival and found a non-significant new-bone difference, although its authors favour a membrane."
 ---
 
 > [!note] Partially superseded → [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]]
-> **Membrane-coverage axis only.** Starch-Jensen 2019 (SR+MA, 6 RCTs) found no survival, new-bone or complication difference with vs without lateral-window membrane, overturning this meta-regression's membrane benefit (43 studies, only 3 RCTs). Still current here: the historical 91.8% lateral-window survival baseline and the rough-surface / particulate-graft associations, which the newer review did not test. (set 2026-11-21)
+> **Membrane-coverage axis only.** Starch-Jensen 2019 (SR+MA, 6 RCTs) did not pool survival and found a non-significant new-bone difference with vs without lateral-window membrane, so this meta-regression's survival benefit (43 studies, only 3 RCTs) is not confirmed by trials. Still current here: the historical 91.8% lateral-window survival baseline and the rough-surface / particulate-graft associations, which the newer review did not test. (set 2026-11-21)
 
 *abstract-only — full text not retrieved (no PMC record; not open access)*
 
@@ -69,6 +69,6 @@ Systematic review with meta-regression; MEDLINE + Cochrane + DARE + hand search 
 | Study composition | 34 lateral window / 5 osteotome / 2 localized sinus floor / 2 crestal core (of 43 total) |
 
 ## Related Papers
-- [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]] — **contradicts** this paper's membrane finding: a later 6-RCT SR+MA isolating lateral-window membrane coverage found no significant implant-survival difference, against Wallace's meta-regressed "membrane → higher survival" result.
+- [[sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window]] — **contradicts** this paper's membrane finding: a later SR+MA isolating lateral-window membrane coverage could not pool implant survival and found no significant new-bone difference, against Wallace's meta-regressed "membrane → higher survival" result.
 - [[sinus-lift/lateral/derbishi-2026-maxillary-sinus-augmentation-implant-survival-sr-ma]] — larger, more recent (2026) SR+MA (22 studies, 6,860 implants, GRADE) reporting 97% pooled long-term survival; effectively updates Wallace's 91.8% benchmark under modern technique/material conditions.
 - [[sinus-lift/lateral/starch-jensen-2017-sinus-floor-augmentation-treatment-modalities]] — broader treatment-modality review covering related technique-comparison ground.

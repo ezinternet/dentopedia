@@ -15,39 +15,40 @@ tags: []
 
 ## Three-line Summary
 
-Multicentre RCT (63 patients, 135 implants, 3-year follow-up post-loading) in the posterior mandible comparing platform switching (PS) vs platform matching (PM), with randomization after open-flap implant insertion and loading with cemented crowns.
+Multicentre RCT (63 patients, 135 implants, posterior mandible) comparing platform switching (PS) with platform matching (PM), analysed at 3 years after loading.
 
-Platform switching yielded significantly less marginal bone loss than platform matching (PS 0.28 ± 0.56 mm vs PM 0.68 ± 0.64 mm, p=0.002; mean advantage 0.39 mm, 95% CI 0.15–0.64); implant survival rates did not differ between groups.
+From surgery to 36 months bone loss was 0.28 mm with PS and 0.68 mm with PM (difference 0.39 mm, 95% CI 0.15–0.64; p = 0.002). Most of it occurred before loading; from loading to 36 months PS gained 0.16 mm and PM lost 0.08 mm, which was not significant after adjustment (p = 0.07). Survival did not differ significantly.
 
-This multicentre RCT confirms the PS crestal bone preservation benefit in the posterior mandible with a clinically meaningful ~0.4 mm MBL advantage at 3 years.
+The advantage therefore comes mainly from the healing period. The study was funded by the Camlog Foundation and tested Camlog implants.
 
 ## 세줄요약
 
-다기관 무작위 대조 시험(Randomized Controlled Trial, RCT; 63명, 135개 임플란트, 부하 후 3년 추적) — 하악 후방 결손부에서 플랫폼 스위칭(Platform Switching, PS) vs 플랫폼 매칭(Platform Matching, PM) 비교; 개방 피판 임플란트 식립 후 무작위 배정, 시멘트 유지 크라운으로 수복.
+하악 구치부에서 플랫폼 스위칭(Platform Switching, PS)과 플랫폼 매칭(Platform Matching, PM)을 비교한 다기관 RCT(63명, 135개, 부하 후 3년).
 
-변연골소실(Marginal Bone Loss, MBL): PS 0.28 ± 0.56 mm vs PM 0.68 ± 0.64 mm(p=0.002); 평균 차이 0.39 mm(95% CI 0.15–0.64)로 PS 유의하게 우수; 임플란트 생존율 두 군 간 유의차 없음.
+수술부터 36개월까지 골소실은 PS 0.28 mm, PM 0.68 mm였다(차이 0.39 mm, 95% CI 0.15–0.64; p = 0.002). 대부분 부하 전에 생겼다. 부하부터 36개월까지는 PS가 0.16 mm 늘고 PM이 0.08 mm 줄었으나 보정 후 유의하지 않았다(p = 0.07). 생존율은 유의차가 없었다.
 
-하악 구치부에서 플랫폼 스위칭이 3년 추적에서 임상적으로 유의미한 ~0.4 mm MBL 이점을 갖는다는 다기관 RCT 수준 근거 확보.
+따라서 차이는 주로 치유기에 생긴 것이다. Camlog 재단이 연구비를 댔고 Camlog 임플란트를 시험했다.
 
 ## Summary
-Multicentre RCT (63 patients, 135 implants, 3-year follow-up) evaluating platform switching vs platform matching in posterior mandible. Mean bone loss: PS 0.28±0.56 mm vs PM 0.68±0.64 mm (p=0.002), with 0.39 mm advantage for PS. Statistically significant benefit of platform switching for crestal bone preservation confirmed at 3 years.
 
-## Key Contributions
-- Multicentre RCT with 3-year follow-up in posterior mandible
-- 63 patients, 135 implants (66 PM, 69 PS)
-- MBL: PS 0.28±0.56 mm vs PM 0.68±0.64 mm — significant (p=0.002)
-- Effect size: 0.39 mm (95% CI 0.15–0.64) in favour of PS
-- Randomization at surgery; conventional loading with cemented crowns
+Multicentre RCT (63 patients, 135 implants, posterior mandible) comparing platform switching (PS) with platform matching (PM), analysed at 3 years after loading. From surgery to 36 months bone loss was 0.28 mm with PS and 0.68 mm with PM (difference 0.39 mm, 95% CI 0.15–0.64; p = 0.002). Most of it occurred before loading; from loading to 36 months PS gained 0.16 mm and PM lost 0.08 mm, which was not significant after adjustment (p = 0.07). Survival did not differ significantly.
 
 ## Methodology
-Multicentre RCT. Patients with ≥2 missing adjacent posterior mandibular teeth. Randomization after open-flap implant insertion to platform-matched or platform-switched healing abutments. Conventional loading with cemented crowns. Annual clinical follow-up up to 3 years post-loading. Bone level measured on standardized radiographs from one reference point.
+
+Patients missing at least two adjacent posterior mandibular teeth; 69 PS and 66 PM implants randomized after insertion; cemented crowns. Bone level was the distance from implant shoulder to first bone contact on standardized radiographs. Designed to test equivalence with a 0.2 mm margin.
 
 ## Results
-- 63 patients, 135 implants at 3-year analysis
-- PS MBL: 0.28±0.56 mm; PM MBL: 0.68±0.64 mm (p=0.002)
-- Mean difference: 0.39 mm (95% CI 0.15–0.64) favouring PS
-- PS: significantly better crestal bone preservation
-- No significant difference in implant survival rates
+
+| Period | PS | PM | p |
+|---|---|---|---|
+| Surgery to 36 months | −0.28 ± 0.56 mm | −0.68 ± 0.64 mm | 0.002 |
+| Loading to 36 months | +0.16 ± 0.53 mm | −0.08 ± 0.52 mm | 0.07 (adjusted) |
+
+- Share of loss before loading: 98% (PS), 85% (PM).
+
+## Limitations
+
+Some drop-outs; study ongoing at the time. Funded by the Camlog Foundation; two authors sat on its board.
 
 ## Related Papers
 - [[implants/mbl/messias-2019-platform-switching-mbl-5year-rct]] — 5-year follow-up of the same RCT cohort

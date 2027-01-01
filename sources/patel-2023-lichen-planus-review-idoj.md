@@ -1,6 +1,6 @@
 ---
-title: "Lichen planus: A chronic immune-mediated inflammatory disorder — review"
-authors: Patel, et al.
+title: "Oral Lichen Planus: An Updated Review of Etiopathogenesis, Clinical Presentation, and Management"
+authors: Manchanda Y, Rathi SK, Joshi A, Das S
 year: 2023
 doi: 10.4103/idoj.idoj_652_22
 category: [oral-medicine]
@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-편평태선(LP) 전신 임상양상(피부, 손발톱,
+Narrative review (Indian Dermatol Online J 2024;15:8–23, online December 2023) of the pathogenesis, presentation and management of oral lichen planus (OLP).
 
-점막, 모발) 및 면역병리기전
+OLP is chronic, relapsing and often treatment-resistant, whereas classic cutaneous disease resolves within two years in two-thirds of patients. Topical corticosteroids and topical calcineurin inhibitors are first-line; systemic drugs are for recalcitrant disease.
 
-고찰; 구강 LP 포함.
+Malignant transformation is below 1% overall. OLP is a WHO oral potentially malignant disorder, and follow-up at least once a year, preferably lifelong, is recommended.
 
 ## 세줄요약
 
-편평태선(LP) 전신 임상양상(피부, 손발톱,
+구강 편평태선(Oral Lichen Planus, OLP)의 병인, 임상 양상, 관리를 다룬 서술적 고찰(Indian Dermatol Online J 2024;15:8–23, 온라인 2023년 12월).
 
-점막, 모발) 및 면역병리기전
+OLP는 만성이고 재발하며 치료에 잘 반응하지 않는 경우가 많다. 전형적 피부 편평태선은 3분의 2가 2년 안에 사라진다. 국소 스테로이드와 국소 칼시뉴린 억제제가 1차 치료이고, 전신 약제는 난치성에 쓴다.
 
-고찰; 구강 LP 포함.
+전체 악성 전환율은 1% 미만이다. WHO 구강 잠재적 악성 질환에 속하며, 최소 연 1회, 가능하면 평생 추적을 권한다.
 
 ## 1. Document Information
 - **Title**: Lichen planus: A chronic immune-mediated inflammatory disorder — review
@@ -34,19 +34,20 @@ source_collection: external
 - **Study Type**: narrative-review
 - **Category**: oral-medicine
 
-## 2. Key Contributions
-- T세포 매개 자가면역 기전: CD8+ 세포독성 T세포에 의한 기저세포 손상
-- Wickham's striae, Koebner 현상 등 임상 특징
-- 피부과·구강 내과 공통 치료 전략
-
 ## 3. Methodology and Architecture
 서술적 문헌 고찰.
 
 ## 4. Key Results and Benchmarks
-LP는 만성 재발성; 구강 LP 완치 불가. 스테로이드 국소 도포가 증상 완화 1차 선택.
+
+- **First line**: topical corticosteroids and topical calcineurin inhibitors.
+- **Tacrolimus 0.1%**: short-term use in recalcitrant OLP.
+- **Systemic agents**: recalcitrant disease.
+- **Malignant transformation**: less than 1% overall.
+- **Follow-up**: at least yearly, preferably lifelong.
 
 ## 5. Limitations and Future Work
-치료 RCT 부족.
+
+Narrative review. Larger and longer trials are called for on newer treatments and long-term topical calcineurin inhibitors.
 
 ## 6. Related Work
 - [[oral-medicine/lichen-planus/srivastava-2022-oral-lichen-planus-diagnosis-management-review]] — related

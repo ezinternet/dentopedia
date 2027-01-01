@@ -235,7 +235,7 @@ Papers that cite this overview but were not yet covered above.
 - [[endodontics/vpt/pusa-2025-clinical-success-vital-pulp-therapy]] — independent SR+MA
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — adult DPC RCT
 - [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — 3-way DPC RCT (iRoot BP Plus/MTA/Ca(OH)₂); materials equivalent at 12 mo, proximal lesion location dominant failure predictor (OR=18.18)
-- [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — adult full pulpotomy prospective
+- [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — single-arm study of 52 mature permanent molars (44 with signs of irreversible pulpitis): 97.5% radiographic success in the first year, 92.7% at 3 years.
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — CBCT dentin bridge
 - [[endodontics/vpt/chailertvanitkul-2014-ch-mta-partial-pulpotomy-rct]] — pediatric partial pulpotomy RCT, MTA vs Ca(OH)₂
 - [[endodontics/vpt/cabrera-fernandez-2026-clinical-radiographic-vital-pulp]] — RM-CSM vs NRM-CSM SR+MA; equal clinical success, fewer bridges at 360 d

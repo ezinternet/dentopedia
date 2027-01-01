@@ -55,6 +55,6 @@ Systematic review and meta-analysis comparing irrigant activation techniques (IA
 - ANP system availability varies by practice setting
 
 ## Related Papers
-- [[endodontics/irrigation/orozco-gallego-2025-irrigation-protocols-endodontic-umbrella]] — umbrella review confirming PUI superiority for microbial reduction and apical healing
+- [[endodontics/irrigation/orozco-gallego-2025-irrigation-protocols-endodontic-umbrella]] — umbrella review: PUI better than conventional irrigation for microbial reduction and healing; mostly no difference vs other activation
 - [[endodontics/irrigation/tonini-2022-irrigating-solutions-activation-methods-sr]] — RCT-only SR on activation methods
 - [[endodontics/irrigation/cheung-2021-irrigant-activation-methods-clinical-review]] — clinical narrative review of all activation methods

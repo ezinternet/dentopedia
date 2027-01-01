@@ -15,37 +15,36 @@ tags: [maxillary-sinus, sinus-hypoplasia, MSH, sinus-atelectasis, ethmomaxillary
 
 ## Three-line Summary
 
-Narrative review (JPIS 2025;55:425–435; University of Zurich/Hanyang/Kyung Hee) on maxillary sinus hypoplasia (MSH) — reduced sinus volume contrasting with the more recognized sinus pneumatization — and its relevance to implant therapy and sinus floor elevation surgery.
+Narrative review (J Periodontal Implant Sci 2025) of maxillary sinus hypoplasia (MSH) and its meaning for implant treatment.
 
-Three clinically relevant MSH variants are described: (1) chronic maxillary sinus atelectasis (ostium blockage, infection risk), (2) inferior meatus pneumatization (nasal floor elevation needed), and (3) ethmomaxillary sinus (two bone windows required for lateral sinus augmentation).
+Most cases do not interfere with implants, and MSH usually leaves enough bone. Some variants matter: chronic atelectasis (blocked ostium), inferior meatus pneumatization (nasal floor elevation if bone height is limited) and ethmomaxillary sinus (acts like a septum if it reaches the sinus floor). Endo-sinus bone formation can also cause MSH.
 
-CBCT 3D imaging is mandatory for accurate MSH diagnosis; each variant alters the anatomical relationships and access window location, increasing surgical complexity if not recognized preoperatively.
+The abstract advises two bone windows for ethmomaxillary sinus, but the text says this is unstudied and rests on the authors' experience. CBCT is recommended.
 
 ## 세줄요약
 
-서사적 고찰 (Narrative Review, JPIS 2025;55:425–435; 취리히대·한양대·경희대): 상악동 저형성 (Maxillary Sinus Hypoplasia, MSH) — 상악동 체적 감소, 임플란트 치료 및 상악동거상술 (Sinus Floor Elevation) 관련성 검토.
+상악동 저형성(Maxillary Sinus Hypoplasia, MSH)과 임플란트 치료를 다룬 서술적 고찰(J Periodontal Implant Sci 2025).
 
-3가지 임상 변형: (1) 만성 상악동 무기폐 (Chronic Maxillary Sinus Atelectasis; 자연공 폐색·감염 위험), (2) 하비도 함기화 (Inferior Meatus Pneumatization; 비강저 거상 필요), (3) 사골상악동 (Ethmomaxillary Sinus; 측방 거상 시 두 개 골창 필요).
+대부분은 임플란트에 지장이 없고 골도 충분하다. 주의할 변형은 만성 상악동 무기폐(자연공 폐쇄), 하비도 함기화(골이 부족하면 비강저 거상), 사골상악동(상악동저까지 내려오면 격벽처럼 작용)이다. 상악동 내 골형성도 저형성을 일으킬 수 있다.
 
-CBCT 3D 영상이 MSH 진단 필수; 각 변형이 해부학적 관계와 골창 위치를 변경 → 술전 미확인 시 수술 복잡도 급증.
+초록은 사골상악동에 골창 두 개를 권하지만, 본문은 연구된 바 없고 저자 경험에 따른 것이라고 했다. CBCT를 권한다.
 
 ## Summary
-Narrative review (University of Zurich/Hanyang/Kyung Hee) on maxillary sinus hypoplasia (MSH) — a reduction in sinus volume contrasting with the more clinically recognized sinus pneumatization. Three MSH variants are highlighted for their impact on implant therapy and sinus floor elevation surgery. CBCT diagnosis is essential.
 
-## Key Contributions
-- MSH = reduced sinus volume → sinus floor positioned more cranially than nasal floor
-- Three clinically relevant MSH variants:
-  1. **Chronic maxillary sinus atelectasis** (ostium blockage → implant-related infection risk)
-  2. **Inferior meatus pneumatization** → lateral nasal expansion → nasal floor elevation needed
-  3. **Ethmomaxillary sinus** → septum-like structure distally → two bone windows required for LSA
-- MSH reduces available space for augmentation and alters anatomical relationships
-- CBCT 3D imaging mandatory for accurate MSH diagnosis and surgical planning
+Narrative review (J Periodontal Implant Sci 2025) of maxillary sinus hypoplasia (MSH) and its meaning for implant treatment. Most cases do not interfere with implants, and MSH usually leaves enough bone. Some variants matter: chronic atelectasis (blocked ostium), inferior meatus pneumatization (nasal floor elevation if bone height is limited) and ethmomaxillary sinus (acts like a septum if it reaches the sinus floor). Endo-sinus bone formation can also cause MSH.
 
-## Why MSH Matters for Implant Surgery
-- Altered anatomy changes access window location for lateral sinus augmentation
-- Atelectasis increases post-surgical infection risk if implant complications arise
-- Inferior meatus pneumatization requires nasal floor elevation as adjunct to implant placement
-- Ethmomaxillary sinus necessitates two separate bone windows — increased surgical complexity
+## Results
+
+| Variant | When it matters |
+|---|---|
+| Chronic maxillary atelectasis | Ostium blockage matters for implant length and procedure, and if an implant-related infection occurs |
+| Inferior meatus pneumatization | With limited bone height, nasal floor rather than sinus floor elevation; unrecognised, the implant may enter the nasal cavity |
+| Ethmomaxillary sinus | Usually none; if it reaches the sinus floor, manage like a septum with care for the membrane |
+| Endo-sinus bone formation | Can follow trauma, infection, Caldwell-Luc or transcrestal elevation |
+
+## Limitations
+
+Narrative review. Two access windows for ethmomaxillary sinus are based on authors' experience, not studies.
 
 ## Related Papers
 - [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — sinus septa anatomy and perforation risk

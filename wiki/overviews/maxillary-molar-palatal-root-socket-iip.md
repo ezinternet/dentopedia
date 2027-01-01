@@ -39,7 +39,7 @@ relations:
 > - **안정성 거동**: 가이드 즉시 대구치 임플란트는 상·하악 모두 1차 ISQ >73이나, **상악은 2–4주에 stability dip**이 있고 24주 ISQ가 하악보다 낮다(78.2 vs 81.5, Witoonkitvanich 2025) → 상악 구치 조기부하는 보수적으로.
 > - **최대 제약 = 상악동**: 구개 치근 첨부가 세 치근 중 **상악동에 가장 깊이 침범**(−2.2 mm, Matsuda 2016; 1대구치 구개근 동 침범률 28.85%, Deporter 2021) → 경치조골 상악동거상술(transcrestal sinus elevation) 동반이 흔히 필요.
 > - **연조직/개방창**: 대구치 발치와는 임플란트 주위 잔존 gap이 커 개방창 치유가 되며, 반응성 연조직(Reactive Soft Tissue, RST)과 흡수성 콜라겐 스폰지(Absorbable Collagen Sponge, ACS)가 ~6개월 치유에 동등(Deng 2024).
-> - **보철 응용**: All-on-X 전악 보철에서 구개 치근와 식립은 **후방 cantilever를 제거**하는 원위 지대주 확보 전략으로 활용(Yaghmai 2025).
+> - **보철 응용**: All-on-X 전악 보철에서 구개 치근와 식립은 **후방 cantilever를 제거**하는 원위 지대주 확보 전략으로 활용(Yaghmai 2025, 증례 2건, 추적 결과 없음).
 > - **결정 틀**: ① 술전 CBCT 필수 → ② 격벽 충분(Type A)이면 격벽 정착 → ③ 불충분하면 구개 치근와 평가(직경·길이·동 거리) → ④ 동 근접 시 경치조골 거상 병행 → ⑤ 보철축·1차 안정성(≥35 Ncm) 확인 후 부하 결정. 구개치근와 단독 정착의 직접 근거는 아직 **증례 수준**(Liu 2024, Yaghmai 2025)임을 명시.
 > - **[2026-11-17 신규] 6범주 분류의 Type P(Liu 2026, 델파이 컨센서스 + 후향적 64건)**: Smith–Tarnow A/B/C 중격 분류에 치근와 정착 D(원위)·M(근심)·**P(구개)**를 더한 체계에서 Type P는 ISQ ≥60·초기 변연골소실(Marginal Bone Loss, MBL) 0.11–0.19mm(6–24개월)·평균 구개 경사 9.6°로 기술되며(저자가 인용한 기존 문헌 값, 이 코호트 측정값 아님) **상악동 거상 회피 옵션**으로 위치시킴. 코호트 평균 IT 35±12 N/cm·ISQ 72±8→78±6(4주). 단 금기 역치(구개골 높이 <4mm 또는 동 접촉 <1mm면 Type P 금기)와 "예후 검증 아닌 의사결정 보조" 명시 — **전향적 다기관 검증 필요**. 분포상 Type P는 64건 중 5건(8%)으로 상악에 편중.
 
@@ -97,7 +97,7 @@ Molar sockets leave a residual peri-implant gap that heals as an open wound. Den
 
 ## 6. Prosthetic application — All-on-X cantilever avoidance
 
-Yaghmai 2025 reframes the palatal-root socket not just as a single-tooth salvage but as a **full-arch distal-support strategy**: placing an implant into the maxillary molar palatal socket provides posterior support that eliminates a distal cantilever in All-on-X rehabilitations.
+Yaghmai 2025 reframes the palatal-root socket not just as a single-tooth salvage but as a **full-arch distal-support strategy**: placing an implant into the maxillary molar palatal socket provides posterior support that eliminates a distal cantilever in All-on-X rehabilitations (two cases, same-day provisional at 50 Ncm, no follow-up reported).
 
 ## Decision tree
 

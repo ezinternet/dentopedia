@@ -11,23 +11,26 @@ source_collection: external
 
 ## Three-line Summary
 
-Dent Mater J 2021;40(3):650-656: in vitro, Y-TZP 3 contact conditions × polished/ground — polished zirconia minimized antagonist wear regardless of contact type
+In vitro study (Dent Mater J 2021;40:650–656) of antagonist enamel wear against polished or ground high-translucent zirconia, lithium disilicate, gold and enamel under three contact conditions.
 
-grinding increased roughness and wear
+When polished, gold wore the antagonist less than zirconia. In repetitive contact without sliding, zirconia and lithium disilicate wore the antagonist more than gold and enamel, and polished versus ground made no difference for either ceramic.
 
-intraoral polishing critical after occlusal adjustment.
+Wear depended on both roughness and contact type. The authors stress polishing and occlusal adjustment, but how well these materials can be polished in the mouth is unknown.
 
 ## 세줄요약
 
-Dent Mater J 2021;40(3):650-656: 시험관내 (In vitro), Y-TZP 3 contact conditions × polished/ground — polished zirconia minimized antagonist wear regardless of contact type
+연마하거나 거칠게 간 고투명 지르코니아, 리튬 디실리케이트, 금, 법랑질이 대합 법랑질을 얼마나 마모시키는지 세 가지 접촉 조건에서 본 실험(Dent Mater J 2021;40:650–656).
 
-grinding increased roughness and wear
+연마한 상태에서는 금이 지르코니아보다 대합치를 덜 마모시켰다. 미끄러짐 없이 반복 접촉할 때 지르코니아와 리튬 디실리케이트는 금과 법랑질보다 마모가 많았고, 두 세라믹 모두 연마 여부에 따른 차이가 없었다.
 
-intraoral polishing critical after occlusal adjustment.
+마모는 거칠기와 접촉 조건 모두에 달라졌다. 저자들은 연마와 교합 조정이 중요하다고 했지만 구강 안에서 얼마나 잘 연마되는지는 알 수 없다고 했다.
 
 ## 1. Key Results
-- Kyushu University; 3 contact conditions: contact-slide, slide back-forth, repetitive contact
-- Polished Y-TZP: lowest roughness and antagonist enamel wear across all contact conditions
-- Ground Y-TZP: higher roughness → higher antagonist wear
-- Contact condition affected wear pattern but polishing was dominant factor
-- Clinical message: always polish after grinding; intraoral polishing kits essential
+
+- **Polished, contact-slide**: gold caused significantly less wear than zirconia, lithium disilicate and enamel.
+- **Polished, back-and-forth slide**: only lithium disilicate differed, with more wear.
+- **Repetitive contact without sliding**: zirconia and lithium disilicate caused more wear than gold and enamel; polishing made no difference for either ceramic.
+
+## Limitations
+
+Laboratory test; no glazed group; roughness and contact type were not compared statistically; no intraoral polishing was tested.

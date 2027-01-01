@@ -21,7 +21,7 @@ tags: [overview, zirconia, monolithic-zirconia, antagonist-wear, enamel-wear, po
 > - **결론**: 단일체 지르코니아 (monolithic zirconia)의 대합치 법랑질 마모 (antagonist enamel wear)는 **재료의 경도가 아니라 접촉 표면의 거칠기가 결정**한다. 잘 연마된 지르코니아는 장석계 도재 (feldspathic porcelain)·전장 도재보다 대합치를 훨씬 덜 마모시키고, 임상적으로 허용 범위 안이다.
 > - **단, "자연치보다 덜 마모시킨다"는 과장이다.** 임상 근거는 자연치-자연치 접촉보다 **약간 더 많음**을 가리킨다 — 임상시험 네트워크 메타분석 (Network Meta-Analysis, NMA) Mao 2024 (7편·크라운 261개, ≤24개월, 초록만): 자연치 대비 평균 수직 손실 **+40.1 µm [22.2; 58.0]**; Flores-Ferreyra 2025 SR+NMA (RCT 10편, 초록만, 수치 없음)도 금속-도재 > 글레이즈·연마 지르코니아 > 자연치 방향; Bömicke 2025 (5년) 77 vs 54 μm; Solá-Ruíz 2020 SR+MA (AMSTAR-2 high, Shah 2024 경유)도 시간 경과에 따라 마모 증가 (최대 6.13 μm/월). **반대 근거 1편**: Woraganjanaboon 2025 RCT (n=24, 2년, 초록만) — 연마한 5Y-TZP·LDS 크라운의 대합 법랑질 부피 손실이 반대측 자연치-자연치와 차이 없음 (지르코니아 0.042 vs 0.046 mm³, P>.05). 부피 지표·소표본·연마 프로토콜 미기재라 다수 근거를 뒤집지는 못하지만, "잘 연마하면 자연치 수준"의 가능성은 열어 둔다.
 > - **리튬 디실리케이트 (Lithium Disilicate, LDS)보다 덜 마모시킨다는 근거는 없다.** Mao 2024 NMA: 자연치 대비 금속-도재 +82.5 > 지르코니아 +40.1 > LDS +5.0 µm (LDS는 자연치와 유의차 없음, [−48.2; 58.1]). León Velastegui 2022 SR+MA 선형 마모도 장석계 8.9149 > 지르코니아 0.2574 > LDS 0.0189 μm. in vitro (Lawson 2014)에서는 연마 시 0.33 vs 0.36 mm³로 대등. 위키의 기존 "Zr < LDS" 서술은 2026-12-09 교정됨.
-> - **연마 (polishing) vs 글레이즈 (glazing)**: in vitro 6편 중 5편이 연마 < 글레이즈 (Janyavula 2013, Park 2014 1.11 vs 3.07 mm³, Lawson 2014, Steiner 2024, Tachibana 2021). 기전: 얇은 글레이즈층은 수개월 내 닳아 그 아래 거친 기질이 노출된다.
+> - **연마 (polishing) vs 글레이즈 (glazing)**: in vitro 6편 중 5편이 연마 < 글레이즈 (Janyavula 2013, Park 2014 1.11 vs 3.07 mm³, Lawson 2014, Steiner 2024 등). Tachibana 2021은 글레이즈군이 없고, 활주 없는 반복 접촉에서는 연마와 연삭의 차이가 없었다. 기전: 얇은 글레이즈층은 수개월 내 닳아 그 아래 거친 기질이 노출된다.
 > - **반대 결과 1편**: Alfrisany 2019 — 인공 법랑질 (steatite) 대합에서 연마 0.09 vs 글레이즈 0.02 mm³. 대합재가 실제 법랑질이 아니라는 한계.
 > - **임상에서는 차이가 사라진다**: Badawy 2025 엔도크라운 (endocrown) 2년 — 연마 0.422 vs 글레이즈 0.491 mm³, p=0.108 (n=20). in vivo에서 글레이즈가 닳아 수렴했을 가능성.
 > - **가장 확실한 규칙 — 조정 후 반드시 재연마**: 교합 조정으로 갈린 면은 마모를 키우고 (Lawson: 조정만 한 면 > 조정+연마), **그 위에 글레이즈를 덧입혀도 회복되지 않는다** (Steiner 2024: 거친 면+글레이즈 > 연마 단독 0.4 mm³).
@@ -86,10 +86,10 @@ Three claims need to be kept apart, because the wiki has previously blurred them
 |---|---|---|
 | [[dental-materials/zirconia/janyavula-2013-wear-polished-glazed-zirconia-enamel]] | 5 surface conditions | Polished zirconia: no ceramic loss, least enamel wear; glazed and polished+reglazed: significant ceramic and enamel wear; veneering porcelain most |
 | [[dental-materials/zirconia/stawarczyk-2013-two-body-wear-monolithic-veneered-zirconia]] | 6 groups, 1.2 M cycles | Polished zirconia least enamel loss (27–28 μm) vs glaze ceramic 118 μm — but **enamel cracks in 100%** of antagonists vs polished zirconia (50% for glaze) |
-| [[dental-materials/zirconia/park-2014-antagonist-wear-cad-cam-zirconia-enamel]] | 3 CAD/CAM Y-TZP + feldspathic, 240,000 cycles | Polished 1.11 ± 0.51 mm³ vs stained+glazed 3.07 ± 0.98 mm³; feldspathic highest; roughness the main predictor |
+| [[dental-materials/zirconia/park-2014-antagonist-wear-cad-cam-zirconia-enamel]] | 3 CAD/CAM Y-TZP + feldspathic, 240,000 cycles | Polished 1.11 ± 0.51 mm³ vs stained+glazed 3.07 ± 0.98 mm³; Zirkonzahn only; feldspathic highest |
 | [[dental-materials/zirconia/lawson-2014-wear-enamel-zirconia-lithium-disilicate]] | Zirconia vs LDS × adjusted / adjusted+polished / adjusted+glazed, 400,000 cycles | Adjusted+polished zirconia 0.33 ± 0.11 mm³ ≈ polished LDS 0.36 ± 0.09 mm³ ≈ enamel–enamel; adjusted-only and glazed zirconia higher; veneering porcelain 2.15 mm³; zirconia itself showed no measurable wear, LDS did |
 | [[dental-materials/zirconia/alfrisany-2019-occlusal-adjustments-zirconia-enamel-wear]] | 5 finishing conditions vs **steatite** (artificial enamel), 500,000 cycles | Polished 0.09 mm³ > glazed 0.02 = veneered 0.02 mm³; glaze roughness rose during simulation (partial glaze loss); chairside polishing did not fully restore smoothness |
-| [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] | Polished vs ground Y-TZP × 3 contact modes | Polished lowest under every contact mode; surface finish outweighed contact type |
+| [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]] | Polished vs ground Y-TZP × 3 contact modes | Polishing vs grinding lowered wear under sliding contact; no effect under non-sliding repeated contact |
 | [[dental-materials/zirconia/steiner-2024-zirconia-conditioning-glazing-enamel-wear]] | 3Y-TZP, 6 conditions, 10,000 cycles | Polished alone least (0.4 mm³); rough > glazed-rough > glazed-sintered > … > glazed-polished > polished — **glaze does not cancel underlying roughness** |
 
 ### Tier 4 — Narrative reviews and roughness proxies
@@ -103,7 +103,7 @@ Three claims need to be kept apart, because the wiki has previously blurred them
 ### Finishing protocol
 
 1. **Default occlusal finish: polish.** It gives the lowest enamel wear in 5 of 6 in vitro studies and is never worse in the clinical comparison.
-2. **Every adjusted area must be re-polished** with a zirconia-specific multi-step kit. Adjusted-only zirconia wears enamel more than adjusted+polished (Lawson 2014; Tachibana 2021).
+2. **Every adjusted area must be re-polished** with a zirconia-specific multi-step kit. Adjusted-only zirconia wears enamel more than adjusted+polished (Lawson 2014); Tachibana 2021 found no polishing effect under repetitive contact without sliding.
 3. **Do not rely on glaze to cover adjustments.** Glazing a ground surface leaves wear above polish-alone (Steiner 2024), and the glaze layer itself wears off within months, re-exposing the substrate (Gou 2018 via Shah 2024; Alfrisany 2019).
 4. **Glaze/stain is acceptable for esthetic reasons** where the glazed surface is not a main occlusal stop, or after the occlusal stops have been polished — clinical wear did not differ in the only RCT-like comparison (Badawy 2025).
 

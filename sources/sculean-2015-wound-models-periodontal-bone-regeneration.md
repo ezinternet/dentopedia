@@ -1,5 +1,5 @@
 ---
-title: "Wound healing models for the regeneration of periodontal and bone defects"
+title: "Wound Models for Periodontal and Bone Regeneration: the role of biological research"
 authors: Anton Sculean, Iain L.C. Chapple, William V. Giannobile
 year: 2015
 doi: 10.1111/prd.12091
@@ -11,35 +11,32 @@ source_collection: external
 
 ## Three-line Summary
 
-Periodontol 2000 2015;68(1):7-20: narrative review of research models (cell
+Overview (Periodontol 2000, 2015) of laboratory, animal and human wound models for periodontal and bone regeneration.
 
-culture → animal → human) used to study periodontal
+Animal work has used rats, dogs and non-human primates; the tables compare rat, dog and monkey defect models. Periodontal regeneration in humans has been achieved to a variable extent with several materials, but alloplasts alone gave limited or often no regeneration.
 
-and bone regeneration; highlights translational gap and regeneration biologic principles.
+The review does not rank materials or assess BMP-2 or PDGF. Blood clot protection and wound stability are named as key factors.
 
 ## 세줄요약
 
-Periodontol 2000 2015;68(1):7-20: narrative review of research models (cell
+치주와 골 재생 연구에 쓰는 실험실, 동물, 인체 상처 모델을 개관한 고찰(Periodontol 2000, 2015).
 
-culture → animal → human) used to study periodontal
+동물은 쥐, 개, 영장류를 써 왔고 표에서 쥐, 개, 원숭이의 결손 모델을 비교했다. 사람의 치주 재생은 여러 재료로 정도의 차이를 두고 이루어졌지만, 합성골만 쓴 경우에는 제한적이거나 재생이 없는 경우가 많았다.
 
-and bone regeneration; highlights translational gap and regeneration biologic principles.
+재료의 우열을 매기지 않았고 BMP-2나 PDGF의 효과도 평가하지 않았다. 혈병 보호와 창상 안정성을 핵심 요인으로 들었다.
 
 ## 1. Key Results
-- Overview of three model tiers: in vitro cell culture, animal models, human clinical trials
-- Animal models: rat/mouse calvaria, rabbit calvaria, dog periodontitis, swine
-- Key regenerative approaches: GTR, bone grafts, growth factors (EMD, PDGF, BMP-2), scaffolds
-- Translational challenge: animal results do not always transfer to humans
-- Highlights necessity of vascularization, clot stability, and space maintenance for regeneration
-- Evidence levels vary widely across procedures
+
+- Tables compare rat models (fenestration, capsule, alveolar socket, infrabony peri-implant) and dog and monkey defect models.
+- Non-human primates are described as very close to humans.
+- Human regeneration has been shown to a variable extent with guided tissue regeneration, biological factors, some grafts and combinations; alloplasts alone were limited.
+- Key wound factors: blood clot protection and wound stability.
 
 ## 2. Methodology
 - Narrative review / perspective article (Periodontology 2000 series opener)
 - No systematic search; expert commentary on research methodology
 - Covers wound healing biology, research model selection rationale
 
-## 3. Clinical Implications
-- Clinicians should interpret animal-based evidence with caution
-- GTR and EMD remain best-supported by combined animal + human evidence
-- BMP-2 effective in vertical ridge augmentation but dose/carrier issues remain
-- PDGF (GEM 21) supported by RCT data for osseous defects
+## Limitations
+
+Narrative overview; no grading of evidence and no ranking of materials.
