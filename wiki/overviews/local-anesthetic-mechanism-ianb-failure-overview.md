@@ -12,7 +12,7 @@ tags: [local-anesthesia, lidocaine, articaine, IANB, symptomatic-irreversible-pu
 > - **기전**: 리도카인은 아미드계 국소마취제로, 비이온형(B, 지질 용해)이 신경막을 통과한 뒤 세포 내에서 이온형(BH⁺)으로 전환되어 Na⁺ 채널을 차단한다.
 > - **pKa 원칙**: 리도카인 pKa 7.9 → 정상 조직 pH 7.4에서 약 76%가 이온형(BH⁺) → 25% 비이온형만 막 투과 가능.
 > - **염증조직의 핵심 문제**: 불가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP)에서는 조직 pH가 낮아져 비이온형 비율이 줄고 막 투과가 나빠진다. 하악 치조신경 차단 (Inferior Alveolar Nerve Block, IANB) 실패의 **여러 설명 중 하나**이며(Becker 2012), 이 근거로 인용한 논문들에는 염증 조직 pH의 구체적 수치가 없다. 통각수용기 감작과 테트로도톡신 저항성 (Tetrodotoxin-resistant, TTX-R) Na⁺ 통로 등도 함께 제시된다(Gandhi 2022, Karunakar 2024).
-> - **실패율 데이터**: SIP에서 표준 2% 리도카인 IANB 실패율 12–65% (Li 2025 SR+MA); 개별 RCT에서 85% 실패(Ghosh 2025), 33% 실패(Kanaa 2012; 1차 성공 67%).
+> - **실패율 데이터**: SIP에서 IANB 실패율 약 12–65% (Li 2025가 서론에서 인용한 선행 연구 범위이며, 이 메타분석의 통합 결과가 아님); 개별 RCT에서 85% 실패(Ghosh 2025), 33% 실패(Kanaa 2012; 1차 성공 67%).
 > - **메피바카인 vs 아티카인 차이 없음**: 2% 메피바카인 35.8% vs 4% 아티카인 41.2% — IANB 성공률은 두 약제 모두 낮고 유의한 차이가 없음 (Habib 2022, n=330, 초록만 보유). 이 연구에 리도카인군은 없음.
 > - **보조마취 성공 위계**: 아티카인 협측침윤 (Articaine Buccal Infiltration, ABI) 84% > 골내주사 (Intraosseous Injection, IO) 68% > 치주인대주사 (Periodontal Ligament Injection, PDL) 48% > 재차 IANB 32% (Kanaa 2012).
 > - **최선 프로토콜**: 아세클로페낙 (Aceclofenac) 100 mg 전처치 + 4% 아티카인 치주인대주사 → 87.1% 성공 (Ghosh 2025 RCT).
@@ -118,7 +118,7 @@ Dental anxiety elevates endogenous catecholamines, lowering the pain threshold i
 
 ### 3.1 Pooled Failure Rate (SR+MA)
 
-[확인] Li 2025 SR+MA of 16 RCTs: conventional 2% lidocaine IANB failure rate in SIP = **12–65%** across included studies. This range is not measurement error — it reflects genuine variation in SIP severity, operator technique, and study design.
+[확인] Li 2025 states in its introduction that the IANB failure rate is approximately **12–65%**, in a passage on SIP. This is a background range cited from earlier studies, not a pooled result or a range across the 16 RCTs in its meta-analysis, and the passage does not name the anesthetic agent. It lists decreased local pH, sensitized nociceptive neurons, inflammatory mediators, collateral innervation, and rapid drug tolerance among the major influencing factors.
 
 ### 3.2 Individual RCT Failure Rates
 
