@@ -2,7 +2,7 @@
 title: "치주치료 — periodontics"
 authors: navigation
 year: 2026
-date: 2026-12-16
+date: 2027-01-02
 doi: N/A
 source: navigation
 category: periodontics
@@ -16,21 +16,21 @@ tags: [navigation, category-index, periodontics]
 > - **분야**: 치주치료
 > - **범위**: Periodontal disease, classification, regeneration/root-coverage, SPT, periodontal-systemic links, general periodontics not covered by a subcategory.
 > - **하위 카테고리**: [[host-modulation]] · [[non-surgical-instrumentation]] · [[oral-hygiene-instruction]]
-> - **수록 논문**: 117편
+> - **수록 논문**: 118편
 
 ## Three-line Summary
 
 **Scope**: Periodontal disease, classification, regeneration/root-coverage, SPT, periodontal-systemic links, general periodontics not covered by a subcategory.
-**Indexed papers**: 117 papers in `wiki/periodontics/`.
+**Indexed papers**: 118 papers in `wiki/periodontics/`.
 **Sub-categories**: [[host-modulation]], [[non-surgical-instrumentation]], [[oral-hygiene-instruction]]
 
 ## 세줄요약
 
 **분야**: 치주치료
-**수록 논문**: 117편
+**수록 논문**: 118편
 **하위 카테고리**: host-modulation, non-surgical-instrumentation, oral-hygiene-instruction
 
-## Papers in this Category (117)
+## Papers in this Category (118)
 
 | Paper |
 |---|
@@ -151,6 +151,7 @@ tags: [navigation, category-index, periodontics]
 | [[yang-2026-adm-vs-ctg-tunnel-rt2-recession-rct|Allogeneic acellular dermal matrix versus connective tissue graft for multiple RT2 gingival recessions: a randomized controlled trial]] |
 | [[ye-2026-environmental-tobacco-smoke-periodontitis-nonsmokers|Environmental tobacco smoke exposure and periodontitis in non-smokers: a systematic review and meta-analysis]] |
 | [[zhu-2025-vista-gingival-recession-sr-ma|Clinical efficacy of vestibular incision subperiosteal tunnel access (VISTA) for the treatment of gingival recession: a systematic review and meta-analysis]] |
+| [[zuhr-2026-soft-tissue-augmentation-rt3-gingival-recession-sr|Soft-Tissue Augmentation for the Surgical Treatment of RT3 Gingival Recession Defects: A Systematic Review]] |
 
 ## Sub-categories
 
