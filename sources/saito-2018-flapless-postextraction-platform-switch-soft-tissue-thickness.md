@@ -4,96 +4,96 @@ authors: Hanae Saito, Stephen J. Chu, Jonathan Zamzok, Marion Brown, Richard Smi
 year: 2018
 doi: 10.11607/prd.3931
 category: [immediate-implant/esthetic-soft-tissue]
-source_collection: pubmed-abstract
-full_text: false
+pdf_path: /Users/oracleneo/llm-wiki/papers/saito-2018-flapless-postextraction-platform-switch-soft-tissue-thickness.pdf
+pdf_filename: saito-2018-flapless-postextraction-platform-switch-soft-tissue-thickness.pdf
+source_collection: external
 pmid: "30118528"
 ---
 
-> [!warning] Full text unavailable (2026-12-22)
-> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
-
 ## Why Ingested
-즉시식립 시 협측 gap 골이식·임시수복의 효과를 다룬 같은 연구 시리즈의 후향적 연조직 결과 [[immediate-implant/esthetic-soft-tissue/chu-2015-flapless-postextraction-socket-implant-placement-part2]]에 "임플란트 디자인(플랫폼스위칭)"이라는 세 번째 변수를 전향적으로 추가한 후속 보고다(같은 연구 시리즈의 Part 1·Part 2 설계를 계승). 위키는 플랫폼스위칭을 주로 변연골 관점(implants/mbl)에서만 갖고 있어, 즉시식립 시 연조직 두께·치조제 폭 관점의 근거를 보강하고 gap 이식 근거 [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]]와 대비하기 위해 인제스트함.
-
-→ [[immediate-implant/esthetic-soft-tissue/chu-2015-flapless-postextraction-socket-implant-placement-part2]]
+This prospective study adds implant platform design (platform switching) to flapless immediate placement with provisional restoration and buccal-gap grafting; it uses the cast-measurement approach of the series whose retrospective soft tissue report is held as [[immediate-implant/esthetic-soft-tissue/chu-2015-flapless-postextraction-socket-implant-placement-part2]].
 
 ## Three-line Summary
 
-Prospective four-arm clinical study (56 patients, single maxillary anterior tooth; flapless extraction, immediate implant, immediate screw-retained provisional; 2012–2016) comparing non-platform-switched (Non-PS, n = 14), non-PS + buccal-gap bone graft (BG/Non-PS, n = 14), platform-switched (PS, n = 15), and PS + bone graft (BG/PS, n = 13) implants, with 3D cast-scan buccolingual ridge change and midfacial soft tissue thickness at 2 mm below the free gingival margin measured 12 months after final restoration.
+Prospective four-group clinical study (2012–2016) of 56 patients with a single maxillary anterior tooth treated by flapless extraction, immediate implant and immediate screw-retained provisional: non–platform-switched (Non-PS, n = 14), Non-PS with buccal-gap bone graft (BG/Non-PS, n = 14), platform-switched (PS, n = 15), and PS with bone graft (BG/PS, n = 13).
 
-Implant and prosthesis survival was 100% in all groups; PS and BG/PS sites gained buccolingual dimension relative to the contralateral natural tooth (e.g., +0.50 and +0.94 mm at 1 mm from the free gingival margin for PS and BG/PS vs −0.84 and −0.51 mm for Non-PS and BG/Non-PS), and midfacial thickness at 2 mm was 3.55 mm for PS vs 2.17 mm for Non-PS (pooled), with group means of 1.96 / 2.37 / 3.50 / 3.60 mm; platform switching was reported as significantly better than non-PS for both outcomes, whereas the graft effect on ridge dimension was not significant.
+At 12 months after final restoration, buccolingual change vs the contralateral natural tooth at 1 mm below the free gingival margin was −0.84, −0.51, +0.50 and +0.94 mm, and midfacial soft tissue thickness at 2 mm was 1.96, 2.37, 3.50 and 3.60 mm (Non-PS, BG/Non-PS, PS, BG/PS); ridge preservation was significantly greater with platform switching, while the greater preservation at grafted sites was not significant.
 
-Clinical implication: with immediate provisionalization and 3–4 mm subcrestal placement, platform switching was associated with more stable ridge dimension and thicker mucosa even without gap grafting, but implant brand differs between arms (Biomet 3i T3 vs Dentium Superline), grafting was not truly random (thin-biotype sites tended to be grafted), arms are small, exact P values are not reported, and the study was supported by the PS-implant manufacturer.
+The authors conclude that platform switching may help preserve ridge dimension and soft tissue stability even without bone grafting; they state that thin-biotype patients tended to be grafted despite randomization, that group sizes cannot address platform switching by biotype, and that long-term research is required.
 
 ## 세줄요약
 
-전향적 4군 임상연구(상악 전치부 단일치 56명, 무판막 발치·즉시식립·즉시 나사고정 임시수복, 2012–2016) — 비플랫폼스위칭 (non-platform-switched, Non-PS, n=14), Non-PS+협측 gap 골이식 (BG/Non-PS, n=14), 플랫폼스위칭 (platform switching, PS, n=15), PS+골이식 (BG/PS, n=13)을 비교했고, 최종 수복 12개월 후 석고모형 3D 스캔으로 협설 치조제 변화와 유리치은연 2 mm 하방 협측 중앙 연조직 두께를 측정했다.
+상악 전치부 단일치를 무판막 발치(flapless extraction) 후 즉시식립(immediate implant placement)·즉시 임시수복(immediate provisional restoration)한 56명의 전향적 연구(prospective study, 2012–2016)로, 비플랫폼스위칭(non–platform-switched, Non-PS, n=14), 비플랫폼스위칭+골이식(bone graft, BG/Non-PS, n=14), 플랫폼스위칭(platform switching, PS, n=15), 플랫폼스위칭+골이식(BG/PS, n=13)의 4군을 비교했다.
 
-임플란트·보철물 생존율은 전군 100%였고, PS와 BG/PS는 반대측 자연치 부위 대비 협설 폭이 증가했다(유리치은연 1 mm 지점에서 PS +0.50, BG/PS +0.94 mm vs Non-PS −0.84, BG/Non-PS −0.51 mm). 2 mm 지점 연조직 두께는 PS 3.55 mm vs Non-PS 2.17 mm(군 통합)였고 군별 평균은 1.96 / 2.37 / 3.50 / 3.60 mm였다; 플랫폼스위칭은 두 결과 모두에서 비PS보다 유의하게 우수했으나 골이식의 치조제 폭 효과는 유의하지 않았다.
+최종 수복 12개월 후 유리치은연(free gingival margin, FGM) 1 mm 하방의 협설 치조제 변화(buccolingual ridge dimensional change, 반대측 자연치 대비)는 Non-PS −0.84, BG/Non-PS −0.51, PS +0.50, BG/PS +0.94 mm였고, 2 mm 하방 협측 중앙 연조직 두께(midfacial soft tissue thickness)는 각각 1.96, 2.37, 3.50, 3.60 mm였다. 치조제 폭 보존은 플랫폼스위칭이 있는 부위에서 유의하게 컸고, 골이식 부위의 더 큰 보존은 유의하지 않았다.
 
-임상적 의미: 즉시 임시수복과 3–4 mm 치조정하 식립 조건에서 플랫폼스위칭은 gap 골이식 없이도 안정된 치조제 폭·두꺼운 점막과 연관되었으나, 군 간 임플란트 브랜드가 다르고(Biomet 3i T3 vs Dentium Superline), 골이식이 완전 무작위가 아니었으며(박형 biotype에 이식 경향), 군당 인원이 적고 정확한 P값이 없으며 PS 임플란트 제조사의 후원을 받았다는 한계가 있다.
+저자들은 플랫폼스위칭이 골이식 없이도 치조제 폭 보존과 연조직 안정에 도움이 될 수 있다고 결론지었다. 저자가 밝힌 한계는 무작위 배정이라 했으나 얇은 바이오타입(thin biotype) 환자에게 골이식을 하는 경향이 있었던 점, 플랫폼스위칭이 바이오타입에 미치는 영향을 통계적으로 판단하기에 표본이 부족한 점이며, 장기 결과 연구가 필요하다고 했다.
+
+## Key Quotes
+- "Fifty-six patients were placed in one of four treatment groups" — p. 2
+- "Preservation of ridge dimension was significantly greater at sites with platform switching" — p. 5
+- "this difference was not statistically significant" — p. 5
+- "the authors tended to graft the gap of patients having a thin biotype" — p. 7
+- "Platform switching may help achieve preservation of ridge dimension" — p. 7
 
 ## 1. Document Information
-- **Journal**: International Journal of Periodontics & Restorative Dentistry 2018;38(suppl):s9–s15 (Volume 38, Supplement)
+- **Journal**: The International Journal of Periodontics & Restorative Dentistry 2018;38(suppl):s9–s15
 - **DOI**: 10.11607/prd.3931
-- **Article type**: Prospective clinical study (part of the "Flapless Postextraction Socket Implant Placement" series; the paper cites the earlier retrospective Parts 1 and 2 as its design basis)
-- **Institutions**: University of Maryland School of Dentistry (Periodontics; Dean's office); New York University College of Dentistry (Ashman Dept of Periodontology and Implant Dentistry, Prosthodontics, Orthodontics); Columbia University College of Dental Medicine (Prosthodontics, Periodontics, Implant Dentistry)
-- **Authors**: Hanae Saito, Stephen J. Chu, Jonathan Zamzok, Marion Brown, Richard Smith, Guido Sarnachiaro, Mark Hochman, Paul Fletcher, Mark A. Reynolds, Dennis P. Tarnow
-- **Funding / ethics**: Supported by Dentium USA (manufacturer of the platform-switched implant used); Western Institutional Review Board approval; authors report no conflicts of interest related to the study.
+- **Institutions**: University of Maryland School of Dentistry; New York University College of Dentistry; Columbia University College of Dental Medicine
+- **Support and interests**: Research supported by Dentium USA; the authors report no conflicts of interest related to the study.
+- **Ethics**: Approved by the Western Institutional Review Board.
 
 ## 2. Key Contributions
-- Adds **platform switching (PS)** as a third strategy — alongside buccal-gap bone grafting and immediate provisionalization — in the flapless immediate-implant, anterior maxillary design used in this research series.
-- Reports two outcomes in one 2 × 2 arrangement (PS vs non-PS × graft vs no graft): buccolingual ridge dimension change relative to the contralateral natural tooth and midfacial peri-implant soft tissue thickness at 2 mm below the free gingival margin.
-- Argues that PS alone, without gap grafting, can provide ridge-dimension and mucosal-thickness stability comparable to or better than grafting a non-PS implant.
-- Frames the mechanism as medialization of the implant–abutment microgap plus subcrestal (3–4 mm apical to free gingival margin) placement and an immediate provisional that supports mucosal healing.
+- Reports buccolingual ridge dimension and midfacial peri-implant soft tissue thickness in four groups combining platform design (Non-PS or PS) with or without a buccal-gap graft.
+- The authors report greater stability of ridge dimension and soft tissue thickness with platform-switched than non–platform-switched implants.
+- The authors state that platform switching gave a greater benefit to the ungrafted group than to the grafted group, and may preserve buccolingual ridge dimension similarly to a gap graft.
 
 ## 3. Methodology and Architecture
-- **Design**: Prospective, four-arm clinical study; 56 patients enrolled 2012–2016 needing flapless extraction of a single maxillary anterior tooth; age 22–75 y (mean 48.5). Inclusion/exclusion criteria were those of the authors' earlier retrospective and prospective studies. The text states patients were "randomized" to groups, but also acknowledges that the authors tended to graft the gap in thin-biotype patients (see Limitations).
-- **Groups**: Non-PS (n = 14); BG/Non-PS (n = 14); PS (n = 15); BG/PS (n = 13).
-- **Biotype**: Assessed at the first visit using Kan et al. criteria.
-- **Surgery**: Local anesthesia, extraction without flap elevation; intact buccal plate confirmed with a periodontal probe (≤5 mm bone loss from the free gingival margin). Implant placed 3–4 mm apical to the free gingival margin per manufacturer recommendations.
-- **Implants**: Non-PS = Biomet 3i T3 (non-platform-switched; the same system used in the prior studies); PS = Dentium Superline (platform-switched). Mean platform-switch distances were 0.33 mm and 0.58 mm for the two implant diameters used.
-- **Gap graft** (BG groups): synthetic HA 70% + beta-TCP 30% (Osteon II, Dentium) or mineralized cancellous particulate allograft placed between the buccal plate and the implant surface. Mean gap from the most buccal implant–abutment junction to the inner buccal plate: 0.90 mm (BG/Non-PS) and 1.37 mm (BG/PS).
-- **Provisional**: All groups received an immediate screw-retained acrylic provisional (titanium sleeve), seated in infraocclusion.
-- **Healing / restoration**: Minimum 12 weeks (no graft) or 16 weeks (graft) before the provisional was removed and an implant-level PVS impression taken; porcelain-fused-to-gold crowns on UCLA-type custom abutments (cement- or screw-retained; 8 cement-retained, 20 screw-retained recorded). Measurements at 6 and 12 months after final restoration delivery.
-- **Measurement**: Casts scanned (3Shape D800), digital models superimposed and subtracted (3Shape Dental System); nine reference points from the free gingival margin (0 mm) to 9 mm. Buccolingual dimension compared with the contralateral natural tooth; midfacial soft tissue thickness at 2 mm below the free gingival margin.
-- **Statistics**: Two-way analysis of variance, P <= .05.
+- **Design**: Prospective clinical study, four treatment groups. The limitations paragraph states that patients were randomized, and that the authors tended to graft thin-biotype patients.
+- **Patients**: 56 patients (2012–2016) needing flapless extraction of a single maxillary anterior tooth; age 22–75 years (mean 48.5). Inclusion and exclusion criteria as in the authors' earlier retrospective and prospective studies. Periodontal phenotype assessed with the criteria of Kan et al.
+- **Surgery**: Extraction under local anesthetic without flap elevation; intact buccal plate (5 mm or less of bone loss from the free gingival buccal margin) confirmed with a periodontal probe. Implants placed 3–4 mm apical to the free gingival margin (FGM).
+- **Implants**: Non-PS = Biomet 3i T3; PS = Superline (Dentium). Platform-switching distances for the two implant diameters: 0.33 and 0.58 mm.
+- **Graft (BG groups)**: Synthetic HA 70% + β-TCP 30% (Osteon II, Dentium) or mineralized cancellous particulate allograft in the residual gap. Average gap from the most buccal part of the implant–abutment junction to the inner buccal bone: 0.90 mm (BG/Non-PS) and 1.37 mm (BG/PS).
+- **Provisional**: Screw-retained crown (titanium sleeve, autopolymerizing acrylic) seated in infraocclusion; follow-up at 2, 4 and 8 weeks.
+- **Final restoration**: Provisional removed after at least 12 weeks (no graft) or 16 weeks (graft); implant-level PVS impression; porcelain-fused-to-gold crowns on UCLA-type custom abutments, delivered with provisional cement or screw-retained, within 4–8 weeks of the impression. Measurements at 6 and 12 months after delivery.
+- **Measurement**: Casts scanned (D800, 3Shape), digital models superimposed and subtracted (3Shape Dental System); nine reference points from the FGM (0 mm) to 9 mm. Ridge dimension compared with the contralateral natural tooth; midfacial soft tissue thickness at 2 mm below the FGM.
+- **Statistics**: Two-way analysis of variance (P ≤ .05).
 
 ## 4. Key Results and Benchmarks
-- **Survival**: Implant and prosthesis survival 100% in all groups at 12 months.
-- **Ridge dimension vs contralateral natural tooth** (mean change, mm, read from Fig 3; negative = loss):
+Group values are those printed on Fig 3 (ridge change; negative values are below zero) and Fig 4 (thickness).
 
-| Distance below free gingival margin | Non-PS | BG/Non-PS | PS | BG/PS |
+| Outcome (12 months after final restoration) | Non-PS | BG/Non-PS | PS | BG/PS |
 |---|---|---|---|---|
-| 0 mm | −0.31 | −0.11 | +0.11 | +0.55 |
-| 1 mm | −0.84 | −0.51 | +0.50 | +0.94 |
-| 2 mm | −0.75 | −0.41 | +0.43 | +0.70 |
-| 3 mm | −0.76 | −0.19 | +0.27 | +0.66 |
-| 5 mm | −0.70 | −0.07 | +0.20 | +0.67 |
+| n | 14 | 14 | 15 | 13 |
+| Buccolingual change at 0 mm (mm) | −0.31 | −0.11 | +0.11 | +0.55 |
+| Buccolingual change at 1 mm (mm) | −0.84 | −0.51 | +0.50 | +0.94 |
+| Buccolingual change at 2 mm (mm) | −0.75 | −0.41 | +0.43 | +0.70 |
+| Buccolingual change at 3 mm (mm) | −0.76 | −0.19 | +0.27 | +0.66 |
+| Buccolingual change at 5 mm (mm) | −0.70 | −0.07 | +0.20 | +0.67 |
+| Midfacial soft tissue thickness at 2 mm (mm) | 1.96 | 2.37 | 3.50 | 3.60 |
+| Implant and prosthesis survival | 100% | 100% | 100% | 100% |
 
-- **Midfacial soft tissue thickness at 2 mm below the free gingival margin** (Fig 4 group means): Non-PS 1.96 mm; BG/Non-PS 2.37 mm; PS 3.50 mm; BG/PS 3.60 mm. Text-reported pooled means: 2.17 ± 0.04 mm (Non-PS) vs 3.55 ± 0.14 mm (PS). Both PS and BG/PS sites exceeded 2.5 mm clinically.
-- **Statistical statements** (no numeric P values given): preservation of ridge dimension was significantly greater with PS than without; bone-grafted sites preserved more ridge dimension than nongrafted sites but the difference was not significant; PS was associated with significantly greater midfacial soft tissue thickness than bone grafting; differences in mucosal thickness between grafted and ungrafted groups were not significant; in thin vs thick biotype subanalyses there was no statistically significant difference in ridge-dimension preservation.
-- **Interpretation by authors**: PS gave greater benefit to the ungrafted group than to the grafted group; PS may preserve ridge dimension similarly to gap grafting; PS appeared more positive than grafting for midfacial tissue stability in thin biotypes (clinical impression, not statistically tested).
+- Survival rates of implants and prostheses at 12 months were 100% in all groups.
+- Restorations: the text reports eight patients with cement-retained and 20 with screw-retained restorations.
+- PS and BG/PS showed increased buccolingual dimension compared with the contralateral natural tooth site and soft tissue thickness above 2.5 mm.
+- Ridge preservation was significantly greater with platform switching than without; it was greater at grafted than nongrafted sites, but not significantly.
+- The text states that platform switching was associated with significantly greater midfacial soft tissue thickness than bone grafting, giving (mean and SD) 2.17 ± 0.04 for Non-PS and 3.55 ± 0.14 for PS.
+- Differences in midfacial soft tissue thickness between groups with and without gap grafting were not statistically significant.
+- Biotype analyses: no statistical significance in preservation of buccolingual ridge dimension in thin and thick biotypes. Clinically, the authors noted greater midfacial soft tissue stability with the platform-switched implant in both biotypes, and say this could be interpreted as a more positive effect than bone grafting in thin biotypes.
+- Exact P values are not reported.
 
 ## 5. Limitations and Future Work
-- Authors acknowledge that although patients were described as randomized, they tended to graft thin-biotype sites to reduce anticipated buccal plate resorption (allocation confounded by biotype).
-- Authors state group sizes are inadequate to draw statistical conclusions regarding the effect of platform switching on biotype; long-term outcome research is required.
-- Platform-switched (Dentium) and non-platform-switched (Biomet 3i) arms use different implant systems, so macro-design, surface and platform effects are not separable from platform switching itself; graft materials also varied (synthetic vs allograft).
-- Exact P values, confidence intervals and per-subject variance are not reported; the reported SD values for the pooled soft tissue means (±0.04, ±0.14) are very small relative to likely patient-level variability and are not defined (SD of group means vs patients is unclear).
-- Follow-up is 12 months after final restoration only; cast-based measurement; no baseline soft tissue thickness; industry-sponsored (Dentium USA).
-- Pooled means in the text (2.17 / 3.55) are consistent with sample-size-weighted averaging of the Fig 4 group means (computed here; not stated by authors).
+Stated by the authors:
+- Patients were randomized, but the authors tended to graft the gap in patients with a thin biotype to reduce anticipated buccal plate resorption.
+- Group sample sizes are not adequate to draw statistical significance about the effect of platform switching on tissue biotype.
+- Further research is required to assess the long-term outcome.
 
 ## 6. Related Work
-- [[immediate-implant/esthetic-soft-tissue/chu-2015-flapless-postextraction-socket-implant-placement-part2]]: Part 2 of the same series (retrospective, graft + provisional effect on soft tissue height/thickness); this paper adds the platform-switch variable prospectively.
-- [[implants/mbl/canullo-2007-platform-switching-immediate-extraction-sockets]]: earlier proof-of-concept case series of PS in immediate sockets; this study supplies a comparative clinical dataset.
-- [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]]: RCT in which xenograft gap filling reduced buccal bone loss; here gap grafting had a smaller, non-significant effect on ridge dimension in sites with ~0.9–1.4 mm gaps.
-- [[implants/mbl/linkevicius-2015-radiological-comparison-laser-microtextured-platform-switched]]: thin-mucosa comparison in which PS did not show a bone benefit; this paper's clinical impression of PS benefit in thin biotypes is underpowered and not directly comparable (soft tissue vs bone outcome).
-- Cited but not held in the wiki: Tarnow 2014 (Part 1, retrospective ridge dimension), Saito 2016 (provisional restoration pilot).
+- [[immediate-implant/esthetic-soft-tissue/chu-2015-flapless-postextraction-socket-implant-placement-part2]]: retrospective report on bone graft and provisional restoration, cited by this paper.
+- [[implants/mbl/canullo-2007-platform-switching-immediate-extraction-sockets]]: platform switching in immediate extraction sockets, cited by this paper.
+- [[implants/mbl/linkevicius-2015-vertical-soft-tissue-thickness-crestal-bone-platform-switching]]: cited among studies that did not show a significant platform-switching benefit, especially with mucosa under 2 mm.
 
 ## 7. Glossary
-- **Platform switching (PS)**: connecting a restorative abutment narrower than the implant platform, shifting the implant–abutment microgap and associated inflammatory infiltrate inward, away from the alveolar crest.
-- **Free gingival margin (FGM)**: the coronal-most edge of the gingiva; reference point (0 mm) for implant depth and for the nine measurement levels.
-- **Buccal gap (jumping gap)**: space between the implant surface and the inner surface of the buccal plate at immediate placement.
-- **Subcrestal placement**: implant platform positioned apical to the crestal bone/soft tissue margin (here 3–4 mm apical to the FGM).
-- **Biotype (thin vs thick)**: periodontal phenotype; thin soft tissue is a recognized risk factor for midfacial recession and marginal bone loss.
-- **Infraocclusion**: provisional crown seated out of occlusal contact.
+- **Platform switching (PS)**: connecting a wider-diameter implant to a narrower-diameter restorative component.
+- **FGM**: free gingival margin.
+- **BG**: bone graft placed in the buccal gap.
