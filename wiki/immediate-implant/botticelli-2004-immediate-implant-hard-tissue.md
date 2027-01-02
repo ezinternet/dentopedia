@@ -10,48 +10,45 @@ evidence_level: in-vivo
 pdf_path: /Users/oracleneo/llm-wiki/papers/botticelli-2004-immediate-implant-hard-tissue.pdf
 pdf_filename: botticelli-2004-immediate-implant-hard-tissue.pdf
 source_collection: external
+full_text: false
 tags: [immediate-implant, ridge-resorption, buccal-bone, extraction-socket, hard-tissue]
 ---
 
+> abstract-only — full text not retrieved
+
 ## Three-line Summary
 
-Prospective human in-vivo study (n=18 subjects, 21 immediate implants at premolar/molar sites, J Clin Periodontol 2004) with 4-month surgical re-entry and no membrane or grafting material used.
+Human clinical re-entry study of immediate implants in 18 subjects with 21 teeth scheduled for extraction (J Clin Periodontol 2004; abstract only); no membrane or filler material was used and measurements were repeated after 4 months.
 
-Buccal bone height was reduced by approximately 56% and lingual/palatal bone by approximately 30% over 4 months; the marginal gap between implant and socket wall filled completely with woven bone confirming osseointegration.
+Horizontal resorption of the buccal bone dimension was about 56% and of the lingual/palatal bone 30%; vertical crest resorption was 0.3±0.6 mm (buccal), 0.6±1.0 mm (lingual/palatal), 0.2±0.7 mm (mesial) and 0.5±0.9 mm (distal). Of 52 marginal defects exceeding 3 mm at baseline, eight exceeding 3.0 mm remained.
 
-Immediate implant placement does NOT substitute for ridge preservation — this foundational human in-vivo study established the magnitude of buccal bone loss that underpins all subsequent protocols requiring gap grafting and augmentation.
+The authors conclude that the marginal gap may predictably heal with new bone formation, with bone forming from the inside of the defects and substantial resorption from the outside of the ridge.
 
 ## 세줄요약
 
-전향적 in-vivo 연구 (n=18명, 21개 즉시식립, 소구치·대구치 부위, J Clin Periodontol 2004): 차폐막·골이식 없이 4개월 후 재진입 평가.
+발치 예정 치아 21개(18명)에 즉시식립하고 차폐막·충전재 없이 4개월 뒤 재진입해 다시 계측한 임상 연구(J Clin Periodontol 2004; 초록만 확보).
 
-협측골 높이는 약 56%, 설측·구개측 골은 약 30% 감소; 임플란트-발치와 벽 사이 간극은 woven bone으로 완전 충전되어 골유착 확인.
+협측골의 수평 흡수는 약 56%, 설측·구개측은 30%였고, 수직 치조정 흡수는 협측 0.3±0.6 mm, 설측·구개측 0.6±1.0 mm, 근심 0.2±0.7 mm, 원심 0.5±0.9 mm였다. 3 mm를 넘는 변연 결손 52개 중 재진입 때 3.0 mm를 넘게 남은 것은 8개였다.
 
-즉시식립은 치조제 보존의 대안이 될 수 없다는 결론의 핵심 인간 임상 근거; 협측골 흡수 규모를 수치화해 이후 간극 이식·증대 프로토콜 필요성의 근거를 확립.
+저자들은 변연 간극이 신생골 형성으로 예측 가능하게 치유될 수 있으며, 결손 안쪽에서는 골이 형성되고 치조제 바깥쪽에서는 상당한 골흡수가 일어났다고 결론지었다.
 
 ## Summary
-Prospective human in-vivo study (18 subjects, 21 immediate implants) with 4-month surgical re-entry. No membrane or grafting material was used. Demonstrates that significant buccal bone resorption occurs despite immediate implant placement. Foundational reference establishing buccal wall resorption after immediate implant.
 
-## Key Contributions
-- Buccal bone height reduced by ~56% over 4 months
-- Lingual/palatal bone height reduced by ~30%
-- Marginal gap fills with woven bone — osseointegration confirmed
-- Immediate implant does NOT substitute for ridge preservation
-- No membrane / no graft: natural healing course documented
-
-## Methodology
-- 18 subjects, premolar/molar extraction sites
-- No augmentation procedures
-- Measurements at implant placement and surgical re-entry (4 months)
-- Buccal/lingual/mesial/distal bone height assessed clinically
+The authors studied dimensional changes of hard tissues after tooth extraction and immediate implant placement. Eighteen subjects with a total of 21 teeth scheduled for extraction were included. After flap elevation, tooth removal and implant installation, the surrounding bone walls and the marginal defect were measured clinically. No membranes or filler material were used. The flaps were sutured so that the healing cap stayed exposed to the oral environment. Re-entry and repeat measurements followed after 4 months of healing.
 
 ## Results
-| Parameter | Baseline | 4 months |
-|-----------|----------|----------|
-| Buccal bone height loss | — | ~56% |
-| Lingual/palatal bone height loss | — | ~30% |
-| Gap fill | — | Complete woven bone |
+
+| Measure | Value |
+|---|---|
+| Marginal defects exceeding 3 mm at baseline | 52 (21 buccal, 17 lingual/palatal, 14 approximal) |
+| Defects exceeding 3.0 mm at 4-month re-entry | 8 |
+| Horizontal resorption, buccal bone dimension | about 56% |
+| Horizontal resorption, lingual/palatal bone | 30% |
+| Vertical crest resorption, buccal | 0.3±0.6 mm |
+| Vertical crest resorption, lingual/palatal | 0.6±1.0 mm |
+| Vertical crest resorption, mesial | 0.2±0.7 mm |
+| Vertical crest resorption, distal | 0.5±0.9 mm |
 
 ## Related Papers
-- [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] — animal study confirming the same finding (buccal wall resorption)
-- [[bone-regeneration/ridge-preservation/araujo-2005-dimensional-ridge-alterations-tooth-extraction]] — extraction-only controls
+- [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] — dog experiment: immediate placement did not prevent remodelling of the socket walls
+- [[bone-regeneration/ridge-preservation/araujo-2005-dimensional-ridge-alterations-tooth-extraction]] — dog study of extraction sockets without implants
