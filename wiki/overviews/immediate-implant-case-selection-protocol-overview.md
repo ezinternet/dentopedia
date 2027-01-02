@@ -110,7 +110,7 @@ Type 1 is reasonable only when these are satisfied together; absence of any one 
 
 ## 3. Buccal Wall as the Gatekeeper
 
-- **Biology:** extraction removes the tooth-dependent blood supply to bundle bone; ridge modeling follows and immediate placement does not prevent this remodeling ([[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]]).
+- **Biology:** after extraction in dogs the bundle bone is resorbed and replaced with woven bone ([[bone-regeneration/ridge-preservation/araujo-2005-dimensional-ridge-alterations-tooth-extraction]]); ridge modeling follows and, in dogs, immediate placement did not prevent it ([[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]]).
 - **Risk concentration:** thin facial bone/thin phenotype and unfavorable position are repeatedly linked to recession/esthetic compromise ([[immediate-implant/esthetic-soft-tissue/chen-2014-esthetic-outcomes-immediate-early-implant]], [[immediate-implant/esthetic-soft-tissue/chappuis-2013-ridge-alterations-post-extraction-esthetic]], [[overviews/immediate-implant-conditions]]).
 - **Position safeguard:** placing the implant ≥2 mm palatal from the buccal crest supports buccal hard-tissue preservation ([[immediate-implant/esthetic-soft-tissue/staas-2026-fiipp-palatal-position-cbct-3year]]).
 
