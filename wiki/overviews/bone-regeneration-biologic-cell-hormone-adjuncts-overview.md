@@ -75,11 +75,13 @@ All participants were systemically healthy, so these numbers say nothing about d
 
 ## 2. Cell therapy — favourable but uncontrolled
 
-[[bone-regeneration/de-2026-are-buccal-fat-pad-derived]] is the only held SR on a specific cell source. Six human studies (49 patients; 30 BFPSC, 19 conventional graft) all reported favourable clinical and radiographic results at a mean 15 months, and four added histology showing new bone. But ROBINS-I rated 5 of 6 at serious risk of bias, and the Oxford CEBM grades were 2b ×1, 3b ×3 and 4 ×2.
+[[bone-regeneration/de-2026-are-buccal-fat-pad-derived]] is the held SR on buccal fat pad cells. Six human studies (49 patients; 30 BFPSC, 19 conventional graft) all reported favourable clinical and radiographic results at a mean 15 months, and four added histology showing new bone. But ROBINS-I rated 5 of 6 at serious risk of bias, and the Oxford CEBM grades were 2b ×1, 3b ×3 and 4 ×2.
 
 The argument for buccal fat pad cells is mostly about the harvest, not the bone: fat-pad harvest is intraoral and appears to cause less pain, a shorter stay and less donor morbidity than a bone harvest. That is a reasonable hypothesis, but no held trial randomises it.
 
 The lab side is consistent but does not get us further: [[bone-biology/hakimiha-2025-photobiomodulation-enhances-osteogenesis-in-oral]] shows that stem cells from the PDL, pulp and fat respond to light with osteogenic differentiation, which tells us these cells are responsive, not that implanting them works.
+
+Stem cells from exfoliated deciduous teeth (SHED) are at an earlier stage. [[bone-regeneration/giannini-2026-shed-scaffold-craniofacial-tissue-engineering-sr]] collected 81 reports (79 study groups) of SHED or SHED-derived products combined with biomaterials; most were preclinical, results were mixed across models and comparators, nothing was pooled, and the clinical evidence was three uncontrolled case reports.
 
 ## 3. Autograft replacement — comparable, with caveats
 
@@ -120,6 +122,7 @@ Vote counting ignores effect size and study quality, and positive studies are mo
 | Platelet concentrates (PRP/PRF) | [[bone-regeneration/monje-2026-use-of-cells-and-or]] | sr+ma | +0.52 mm width (ridge aug., PRP) | Moderate for direction, low for clinical size |
 | rhBMP-2 | [[bone-regeneration/monje-2026-use-of-cells-and-or]] · [[bone-regeneration/chou-2026-recombinant-human-bone-morphogenetic-protein]] | sr+ma · sr | +1.08 mm width (ridge pres.), I² 84.6% | Low–moderate |
 | Stem cells (BFPSC and others) | [[bone-regeneration/de-2026-are-buccal-fat-pad-derived]] | sr (uncontrolled) | None | Low |
+| SHED + scaffold | [[bone-regeneration/giannini-2026-shed-scaffold-craniofacial-tissue-engineering-sr]] | sr (mostly preclinical) | None | Very low |
 | P-15 peptide graft | [[bone-regeneration/spanninga-2025-clinical-efficacy-and-safety-of]] | sr | None pooled | Low–moderate, industry-heavy |
 | L-PRF block as autograft substitute | [[implants/vertical-ridge-augmentation/dhondt-2026-vertical-guided-bone-regeneration-leukocyte]] | rct (n=6) | None | Very low |
 | Local hormones (GH, PTH, calcitonin) | [[bone-regeneration/ahmadpour-2025-local-delivery-of-various-hormonal]] | sr (preclinical) | None | Very low |
