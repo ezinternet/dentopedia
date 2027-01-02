@@ -24,7 +24,7 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - 이 페이지의 핵심 명제: 치조제 보존술(Alveolar Ridge Preservation, ARP)은 보편 권고가 아니라 **시나리오 의존적 개입**이며, "언제 안 해도 되나·왜 실패하나·무엇을 더할 수 있나"를 다루는 do-ARP의 짝(counterpoint) 페이지다.
-> - 발치 후 협측골 흡수는 다발골(bundle bone) 의존성 때문에 **생물학적으로 불가피** — 즉시식립 단독으로도 막지 못한다 (Araujo 2005, 개 조직학). 파골세포(osteoclast)는 이 흡수의 중심 effector이며, 치조골은 배아세포기원·골화형태·치주조직 존재에서 일반 골격골과 구별됨 — 과도한 파골흡수가 치주염 등 턱골질환의 주요 기전 (Omi & Mishina 2022 narrative review). [확인]
+> - 발치 후 협측골 흡수는 다발골(bundle bone) 의존성 때문에 **생물학적으로 불가피** — 즉시식립 단독으로도 막지 못한다 (Araujo 2005 개 조직학 2편: 발치 단독 실험과 즉시식립 실험 [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]]). 파골세포(osteoclast)는 이 흡수의 중심 effector이며, 치조골은 배아세포기원·골화형태·치주조직 존재에서 일반 골격골과 구별됨 — 과도한 파골흡수가 치주염 등 턱골질환의 주요 기전 (Omi & Mishina 2022 narrative review). [확인]
 > - 자연 치유 1년 동안 협설폭(buccolingual width) ~50% 감소, 그 중 2/3가 첫 3개월에 발생 (Schropp 2003, 인간 전향). ARP·즉시식립 timing 임계값.
 > - ARP를 **하지 말아야 할** 시나리오: ①후방부 두꺼운 협측 골벽(BBT ≥ 1.5 mm) + 식립 예정 ②즉시식립 가능 부위 ③이미 GBR 예정인 큰 결손 ④임플란트 계획 없는 가철식/FPD (심미부위 예외).
 > - ARP 후 임플란트 실패의 단일 유의 예측인자는 **순수골 결합(Pristine Bone Engagement, PBE) < 1.1 mm → HR 2.50** (Kang 2025, n=528). 임플란트 길이가 graft zone보다 ≥1.1 mm 더 native bone에 박히도록 계획.
@@ -60,7 +60,7 @@ ARP는 차원 보존이지 골 질 향상이 아님 — 6개월 신생골 16%·�
 [[bone-regeneration-protocol-ladder]] 가 "ARP 를 어떻게 할 것인가" 의 protocol ladder 라면, 본 페이지는 그 보완쌍 — (1) 자연 치유의 생물학적 기전, (2) ARP 비판·과잉치료 논쟁, (3) ARP 후 임플란트 실패 예측인자, (4) 보조 재료 (PRF, calcium sulphate, mixed graft), (5) ARP 가 부족한 시나리오 (ridge split, peri-implantitis GBR) 5축. Araujo 2005 의 2단계 흡수 기전부터 Mardas 2023 의 overtreatment 비판까지 한 페이지로 묶음.
 
 핵심 명제 5개:
-1. **발치 후 협측골 흡수는 bundle bone 의존성 때문에 생물학적으로 불가피** — Araujo 2005 dog histology. 즉시식립도 단독으로 예방 불가. [확인]
+1. **발치 후 협측골 흡수는 bundle bone 의존성 때문에 생물학적으로 불가피** — Araujo 2005 dog histology. 즉시식립도 단독으로 예방 불가([[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]]). [확인]
 2. **자연 치유 1년 — 협설폭 ~50% 감소, 그 중 2/3 는 첫 3개월** — Schropp 2003 인간 prospective. ARP·즉시식립 결정의 timing 임계값. [확인]
 3. **ARP 는 보편적 권고 아닌 scenario-dependent intervention. 후방부 두꺼운 골벽·즉시식립 예정 부위는 과잉치료** — Mardas 2023 Periodontology 2000. [확인]
 4. **ARP 후 임플란트 실패 단일 유의 예측인자 — Pristine Bone Engagement (PBE) < 1.1 mm → HR 2.50** — Kang 2025 retrospective (n=528, 3.5y). 외과 술식 시 implant 길이로 graft zone 보다 ≥1.1 mm 보 native bone 확보 prerequisite. [확인]
@@ -84,7 +84,7 @@ ARP는 차원 보존이지 골 질 향상이 아님 — 6개월 신생골 16%·�
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[bone-regeneration/ridge-preservation/araujo-2005-dimensional-ridge-alterations-tooth-extraction]] | animal (dog) | **2단계 흡수 기전 최초 기술** — Phase 1 bundle bone 소실 (협측 치조정의 유일 구성), Phase 2 외표면 파골세포 흡수. 즉시식립 단독은 협측 붕괴 예방 불가 |
+| [[bone-regeneration/ridge-preservation/araujo-2005-dimensional-ridge-alterations-tooth-extraction]] | animal (dog) | **2단계 흡수 기술** — Phase 1 bundle bone이 흡수되어 woven bone으로 대체 (협측 치조정은 bundle bone만으로 구성), Phase 2 협·설 골벽 외표면 흡수(이유는 미상). 임플란트는 시험하지 않음 |
 | [[bone-regeneration/ridge-preservation/araujo-2009-ridge-alterations-flap-vs-flapless]] | animal (dog, split-mouth) | **"Flapless = ridge 보존" myth 반박**. flap 유무가 ridge 흡수 크기를 의미있게 바꾸지 않음. Flapless 의 가치는 vascular preservation 가설 아닌 술자·환자 부담 감소 |
 | [[bone-regeneration/ridge-preservation/cardaropoli-2003-bone-tissue-formation-extraction]] | animal (dog, 9-time-point) | **표준 timeline 확립**: 혈병 (D1-3) → 혈병 일부가 임시 기질로 대체 (D7) → 신생골 (D14) → 광화 정점 88% (D30) → 골수 85% (D180). 시점당 개 1마리. GBR·ARP·즉시식립 baseline reference |
 | [[bone-regeneration/ridge-preservation/schropp-2003-bone-healing-soft-tissue]] | prospective (인간 n=46, 12mo) | **인간 ridge 흡수 가장 인용도 높은 baseline** — 협설폭 ~50% 감소, 2/3 가 첫 3개월(본문 수치, 보유 자료는 초록뿐이라 직접 확인 못 함). ARP intervention 비교 spine |
@@ -98,9 +98,9 @@ ARP는 차원 보존이지 골 질 향상이 아님 — 6개월 신생골 16%·�
 **임상 함의**: ARP 결정의 분모는 자연 치유. 그것의 baseline 을 protocol-ladder 의 ARP intervention 효과 (수평 1.86-2.19 mm 감소) 와 비교해서 net gain 평가. [확인]
 
 **오판 패턴 (myth 박멸)**:
-- "즉시식립이면 골 보존된다" — Araujo 2005 반박. 즉시식립도 협측 붕괴 막지 못함.
+- "즉시식립이면 골 보존된다" — [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] 반박. 즉시식립도 협측 붕괴 막지 못함.
 - "Flapless 발치가 ridge 를 보존한다" — Araujo 2009 반박. flap 유무가 흡수 크기를 거의 안 바꿈.
-- "협측 thin 도 자연 치유 가능" — bundle bone 의존성 때문에 thin (< 1mm) 은 거의 전부 소실. Araujo 2005.
+- "협측 thin 도 자연 치유 가능" — 개 실험에서 bundle bone만으로 이루어진 협측 치조정은 발치 후 크게 낮아졌다 (Araujo 2005; 벽 두께별 비교는 초록에 없음).
 
 ### 축 2 — ARP Critical Appraisal: When to NOT graft
 
