@@ -1979,3 +1979,4 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-30 | campi-2025-immediate-implant-damaged-sockets-rct-sr-ma | abstract-only | no PMC record; built from PubMed abstract |
 | 2026-12-30 | lu-2024-wound-closure-immediate-implant-esthetic-nma | abstract-only | no PMC record; built from PubMed abstract |
 | 2026-12-30 | godani-2024-immediate-interim-restoration-immediate-implant-sr-ma | abstract-only | no PMC record; built from PubMed abstract |
+| 2027-01-02 | lee-2001-pyramidal-process-palatine-bone-implant | abstract-only | PubMed abstract only, no PMC; built from abstract |
