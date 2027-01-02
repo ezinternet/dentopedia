@@ -20,7 +20,7 @@ tags: [arp, socket-preservation, dbbm, prf, collagen-plug, xenograft, ridge-pres
 > [!summary] 한국어 핵심요약
 > - 이 페이지는 발치와 보존술(Alveolar Ridge Preservation, ARP) 관련 30여 편을 종합해 분류·재료 선택·치유기전·임플란트 충분성을 정리한다.
 > - **핵심 명제**: ARP는 발치 후 치조제 손실을 줄이지만 **제거하지는 못한다** — 무처치 시 6–12개월 내 수평 ~50%, 수직 30–40% 손실(대부분 비가역, 협측 치관부에 집중).
-> - **다발골(bundle bone)은 발치 후 필연적으로 소실**된다 — 협측 치조정은 다발골로만 구성되고 혈류가 치주인대(PDL)에서 오므로 발치가 이를 끊는다. 즉시식립 단독으로 막지 못함 (Araújo & Lindhe 2005).
+> - **다발골(bundle bone)은 발치 후 필연적으로 소실**된다 — 개 실험에서 협측 치조정은 다발골로만 구성되어 있었고 발치 후 흡수됐다 (Araújo & Lindhe 2005). 즉시식립도 골벽 재형성을 막지 못했다 ([[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]]).
 > - **발치 시 협측골 상태가 이식재 선택보다 강한 예후 예측인자** — Socket Type(ST) 분류(ST1A→ST3C)가 술식을 결정. ST1A(두꺼운 온전 골)는 ARP 이득 미미, ST1B부터 개입 필요 (Steigmann 2022).
 > - **CBCT 골오목(bone concavity) 기하가 GBR 흡수를 독립 예측** — 골오목 깊이(BCD) ≥ 1.03 mm, 각도(BCA) < 155.3°가 낮은 흡수와 상관(둘 다 p < 0.001); 나이·성별·임플란트 brand·재료는 비예측 (Gan 2023).
 > - **콜라겐 플러그+PRP는 높이만 보존, 폭경은 못 지킨다** — 그 기전은 공간유지가 아니라 **혈병 안정화·혈관 scaffolding**(플러그는 ~15일에 흡수되나 보호 효과는 90일까지 지속; 토끼 micro-CT −4.6% vs 빈 소켓 −58.1%) (Nisar 2020, Covani 2022).
@@ -66,7 +66,7 @@ DBBM 기반 ARP는 폭경 평균 +1.13 mm 개선하나 추가 골증대 없는 �
 
 ### 핵심 명제
 
-1. **Bundle bone is obligately lost after extraction.** The buccal crest in most teeth consists exclusively of bundle bone, whose blood supply derives entirely from the periodontal ligament. Extraction severs this supply; bundle bone resorbs within weeks (Phase 1), followed by external-surface osteoclastic resorption (Phase 2) (Araújo & Lindhe 2005). Immediate implant placement alone does not prevent this sequence.
+1. **Bundle bone is obligately lost after extraction.** In dogs the buccal crest consisted solely of bundle bone, which was resorbed and replaced with woven bone after extraction (Phase 1), overlapping with resorption from the outer surfaces of both walls (Phase 2) (Araújo & Lindhe 2005). Immediate implant placement did not prevent wall remodelling in a separate dog experiment ([[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]]).
 
 2. **The magnitude of untreated ridge loss is 50% horizontal, 30–40% vertical within 6–12 months.** Most loss is irreversible and is greatest at the coronal buccal aspect — precisely the zone dominated by bundle bone (Steigmann et al. 2022).
 
