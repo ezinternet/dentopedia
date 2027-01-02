@@ -142,7 +142,7 @@ Prioritize soft-tissue healing. A-PRF as socket coverage significantly outperfor
 
 **Thread 5 — Anterior esthetic implant, optimal crestal tissue volume needed**
 
-DBBM-C + FGG socket seal (Kim 2024): the graft-plus-seal group lost significantly less width than spontaneous healing at the 1 mm sub-crest level (p=0.049; not shown against the graft alone) — the dimension most critical for esthetic implant emergence profile. This adds operative time and palatal morbidity but is defensible when the site demands maximum horizontal crest width. The flapless version of the FGG seal is described step by step in Irinakis 2007 (periotome extraction, xenograft to the crest, resorbable membrane tucked under undermined facial/palatal tissue, palatal FGG plug sized with a foil template); its rationale is avoiding the papilla loss and keratinized-tissue displacement of a coronally advanced flap. It is a one-case technique paper with no measured outcome, so it tells you how, not how much. ISQ above 70 was seen regardless of ARP method (Kim 2024). Volumetric CBCT confirmation supports this: ARP roughly halves crestal HW-1 loss (0.86 vs 2.03 mm) and improves the Pink Esthetic Score (11.6 vs 9.9, p=0.007) versus spontaneous healing (De Angelis 2022).
+DBBM-C + FGG socket seal (Kim 2024): the graft-plus-seal group lost significantly less width than spontaneous healing at the 1 mm sub-crest level (p=0.049; not shown against the graft alone) — the dimension most critical for esthetic implant emergence profile. This adds operative time and palatal morbidity but is defensible when the site demands maximum horizontal crest width. The flapless version of the FGG seal is described step by step in Irinakis 2007 (periotome extraction, particulate graft — bovine xenograft in the illustrated case — resorbable membrane tucked under undermined facial/palatal tissue, palatal FGG plug sized with a foil template); its rationale is avoiding the papilla loss and keratinized-tissue displacement of a coronally advanced flap. It is a one-case technique paper with no measured outcome, so it tells you how, not how much. ISQ above 70 was seen regardless of ARP method (Kim 2024). Volumetric CBCT confirmation supports this: ARP roughly halves crestal HW-1 loss (0.86 vs 2.03 mm) and improves the Pink Esthetic Score (11.6 vs 9.9, p=0.007) versus spontaneous healing (De Angelis 2022).
 
 **Thread 5b — Esthetic zone planned for early (type-2) implant placement**
 
@@ -205,7 +205,7 @@ A socket with delayed or absent healing is a diagnostic problem before it is a g
 ### 신규 추가 (2026-12-15)
 
 - [[bone-regeneration/ridge-preservation/chang-2021-effect-different-socket-types-implant]] — 후향 (70명·92개, 단일 술자): 무판막 ARP 후 Chang Class I–IV 발치와 분류별 임플란트 생존 95.7% 동일, 상악 총 치료기간만 분류별 차이(Class III 19.0 vs I 15.1개월), 다변량 독립인자는 식립 부위·치주염 원인; Axis 1·Thread 6에 엮음 (`extends` Juodzbalys 2019 분류)
-- [[bone-regeneration/ridge-preservation/irinakis-2007-preserving-socket-dimensions-bone-grafting]] — 기술서 (증례 1례, 2007, J Oral Implantol, DOI 없음): 무판막 이종골+흡수성 막+구개 FGG 소켓 실, 정량 결과 없음; Thread 5에 술식 배경으로만 엮음
+- [[bone-regeneration/ridge-preservation/irinakis-2007-preserving-socket-dimensions-bone-grafting]] — 기술서 (증례 1례, 2007, J Oral Implantol, DOI 10.1563/0.824.1): 무판막 이종골+흡수성 막+구개 FGG 소켓 실, 정량 결과 없음; Thread 5에 술식 배경으로만 엮음
 
 ### 신규 추가 (2026-08-16)
 
