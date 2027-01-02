@@ -138,6 +138,7 @@ The phenotype rule is consistent with propositions 1–2 above: where tissue is 
 
 ## Evidence Limits
 
+- **RT3/Miller Class IV is an evidence vacuum.** [[periodontics/zuhr-2026-soft-tissue-augmentation-rt3-gingival-recession-sr]] (searches to June 2026) found no eligible prospective study with at least 10 patients per group and 6 months of follow-up; all 20 full-text reports were excluded. The authors make no recommendation for any specific surgical approach, so the graft and adjunct rankings on this page must not be extended to RT3.
 - **Long-term data are thin — partly answered, not solved.** Gualtieri 2025 could draw on only one RCT for long-term outcomes; Corekci 2025 followed patients for 6 months; Benfenati 2026 and most trials pooled by Stefanini 2025 stop at 6–12 months. Tavelli 2025 now supplies 3-year randomised data showing that CAF+collagen-matrix margins hold (>90% of sites within 0.5 mm; mRC decline ~7% in both arms). But that is one trial (26 patients, single centre), of a **substitute** rather than sCTG or DGG, at 3 rather than 5–10 years, with Geistlich Pharma author ties and an inconsistent enrolment count (30 participants in abstract/Discussion vs 39 completing 6 months in Results; attrition 13–33% depending on denominator). Long-term stability of autogenous-graft coverage and of keratinized tissue gain is still not addressed by any held trial, and the drop in test-arm complete coverage (60.47%→41.86% of sites) shows that "stable margin" and "stable complete coverage" can diverge.
 - **DGG-vs-SCTG evidence is narrow.** Benfenati 2026 pooled 6 small single-centre RCTs (2–5 per outcome; two from the same institution), RT1 only, without flap-design subgroups; the only moderate-certainty result is a 4.45% complete-coverage difference, and late DGG complications (epithelial overgrowth, cul-de-sac) were not pooled. The page also reports mRC as "MD −0.51 mm", a unit carried from the source that sits oddly with a percentage outcome.
 - **Multiple-recession esthetic estimates are levels, not comparisons.** Stefanini 2025's pooled RES/VAS/MRC/CRC are single-arm estimates with I² 93–99.8%; CAF-vs-tunnel statements are subgroup contrasts only, no PROM study had overall low risk of bias, and the meta-regression text and figure disagree on R²/p (the MRC→VAS null holds either way).
@@ -149,6 +150,7 @@ The phenotype rule is consistent with propositions 1–2 above: where tissue is 
 
 ## 관련 페이지
 
+- [[periodontics/zuhr-2026-soft-tissue-augmentation-rt3-gingival-recession-sr]] — RT3/Miller IV 연조직 증대술 SR: 적격 연구 0편, 특정 술식 권고 불가
 - [[overviews/periodontal-regenerative-platelet-concentrates-overview]] — 혈소판 농축물의 재생 적응증 전반(치주 결손·발치와 등). 이 페이지는 그중 치근피개 적응증만 잘라 다룬다
 - [[overviews/periodontics-treatment-ladder]] — 치주 치료 단계 전체 사다리에서 점막치은 수술이 놓이는 위치
 - [[periodontics/gualtieri-2025-mcaf-gingival-recession-sr-ma]] — 다발 인접 퇴축 mCAF 보조술식 순위의 1차 출처
