@@ -68,7 +68,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 | Confidence | 출처 | 결론 | 수치 |
 |---|---|---|---|
 | **animal** | [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] | **즉시식립으로 발치와 벽 리모델링 예방 불가** (개 5마리, 3개월) | 협측>설측 |
-| **in-vivo** | [[immediate-implant/botticelli-2004-immediate-implant-hard-tissue]] | 막·이식 없으면 4개월에 협측 56% 흡수 | n=21, 4mo |
+| **in-vivo** | [[immediate-implant/botticelli-2004-immediate-implant-hard-tissue]] | 막·이식 없으면 4개월에 협측골 수평 치수 약 56% 흡수(수직 0.3 mm) | n=21, 4mo |
 | **prospective** | [[immediate-implant/esthetic-soft-tissue/chappuis-2013-ridge-alterations-post-extraction-esthetic]] | **얇은 협측벽 (≤1mm) 수직 소실 7.5mm vs 두꺼운 벽 1.1mm** | CBCT, n=39 |
 | **prospective(n=50)** | [[immediate-implant/covani-2010-alveolar-ridge-remodelling-single-tooth]] | 협측 중간부 흡수 39.1% (근원심의 2배); 치조정 56–65% 설측 이동 | ≥6mo |
 | **narrative-review** | [[immediate-implant/esthetic-soft-tissue/chappuis-2017-dimensional-bone-soft-tissue-post-extraction]] | **전방 상악 90%에서 협측골 <1mm**; 2/3가 3개월 내 흡수 | — |
