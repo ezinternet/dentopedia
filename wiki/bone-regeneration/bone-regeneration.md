@@ -2,7 +2,7 @@
 title: "골재생 (general) — bone-regeneration"
 authors: navigation
 year: 2026
-date: 2026-12-08
+date: 2027-01-02
 doi: N/A
 source: navigation
 category: bone-regeneration
@@ -16,21 +16,21 @@ tags: [navigation, category-index, bone-regeneration]
 > - **분야**: 골재생 (general)
 > - **범위**: Guided bone regeneration (GBR), barrier membranes (collagen/crosslinked/PTFE), bone graft substitutes (DBBM/BCP/β-TCP) & biomaterials, horizontal/vertical augmentation, peri-implantitis GBR, animal/biomechanics models.
 > - **하위 카테고리**: [[ridge-preservation]]
-> - **수록 논문**: 119편
+> - **수록 논문**: 122편
 
 ## Three-line Summary
 
 **Scope**: Guided bone regeneration (GBR), barrier membranes (collagen/crosslinked/PTFE), bone graft substitutes (DBBM/BCP/β-TCP) & biomaterials, horizontal/vertical augmentation, peri-implantitis GBR, animal/biomechanics models.
-**Indexed papers**: 119 papers in `wiki/bone-regeneration/`.
+**Indexed papers**: 122 papers in `wiki/bone-regeneration/`.
 **Sub-categories**: [[ridge-preservation]]
 
 ## 세줄요약
 
 **분야**: 골재생 (general)
-**수록 논문**: 119편
+**수록 논문**: 122편
 **하위 카테고리**: ridge-preservation
 
-## Papers in this Category (119)
+## Papers in this Category (122)
 
 | Paper |
 |---|
@@ -76,8 +76,10 @@ tags: [navigation, category-index, bone-regeneration]
 | [[fujioka-kobayashi-2022-synthetic-biomaterials-dbbm-augmentation|Addition of Synthetic Biomaterials to Deproteinized Bovine Bone Mineral (DBBM) for Bone Augmentation — A Preclinical In Vivo Study]] |
 | [[gan-2023-alveolar-bone-morphology-gbr-anterior-maxilla|Alveolar Bone Morphologic Predictors for Guided Bone Regeneration Outcome in Anterior Maxilla]] |
 | [[gapski-2001-incision-design-symphysis-graft-review|Management of incision design in symphysis graft procedures: a review of the literature]] |
+| [[giannini-2026-shed-scaffold-craniofacial-tissue-engineering-sr|Scaffold-based strategies using stem cells from human exfoliated deciduous teeth for craniofacial tissue engineering: a systematic review]] |
 | [[giannotti-2023-autologous-platelet-concentrates-clinical-applications|Progress in Regenerative Medicine: Exploring Autologous Platelet Concentrates and Their Clinical Applications]] |
 | [[gil-marques-2022-bone-block-grafts-finite-element-biomechanics|A Biomechanical Analysis of the Influence of the Morphology of the Bone Blocks Grafts on the Transfer of Tension or Load to the Soft Tissue by Means of the Finite Elements Method]] |
+| [[hasuike-2019-pedicle-periosteum-as-a-barrier|Pedicle Periosteum as a Barrier for Guided Bone Regeneration in the Rabbit Frontal Bone]] |
 | [[haugen-2026-bone-grafts-everything-you-need|Bone Grafts: Everything You Need to Know]] |
 | [[huang-2024-biomaterial-scaffolds-maxillofacial-bone-te|Biomaterial scaffolds in maxillofacial bone tissue engineering: A review of recent advances]] |
 | [[idiri-2023-prf-xenograft-sinus-ridge-augmentation-sr|The Effectiveness of the Addition of Platelet-Rich Fibrin to Bovine Xenografts in Sinus and Bone Ridge Augmentation: A Systematic Review]] |
@@ -123,7 +125,7 @@ tags: [navigation, category-index, bone-regeneration]
 | [[rokn-2011-bone-formation-two-grafting-materials|Bone Formation with Two Types of Grafting Materials: A Histologic and Histomorphometric Study]] |
 | [[saleh-2026-ridge-augmentation-edentulous-maxilla-outcome-measures|Outcome Measures in Alveolar Ridge Augmentation in the Edentulous Maxilla: A Systematic Review and COSMIN Analysis]] |
 | [[sasaki-2021-barrier-membranes-tissue-regeneration-review|Barrier membranes for tissue regeneration in dentistry]] |
-| [[sculean-2015-wound-models-periodontal-bone-regeneration|Wound healing models for the regeneration of periodontal and bone defects]] |
+| [[sculean-2015-wound-models-periodontal-bone-regeneration|Wound Models for Periodontal and Bone Regeneration: the role of biological research]] |
 | [[seiler-2026-resorbable-scaffolds-alveolar-ridge-augmentation-sr|Resorbable scaffolds for alveolar ridge augmentation procedures: A systematic review]] |
 | [[sethi-2020-onlay-bone-grafts-iliac-crest-retrospective|Onlay bone grafts from iliac crest: a retrospective analysis]] |
 | [[simion-1992-jawbone-enlargement-split-crest-gtr|Jawbone enlargement using immediate implant placement associated with a split-crest technique and guided tissue regeneration]] |
@@ -142,6 +144,7 @@ tags: [navigation, category-index, bone-regeneration]
 | [[wang-2025-gelatin-polylactic-acid-pla-membrane-gbr-rct|Comparative Analysis of Gelatin/Polylactic Acid and Commercial PLA Membranes for Guided Bone Regeneration: A Randomized Clinical Trial]] |
 | [[wang-2025-porcine-bovine-xenograft-msfa-arp-sr-ma|Comparative evaluation of porcine and bovine bone xenografts in bone grafting: a systematic review and meta-analysis]] |
 | [[weibull-2008-chin-bone-harvesting-morbidity-long-term|Morbidity after chin bone harvesting--a retrospective long-term follow-up study]] |
+| [[weng-2000-contribution-of-the-periosteum-to-bone|Contribution of the periosteum to bone formation in guided bone regeneration: A study in monkeys]] |
 | [[wessing-2016-noncrosslinked-collagen-membrane-dehisced-implant-rct|A multicenter randomized controlled clinical trial using a new resorbable non-cross-linked collagen membrane for guided bone regeneration at dehisced single implant sites: interim results of a bone augmentation procedure]] |
 | [[wessing-2018-gbr-collagen-membranes-particulate-graft-sr-ma|Guided Bone Regeneration with Collagen Membranes and Particulate Graft Materials: A Systematic Review and Meta-Analysis]] |
 | [[yang-2025-sticky-bone-advances-and-applications|Sticky Bone: Advances and Applications]] |
