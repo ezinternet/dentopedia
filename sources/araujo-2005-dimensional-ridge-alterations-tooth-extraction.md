@@ -8,67 +8,53 @@ category: [bone-regeneration/ridge-preservation]
 pdf_path: /Users/oracleneo/llm-wiki/papers/araujo-2005-dimensional-ridge-alterations-tooth-extraction.pdf
 pdf_filename: araujo-2005-dimensional-ridge-alterations-tooth-extraction.pdf
 source_collection: external
+full_text: false
 ---
+
+> abstract-only — full text not retrieved
 
 ## Three-line Summary
 
-Landmark animal study (12 mongrel dogs, mandibular 3rd/4th premolar distal roots, 1/2/4/8-week histology) establishing the two-phase mechanism of post-extraction ridge resorption for the first time.
+Histological dog experiment on ridge changes after tooth extraction (12 mongrel dogs; distal roots of the mandibular 3rd and 4th premolars; sockets at 1, 2, 4 and 8 weeks; J Clin Periodontol 2005; abstract only).
 
-Buccal bone loss was significantly greater than lingual loss at all time points; phase 1: bundle bone resorption (buccal crest loses height rapidly); phase 2: external surface osteoclast activity on buccal and lingual walls.
+Marked dimensional alterations occurred during the first 8 weeks: osteoclastic activity resorbed the crestal region of both bone walls, height reduction was more pronounced at the buccal than at the lingual aspect, and horizontal bone loss accompanied it.
 
-Buccal ridge resorption after extraction is biologically inevitable, which provides the rationale for alveolar ridge preservation.
+The authors describe two overlapping phases: in phase 1 bundle bone was resorbed and replaced with woven bone, which substantially lowered the buccal crest because it was comprised solely of bundle bone; in phase 2 resorption occurred from the outer surfaces of both walls, for a reason they state is not understood.
 
 ## 세줄요약
 
-고전적 동물 연구(개 12마리, 하악 소구치 발치 후 1·2·4·8주 조직학) — 발치 후 치조제 흡수의 2단계 기전을 최초로 기술.
+발치 후 치조제 변화를 본 개 조직학 실험(잡종견 12마리, 하악 제3·4소구치 원심치근, 1·2·4·8주 발치와; J Clin Periodontol 2005; 초록만 확보).
 
-순측골 소실이 설측보다 모든 시점에서 현저히 크고; 1단계: bundle bone 흡수(순측 치조정 수직 급감); 2단계: 골벽 외측면 파골세포 흡수(수평·수직 추가 감소).
+첫 8주 동안 뚜렷한 치수 변화가 있었다. 파골세포 활동으로 협·설측 골벽의 치조정부가 모두 흡수됐고, 높이 감소는 설측보다 협측에서 더 컸으며 수평 골소실이 함께 나타났다.
 
-발치 후 순측골 흡수는 생물학적으로 불가피 — 발치와 보존술의 근거 기반 landmark 논문.
+저자들은 겹쳐 진행되는 두 단계를 제시했다. 1단계에서는 다발골(bundle bone)이 흡수되어 직조골(woven bone)로 바뀌었고, 협측 치조정은 다발골로만 이루어져 수직으로 크게 낮아졌다. 2단계는 두 골벽의 바깥면에서 일어난 흡수이며, 그 이유는 아직 알 수 없다고 적었다.
+
+## Key Quotes
+
+- "During phase 1, the bundle bone was resorbed and replaced with woven bone." — Abstract
+- "The reason for this additional bone loss is presently not understood." — Abstract
 
 ## 1. Document Information
-- **Journal**: Journal of Clinical Periodontology 2005;32:212-218
-- **Institution**: State University of Maringa (Brazil), Sahlgrenska Academy at Göteborg University (Sweden)
-- **Type**: Animal experiment (조직학적 연구)
-- **Sample**: 12마리 mongrel 개; 하악 제3·4소구치 원심치근 발치; 1/2/4/8주 시점 희생
 
-## 2. Key Contributions
-- 발치 후 치조골 흡수의 **2단계 기전** 최초 기술 (임플란트 식립 타이밍 근거)
-- Bundle bone이 순측 치조정을 구성 → 발치 직후 급격한 수직 소실 설명
-- 순측골이 설측보다 현저히 더 소실되는 임상 관찰의 생물학적 근거 제공
-- 이후 수많은 발치와 보존 및 즉시식립 연구의 토대가 된 landmark paper
+- **Journal**: J Clin Periodontol 2005;32(2):212-218
+- **DOI**: 10.1111/j.1600-051X.2005.00642.x
+- **Institution (corresponding author)**: Department of Dentistry, State University of Maringa, Brazil
 
-## 3. 발치창 치유 2단계 기전
+## 3. Methodology
 
-### Phase 1 — Bundle bone 흡수
-- 발치 즉시: 치주인대 혈행 차단 → bundle bone 혈류 상실
-- Bundle bone → woven bone으로 대체
-- 순측 치조정은 **오로지 bundle bone으로만 구성** → 이 단계에서 수직 높이 급감
-- 설측: 해면골이 함께 있어 소실 상대적으로 적음
+Twelve mongrel dogs were included. In both mandibular quadrants, minute buccal and lingual full-thickness flaps were elevated at the 3rd and 4th premolars, the four premolars were hemi-sected and the distal roots removed. The sites were covered with the mobilized gingival tissue. Extractions and sacrifice were staggered so that every dog contributed sockets representing 1, 2, 4 and 8 weeks of healing. Tissue blocks were decalcified in EDTA, embedded in paraffin, cut in the buccal–lingual plane, stained in haematoxyline eosine and examined in the microscope.
 
-### Phase 2 — 외측면 흡수
-- 순측·설측 골벽 외측 표면에서 파골세포 활동 지속
-- 전체적인 수평 및 수직 골 감소
-- 원인 불명 (disuse atrophy, 혈행 감소, 국소 염증 등 추정)
+## 4. Key Results and Benchmarks
 
-## 4. Key Results
-- **1주**: 발치와 내 혈병·육아조직; 순측·설측 치조정에 파골세포 활동 시작
-- **2주**: 순측 치조정 높이 현저히 감소; 설측은 상대적 보존
-- **4주**: 순측골 소실 지속; woven bone 형성 중
-- **8주**: 순측골 높이가 설측 대비 유의하게 낮음; 두 단계 흡수 완료
+- Marked dimensional alterations occurred during the first 8 weeks after extraction.
+- Osteoclastic activity resorbed the crestal region of both the buccal and the lingual bone wall.
+- Height reduction was more pronounced at the buccal than at the lingual aspect.
+- Horizontal bone loss accompanied the height reduction, caused by osteoclasts in lacunae on the surface of both walls.
+- Phase 1: bundle bone resorbed and replaced with woven bone; substantial vertical reduction of the buccal crest, which was comprised solely of bundle bone.
+- Phase 2: resorption from the outer surfaces of both bone walls; the authors state that the reason is not understood.
+- The two phases overlapped.
 
-## 5. Clinical Implications
-- 발치 후 순측골 소실은 생물학적으로 불가피 → 즉시식립의 예방 효과는 이 연구의 평가 대상이 아님
-- 순측 치조정 보존을 위해 발치와 보존술 필요
-- 박벽형(thin-wall)에서 Phase 1 소실이 더욱 극심
+## 5. Limitations and Future Work
 
-## 6. Related Work
-- Chappuis 2013 (this wiki): 인간에서 발치 후 3D 골 변화 확인 (≤1mm → 7.5mm 소실)
-- Covani 2010 (this wiki): 단일치 발치 후 치조골 재형성 패턴 임상 연구
-- Thoma 2026 (this wiki): ITI Type 1–4 식립 타이밍 근거로 이 연구 인용
-
-## 7. Glossary
-- **Bundle bone (고유치조골)**: 치주인대 Sharpey 섬유가 삽입되는 치조골 내벽; 치아 의존성 조직
-- **Woven bone**: 새로 형성되는 미성숙 골; 이후 lamellar bone으로 교체
-- **Phase 1**: Bundle bone 흡수 → 수직 치조정 소실 (주로 순측)
-- **Phase 2**: 골벽 외측면 파골세포 흡수 → 수평·수직 소실 추가
+- Abstract only; limitations stated by the authors: not reported in the abstract.
+- Measurements in millimetres, week-by-week findings and statistical tests: not reported in the abstract.
