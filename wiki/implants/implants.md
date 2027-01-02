@@ -2,7 +2,7 @@
 title: "임플란트 — implants"
 authors: navigation
 year: 2026
-date: 2026-12-15
+date: 2027-01-02
 doi: N/A
 source: navigation
 category: implants
@@ -16,21 +16,21 @@ tags: [navigation, category-index, implants]
 > - **분야**: 임플란트
 > - **범위**: Implant macrogeometry/thread & design, osseointegration biology, abutment & connection, bone quality/density, FEA stress analysis, failure risk factors & systemic-condition effects, flapless vs flapped surgery, zirconia vs titanium implants, prosthesis misfit — topics without their own subcategory.
 > - **하위 카테고리**: [[full-arch]] · [[isq]] · [[loading-protocol]] · [[mbl]] · [[osseodensification]] · [[osteotomy-thermal]] · [[peri-implantitis]] · [[short-narrow]] · [[soft-tissue]] · [[surface]] · [[survival]] · [[vertical-ridge-augmentation]] · [[vitamin-d]]
-> - **수록 논문**: 101편
+> - **수록 논문**: 103편
 
 ## Three-line Summary
 
 **Scope**: Implant macrogeometry/thread & design, osseointegration biology, abutment & connection, bone quality/density, FEA stress analysis, failure risk factors & systemic-condition effects, flapless vs flapped surgery, zirconia vs titanium implants, prosthesis misfit — topics without their own subcategory.
-**Indexed papers**: 101 papers in `wiki/implants/`.
+**Indexed papers**: 103 papers in `wiki/implants/`.
 **Sub-categories**: [[full-arch]], [[isq]], [[loading-protocol]], [[mbl]], [[osseodensification]], [[osteotomy-thermal]], [[peri-implantitis]], [[short-narrow]], [[soft-tissue]], [[surface]], [[survival]], [[vertical-ridge-augmentation]], [[vitamin-d]]
 
 ## 세줄요약
 
 **분야**: 임플란트
-**수록 논문**: 101편
+**수록 논문**: 103편
 **하위 카테고리**: full-arch, isq, loading-protocol, mbl, osseodensification, osteotomy-thermal, peri-implantitis, short-narrow, soft-tissue, surface, survival, vertical-ridge-augmentation, vitamin-d
 
-## Papers in this Category (101)
+## Papers in this Category (103)
 
 | Paper |
 |---|
@@ -82,6 +82,7 @@ tags: [navigation, category-index, implants]
 | [[kim-2026-proximal-contact-loss-implants-10years|Proximal contact loss between implants loaded for more than 10 years and adjacent teeth]] |
 | [[kocak-oztug-2022-analysis-of-biomarkers-and|Analysis of Biomarkers and Marginal Bone Loss in Platform-Switched and Nonplatform-Switched Implants: A Randomized Clinical Trial]] |
 | [[leblebicioglu-kurtulus-2022-fea-implant-design-bone-density-stress|Finite Element Analysis of Stress Distribution for Different Implant Designs and Bone Densities]] |
+| [[lee-2001-pyramidal-process-palatine-bone-implant|Anatomical study of the pyramidal process of the palatine bone in relation to implant placement in the posterior maxilla]] |
 | [[lee-2018-unilateral-mastication-bone-density-alveolus|Effect of Unilateral Mastication on Bone Density of Alveolus]] |
 | [[lee-2024-characteristics-impacts-implant-displacement-maxillary-sinus|Characteristics and impacts of dental implant displacement into the maxillary sinus]] |
 | [[liu-2019-early-loading-splinted-implants-posterior-mandible-3year|Early loading of splinted implants in posterior mandible: Three-year results of a prospective multicenter study]] |
@@ -127,6 +128,7 @@ tags: [navigation, category-index, implants]
 | [[steigenga-2003-dental-implant-design-long-term-success|Dental implant design and its relationship to long-term implant success]] |
 | [[stilwell-2024-occlusal-considerations-implant-maintenance|Occlusal considerations in maintaining health of implants and their restorations]] |
 | [[tarpara-2025-flapless-flapped-clinical-outcomes-cohort|Comparative Assessment of Clinical Outcomes in Flapless and Flapped Implant Surgical Techniques: A Prospective Cohort Study]] |
+| [[todi-2022-insertion-force-cortical-implants-dried-skulls|Assessment of insertion force for the placement of cortical implants in various anatomic sites in dried human skulls]] |
 | [[walter-2022-two-types-two-piece-dental-implants|Randomized controlled clinical study comparing two types of two‐piece dental implants supporting fixed restorations—Results at 8 years of loading]] |
 | [[wu-2018-submerged-nonsubmerged-internal-hexagonal|Clinical and Radiologic Outcomes of Submerged and Nonsubmerged Bone-Level Implants with Internal Hexagonal Connections in Immediate Implantation: A 5-Year Retrospective Study]] |
 | [[yang-2024-implant-diameter-tapered-stress-insertion|Effects of Dental Implant Diameter and Tapered Body Design on Stress Distribution During Insertion]] |
