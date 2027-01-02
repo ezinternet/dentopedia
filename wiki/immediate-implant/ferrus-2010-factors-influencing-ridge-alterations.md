@@ -10,69 +10,132 @@ evidence_level: prospective
 pdf_path: /Users/oracleneo/llm-wiki/papers/ferrus-2010-factors-influencing-ridge-alterations.pdf
 pdf_filename: ferrus-2010-factors-influencing-ridge-alterations.pdf
 source_collection: external
+pmid: "19912273"
 tags: [immediate-implant, buccal-bone-wall, horizontal-gap, ridge-alteration, extraction-socket, jumping-gap, stratified-analysis, maxilla, premolar]
 relations:
   - type: extends
     target: huynh-ba-2010-analysis-socket-bone-wall
-    note: "same 93-site Sanz/Lindhe multicenter trial cohort (not independent): Huynh-Ba reports the baseline buccal-wall thickness at extraction, this paper follows the same sites to 16-week re-entry and shows how wall thickness and gap size modify healing"
+    note: "Huynh-Ba reports socket-wall widths at 93 sites in a multicenter immediate-implant study (0.8 mm anterior, 1.1 mm premolar buccal, as here); this paper reports 16-week re-entry changes stratified by wall thickness, location, extraction cause and gap size"
   - type: reinforces
     target: botticelli-2004-immediate-implant-hard-tissue
-    note: "independent human cohort with the same 4-month re-entry design; both find the buccal gap fills with bone even when wide (here 1.9 mm absolute fill for gaps >1 mm). This paper adds that percentage fill is not better for large gaps (median 67%), qualifying 'predictable' resolution"
-  - type: reinforces
-    target: araujo-2006-tissue-modeling-implant-extraction-sockets
-    note: "independent species/design (dog histology) agreeing that wide buccal gaps are filled with new bone during healing, though Araujo also shows buccal crest apical migration after 12 weeks, consistent with the vertical crest loss here"
+    note: "the authors state their findings agree with Botticelli 2004 in most aspects (gap fill with new bone at 4 months); they add that large buccal gaps will not predictably be completely resolved"
 ---
 
 ## Three-line Summary
 
-Secondary stratified analysis of a prospective multicenter RCT cohort (93 subjects, one immediate Astra Tech OsseoSpeed implant each in maxillary sites 15–25; group A/B data pooled) measuring mid-buccal hard-tissue change from placement to 16-week re-entry, stratified by site (anterior vs premolar), extraction cause, buccal-wall thickness (≤1 vs >1 mm) and horizontal buccal gap (≤1 vs >1 mm).
+Analysis of data from a multicenter controlled clinical trial (93 subjects, one immediate implant each in maxillary sites 15–25; both treatment groups pooled) of mid-buccal hard-tissue change from implant placement to 16-week re-entry, stratified by implant location, cause of extraction, buccal-wall thickness and horizontal buccal gap size.
 
-Thick walls (>1 mm; n=27) lost less horizontal ridge (21% vs 43%, P=0.0095) and showed higher percentage gap fill (84% vs 67%, P=0.0478) than thin walls (≤1 mm; n=66); premolar sites filled more gap in mm than anterior sites (1.8 vs 1.1 mm, P=0.0032), but vertical crest loss differences (about −1.4 vs −0.7 mm) were NOT significant (P=0.10, 0.061, 0.098), and large gaps (>1 mm) had median fill of only 67%.
+Sites with a buccal wall >1 mm (n=27) versus ≤1 mm (n=66) had smaller percentage horizontal ridge reduction (21% vs 43%, P=0.0095) and higher percentage gap fill (84% vs 67%, P=0.0478); premolar sites filled more horizontal gap than incisor–canine sites (1.8 vs 1.1 mm, P=0.0032); the tabulated vertical crest differences were not significant for any of the four factors (P=0.061–0.19).
 
-Bivariate, unadjusted t-tests/Wilcoxon with no multiplicity correction and a manufacturer research grant: the thin-wall/large-gap risk signal is consistent but exploratory, and a thick wall does not reliably prevent vertical crest loss (SD 1.3 mm).
+The authors conclude that buccal-wall thickness and horizontal gap size influenced the hard-tissue alterations, and state that large buccal gaps will not predictably be completely resolved.
 
 ## 세줄요약
 
-다기관 전향적 RCT 코호트의 2차 층화 분석 (93명, 상악 15–25 부위에 Astra Tech OsseoSpeed 즉시식립 1개씩; A/B군 자료 합산): 식립 시점부터 16주 재진입까지 협측 중앙부 경조직 변화를 부위(전치부 vs 소구치부)·발치 원인·협측골 두께(≤1 vs >1 mm)·수평 협측 간극(≤1 vs >1 mm)별로 비교.
+다기관 대조 임상시험 자료 분석 (93명, 상악 15–25 부위 즉시식립 임플란트 (immediate implant) 1개씩, 두 치료군 합산): 식립 직후부터 16주 재진입 (re-entry)까지 협측 중앙부 경조직 변화를 식립 부위, 발치 원인, 협측골 두께 (buccal bone wall thickness), 수평 협측 간극 (horizontal buccal gap) 크기로 층화해 비교.
 
-두꺼운 협측골 (>1 mm; n=27)은 얇은 협측골 (≤1 mm; n=66)보다 수평 치조제 감소가 작고 (21% vs 43%, P=0.0095) 간극 충전율이 높았으며 (84% vs 67%, P=0.0478), 소구치부는 전치부보다 간극 충전량이 컸지만 (1.8 vs 1.1 mm, P=0.0032), 수직 치조정 감소 차이 (약 −1.4 vs −0.7 mm)는 모두 비유의 (P=0.10, 0.061, 0.098)였고 큰 간극 (>1 mm)의 충전율 중앙값은 67%에 그쳤다.
+협측골 >1 mm (n=27)는 ≤1 mm (n=66)보다 수평 치조제 감소율 (horizontal ridge reduction)이 작고 (21% vs 43%, P=0.0095) 간극 충전율 (gap fill)이 높았으며 (84% vs 67%, P=0.0478), 소구치부 (premolar)는 절치·견치부보다 수평 간극 충전량이 컸고 (1.8 vs 1.1 mm, P=0.0032), 표에 제시된 수직 치조정 (vertical crest) 변화 차이는 네 요인 모두 비유의 (P=0.061–0.19).
 
-이변량·비보정 검정, 다중비교 보정 없음, 제조사 연구비 지원: 얇은 협측골·큰 간극이 위험하다는 신호는 일관되지만 탐색적이며, 두꺼운 협측골이 수직 치조정 소실을 안정적으로 막아주지는 못한다 (SD 1.3 mm).
+저자들은 협측골 두께와 수평 간극 크기가 경조직 변화에 영향을 주었다고 결론지었으며, 큰 협측 간극은 예측 가능하게 완전히 해소되지 않을 것이라고 기술.
 
 ## Summary
-Ferrus and colleagues re-analysed the 93-subject Sanz/Lindhe multicenter trial of maxillary Type I (immediate) single implants, pooling both implant-geometry arms and stratifying mid-buccal measurements at 16-week re-entry by four factors. Horizontal ridge thickness fell by about 1 mm (32–43%) in nearly every stratum; the exception was sites with a buccal wall >1 mm thick, where loss was 21% versus 43% for thin walls. The absolute amount of buccal gap fill rose with gap size (1.9 mm for gaps >1 mm vs 0.7 mm for ≤1 mm), but percentage fill did not (69% vs 77%, NS; median 67% vs 100%), so a large gap was often not fully closed. Vertical crest reduction was numerically larger in anterior, thin-wall and small-gap sites (about −1.2 to −1.4 mm vs −0.4 to −0.7 mm) but none of these differences reached significance. The authors suggest anterior sites look worse mainly because their walls are thinner and gaps smaller, and that large gaps may benefit from grafting, a point they did not test.
+Ferrus and colleagues pooled both groups of a multicenter trial in which 93 subjects each received one immediate implant in maxillary sites 15–25, and compared mid-buccal measurements at placement and 16-week re-entry across four stratifications. Buccal walls >1 mm thick were associated with less percentage horizontal ridge reduction and better percentage gap fill than walls ≤1 mm. Premolar sites had thicker buccal walls, larger baseline gaps and more millimetres of horizontal gap fill than incisor–canine sites. Larger gaps gained more bone in millimetres, but percentage fill was not significantly different (mean 69% vs 77%, P=0.3541; median 67% vs 100%). The tabulated vertical crest changes did not differ significantly for any factor.
 
 ## Key Contributions
-- Stratifies the same 93 immediate-implant sites by location, extraction cause, wall thickness and gap size, giving a human map of which baseline features modify 16-week buccal healing.
-- Thick buccal wall (>1 mm): horizontal ridge reduction 21% vs 43%, percentage gap fill 84% vs 67%; no significant vertical-crest benefit (P=0.061).
-- Gap size: absolute fill 1.9 vs 0.7 mm, residual gap 0.8 vs 0.3 mm (P=0.0002); large gaps do not predictably close completely (median fill 67%).
-- Cause of extraction (periodontitis vs not) did not change horizontal ridge reduction or gap fill; only the vertical defect depth and its absolute fill differed (baseline R–D 5.3 vs 7.9 mm).
-- Interprets the anterior/premolar difference as probably mediated by wall thickness and gap size rather than site per se.
+- Anterior sites may be more susceptible to ridge alterations than premolar sites; the authors add that this may relate not solely to location but more to buccal-wall thickness and gap size.
+- The larger the horizontal gap, the greater the amount of new bone, but percentage gap fill was greater in small defects; large buccal gaps will not predictably be completely resolved, and in such situations grafting materials may improve outcomes (not tested in this report).
+- A thick buccal wall will not consistently prevent crestal resorption (R–C −0.4±1.3 mm).
+- Conclusion: buccal bone wall thickness and horizontal gap dimension significantly influenced the hard-tissue alterations.
 
 ## Methodology
-Stratified secondary analysis of a prospective randomized multicenter trial (parent: Sanz et al. 2009, implant geometry; not held). 93 subjects, single immediate implants (Astra Tech MicroThread OsseoSpeed, 4–4.5 mm in 92%) in positions 15–25; 39 anterior, 54 premolar; 16 periodontitis extractions. Mid-buccal S–IC, S–OC, R–D and R–C measured at surgery and 16-week re-entry; wall thickness measured 1 mm apical of the crest. Student t-test and Wilcoxon rank-sum, two-sided, no multiplicity adjustment. Funded by Astra Tech AB.
+- **Design**: secondary report on a prospective, randomized-controlled multicenter clinical trial described in Sanz et al. 2009 (implant geometry); key words: "controlled clinical trial". The authors assumed the alterations were independent of group allocation (A or B) and pooled both groups.
+- **Subjects**: 93 subjects, single-tooth implants (MicroThread OsseoSpeed, Astra Tech AB) placed immediately into maxillary extraction sockets, tooth locations 15–25.
+- **Timing of measurement**: immediately after implant installation and at re-entry 16 weeks later, mid-buccal.
+- **Landmarks**: S–IC (implant surface to inner bone crest, horizontal gap); S–OC (implant surface to outer bone crest); R–D (implant rim to base of defect); R–C (implant rim to bone crest, vertical). Buccal wall thickness measured at surgery 1 mm apical of the crest; IC and OC are also 1 mm apical of the crest.
+- **Strata**: anterior (incisors, canines) vs posterior (first and second premolars); periodontitis vs non-periodontitis; buccal wall ≤1 vs >1 mm; horizontal gap ≤1 vs >1 mm.
+- **Statistics**: mean and SD; two-sided Student t-test and Wilcoxon rank-sum test; P≤0.05 significant; no adjustment for multiple tests.
+- **Funding**: research grant from AstraTech AB.
 
 ## Results
-| Stratum (n) | Horizontal ridge reduction S–OC | Horizontal gap fill S–IC | Vertical crest change R–C |
+### Baseline (Table 1)
+
+| Item | Value (total n=93) |
+|---|---|
+| Reason for extraction | caries/endodontic 63 (68%), periodontitis 16 (17%), trauma 10 (11%), other 4 (4%) |
+| Teeth | anterior (incisors, canines) 39 (42%), posterior (premolars) 54 (58%) |
+| Implant length | 9 mm 3, 11 mm 19, 13 mm 42, 15 mm 21, 17 mm 7, 19 mm 1 |
+| Implant diameter | 3.5 mm 1, 4 mm 44, 4.5 mm 42, 5 mm 6 |
+
+Values are mean±SD in mm unless stated. "Fill/reduction" is the change from surgery to 16-week re-entry. For R–C the authors define the value as positive when the implant rim is apical of the bone crest and negative when it is coronal to it.
+
+### Location (Table 2)
+
+| Parameter | Anterior (n=39) | Posterior (n=54) | P |
 |---|---|---|---|
-| Anterior (39) vs premolar (54) | 1.0 mm (42%) vs 1.1 mm (32%); NS | 1.1 vs 1.8 mm, P=0.0032; % fill 75 vs 69 NS | −1.4 vs −0.7 mm; NS (P=0.10) |
-| Periodontitis (16) vs non (77) | 1.1 mm (41%) vs 1.1 mm (35%); NS | 1.3 vs 1.5 mm (67% vs 72%); NS | −0.4 vs −1.1 mm; NS (P=0.19) |
-| Thin ≤1 mm (66) vs thick >1 mm (27) | 1.2 vs 0.9 mm NS; % 43 vs 21, P=0.0095 | % fill 67 vs 84, P=0.0478 | −1.2 vs −0.4 mm; NS (P=0.061) |
-| Gap ≤1 mm (33) vs >1 mm (60) | 0.8 vs 1.2 mm NS | 0.7 vs 1.9 mm, P<0.001; % fill 77 vs 69 NS (median 100 vs 67) | −1.4 vs −0.7 mm; NS (P=0.098) |
+| Buccal wall thickness | 0.8±0.4 | 1.1±0.5 | 0.0002 |
+| S–OC at surgery → re-entry | 2.3±1 → 1.4±1.1 | 3.5±1 → 2.4±1.1 | — |
+| S–OC reduction, mm | 1±0.9 | 1.1±1.1 | 0.4266 |
+| S–OC reduction, mean % (median %) | 42±46 (50) | 32±29 (33) | 0.2132 |
+| S–IC at surgery → re-entry | 1.5±0.8 → 0.4±0.6 | 2.5±1.1 → 0.8±0.8 | re-entry 0.045 |
+| S–IC fill, mm | 1.1±0.8 | 1.8±1.2 | 0.0032 |
+| S–IC fill, mean % (median %) | 75±37 (100) | 69±38 (75) | 0.4579 |
+| R–D fill, mm | 5±4.4 | 5.3±3.5 | 0.6843 |
+| R–D fill, mean % (median %) | 63±45 (82) | 70±33 (83) | 0.3607 |
+| R–C change | −1.4±2.5 | −0.7±1.4 | 0.1039 |
 
-Baseline: buccal wall 0.8±0.4 mm anterior vs 1.1±0.5 mm premolar (P=0.0002); baseline gap 1.5 vs 2.5 mm. Vertical defect (R–D) filled by about 5 mm (mean 59–71%) in all strata.
+### Cause of extraction (Table 3)
 
-## Clinical insights
-- **Wall thickness is the modifiable-by-selection factor.** The anterior maxilla is where thin walls concentrate (0.8 mm mean here); thin-wall sites lost twice the horizontal ridge percentage of thick-wall sites (43% vs 21%), so site selection and any augmentation plan should key on measured wall thickness rather than tooth position alone.
-- **A gap closing is not the same as ridge contour being preserved.** Gaps filled with bone (and often completely, median 100% in small gaps), yet mid-buccal ridge thickness still fell by about 1 mm in most strata. Gap fill and buccal contour are different outcomes.
-- **Large gaps are less predictable.** Median fill of 67% and a 0.8 mm residual gap in >1 mm gaps support, but do not test, the idea that grafting could help in large gaps; the grafting threshold itself comes from other pages (see below).
-- **Reading caution.** The abstract and discussion say thickness and location "significantly" influenced vertical crest loss; the tables show they did not (P=0.061–0.10). Trust the tables: the vertical-crest signal is a trend only. Also note the tooth-site, wall and gap effects are confounded in this bivariate analysis, and the study was manufacturer funded.
+| Parameter | Periodontitis (n=16) | Non-periodontitis (n=77) | P |
+|---|---|---|---|
+| S–OC reduction, mm | 1.1±0.8 | 1.1±1.1 | 0.9541 |
+| S–OC reduction, mean % (median %) | 41±29 (50) | 35±39 (33) | 0.6089 |
+| S–IC at surgery | 2.1±1.1 | 2.1±1.1 | 0.8283 |
+| S–IC fill, mm | 1.3±1.1 | 1.5±1.1 | 0.4539 |
+| S–IC fill, mean % (median %) | 67±37 (75) | 72±37 (100) | 0.6308 |
+| R–D at surgery | 5.3±2.1 | 7.9±3.5 | 0.004 |
+| R–D fill, mm | 2.9±2.2 | 5.7±4 | 0.0077 |
+| R–D fill, mean % (median %) | 59±40 (60) | 69±38 (83) | 0.3737 |
+| R–C change | −0.4±1.2 | −1.1±2.1 | 0.1874 |
+
+### Buccal wall thickness (Table 4)
+
+| Parameter | ≤1 mm (n=66) | >1 mm (n=27) | P |
+|---|---|---|---|
+| Wall thickness | 0.7±0.2 | 1.6±0.3 | — |
+| S–OC reduction, mm | 1.2±1 | 0.9±1.2 | 0.2633 |
+| S–OC reduction, mean % (median %) | 43±37 (50) | 21±34 (25) | 0.0095 |
+| S–IC at surgery → re-entry | 2.2±1 → 0.7±0.8 | 2±1.4 → 0.4±0.6 | re-entry 0.061 |
+| S–IC fill, mm | 1.4±1 | 1.6±1.4 | 0.4671 |
+| S–IC fill, mean % (median %) | 67±40 (67) | 84±28 (100) | 0.0478 |
+| R–D fill, mm | 5.1±4 | 5.4±3.6 | 0.7353 |
+| R–D fill, mean % (median %) | 63±42 (80) | 79±27 (88) | 0.0831 |
+| R–C change | −1.2±2.1 | −0.4±1.3 | 0.061 |
+
+### Horizontal gap size (Table 5; large gap is ">1 mm" in the text and "≥2" in the Table 5 header)
+
+| Parameter | S–IC ≤1 mm (n=33) | Large gap (n=60) | P |
+|---|---|---|---|
+| S–OC at surgery | 2±0.6 | 3.6±0.9 | — |
+| S–OC reduction, mm | 0.8±0.7 | 1.2±1.1 | 0.1144 |
+| S–OC reduction, mean % (median %) | 43±44 (50) | 32±32 (33) | 0.1835 |
+| S–IC at surgery → re-entry | 0.9±0.2 → 0.3±0.5 | 2.8±0.9 → 0.8±0.8 | re-entry 0.0002 |
+| S–IC fill, mm | 0.7±0.6 | 1.9±1.1 | reported as 0 |
+| S–IC fill, mean % (median %) | 77±50 (100) | 69±29 (67) | 0.3541 |
+| R–D at surgery | 5.8±3.7 | 8.4±2.9 | 0.0003 |
+| R–D fill, mm | 3.5±4.1 | 6.1±3.4 | 0.0016 |
+| R–D fill, mean % (median %) | 60±52 (83) | 71±30 (82) | 0.2041 |
+| R–C change | −1.4±2.9 | −0.7±1.2 | 0.0976 |
+
+## Limitations
+Stated by the authors:
+- Linear mid-buccal measurements describe a two-dimensional change, whereas in the bivariate analysis they were translated to represent a three-dimensional alteration.
+- Normal distribution could not be assumed in all groups after stratification; some samples were too small for the central limit theorem.
+- No adjustment for multiple tests, so multiplicity problems should be taken into account.
 
 ## Related Papers
-- [[immediate-implant/anatomic-assessment/huynh-ba-2010-analysis-socket-bone-wall]] — same trial cohort (not independent); baseline wall thickness at extraction, of which this paper is the 16-week outcome counterpart.
-- [[immediate-implant/botticelli-2004-immediate-implant-hard-tissue]] — independent human cohort, same re-entry design; agrees that gaps fill with bone, while this paper adds the percentage-fill qualification for large gaps.
-- [[immediate-implant/araujo-2006-tissue-modeling-implant-extraction-sockets]] — dog histology; wide gaps fill, with later buccal crest migration.
-- [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] — later RCT by the same group testing xenograft in buccal gaps ≥3 mm; the question this paper raises but does not test.
-- [[immediate-implant/gap-grafting/greenstein-2013-managing-buccal-gap-immediate-implant]] — narrative review thresholds for when gaps need grafting.
-- [[immediate-implant/esthetic-soft-tissue/evans-2008-esthetic-outcomes-immediate-implant]] — cited in this paper's discussion on thin-site soft-tissue recession and buccal shoulder position.
-- [[immediate-implant/esthetic-soft-tissue/chappuis-2013-ridge-alterations-post-extraction-esthetic]] — thin facial wall as predictor of post-extraction resorption; related thin-wall concept.
+- [[immediate-implant/anatomic-assessment/huynh-ba-2010-analysis-socket-bone-wall]] — socket-wall widths at 93 extraction sites within a multicenter immediate-implant study (abstract held): buccal 0.8 mm anterior, 1.1 mm premolar; no healing outcome.
+- [[immediate-implant/botticelli-2004-immediate-implant-hard-tissue]] — 18 subjects, 21 sites, 4-month re-entry; the marginal gap resolved with new bone. Ferrus reports agreement in most aspects, and adds that large gaps will not predictably be completely resolved.
+- [[immediate-implant/araujo-2006-tissue-modeling-implant-extraction-sockets]] — dog study: gap filled with woven bone at 4 weeks; buccal crest more than 2 mm apical of the SLA surface border at 12 weeks. (A different 2006 paper by Araújo from the one Ferrus cites.)
+- [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] — RCT (86 subjects, anterior maxilla) of DBBM-C in the gap: horizontal buccal crest reduction 1.1 mm vs 1.6 mm without graft at 16 weeks (P=0.02). Ferrus suggested, without testing, that grafting may help large gaps.
+- [[immediate-implant/gap-grafting/greenstein-2013-managing-buccal-gap-immediate-implant]] — narrative review: gaps <2 mm usually fill spontaneously, above 2 mm fill is less predictable.
+- [[immediate-implant/esthetic-soft-tissue/evans-2008-esthetic-outcomes-immediate-implant]] — cited by Ferrus on biotype and recession; the held page reports thin vs thick biotype recession 1.0 vs 0.7 mm (P=0.187).
+- [[immediate-implant/esthetic-soft-tissue/chappuis-2013-ridge-alterations-post-extraction-esthetic]] — post-extraction (no implant), 8 weeks: median vertical bone loss 7.5 mm with walls ≤1 mm vs 1.1 mm with thick walls.
