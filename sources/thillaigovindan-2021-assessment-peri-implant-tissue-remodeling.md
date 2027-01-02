@@ -4,90 +4,106 @@ authors: Ranjani Thillaigovindan, Shyam Singh, Ranukumari, Shakila, Eswaran
 year: 2021
 doi: 10.19070/2377-8075-21000396
 category: [immediate-implant/esthetic-soft-tissue]
-source_collection: pubmed-abstract
-full_text: false
+pdf_path: /Users/oracleneo/llm-wiki/papers/thillaigovindan-2021-assessment-peri-implant-tissue-remodeling.pdf
+pdf_filename: thillaigovindan-2021-assessment-peri-implant-tissue-remodeling.pdf
+source_collection: external
 ---
-
-> [!warning] Full text unavailable (2026-12-22)
-> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 
-Small 1-year prospective pilot that independently re-measures the same outcome set as the foundational single-arm study [[immediate-implant/esthetic-soft-tissue/kan-2003-immediate-placement-provisionalization-anterior]] (100% survival, midfacial recession, papilla loss after immediate placement + immediate provisionalization in the maxillary anterior) and the 5-year follow-up [[immediate-implant/esthetic-soft-tissue/slagter-2021-immediate-single-implant-provisionalization-5year]]; it adds a larger papilla-height loss (~1.3 mm) and an attached-mucosa-width loss (~1.3 mm) not captured there, but the paper is internally inconsistent and very low-powered (n = 6), so it carries low evidence weight.
+One-year prospective pilot of immediate placement and provisionalization in the maxillary anterior region, reporting papilla height, attached mucosa width and marginal bone level against pre-extraction values; it cites, and addresses the same setting as, [[immediate-implant/esthetic-soft-tissue/kan-2003-immediate-placement-provisionalization-anterior]].
 
 ## Three-line Summary
 
-One-year prospective pilot study of 6 men (19-45 yr) with unrestorable maxillary central incisors treated with atraumatic periotome extraction, immediate Nobel Biocare implant placement and same-day indirect acrylic provisional restoration (implant-protected occlusion; definitive metal-ceramic crown at 3 months); soft-tissue and radiographic parameters compared with pre-extraction baseline at 3, 6 and 12 months by repeated-measures ANOVA.
+One-year prospective pilot study in six male patients (19-45 years): immediate implant placement and provisional restoration after extraction of maxillary central incisors, with measurements at 3, 6 and 12 months compared with pre-extraction values (repeated-measures one-way ANOVA).
 
-Implant success was 100%; mesial and distal marginal bone level showed no significant change (12-month net -0.25 +/- 0.63 mm mesial, +0.31 +/- 0.59 mm distal), but mesial and distal papilla height fell by 1.3 mm (both P = 0.00) and attached mucosa width by 1.34 mm, with most of the loss within 6 months and a stable plateau thereafter.
+Implant success was 100% with no significant change in mesial or distal marginal bone level; by 12 months mesial and distal papilla height had each decreased by 1.30 mm and attached mucosa width by 1.34 mm (all P = 0.00).
 
-Papilla and keratinized-tissue loss occur even with an intact labial plate and immediate provisionalization, while crestal bone stays stable; however, n = 6, no control group, no sample-size calculation, ambiguous sign conventions and internal inconsistencies in implant counts and p-values mean the numbers should be read as hypothesis-generating only.
+The authors conclude that favorable success rates and peri-implant tissue response were achieved with immediate provisional restoration in the esthetic zone, but that bone was not regularly maintained at the original levels.
 
 ## 세줄요약
 
-1년 전향 파일럿 연구: 복원 불가능한 상악 중절치를 가진 남성 6명(19-45세)에서 외상 최소 발치 후 즉시 임플란트(Nobel Biocare) 식립과 당일 간접법 아크릴 임시보철(임플란트 보호 교합) 장착, 3개월에 최종 금속-도재 크라운; 발치 전 기저값 대비 3·6·12개월 연조직·방사선 지표를 반복측정 ANOVA로 비교.
+1년 전향 파일럿 연구(남성 환자 6명, 19-45세): 상악 중절치 발치 후 즉시 임플란트 식립과 임시수복(provisional restoration)을 시행하고, 발치 전 값과 3·6·12개월 값을 반복측정 일원분산분석(repeated measures one-way ANOVA)으로 비교.
 
-임플란트 성공률 100%; 근·원심 변연골 수준은 유의한 변화 없음(12개월 순변화 근심 -0.25 ± 0.63 mm, 원심 +0.31 ± 0.59 mm)이나 근·원심 유두 높이는 각각 1.3 mm 감소(모두 P = 0.00), 부착 점막 폭은 1.34 mm 감소하였고 대부분 6개월 이내에 발생한 뒤 유지됨.
+임플란트 성공률 100%, 근·원심 변연골 수준(marginal bone level, MBL)은 유의한 변화 없음; 12개월까지 근·원심 유두 높이(papilla height)는 각각 1.30 mm, 부착 점막 폭(width of attached mucosa)은 1.34 mm 감소(모두 P = 0.00).
 
-labial plate가 온전하고 즉시 임시보철을 해도 유두와 각화조직 손실은 발생하지만 치조정 골은 안정적이었다; 다만 n = 6, 대조군·표본크기 산정 없음, 부호 표기 모호, 임플란트 수·p값의 내적 불일치로 가설 생성 수준으로만 해석해야 함.
+저자들은 심미부에서 즉시 임시수복으로 양호한 성공률과 임플란트 주위 조직 반응을 얻었으나, 골이 원래 수준으로 일정하게 유지되지는 않았다고 결론지음.
+
+## Key Quotes
+
+- "of maxillary anterior region was done in six patients" — p. 1
+- "no significant change in the mesial and distal marginal bone level" — p. 1
+- "pretreatment to 6 months (MD = 1.30 ± 0.20 SE, P = 0.00)" — p. 3
+- "(MD = 1.34 ± 0.10 SE, P = 0.00) the changes are significant" — p. 4
+- "bone was not regularly maintained at the original levels" — p. 5
 
 ## 1. Document Information
-- **Journal**: Int J Dentistry Oral Sci (IJDOS) 2021;08(03):2014-2019 (open access; published 17 March 2021)
+- **Journal**: International Journal of Dentistry and Oral Science 2021;08(03):2014-2019 (open access; published 17 March 2021)
 - **DOI**: 10.19070/2377-8075-21000396
-- **Institution**: Department of Prosthodontics, Thai Moogambigai Dental College and Hospital, Chennai, India (with co-authors from Gwalior and Puducherry, India)
+- **Institution**: Department of Prosthodontics, Thai Moogambigai Dental College and Hospital, Chennai, India (first author); co-authors in Gwalior, Puducherry and Chennai, India
 
 ## 2. Key Contributions
-- Reports 12-month hard and soft tissue remodeling around immediately placed and immediately provisionalized single implants in the maxillary anterior, using pre-extraction values as baseline.
-- Quantifies papilla height loss (mesial 1.3 mm, distal 1.3 mm at 12 months) and attached mucosa width loss (1.34 mm) in a small pilot cohort.
-- Reports no significant change in mesial/distal marginal bone level and 100% implant success.
-- States feasibility goal for a future larger study, suggesting GBR or autogenous tooth-bone graft for sockets with facial bone defects (authors' suggestion, not tested).
+- Reports hard and soft tissue measurements up to 12 months around immediately placed and immediately provisionalized maxillary anterior implants, with pre-extraction values as baseline.
+- Reports decreases in mesial and distal papilla height and attached mucosa width, with no significant change in marginal bone level and 100% implant success.
+- Describes the pilot as a way to evaluate the feasibility of resources and follow-up problems before a large-scale study.
 
 ## 3. Methodology and Architecture
-- **Design**: Single-arm prospective pilot, no control group. Ethical committee clearance and patient consent stated.
-- **n**: 6 male patients, age 19-45 years, good health; implants = central incisors (Methods). Discussion text refers to 20 implants (see Limitations).
-- **Inclusion**: unrestorable maxillary anterior teeth (vertical fracture, avulsion, endodontic failure without infection), adequate bone quantity/quality (Misch D2). **Exclusion**: failing teeth with bone defect or infection.
-- **Surgery**: periotome extraction by oral surgeon; labial plate integrity checked with periodontal probe; osteotomy through socket with twist drill; longest/widest feasible implant (Nobel Biocare); primary stability by engaging palatal wall and placing the implant 4-5 mm beyond the socket apex (Discussion: engaged 3-5 mm apical bone; placed 1-2 mm below the alveolar crest; reported size 5 mm diameter x 14 or 16 mm length). No socket grafting reported. Pre-operative antibiotic and anxiolytic, 0.12% chlorhexidine rinse for 3 days.
-- **Provisional**: custom indirect tooth-colored acrylic provisional (straight or angulated abutment) within 24 hours, implant-protected (non-functional) occlusion; definitive metal-ceramic crown at 3 months.
-- **Outcomes** (baseline = pre-extraction; follow-up at 3, 6, 12 months): mesial/distal crestal bone height to CEJ on digital radiovisiography (Schick 33), mid-facial soft tissue margin level relative to adjacent teeth, mesial and distal papilla height, keratinized/attached mucosa width, probing depth (6 sites), mucosal thickness, modified plaque index; soft tissue measured to nearest 0.5 mm with Williams probe.
-- **Statistics**: repeated-measures one-way ANOVA with pairwise mean differences (MD +/- SE).
+- **Design**: prospective pilot study; patient consent and ethical committee clearance stated.
+- **n**: six male patients, 19-45 years, good health; central incisors extracted.
+- **Selection**: non-restorable maxillary anterior teeth (vertical fracture, avulsed teeth, endodontic failure without signs of infection), adequate bone quantity and quality (D2, Misch classification). Failing teeth with bone defect and evidence of infection were excluded.
+- **Preparation**: antibiotics and an anti-anxiety drug from the previous night; 0.12% chlorhexidine mouthwash 2-3 times for 3 days before surgery.
+- **Surgery**: extraction by an oral and maxillofacial surgeon (periotome); labial plate integrity verified with a periodontal probe; placement by an implantologist (Nobel Biocare); osteotomy through the socket with a twist drill; longest and widest possible implant; primary stability by engaging the palatal wall and placing the implant 4-5 mm beyond the socket apex; non-resorbable silk sutures interdentally.
+- **Implant position and size (Discussion)**: 5 mm diameter, 16 mm and 14 mm lengths; 1-2 mm below the alveolar crest; 3-5 mm of apical bone engaged.
+- **Restoration**: straight or angulated abutment, indirect custom acrylic provisional (within 24 hours), implant-protected occlusion; permanent metal-ceramic restoration after three months.
+- **Outcomes** (baseline = before extraction; follow-up at 3, 6, 12 months): mesial and distal crestal bone height to the cementoenamel junction (digital radiovisiography, Schick 33); soft tissue margin level, mesial and distal papilla height, keratinized mucosa width, probing depth, mucosal thickness (nearest 0.5 mm, Williams probe; a titanium-tipped probe around implants during follow-up); modified plaque index.
+- **Statistics**: repeated-measures one-way ANOVA.
 
 ## 4. Key Results and Benchmarks
-Table 2 mean +/- SD changes (as printed; column headers in the paper are mislabeled and the sign convention is not defined — the text states these are reductions in papilla height and attached mucosa width):
+**Table 1, marginal bone level (mean ± SD, column headers as printed)**
 
-| Parameter | Pre to 3 mo | Pre to 6 mo | Pre to 12 mo |
-|---|---|---|---|
-| Papilla height, mesial (mm) | 1.00 +/- 0.22 (P = 0.00) | 1.30 +/- 0.20 (P = 0.00) | 1.30 +/- 0.20 (P = 0.00); ANOVA F = 12.71, P < 0.01 |
-| Papilla height, distal (mm) | 0.70 +/- 0.12 (P = 0.00) | 1.20 +/- 0.12 (P = 0.00) | 1.30 +/- 0.12 (P = 0.00) |
-| Width of attached mucosa (mm) | 0.64 +/- 0.10 (P = 0.00) | 1.34 +/- 0.10 (P = 0.00) | 1.34 +/- 0.10 (P = 0.00) |
-| Mid-facial marginal gingiva level (mm) | 0.60 +/- 0.37 | -0.10 +/- 0.37 | -0.10 +/- 0.37 (3-6 mo interval MD -0.70 +/- 0.12, P < 0.02) |
-| Mesial marginal bone level (mm) | -0.18 +/- 0.34 | -0.01 +/- 0.41 | -0.25 +/- 0.63 (n.s.) |
-| Distal marginal bone level (mm) | -0.14 +/- 0.29 | 0.38 +/- 0.54 | 0.31 +/- 0.59 (n.s.) |
-| Modified plaque index | 0.80 +/- 0.20 (P < 0.05) | 0.20 +/- 0.20 | 0.20 +/- 0.20; ANOVA F = 4.24, P = 0.03 |
-| Mucosal thickness (mm) | 1.8 +/- 0 at baseline; 1.55 +/- 0.11 (3 mo) | 1.5 +/- 0 (6 mo) | 12-month cell printed as "23.416" (uninterpretable) |
+| Parameter | Pretreatment-3 months | 3-6 months | 6-12 months | Pretreatment-6 months | Pretreatment-12 months |
+|---|---|---|---|---|---|
+| Mesial | -0.18 ± 0.34 | 0.17 ± 0.14 | -0.24 ± 0.28 | -0.01 ± 0.41 | -0.25 ± 0.63 |
+| Distal | -0.14 ± 0.29 | 0.51 ± 0.59 | -0.07 ± 0.09 | 0.38 ± 0.54 | 0.31 ± 0.59 |
 
-- Probing depth: no significant change at mesio-buccal, facial or lingual sites; significant increases at mesio-lingual (12 mo, MD -1.00 +/- 0.42, P = 0.02), disto-buccal (to 6 mo, MD -0.50, P = 0.03) and disto-lingual (to 6 mo, MD -0.60, P = 0.03) sites (negative MD = deeper probing).
-- Mesial papilla loss mostly by 3-6 months; distal papilla continued to 6-12 months (+0.10); thereafter papilla height maintained.
-- Implant success: 100% (all osseointegrated).
-- Marginal bone level: initial reduction to 3 months, later gain at some sites; no significant difference at any interval.
-- Authors' conclusion: favorable survival and peri-implant tissue response with immediate provisionalization in the esthetic zone, but bone was not regularly maintained at original levels.
+No statistically significant difference from pretreatment at 3, 6 or 12 months.
+
+**Table 2, soft tissue (column headers as printed; the first column holds the values the text reports as pretreatment-3 months)**
+
+| Parameter | Pretreatment | 3-6 months | 6-12 months | Pretreatment-6 months | Pretreatment-12 months |
+|---|---|---|---|---|---|
+| Modified plaque index | 0.80 ± 0.20 | -0.60 ± 0.24 | 0.00 ± 0.32 | 0.20 ± 0.20 | 0.20 ± 0.20 |
+| Marginal gingiva level change | 0.60 ± 0.37 | -0.70 ± 0.12 | 0.00 ± 0.00 | -0.10 ± 0.37 | -0.10 ± 0.37 |
+| Papilla height, mesial | 1.00 ± 0.22 | -0.3 ± 0.20 | 0.00 ± 0.00 | 1.30 ± 0.20 | 1.30 ± 0.20 |
+| Papilla height, distal | 0.70 ± 0.12 | 0.50 ± 0.22 | 0.10 ± 0.10 | 1.20 ± 0.12 | 1.30 ± 0.12 |
+| Width of attached mucosa | 0.64 ± 0.10 | 0.70 ± 0.12 | 0.00 ± 0.00 | 1.34 ± 0.10 | 1.34 ± 0.10 |
+| Probing depth, mesio-buccal | -0.20 ± 0.37 | -0.40 ± 0.19 | 0.00 ± 0.00 | -0.60 ± 0.37 | -0.60 ± 0.37 |
+| Mesio-lingual | 0.10 ± 0.46 | -0.60 ± 0.19 | -0.50 ± 0.22 | -0.50 ± 0.50 | -1.00 ± 0.42 |
+| Disto-buccal | -0.30 ± 0.25 | -0.20 ± 0.12 | -0.20 ± 0.12 | -0.50 ± 0.16 | -0.70 ± 0.12 |
+| Disto-lingual | 0.00 ± 0.27 | -0.60 ± 0.33 | -0.40 ± 0.19 | -0.60 ± 0.19 | -1.00 ± 0.22 |
+| Facial | -0.20 ± 0.25 | 0.20 ± 0.20 | 0.10 ± 0.10 | 0.00 ± 0.16 | 0.10 ± 0.19 |
+| Lingual | -0.20 ± 0.25 | 0.20 ± 0.25 | 0.10 ± 0.29 | 0.00 ± 0.22 | 0.10 ± 0.33 |
+| Thickness of mucosa | 1.8 ± 0 | 1.55 ± 0.11 | 1.5 ± 0 | 1.5 ± 0 | 23.416 (as printed; the abstract reports a decrease in thickness) |
+
+- Modified plaque index: F = 4.24, P = 0.03; pretreatment-3 months increase (P < 0.05), 3-6 months decrease (P < 0.05).
+- Mid-facial marginal gingiva: F = 3.13, printed p > 0.05; 3-6 months mean difference -0.70 ± 0.12 SE, P < 0.02. The Discussion describes significant recession during the first six months.
+- Mesial papilla height: F = 12.71, P < 0.01; distal: F = 30.29, P = 0.00; attached gingiva width: F = 30.29, P = 0.00. Pairwise decreases from pretreatment at 3, 6 and 12 months all P = 0.00.
+- Probing depth: no significant change at mesio-buccal, facial and lingual sites; significant increase at mesio-lingual (pretreatment-12 months, P = 0.02), disto-buccal (mean difference -0.50, P = 0.03) and disto-lingual (-0.60, P = 0.03) sites, especially pretreatment to 6 months.
+- Implant success: 100% (all implants osseointegrated).
+
+Counts as printed: the abstract, Methods and Results give six patients (pp. 1-3); the Discussion gives bone gain for "twelve subjects" and no significant bone gain for "the remaining eight implants" (p. 4); the implant lengths are listed for six and "the remaining fourteen patients" (p. 5).
 
 ## 5. Limitations and Future Work
-- n = 6 (all men, central incisors only per Methods); pilot design, no control group, no sample-size or power calculation; single-center, unblinded.
-- Internal inconsistencies: Methods state 6 patients, but Discussion refers to "twelve subjects" with bone gain and "remaining eight implants", and to 5 x 16 mm implants "for six patients" and 14 mm "for the remaining fourteen patients" (20 implants).
-- Results text says the mid-facial gingival level difference is significant while quoting "f = 3.13, p > 0.05"; text claims "significant recession in the first six months" while the net pre-to-6-month and pre-to-12-month values in Table 2 are only -0.10 +/- 0.37 mm; table column headers are mislabeled and the sign convention is undefined; mucosal thickness 12-month cell is garbled ("23.416"); Results say probing depth "increased" while Discussion says plaque improvement "helped in maintaining the probing depth".
-- Methods quote implant placement 4-5 mm beyond the apex, Discussion 3-5 mm engaged bone and 1-2 mm subcrestal placement; flap design and use of any socket graft are not stated.
-- Soft-tissue measurement to 0.5 mm with a periodontal probe (coarse resolution relative to the 0.1-1 mm effects reported); bone measured on 2D intraoral radiographs; discussion recounts literature figures from other authors that are not reproduced here.
-- Authors recommend a larger study with GBR and autogenous tooth-bone graft for sockets with facial bone defect (not tested).
+- Limitations: not stated by the authors.
+- The authors hope a large-scale study is feasible with reasonably priced implants together with guided bone regeneration.
+- They suggest that chairside autogenous tooth bone graft material could allow immediate placement in sockets with facial bone defects (not tested in this study).
 
 ## 6. Related Work
-- [[immediate-implant/esthetic-soft-tissue/kan-2003-immediate-placement-provisionalization-anterior]]: the authors' own comparator (cited as ref 14); same design/outcomes, larger cohort (n = 35), smaller papilla loss (-0.53 / -0.39 mm).
-- [[immediate-implant/esthetic-soft-tissue/slagter-2021-immediate-single-implant-provisionalization-5year]]: longer-term follow-up of immediate single implants with provisionalization.
-- [[immediate-implant/esthetic-soft-tissue/chen-2014-esthetic-outcomes-immediate-early-implant]]: systematic review cited by the authors (ref 22) on esthetic outcomes of immediate vs early placement.
+- Kan 2003 (ref 14, [[immediate-implant/esthetic-soft-tissue/kan-2003-immediate-placement-provisionalization-anterior]]): the authors cite its 100% cumulative success rate at one year after immediate placement and provisionalization of maxillary anterior implants.
+- Chen and Buser 2014 (ref 22, [[immediate-implant/esthetic-soft-tissue/chen-2014-esthetic-outcomes-immediate-early-implant]]): cited with refs 19-21 alongside the mid-facial recession finding.
 
 ## 7. Glossary
-- **Immediate provisionalization (즉시 임시보철)**: provisional crown placed on the implant within 24 hours of placement; here used with implant-protected non-functional occlusion.
-- **Papilla height (유두 높이)**: height of the interdental papilla measured against baseline; here mesial and distal of the replaced central incisor.
-- **Width of attached/keratinized mucosa (부착 점막 폭)**: apico-coronal width of keratinized peri-implant mucosa.
-- **Marginal bone level (변연골 수준, MBL)**: crestal bone height relative to the CEJ/implant reference on radiographs.
-- **Modified plaque index (변형 플라그 지수)**: ordinal plaque score at the implant/restoration margin.
-- **Misch D2 bone**: porous-coarse cortical + coarse trabecular bone, typical of the anterior maxilla.
+- **Immediate provisionalization**: provisional restoration placed on the implant at the time of placement (here within 24 hours).
+- **Papilla height**: height of the mesial and distal interdental papilla.
+- **MBL**: marginal bone level.
+- **Modified plaque index**: plaque score used to follow plaque control.
